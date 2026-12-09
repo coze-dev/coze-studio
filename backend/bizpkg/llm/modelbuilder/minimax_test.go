@@ -190,6 +190,12 @@ func TestMinimaxThinkingModes(t *testing.T) {
 		expected     string
 	}{
 		{
+			name:         "M4 stays adaptive when thinking is disabled",
+			model:        miniMaxM4,
+			thinkingType: config.ThinkingType_Disable,
+			expected:     "adaptive",
+		},
+		{
 			name:         "Flash uses adaptive thinking by default",
 			model:        miniMaxM31Flash,
 			thinkingType: config.ThinkingType_Default,
@@ -336,7 +342,7 @@ func TestNewModelBuilderMiniMax(t *testing.T) {
 }
 
 func TestMinimaxHTTPBoundary(t *testing.T) {
-	for _, name := range []string{"", miniMaxM31Flash, miniMaxM3, miniMaxM2_7, "MiniMax-M2.7-highspeed", "saved-custom-model"} {
+	for _, name := range []string{"", miniMaxM31Flash, miniMaxM4, miniMaxM3, miniMaxM2_7, "MiniMax-M2.7-highspeed", "saved-custom-model"} {
 		t.Run(name, func(t *testing.T) {
 			wantModel := name
 			if wantModel == "" {
@@ -357,7 +363,7 @@ func TestMinimaxHTTPBoundary(t *testing.T) {
 				if len(body.Messages) != 2 || body.Messages[0]["reasoning_content"] != "saved reasoning" {
 					t.Errorf("reasoning history lost: %#v", body.Messages)
 				}
-				if wantModel == miniMaxM31Flash && body.Thinking["type"] != "adaptive" {
+				if (wantModel == miniMaxM31Flash || wantModel == miniMaxM4) && body.Thinking["type"] != "adaptive" {
 					t.Error("Flash must use adaptive thinking")
 				}
 				w.Header().Set("Content-Type", "application/json")

@@ -31,6 +31,7 @@ import (
 const defaultMiniMaxBaseURL = "https://api.minimax.io/v1"
 
 const (
+	miniMaxM4       = "MiniMax-M4"
 	miniMaxM31Flash = "MiniMax-M3.1-Flash"
 	miniMaxM3       = "MiniMax-M3"
 	miniMaxM2_7     = "MiniMax-M2.7"
@@ -100,12 +101,12 @@ func (m *minimaxModelBuilder) applyParamsToConfig(conf *openai.ChatModelConfig, 
 
 func (m *minimaxModelBuilder) applyThinkingToConfig(conf *openai.ChatModelConfig, thinkingType config.ThinkingType) {
 	model := conf.Model
-	if model != miniMaxM31Flash && model != miniMaxM3 {
+	if model != miniMaxM4 && model != miniMaxM31Flash && model != miniMaxM3 {
 		return
 	}
 
 	mode := "adaptive"
-	// Flash always thinks; only M3 supports disabling thinking.
+	// M4 and Flash require adaptive thinking. Only M3 supports disabling it.
 	if model == miniMaxM3 && thinkingType == config.ThinkingType_Disable {
 		mode = "disabled"
 	}
