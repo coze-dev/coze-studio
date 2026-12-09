@@ -906,3 +906,67 @@
       deprecated: false
       method: get
       sub_url: /v5/place/around
+- plugin_id: 23
+  deprecated: false
+  version: v1.0.0
+  openapi_doc_file: floo.yaml
+  plugin_type: 1
+  manifest:
+    schema_version: v1
+    name_for_model: Floo
+    name_for_human: Floo
+    description_for_model: Floo builds and runs production web apps with your agent, with hosting, Postgres, auth, scheduled jobs and storage, managed through an API. List and create apps, deploy from a commit, and provision managed Postgres, Redis, and storage services.
+    description_for_human: Floo builds and runs production web apps with your agent, with hosting, Postgres, auth, scheduled jobs and storage, managed through an API. List and create apps, deploy from a commit, and provision managed Postgres, Redis, and storage services.
+    auth:
+      type: service_http
+      key: Authorization
+      sub_type: token/api_key
+      # service token is the user's Floo API key (FLOO_KEY), apply to https://getfloo.com/
+      payload: '{"key": "Authorization", "service_token": "", "location": "Header"}'
+    logo_url: official_plugin_icon/plugin_floo.png
+    api:
+      type: openapi
+    common_params:
+      body: [ ]
+      header:
+        - name: User-Agent
+          value: Coze/1.0
+      path: [ ]
+      query: [ ]
+  tools:
+    - tool_id: 230001
+      deprecated: false
+      method: get
+      sub_url: /v1/apps
+    - tool_id: 230002
+      deprecated: false
+      method: post
+      sub_url: /v1/apps
+    - tool_id: 230003
+      deprecated: false
+      method: get
+      sub_url: /v1/apps/{app_id}
+    - tool_id: 230004
+      deprecated: false
+      method: get
+      sub_url: /v1/apps/{app_id}/status
+    - tool_id: 230005
+      deprecated: false
+      method: post
+      sub_url: /v1/apps/{app_id}/deploys
+    - tool_id: 230006
+      deprecated: false
+      method: get
+      sub_url: /v1/apps/{app_id}/deploys/{deploy_id}
+    - tool_id: 230007
+      deprecated: false
+      method: get
+      sub_url: /v1/apps/{app_id}/managed-services
+    - tool_id: 230008
+      deprecated: false
+      method: post
+      sub_url: /v1/apps/{app_id}/managed-services
+    - tool_id: 230009
+      deprecated: false
+      method: post
+      sub_url: /v1/apps/{app_id}/managed-services/{service_id}/signed-url

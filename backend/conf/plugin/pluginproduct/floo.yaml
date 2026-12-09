@@ -1,0 +1,419 @@
+info:
+  description: |-
+    Floo, a platform for building and running production web apps with an agent, supporting the following operations:
+
+    1. List the apps in the current Floo organization;
+    2. Create a new app, optionally connected to a code source;
+    3. Get one app and its deploy status;
+    4. Deploy an app from a commit SHA and check a deploy until it finishes;
+    5. List an app's managed services (Postgres, Redis, storage);
+    6. Provision a managed Postgres, Redis, or storage service for an app;
+    7. Generate a signed URL for an object in a managed storage service.
+
+    Authentication uses the caller's Floo API key as a Bearer token in the Authorization header. Docs: https://getfloo.com/docs/guides/mcp
+  title: Floo
+  version: v1
+openapi: 3.0.1
+paths:
+  /v1/apps:
+    get:
+      operationId: list_apps
+      parameters:
+        - description: Page number, starting at 1.
+          in: query
+          name: page
+          schema:
+            default: 1
+            type: integer
+        - description: Page size, 1-100. Default 20.
+          in: query
+          name: per_page
+          schema:
+            default: 20
+            type: integer
+      responses:
+        "200":
+          content:
+            application/json:
+              schema:
+                properties:
+                  apps:
+                    description: The apps owned by the current organization
+                    items:
+                      properties:
+                        id:
+                          description: The app ID
+                          type: string
+                        name:
+                          description: The app name
+                          type: string
+                        url:
+                          description: The app URL, when deployed
+                          type: string
+                      type: object
+                    type: array
+                type: object
+          description: new desc
+        default:
+          description: ""
+      summary: List apps owned by the current Floo organization.
+    post:
+      operationId: create_app
+      requestBody:
+        content:
+          application/json:
+            schema:
+              properties:
+                access_mode:
+                  description: Who can open the app. One of public or accounts. Defaults to public, or accounts for a floo-hosted source.
+                  enum:
+                    - public
+                    - accounts
+                  type: string
+                name:
+                  description: The app name, 2-40 characters, lowercase letters, digits, and hyphens, starting with a letter.
+                  type: string
+                source:
+                  description: Optional code source for the app. Without a source the app has no code yet; connect one later.
+                  properties:
+                    branch:
+                      description: The branch to deploy from
+                      type: string
+                    kind:
+                      description: The source kind, for example github, floo, or template
+                      type: string
+                    repo:
+                      description: The source repository, for a github source
+                      type: string
+                    template:
+                      description: The template name, for a template source, for example starter or storefront
+                      type: string
+                  type: object
+              required:
+                - name
+              type: object
+      responses:
+        "201":
+          content:
+            application/json:
+              schema:
+                properties:
+                  id:
+                    description: The new app ID
+                    type: string
+                  name:
+                    description: The app name
+                    type: string
+                  url:
+                    description: The app URL, when deployed
+                    type: string
+                type: object
+          description: new desc
+        default:
+          description: ""
+      summary: Create a new app on Floo, optionally with its code source. A github source connects the caller's repository and queues its first build; a template source seeds one of Floo's templates and deploys it now.
+  /v1/apps/{app_id}:
+    get:
+      operationId: get_app
+      parameters:
+        - description: The app ID
+          in: path
+          name: app_id
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          content:
+            application/json:
+              schema:
+                properties:
+                  id:
+                    description: The app ID
+                    type: string
+                  name:
+                    description: The app name
+                    type: string
+                  url:
+                    description: The app URL, when deployed
+                    type: string
+                type: object
+          description: new desc
+        default:
+          description: ""
+      summary: Get a single Floo app by ID.
+  /v1/apps/{app_id}/status:
+    get:
+      operationId: get_app_status
+      parameters:
+        - description: The app ID
+          in: path
+          name: app_id
+          required: true
+          schema:
+            type: string
+        - description: Optional full Git commit SHA. The status says whether this commit is live on dev, or why not. Leave it out for the newest dev deploy.
+          in: query
+          name: commit
+          schema:
+            type: string
+      responses:
+        "200":
+          content:
+            application/json:
+              schema:
+                properties:
+                  live:
+                    description: Whether the commit is live on dev
+                    type: boolean
+                  status:
+                    description: The deploy status of the app
+                    type: string
+                type: object
+          description: new desc
+        default:
+          description: ""
+      summary: Say whether a commit is live on dev and, when it is not, why and what to do.
+  /v1/apps/{app_id}/deploys:
+    post:
+      operationId: create_deploy
+      parameters:
+        - description: The app ID
+          in: path
+          name: app_id
+          required: true
+          schema:
+            type: string
+      requestBody:
+        content:
+          application/json:
+            schema:
+              properties:
+                branch:
+                  description: The branch to deploy
+                  type: string
+                commit_sha:
+                  description: The full Git commit SHA to deploy
+                  type: string
+                env:
+                  description: The environment to deploy, for example dev or prod
+                  type: string
+                rebuild:
+                  default: false
+                  description: Whether to rebuild from scratch
+                  type: boolean
+                ref:
+                  description: The Git ref to deploy
+                  type: string
+                services:
+                  description: The services to deploy, by name
+                  items:
+                    type: string
+                  type: array
+                skip_migrations:
+                  default: false
+                  description: Whether to skip database migrations for this deploy
+                  type: boolean
+              type: object
+      responses:
+        "201":
+          content:
+            application/json:
+              schema:
+                properties:
+                  id:
+                    description: The deploy ID
+                    type: string
+                  status:
+                    description: The deploy status
+                    type: string
+                type: object
+          description: new desc
+        default:
+          description: ""
+      summary: Create a deploy of a Floo app from a commit SHA (source downloaded from GitHub).
+  /v1/apps/{app_id}/deploys/{deploy_id}:
+    get:
+      operationId: get_deploy
+      parameters:
+        - description: The app ID
+          in: path
+          name: app_id
+          required: true
+          schema:
+            type: string
+        - description: The deploy ID
+          in: path
+          name: deploy_id
+          required: true
+          schema:
+            type: string
+        - description: Optional seconds to hold the request while waiting for the deploy to finish, for example 45. If the status is still in progress when the wait ends, call again.
+          in: query
+          name: wait
+          schema:
+            type: integer
+      responses:
+        "200":
+          content:
+            application/json:
+              schema:
+                properties:
+                  build_logs:
+                    description: The build logs for this deploy
+                    type: string
+                  id:
+                    description: The deploy ID
+                    type: string
+                  status:
+                    description: The deploy status, for example in progress, live, or failed
+                    type: string
+                type: object
+          description: new desc
+        default:
+          description: ""
+      summary: Get one deploy of a Floo app, optionally holding the request until its watch finishes.
+  /v1/apps/{app_id}/managed-services:
+    get:
+      operationId: list_managed_services
+      parameters:
+        - description: The app ID
+          in: path
+          name: app_id
+          required: true
+          schema:
+            type: string
+        - description: The environment to query, dev or prod. Default dev.
+          in: query
+          name: env
+          schema:
+            default: dev
+            type: string
+      responses:
+        "200":
+          content:
+            application/json:
+              schema:
+                properties:
+                  services:
+                    description: The managed services provisioned for the app
+                    items:
+                      properties:
+                        id:
+                          description: The managed service ID
+                          type: string
+                        name:
+                          description: The service name
+                          type: string
+                        status:
+                          description: The service status
+                          type: string
+                        type:
+                          description: The service type, one of postgres, redis, or storage
+                          type: string
+                      type: object
+                    type: array
+                type: object
+          description: new desc
+        default:
+          description: ""
+      summary: List the managed services (Postgres, Redis, storage) provisioned for a Floo app.
+    post:
+      operationId: create_managed_service
+      parameters:
+        - description: The app ID
+          in: path
+          name: app_id
+          required: true
+          schema:
+            type: string
+      requestBody:
+        content:
+          application/json:
+            schema:
+              properties:
+                name:
+                  description: The service name, lowercase letters, digits, and underscores, starting with a letter. Postgres gets DATABASE_URL injected into the app, Redis gets REDIS_URL, storage gets STORAGE_BUCKET and STORAGE_S3_* variables.
+                  type: string
+                type:
+                  description: The service type, postgres, redis, or storage
+                  enum:
+                    - postgres
+                    - redis
+                    - storage
+                  type: string
+              required:
+                - type
+              type: object
+      responses:
+        "201":
+          content:
+            application/json:
+              schema:
+                properties:
+                  id:
+                    description: The managed service ID
+                    type: string
+                  name:
+                    description: The service name
+                    type: string
+                  status:
+                    description: The service status
+                    type: string
+                  type:
+                    description: The service type, one of postgres, redis, or storage
+                    type: string
+                type: object
+          description: new desc
+        default:
+          description: ""
+      summary: Provision a managed service (Postgres, Redis, or storage) for a Floo app. Requires a WRITE-scoped key because the response returns fresh credential material.
+  /v1/apps/{app_id}/managed-services/{service_id}/signed-url:
+    post:
+      operationId: create_signed_url
+      parameters:
+        - description: The app ID
+          in: path
+          name: app_id
+          required: true
+          schema:
+            type: string
+        - description: The managed storage service ID
+          in: path
+          name: service_id
+          required: true
+          schema:
+            type: string
+        - description: The environment, dev, prod, or preview. Default dev.
+          in: query
+          name: env
+          schema:
+            default: dev
+            type: string
+      requestBody:
+        content:
+          application/json:
+            schema:
+              properties:
+                path:
+                  description: The object path inside the storage service
+                  type: string
+              required:
+                - path
+              type: object
+      responses:
+        "200":
+          content:
+            application/json:
+              schema:
+                properties:
+                  url:
+                    description: The signed URL for the storage object
+                    type: string
+                type: object
+          description: new desc
+        default:
+          description: ""
+      summary: Generate a signed read URL or signed upload policy for an object in a Floo managed storage service. Requires a WRITE-scoped key because the URL grants direct access.
+servers:
+  - url: https://api.getfloo.com
