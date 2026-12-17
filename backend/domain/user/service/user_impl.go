@@ -65,6 +65,7 @@ type userImpl struct {
 }
 
 func (u *userImpl) Login(ctx context.Context, email, password string) (user *userEntity.User, err error) {
+	email = normalizeEmail(email)
 	userModel, exist, err := u.UserRepo.GetUsersByEmail(ctx, email)
 	if err != nil {
 		return nil, err
@@ -119,6 +120,7 @@ func (u *userImpl) Logout(ctx context.Context, userID int64) (err error) {
 }
 
 func (u *userImpl) ResetPassword(ctx context.Context, email, password string) (err error) {
+	email = normalizeEmail(email)
 	// Hashing passwords using the Argon2id algorithm
 	hashedPassword, err := hashPassword(password)
 	if err != nil {
@@ -249,14 +251,19 @@ func (u *userImpl) UpdateProfile(ctx context.Context, req *UpdateProfileRequest)
 	return nil
 }
 
+func normalizeEmail(email string) string {
+	return strings.ToLower(strings.TrimSpace(email))
+}
+
 func (u *userImpl) Create(ctx context.Context, req *CreateUserRequest) (user *userEntity.User, err error) {
-	exist, err := u.UserRepo.CheckEmailExist(ctx, req.Email)
+	email := normalizeEmail(req.Email)
+	exist, err := u.UserRepo.CheckEmailExist(ctx, email)
 	if err != nil {
 		return nil, err
 	}
 
 	if exist {
-		return nil, errorx.New(errno.ErrUserEmailAlreadyExistCode, errorx.KV("email", req.Email))
+		return nil, errorx.New(errno.ErrUserEmailAlreadyExistCode, errorx.KV("email", email))
 	}
 
 	if req.UniqueName != "" {
@@ -277,7 +284,7 @@ func (u *userImpl) Create(ctx context.Context, req *CreateUserRequest) (user *us
 
 	name := req.Name
 	if name == "" {
-		name = strings.Split(req.Email, "@")[0]
+		name = strings.Split(email, "@")[0]
 	}
 
 	userID, err := u.IDGen.GenID(ctx)
@@ -316,8 +323,8 @@ func (u *userImpl) Create(ctx context.Context, req *CreateUserRequest) (user *us
 		ID:           userID,
 		IconURI:      uploadEntity.UserIconURI,
 		Name:         name,
-		UniqueName:   u.getUniqueNameFormEmail(ctx, req.Email),
-		Email:        req.Email,
+		UniqueName:   u.getUniqueNameFormEmail(ctx, email),
+		Email:        email,
 		Password:     hashedPassword,
 		Description:  req.Description,
 		UserVerified: false,

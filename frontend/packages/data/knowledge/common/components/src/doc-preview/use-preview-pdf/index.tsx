@@ -16,16 +16,25 @@
 
 /* eslint-disable @coze-arch/max-line-per-function */
 import { Document, Page, pdfjs } from 'react-pdf';
-import { useMemo, useRef, useState } from 'react';
+import {
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+  type ReactNode,
+} from 'react';
 
 import cls from 'classnames';
 import { FixedSizeList as List, AutoSizer } from '@coze-common/virtual-list';
+import { I18n } from '@coze-arch/i18n';
 import { Spin } from '@coze-arch/coze-design';
 import 'react-pdf/dist/Page/TextLayer.css';
 import 'react-pdf/dist/Page/AnnotationLayer.css';
 
 interface IUsePreviewPdfProps {
   fileUrl: string;
+  /** Placeholder rendered when fileUrl is empty (e.g. while the review is still processing). */
+  emptyNode?: ReactNode;
 }
 
 pdfjs.GlobalWorkerOptions.workerSrc =
@@ -47,8 +56,9 @@ const options = {
 };
 
 export const usePreviewPdf = (props: IUsePreviewPdfProps) => {
-  const { fileUrl } = props;
-  const [loading, setLoading] = useState(true);
+  const { fileUrl, emptyNode } = props;
+  const [loading, setLoading] = useState(Boolean(fileUrl));
+  const [error, setError] = useState(false);
   const [numPages, setNumPages] = useState<number>(0);
   const [currentPage, setCurrentPage] = useState<number>(0);
   const containerRef = useRef<HTMLDivElement>(null);
@@ -57,6 +67,15 @@ export const usePreviewPdf = (props: IUsePreviewPdfProps) => {
     containerRef.current?.clientHeight,
   );
   const itemSize = Math.floor((pageHeight ?? 500) + 20);
+
+  // Reset viewer state whenever the document URL changes (switching documents,
+  // preview URL becoming available after polling, etc).
+  useEffect(() => {
+    setLoading(Boolean(fileUrl));
+    setError(false);
+    setNumPages(0);
+    setCurrentPage(0);
+  }, [fileUrl]);
 
   const onNext = () => {
     if (currentPage < numPages - 1) {
@@ -79,8 +98,15 @@ export const usePreviewPdf = (props: IUsePreviewPdfProps) => {
   }: {
     numPages: number;
   }) => {
+    setError(false);
     setLoading(false);
     setNumPages(totalPages);
+  };
+
+  const onDocumentLoadError = () => {
+    setLoading(false);
+    setError(true);
+    setNumPages(0);
   };
 
   const handleScroll = ({ scrollOffset }: { scrollOffset: number }) => {
@@ -144,48 +170,60 @@ export const usePreviewPdf = (props: IUsePreviewPdfProps) => {
     [loading, numPages, pageHeight, scale, itemSize],
   );
 
-  const pdfNode = (
-    <>
-      <div className="flex flex-col items-center w-full h-full relative coz-bg-primary">
-        <div
-          className={cls(
-            'absolute top-0 left-0 right-0 bot-0 flex items-center justify-center h-full',
-            'z-10',
-            !loading && 'invisible',
-          )}
-        >
-          <Spin />
-        </div>
-        <div
-          className={cls(
-            'flex absolute top-0 left-0 right-0 overflow-auto px-5 w-full h-full justify-center',
-            loading && 'invisible',
-          )}
-          ref={containerRef}
-        >
-          <Document
-            file={fileUrl}
-            // bug fix https://github.com/wojtekmaj/react-pdf/issues/974
-            key={fileUrl}
-            onLoadSuccess={onDocumentLoadSuccess}
-            options={options}
-            className={cls('flex w-full h-full')}
-            loading={
-              <Spin
-                wrapperClassName="w-full h-full"
-                childStyle={{
-                  width: containerRef.current?.clientWidth,
-                  height: '100%',
-                }}
-              ></Spin>
-            }
-          >
-            {containerRef.current ? memoizedList : null}
-          </Document>
-        </div>
-      </div>
-    </>
+  const unavailableNode = (
+    <div className="flex items-center justify-center w-full h-full text-[13px] coz-fg-secondary">
+      {I18n.t('knowledge_level_020')}
+    </div>
   );
+
+  const pdfNode =
+    !fileUrl || error ? (
+      <div className="flex flex-col items-center justify-center w-full h-full relative coz-bg-primary">
+        {!fileUrl && emptyNode ? emptyNode : unavailableNode}
+      </div>
+    ) : (
+      <>
+        <div className="flex flex-col items-center w-full h-full relative coz-bg-primary">
+          <div
+            className={cls(
+              'absolute top-0 left-0 right-0 bot-0 flex items-center justify-center h-full',
+              'z-10',
+              !loading && 'invisible',
+            )}
+          >
+            <Spin />
+          </div>
+          <div
+            className={cls(
+              'flex absolute top-0 left-0 right-0 overflow-auto px-5 w-full h-full justify-center',
+              loading && 'invisible',
+            )}
+            ref={containerRef}
+          >
+            <Document
+              file={fileUrl}
+              // bug fix https://github.com/wojtekmaj/react-pdf/issues/974
+              key={fileUrl}
+              onLoadSuccess={onDocumentLoadSuccess}
+              onLoadError={onDocumentLoadError}
+              options={options}
+              className={cls('flex w-full h-full')}
+              loading={
+                <Spin
+                  wrapperClassName="w-full h-full"
+                  childStyle={{
+                    width: containerRef.current?.clientWidth,
+                    height: '100%',
+                  }}
+                ></Spin>
+              }
+            >
+              {containerRef.current ? memoizedList : null}
+            </Document>
+          </div>
+        </div>
+      </>
+    );
 
   return {
     pdfNode,

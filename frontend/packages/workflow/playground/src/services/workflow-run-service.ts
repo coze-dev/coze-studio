@@ -412,6 +412,23 @@ export class WorkflowRunService {
     /** Is the current selection an application? */
     useProject?: boolean,
   ) => {
+    // Blurring a test-run form input (e.g. clicking Test run while the textarea is focused) can
+    // trigger an auto-save. Wait for it to settle first; otherwise this guard silently returns
+    // and the Test run click appears to do nothing.
+    if (this.globalState.config.saving) {
+      await new Promise<void>(resolve => {
+        const timer = setInterval(() => {
+          if (!this.globalState.config.saving) {
+            clearInterval(timer);
+            resolve();
+          }
+        }, 100);
+        setTimeout(() => {
+          clearInterval(timer);
+          resolve();
+        }, 8000);
+      });
+    }
     if (this.globalState.config.saving) {
       return;
     }

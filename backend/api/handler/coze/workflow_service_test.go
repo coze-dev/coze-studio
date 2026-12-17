@@ -30,8 +30,6 @@ import (
 	"testing"
 	"time"
 
-	"github.com/alicebob/miniredis/v2"
-
 	"github.com/bytedance/mockey"
 	"github.com/cloudwego/eino/callbacks"
 	"github.com/cloudwego/eino/schema"
@@ -44,8 +42,6 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 	"go.uber.org/mock/gomock"
-	"gorm.io/driver/mysql"
-	"gorm.io/gorm"
 
 	"github.com/coze-dev/coze-studio/backend/api/model/playground"
 	pluginAPI "github.com/coze-dev/coze-studio/backend/api/model/plugin_develop"
@@ -97,9 +93,10 @@ import (
 	"github.com/coze-dev/coze-studio/backend/domain/workflow/service"
 	"github.com/coze-dev/coze-studio/backend/domain/workflow/variable"
 	mockvar "github.com/coze-dev/coze-studio/backend/domain/workflow/variable/varmock"
-	"github.com/coze-dev/coze-studio/backend/infra/cache/impl/redis"
+	cachepostgres "github.com/coze-dev/coze-studio/backend/infra/cache/impl/postgres"
 	"github.com/coze-dev/coze-studio/backend/infra/checkpoint"
 	"github.com/coze-dev/coze-studio/backend/infra/coderunner"
+	ormPostgres "github.com/coze-dev/coze-studio/backend/infra/orm/impl/postgres"
 	mockCrossUser "github.com/coze-dev/coze-studio/backend/internal/mock/crossdomain/crossuser"
 	mockPlugin "github.com/coze-dev/coze-studio/backend/internal/mock/domain/plugin"
 	mockcode "github.com/coze-dev/coze-studio/backend/internal/mock/domain/workflow/crossdomain/code"
@@ -261,28 +258,19 @@ func newWfTestRunner(t *testing.T) *wfTestRunner {
 			return ids, nil
 		}).AnyTimes()
 
-	dsn := "root:root@tcp(127.0.0.1:3306)/opencoze?charset=utf8mb4&parseTime=True&loc=Local"
-	if os.Getenv("CI_JOB_NAME") != "" {
-		dsn = strings.ReplaceAll(dsn, "127.0.0.1", "mysql")
-	}
-	db, err := gorm.Open(mysql.Open(dsn))
+	db, err := ormPostgres.New()
 	assert.NoError(t, err)
 
-	s, err := miniredis.Run()
-	if err != nil {
-		t.Fatalf("Failed to start miniredis: %v", err)
-	}
+	cacheCli := cachepostgres.New(db)
 
-	redisClient := redis.NewWithAddrAndPassword(s.Addr(), "")
-
-	cpStore := checkpoint.NewRedisStore(redisClient)
+	cpStore := checkpoint.NewRedisStore(cacheCli)
 
 	utChatModel := &testutil.UTChatModel{}
 
 	mockTos := storageMock.NewMockStorage(ctrl)
 	mockTos.EXPECT().GetObjectUrl(gomock.Any(), gomock.Any(), gomock.Any()).Return("", nil).AnyTimes()
 
-	workflowRepo, _ := service.NewWorkflowRepository(mockIDGen, db, redisClient, mockTos, cpStore, utChatModel, &config.WorkflowConfig{
+	workflowRepo, _ := service.NewWorkflowRepository(mockIDGen, db, cacheCli, mockTos, cpStore, utChatModel, &config.WorkflowConfig{
 		NodeOfCodeConfig: &config.NodeOfCodeConfig{},
 	})
 	mockey.Mock(appworkflow.GetWorkflowDomainSVC).Return(service.NewWorkflowService(workflowRepo)).Build()

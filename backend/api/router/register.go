@@ -28,6 +28,7 @@ import (
 	"github.com/cloudwego/hertz/pkg/app/server"
 
 	coze "github.com/coze-dev/coze-studio/backend/api/router/coze"
+	"github.com/coze-dev/coze-studio/backend/infra/storage/impl/localfs"
 	"github.com/coze-dev/coze-studio/backend/pkg/logs"
 )
 
@@ -52,6 +53,11 @@ func staticFileRegister(r *server.Hertz) {
 	r.StaticFile("/favicon.png", "./resources/static/favicon.png")
 	r.StaticFile("/", staticFile)
 	r.StaticFile("/sign", staticFile)
+
+	// Signed object download route used by STORAGE_TYPE=localfs (NFS/shared
+	// volume). Requests without a valid HMAC signature and expiry are rejected.
+	r.GET("/api/static/*filepath", localfs.ServeSignedFile)
+	r.HEAD("/api/static/*filepath", localfs.ServeSignedFile)
 
 	r.StaticFS("/admin", &app.FS{
 		Root:               path.Join(cwd, "/resources/conf"),

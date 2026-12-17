@@ -21,11 +21,9 @@ import (
 	"errors"
 	"fmt"
 	"os"
-	"strings"
 	"testing"
 	"time"
 
-	"github.com/alicebob/miniredis/v2"
 	"github.com/bytedance/mockey"
 	"github.com/cloudwego/eino-ext/components/model/openai"
 	model2 "github.com/cloudwego/eino/components/model"
@@ -33,8 +31,6 @@ import (
 	"github.com/cloudwego/eino/schema"
 	"github.com/stretchr/testify/assert"
 	"go.uber.org/mock/gomock"
-	"gorm.io/driver/mysql"
-	"gorm.io/gorm"
 
 	"github.com/coze-dev/coze-studio/backend/bizpkg/llm/modelbuilder"
 	"github.com/coze-dev/coze-studio/backend/domain/workflow"
@@ -46,8 +42,9 @@ import (
 	"github.com/coze-dev/coze-studio/backend/domain/workflow/internal/nodes/qa"
 	repo2 "github.com/coze-dev/coze-studio/backend/domain/workflow/internal/repo"
 	schema2 "github.com/coze-dev/coze-studio/backend/domain/workflow/internal/schema"
-	"github.com/coze-dev/coze-studio/backend/infra/cache/impl/redis"
+	cachepostgres "github.com/coze-dev/coze-studio/backend/infra/cache/impl/postgres"
 	"github.com/coze-dev/coze-studio/backend/infra/checkpoint"
+	ormPostgres "github.com/coze-dev/coze-studio/backend/infra/orm/impl/postgres"
 	mock "github.com/coze-dev/coze-studio/backend/internal/mock/infra/idgen"
 	storageMock "github.com/coze-dev/coze-studio/backend/internal/mock/infra/storage"
 
@@ -81,20 +78,10 @@ func TestQuestionAnswer(t *testing.T) {
 			defer a.UnPatch()
 		}
 
-		dsn := "root:root@tcp(127.0.0.1:3306)/opencoze?charset=utf8mb4&parseTime=True&loc=Local"
-		if os.Getenv("CI_JOB_NAME") != "" {
-			dsn = strings.ReplaceAll(dsn, "127.0.0.1", "mysql")
-		}
-		db, err := gorm.Open(mysql.Open(dsn))
+		db, err := ormPostgres.New()
 		assert.NoError(t, err)
 
-		s, err := miniredis.Run()
-		if err != nil {
-			t.Fatalf("Failed to start miniredis: %v", err)
-		}
-		defer s.Close()
-
-		redisClient := redis.NewWithAddrAndPassword(s.Addr(), "")
+		cacheCli := cachepostgres.New(db)
 		var oneChatModel = chatModel
 		if oneChatModel == nil {
 			oneChatModel = &testutil.UTChatModel{
@@ -110,8 +97,8 @@ func TestQuestionAnswer(t *testing.T) {
 		mockIDGen.EXPECT().GenID(gomock.Any()).Return(time.Now().UnixNano(), nil).AnyTimes()
 		mockTos := storageMock.NewMockStorage(ctrl)
 		mockTos.EXPECT().GetObjectUrl(gomock.Any(), gomock.Any(), gomock.Any()).Return("", nil).AnyTimes()
-		repo, _ := repo2.NewRepository(mockIDGen, db, redisClient, mockTos,
-			checkpoint.NewRedisStore(redisClient), oneChatModel, nil)
+		repo, _ := repo2.NewRepository(mockIDGen, db, cacheCli, mockTos,
+			checkpoint.NewRedisStore(cacheCli), oneChatModel, nil)
 
 		mockey.Mock(workflow.GetRepository).Return(repo).Build()
 

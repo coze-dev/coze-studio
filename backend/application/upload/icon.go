@@ -337,7 +337,12 @@ func (u *UploadService) UploadFileCommon(ctx context.Context, req *upload.Common
 }
 
 func (u *UploadService) UploadFile(ctx context.Context, data []byte, objKey string) (*developer_api.UploadFileResponse, error) {
-	err := u.oss.PutObject(ctx, objKey, data)
+	var err error
+	if contentType := getContentType(objKey); len(contentType) != 0 {
+		err = u.oss.PutObject(ctx, objKey, data, storage.WithContentType(contentType))
+	} else {
+		err = u.oss.PutObject(ctx, objKey, data)
+	}
 	if err != nil {
 		return nil, err
 	}

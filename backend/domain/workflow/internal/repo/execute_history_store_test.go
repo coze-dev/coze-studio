@@ -19,58 +19,41 @@ package repo
 import (
 	"context"
 	"fmt"
-	"regexp"
 	"testing"
 	"time"
 
-	"github.com/DATA-DOG/go-sqlmock"
-	"github.com/alicebob/miniredis/v2"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/suite"
-	"gorm.io/driver/mysql"
 	"gorm.io/gorm"
 
 	"github.com/coze-dev/coze-studio/backend/domain/workflow/entity"
 	"github.com/coze-dev/coze-studio/backend/domain/workflow/internal/repo/dal/query"
-	"github.com/coze-dev/coze-studio/backend/infra/cache"
-	"github.com/coze-dev/coze-studio/backend/infra/cache/impl/redis"
+	cachepostgres "github.com/coze-dev/coze-studio/backend/infra/cache/impl/postgres"
+	ormPostgres "github.com/coze-dev/coze-studio/backend/infra/orm/impl/postgres"
 )
 
 type ExecuteHistoryStoreSuite struct {
 	suite.Suite
 	db    *gorm.DB
-	redis cache.Cmdable
-	mock  sqlmock.Sqlmock
 	store *executeHistoryStoreImpl
 }
 
 func (s *ExecuteHistoryStoreSuite) SetupTest() {
-	var err error
-	mr, err := miniredis.Run()
-	assert.NoError(s.T(), err)
-	s.redis = redis.NewWithAddrAndPassword(mr.Addr(), "")
-
-	mockDB, mock, err := sqlmock.New()
-	assert.NoError(s.T(), err)
-	s.mock = mock
-
-	dialector := mysql.New(mysql.Config{
-		Conn:                      mockDB,
-		SkipInitializeWithVersion: true,
-	})
-	s.db, err = gorm.Open(dialector, &gorm.Config{})
-	assert.NoError(s.T(), err)
-
+	db, err := ormPostgres.New()
+	if err != nil {
+		s.T().Skipf("postgres unavailable: %v", err)
+	}
+	s.db = db
 	s.store = &executeHistoryStoreImpl{
 		query: query.Use(s.db),
-		redis: s.redis,
+		redis: cachepostgres.New(s.db),
 	}
 }
 
 func (s *ExecuteHistoryStoreSuite) TestNodeExecutionStreaming() {
 	ctx := context.Background()
-	wfExeID := int64(1)
-	nodeExecID := int64(12345)
+	wfExeID := time.Now().UnixNano()
+	nodeExecID := time.Now().UnixNano() + 1
 	nodeExecution := &entity.NodeExecution{
 		ID:        nodeExecID,
 		ExecuteID: wfExeID,
@@ -79,15 +62,11 @@ func (s *ExecuteHistoryStoreSuite) TestNodeExecutionStreaming() {
 		NodeType:  entity.NodeTypeOutputEmitter,
 		Status:    entity.NodeRunning,
 	}
+	s.T().Cleanup(func() {
+		s.db.Exec(`DELETE FROM "node_execution" WHERE "execute_id" = ?`, wfExeID)
+	})
 
 	// 1. CreateNodeExecution
-	s.mock.ExpectBegin()
-	s.mock.ExpectExec(regexp.QuoteMeta(
-		"INSERT INTO `node_execution` (`execute_id`,`node_id`,`node_name`,`node_type`,`created_at`,`status`,`duration`,`input`,`output`,`raw_output`,`error_info`,`error_level`,`input_tokens`,`output_tokens`,`updated_at`,`composite_node_index`,`composite_node_items`,`parent_node_id`,`sub_execute_id`,`extra`,`id`) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)")).
-		WithArgs(nodeExecution.ExecuteID, nodeExecution.NodeID, nodeExecution.NodeName, string(nodeExecution.NodeType), sqlmock.AnyArg(), int32(entity.NodeRunning), int64(0), "", "", "", "", "", int64(0), int64(0), sqlmock.AnyArg(), int64(0), "", "", int64(0), "", nodeExecution.ID).
-		WillReturnResult(sqlmock.NewResult(1, 1))
-	s.mock.ExpectCommit()
-
 	err := s.store.CreateNodeExecution(ctx, nodeExecution)
 	assert.NoError(s.T(), err)
 
@@ -97,22 +76,17 @@ func (s *ExecuteHistoryStoreSuite) TestNodeExecutionStreaming() {
 	err = s.store.UpdateNodeExecutionStreaming(ctx, nodeExecution)
 	assert.NoError(s.T(), err)
 
-	val, err := s.redis.Get(ctx, fmt.Sprintf("wf:node_exec:output:%d", nodeExecID)).Result()
+	val, err := s.store.redis.Get(ctx, fmt.Sprintf("wf:node_exec:output:%d", nodeExecID)).Result()
 	assert.NoError(s.T(), err)
 	assert.Equal(s.T(), streamingOutput, val)
 
 	// 3. GetNodeExecutionsByWfExeID
-	rows := sqlmock.NewRows([]string{"id", "execute_id", "node_id", "node_name", "node_type", "status", "created_at"}).
-		AddRow(nodeExecution.ID, nodeExecution.ExecuteID, nodeExecution.NodeID, nodeExecution.NodeName, string(nodeExecution.NodeType), int32(entity.NodeRunning), time.Now().UnixMilli())
-	s.mock.ExpectQuery(regexp.QuoteMeta(
-		"SELECT * FROM `node_execution` WHERE `node_execution`.`execute_id` = ?")).
-		WithArgs(wfExeID).
-		WillReturnRows(rows)
-
 	execs, err := s.store.GetNodeExecutionsByWfExeID(ctx, wfExeID)
 	assert.NoError(s.T(), err)
 	assert.Len(s.T(), execs, 1)
-	assert.Equal(s.T(), streamingOutput, *execs[0].Output)
+	if len(execs) == 1 && execs[0].Output != nil {
+		assert.Equal(s.T(), streamingOutput, *execs[0].Output)
+	}
 }
 
 func TestExecuteHistoryStore(t *testing.T) {

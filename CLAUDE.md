@@ -17,18 +17,20 @@ cd coze-studio
 # Install frontend dependencies
 rush update
 
-# For Docker-based development
-cd docker
-cp .env.example .env
-# Configure model settings in backend/conf/model/
-docker compose up -d
+# For Docker-based development (single-instance quick-start stack)
+cp docker/.env.postgres.example docker/.env
+# Configure model/embedding settings in docker/.env (vector dims must match PGVECTOR_DIM)
+make web
 # Access at http://localhost:8888
 ```
 
 ### Development Workflow
 ```bash
-# Start middleware services (MySQL, Redis, Elasticsearch, etc.)
-make middleware
+# Build local images and start PostgreSQL + Redis + Gotenberg + server + web
+make web
+
+# Stop the stack
+make down
 
 # Start Go backend in development mode
 make server
@@ -37,8 +39,8 @@ make server
 cd frontend/apps/coze-studio
 npm run dev
 
-# Full development environment
-make debug
+# Run the Go server binary locally (after frontend bundle exists)
+make server
 ```
 
 ### Build Commands

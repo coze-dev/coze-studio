@@ -1,0 +1,135 @@
+name: coze-studio
+
+# Coze Studio quick-start single-instance deployment (PostgreSQL-only data plane).
+#
+# Topology:
+#   - postgres            : PostgreSQL 18 + pgvector + pg_trgm; holds business data,
+#                           search index, vectors, event queue, ID segments and
+#                           search side tables. In production point POSTGRES_DSN to an
+#                           HA cluster (Patroni / RDS / PolarDB / CloudNativePG).
+#   - redis               : required runtime cache / workflow checkpoint / signal store
+#                           (enable AOF + primary/replica or managed Redis in production).
+#   - gotenberg           : doc/docx -> PDF conversion for document preview.
+#   - coze-server         : backend, built locally from backend/Dockerfile.
+#   - coze-web            : frontend + nginx reverse proxy, built locally from
+#                           frontend/Dockerfile; serves the SPA and proxies the API.
+#
+# Both application images are built locally from this repository:
+#   cp .env.postgres.example .env
+#   docker compose -f docker-compose-postgres.yml up -d --build
+#
+# Data directories: ./data/postgres, ./data/redis (created automatically).
+
+x-env-file: &env_file
+  - .env
+
+x-coze-server-common: &coze-server-common
+  build:
+    context: ..
+    dockerfile: backend/Dockerfile
+  image: coze-studio-server:local
+  restart: always
+  env_file: *env_file
+  networks:
+    - coze-network
+  volumes:
+    - .env:/app/.env:ro
+    - ../backend/conf:/app/resources/conf:ro
+    # Shared file storage for STORAGE_TYPE=localfs (use an NFS / RWX volume in production).
+    # Ignored when STORAGE_TYPE=s3 / tos / minio.
+    - coze-files:/data/coze-files
+  depends_on:
+    postgres:
+      condition: service_healthy
+    redis:
+      condition: service_healthy
+    gotenberg:
+      condition: service_started
+  command: ['/app/opencoze']
+
+services:
+  postgres:
+    image: pgvector/pgvector:pg18
+    restart: always
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-coze}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-coze123}
+      POSTGRES_DB: ${POSTGRES_DB:-opencoze}
+      # Tuning for OLTP + vector workloads; adjust to host size.
+      POSTGRES_INITDB_ARGS: "--encoding=UTF8 --locale=C"
+    command: >
+      postgres
+      -c max_connections=300
+      -c shared_buffers=1GB
+      -c work_mem=16MB
+      -c maintenance_work_mem=256MB
+      -c wal_level=replica
+      -c max_wal_senders=10
+      -c synchronous_commit=on
+      -c lock_timeout=10s
+    volumes:
+      - ./data/postgres:/var/lib/postgresql
+      - ./volumes/postgres/infra_schema.sql:/docker-entrypoint-initdb.d/01_infra_schema.sql:ro
+      - ./volumes/postgres/schema.sql:/docker-entrypoint-initdb.d/02_schema.sql:ro
+    healthcheck:
+      # -h 127.0.0.1 forces a TCP check: the entrypoint's temporary init server only
+      # listens on the Unix socket, so a socket check would report healthy before
+      # schema initialization finishes.
+      test: ['CMD-SHELL', 'pg_isready -h 127.0.0.1 -U ${POSTGRES_USER:-coze} -d ${POSTGRES_DB:-opencoze}']
+      interval: 5s
+      timeout: 5s
+      retries: 20
+      start_period: 30s
+    networks:
+      - coze-network
+
+  redis:
+    image: redis:7.2-alpine
+    restart: always
+    command: ["redis-server", "--appendonly", "yes", "--maxmemory", "512mb", "--maxmemory-policy", "volatile-lru"]
+    volumes:
+      - ./data/redis:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    networks:
+      - coze-network
+
+  gotenberg:
+    image: gotenberg/gotenberg:8
+    restart: always
+    cpus: 2.0
+    mem_limit: 1536m
+    networks:
+      - coze-network
+
+  coze-server:
+    <<: *coze-server-common
+    environment:
+      LISTEN_ADDR: ":8888"
+      INSTANCE_ID: "coze-server"
+
+  coze-web:
+    build:
+      context: ..
+      dockerfile: frontend/Dockerfile
+    image: coze-studio-web:local
+    restart: always
+    ports:
+      - "${WEB_LISTEN_ADDR:-127.0.0.1:8888}:80"
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./nginx-postgres/conf.d/default.conf:/etc/nginx/conf.d/default.conf:ro
+    depends_on:
+      - coze-server
+    networks:
+      - coze-network
+
+networks:
+  coze-network:
+    driver: bridge
+
+volumes:
+  coze-files:

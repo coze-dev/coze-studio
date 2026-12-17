@@ -18,22 +18,18 @@ package service
 
 import (
 	"context"
-	"os"
-	"strings"
 	"testing"
 	"time"
 
 	"github.com/bytedance/mockey"
 	"github.com/stretchr/testify/assert"
 	"go.uber.org/mock/gomock"
-	"gorm.io/driver/mysql"
-	"gorm.io/gorm"
-
 	knowledgeModel "github.com/coze-dev/coze-studio/backend/crossdomain/knowledge/model"
 	"github.com/coze-dev/coze-studio/backend/domain/knowledge/entity"
 	"github.com/coze-dev/coze-studio/backend/infra/document"
 	"github.com/coze-dev/coze-studio/backend/infra/document/parser/impl/builtin"
 	"github.com/coze-dev/coze-studio/backend/infra/document/rerank/impl/rrf"
+	ormPostgres "github.com/coze-dev/coze-studio/backend/infra/orm/impl/postgres"
 	"github.com/coze-dev/coze-studio/backend/infra/rdb/impl/rdb"
 	producerMock "github.com/coze-dev/coze-studio/backend/internal/mock/infra/eventbus"
 	mock "github.com/coze-dev/coze-studio/backend/internal/mock/infra/idgen"
@@ -42,12 +38,7 @@ import (
 )
 
 func MockKnowledgeSVC(t *testing.T) Knowledge {
-	// os.Setenv("MYSQL_DSN", "coze:coze123@(localhost:3306)/opencoze?charset=utf8mb4&parseTime=True")
-	dsn := "root:root@tcp(127.0.0.1:3306)/opencoze?charset=utf8mb4&parseTime=True&loc=Local"
-	if os.Getenv("CI_JOB_NAME") != "" {
-		dsn = strings.ReplaceAll(dsn, "127.0.0.1", "mysql")
-	}
-	db, err := gorm.Open(mysql.Open(dsn))
+	db, err := ormPostgres.New()
 
 	// mockDB := orm_mock.NewMockDB()
 	// mockDB.AddTable(&model.Knowledge{}).AddRows(&model.Knowledge{ID: 1745762848936250000})
@@ -98,7 +89,7 @@ func MockKnowledgeSVC(t *testing.T) Knowledge {
 	mockStorage.EXPECT().GetObjectUrl(gomock.Any(), gomock.Any()).Return("URL_ADDRESS", nil).AnyTimes()
 	mockStorage.EXPECT().GetObject(gomock.Any(), gomock.Any()).Return([]byte("test text"), nil).AnyTimes()
 	mockStorage.EXPECT().PutObject(gomock.Any(), gomock.Any(), gomock.Any()).Return(nil).AnyTimes()
-	rdb := rdb.NewService(db, mockIDGen)
+	rdb := rdb.NewPostgresService(db, mockIDGen)
 	svc, _ := NewKnowledgeSVC(&KnowledgeSVCConfig{
 		DB:           db,
 		IDGen:        mockIDGen,

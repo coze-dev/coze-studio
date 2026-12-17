@@ -19,6 +19,7 @@ package application
 import (
 	"context"
 	"fmt"
+	"os"
 
 	"github.com/coze-dev/coze-studio/backend/application/permission"
 
@@ -128,7 +129,12 @@ func Init(ctx context.Context) (err error) {
 	}
 
 	progressbar.New = progressBarImpl.NewProgressBar
-	sqlparser.New = sqlparserImpl.NewSQLParser
+	switch os.Getenv("DB_TYPE") {
+	case "postgres":
+		sqlparser.New = sqlparserImpl.NewPostgresSQLParser
+	default:
+		sqlparser.New = sqlparserImpl.NewSQLParser
+	}
 
 	eventbus := initEventBus(infra)
 
@@ -356,7 +362,6 @@ func (p *primaryServices) toSearchServiceComponents(singleAgentSVC *singleagent.
 		DB:                   infra.DB,
 		Cache:                infra.CacheCli,
 		TOS:                  infra.OSS,
-		ESClient:             infra.ESClient,
 		ProjectEventBus:      p.basicServices.eventbus.projectEventBus,
 		SingleAgentDomainSVC: singleAgentSVC.DomainSVC,
 		APPDomainSVC:         appSVC.DomainSVC,

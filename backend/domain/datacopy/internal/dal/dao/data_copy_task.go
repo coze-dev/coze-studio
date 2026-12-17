@@ -56,8 +56,7 @@ func (dao *dataCopyTaskDAO) GetCopyTask(ctx context.Context, taskID string, orig
 func (dao *dataCopyTaskDAO) UpsertCopyTaskWithTX(ctx context.Context, task *model.DataCopyTask, tx *gorm.DB) error {
 	return tx.WithContext(ctx).Model(&model.DataCopyTask{}).Debug().Clauses(
 		clause.OnConflict{
-			// UpdateAll: true,
-			Columns: []clause.Column{},
+			UpdateAll: true,
 		},
 	).Create(task).Error
 }

@@ -291,7 +291,7 @@ func convertDocument2Model(documentEntity *entity.Document) *dataset.DocumentInf
 		SpaceID:               ptr.Of(documentEntity.SpaceID),
 		EditableAppendContent: nil,
 		FilterStrategy:        filterStrategy,
-		PreviewTosURL:         &documentEntity.URL,
+		PreviewTosURL:         previewTosURL(documentEntity),
 		ChunkStrategy:         chunkStrategy,
 		ParsingStrategy:       parseStrategy,
 	}
@@ -775,4 +775,16 @@ func convertFormatType2Entity(tp dataset.FormatType) model.DocumentType {
 	default:
 		return model.DocumentTypeUnknown
 	}
+}
+
+func previewTosURL(documentEntity *entity.Document) *string {
+	if documentEntity.PreviewURL != "" {
+		return &documentEntity.PreviewURL
+	}
+	// docx/doc previews are rendered by react-pdf and require a converted PDF.
+	// Do not fall back to the original Office file URL when the PDF is missing.
+	if ext := strings.ToLower(strings.TrimPrefix(string(documentEntity.FileExtension), ".")); ext == "docx" || ext == "doc" {
+		return ptr.Of("")
+	}
+	return &documentEntity.URL
 }

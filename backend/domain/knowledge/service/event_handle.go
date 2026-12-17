@@ -35,6 +35,7 @@ import (
 	"github.com/coze-dev/coze-studio/backend/domain/knowledge/internal/dal/model"
 	"github.com/coze-dev/coze-studio/backend/domain/knowledge/internal/events"
 	"github.com/coze-dev/coze-studio/backend/infra/document"
+	"github.com/coze-dev/coze-studio/backend/infra/document/preview"
 	"github.com/coze-dev/coze-studio/backend/infra/document/progressbar"
 	"github.com/coze-dev/coze-studio/backend/infra/document/searchstore"
 	"github.com/coze-dev/coze-studio/backend/infra/eventbus"
@@ -197,9 +198,45 @@ func (k *knowledgeSVC) indexDocument(ctx context.Context, event *entity.Event) (
 		return
 	}
 
+	// Generate a browser-renderable PDF preview for Office documents (best effort).
+	k.prepareDocumentPreview(ctx, doc.ID)
+
 	// Finalize document indexing
 	err = k.finalizeDocumentIndexing(ctx, event.Document.KnowledgeID, event.Document.ID)
 	return
+}
+
+func (k *knowledgeSVC) prepareDocumentPreview(ctx context.Context, documentID int64) {
+	if !preview.Enabled() {
+		return
+	}
+	doc, err := k.documentRepo.GetByID(ctx, documentID)
+	if err != nil || doc == nil {
+		logs.CtxWarnf(ctx, "[prepareDocumentPreview] get document failed, document_id=%d err=%v", documentID, err)
+		return
+	}
+	if !preview.Supports(doc.FileExtension) {
+		return
+	}
+	key := preview.DocumentObjectKey(doc.ID)
+	if _, err = k.storage.HeadObject(ctx, key); err == nil {
+		return
+	}
+	content, err := k.storage.GetObject(ctx, doc.URI)
+	if err != nil {
+		logs.CtxWarnf(ctx, "[prepareDocumentPreview] get object failed, document_id=%d uri=%s err=%v", documentID, doc.URI, err)
+		return
+	}
+	pdfData, err := preview.ConvertToPDF(ctx, doc.Name, content)
+	if err != nil {
+		logs.CtxWarnf(ctx, "[prepareDocumentPreview] convert failed, document_id=%d err=%v", documentID, err)
+		return
+	}
+	if err = k.storage.PutObject(ctx, key, pdfData, storage.WithContentType("application/pdf")); err != nil {
+		logs.CtxWarnf(ctx, "[prepareDocumentPreview] put preview failed, document_id=%d err=%v", documentID, err)
+		return
+	}
+	logs.Infof("[prepareDocumentPreview] preview generated, document_id=%d bytes=%d", documentID, len(pdfData))
 }
 
 // validateDocumentStatus checks if the document can be indexed
@@ -905,6 +942,14 @@ func (k *knowledgeSVC) documentReviewEventHandler(ctx context.Context, event *en
 	err = k.storage.PutObject(ctx, tosUri, chunksData, storage.WithContentType("text/plain; charset=utf-8"))
 	if err != nil {
 		return errorx.New(errno.ErrKnowledgePutObjectFailCode, errorx.KV("msg", fmt.Sprintf("put object failed, err: %v", err)))
+	}
+	if preview.Supports(reviewModel.Type) && preview.Enabled() {
+		pdfData, convErr := preview.ConvertToPDF(ctx, reviewModel.Name, byteData)
+		if convErr != nil {
+			logs.CtxWarnf(ctx, "[documentReview] convert preview failed, review_id=%d err=%v", reviewModel.ID, convErr)
+		} else if putErr := k.storage.PutObject(ctx, preview.ReviewObjectKey(reviewModel.ID), pdfData, storage.WithContentType("application/pdf")); putErr != nil {
+			logs.CtxWarnf(ctx, "[documentReview] put preview failed, review_id=%d err=%v", reviewModel.ID, putErr)
+		}
 	}
 	return k.reviewRepo.UpdateReview(ctx, reviewModel.ID, map[string]interface{}{
 		"status":         int32(entity.ReviewStatus_Enable),

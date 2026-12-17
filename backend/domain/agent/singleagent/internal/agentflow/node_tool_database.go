@@ -141,7 +141,7 @@ func newDatabaseTools(ctx context.Context, conf *databaseConfig) ([]tool.Invokab
 func buildDatabaseToolDescription(tableInfo *bot_common.Database) string {
 	var sb strings.Builder
 
-	sb.WriteString(fmt.Sprintf("Mysql query tool. Table name is '%s'.", tableInfo.GetTableName()))
+	sb.WriteString(fmt.Sprintf("PostgreSQL query tool. Table name is '%s'.", tableInfo.GetTableName()))
 	if tableInfo.GetTableDesc() != "" {
 		sb.WriteString(fmt.Sprintf(" This table's desc is %s.", tableInfo.GetTableDesc()))
 	}
@@ -166,7 +166,7 @@ func buildDatabaseToolDescription(tableInfo *bot_common.Database) string {
 		sb.WriteString("\n")
 	}
 
-	sb.WriteString("\nUse SQL to query this table. You can write SQL statements directly to operate.")
+	sb.WriteString("\nUse standard PostgreSQL SQL to query this table. You can write SQL statements directly to operate. Do not use backticks for identifiers.")
 	return sb.String()
 }
 

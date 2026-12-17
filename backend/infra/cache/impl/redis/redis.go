@@ -250,3 +250,9 @@ func (p *pipelineImpl) RPush(ctx context.Context, key string, values ...interfac
 func (p *pipelineImpl) Set(ctx context.Context, key string, value interface{}, expiration time.Duration) cache.StatusCmd {
 	return p.p.Set(ctx, key, value, expiration)
 }
+
+// Ping verifies connectivity to Redis. Used at startup because Redis is a
+// required dependency for the runtime cache/checkpoint path.
+func (r *redisImpl) Ping(ctx context.Context) error {
+	return r.client.Ping(ctx).Err()
+}

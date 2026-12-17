@@ -118,6 +118,10 @@ export const SegmentPreview = (props: ISegmentPreviewProps) => {
     },
   );
 
+  const previewPending =
+    currentReview?.status === undefined ||
+    currentReview?.status === ReviewStatus.Processing;
+
   const {
     pdfNode,
     numPages,
@@ -129,6 +133,7 @@ export const SegmentPreview = (props: ISegmentPreviewProps) => {
     decreaseScale,
   } = usePreviewPdf({
     fileUrl,
+    emptyNode: previewPending ? <Spin /> : undefined,
   });
 
   const { content, loading: tosLoading } = useTosContent(

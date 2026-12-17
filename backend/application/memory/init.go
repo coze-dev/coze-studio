@@ -17,6 +17,7 @@
 package memory
 
 import (
+
 	"gorm.io/gorm"
 
 	database "github.com/coze-dev/coze-studio/backend/domain/memory/database/service"
@@ -48,7 +49,7 @@ type ServiceComponents struct {
 func InitService(c *ServiceComponents) *MemoryApplicationServices {
 	repo := repository.NewVariableRepo(c.DB, c.IDGen)
 	variablesDomainSVC := variables.NewService(repo)
-	rdbSVC := rdbService.NewService(c.DB, c.IDGen)
+	rdbSVC := rdbService.NewPostgresService(c.DB, c.IDGen)
 	databaseDomainSVC := database.NewService(rdbSVC, c.DB, c.IDGen, c.TosClient, c.CacheCli)
 
 	VariableApplicationSVC.DomainSVC = variablesDomainSVC

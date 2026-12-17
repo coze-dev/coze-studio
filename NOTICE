@@ -1,0 +1,18 @@
+Coze Studio (modified fork)
+
+This repository is a modified fork of Coze Studio
+(https://github.com/coze-dev/coze-studio), licensed under the Apache License,
+Version 2.0 (see LICENSE-APACHE).
+
+Original copyright: Copyright 2025 coze-dev Authors.
+
+Modifications in this fork include replacing the original MySQL / Redis /
+Elasticsearch / Milvus / NSQ data plane with a PostgreSQL-only data plane
+(pgvector vector store, pg_trgm search, PostgreSQL-backed event queue, ID
+segments, search side tables and cache fallback), making Redis a required
+dependency for cache and workflow checkpoints, adding docx/doc to PDF preview
+conversion, and corresponding build/deployment configuration changes.
+
+"Coze" and related names or logos are trademarks of their respective owners.
+This fork is not affiliated with or endorsed by the original project or its
+maintainers.

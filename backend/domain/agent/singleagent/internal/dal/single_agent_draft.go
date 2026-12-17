@@ -21,6 +21,7 @@ import (
 	"errors"
 
 	"gorm.io/gorm"
+	"gorm.io/gorm/clause"
 
 	"github.com/coze-dev/coze-studio/backend/api/model/app/bot_common"
 	singleagent "github.com/coze-dev/coze-studio/backend/crossdomain/agent/model"
@@ -108,7 +109,13 @@ func (sa *SingleAgentDraftDAO) Save(ctx context.Context, agentInfo *entity.Singl
 	po := sa.singleAgentDraftDo2Po(agentInfo)
 	singleAgentDAOModel := sa.dbQuery.SingleAgentDraft
 
-	err = singleAgentDAOModel.WithContext(ctx).Where(singleAgentDAOModel.AgentID.Eq(agentInfo.AgentID)).Save(po)
+	// Upsert on the unique agent_id column. GORM Save would emit
+	// ON CONFLICT ("id") on PostgreSQL, which fails when the generated id
+	// differs from the existing row with the same agent_id.
+	err = singleAgentDAOModel.WithContext(ctx).Clauses(clause.OnConflict{
+		Columns:   []clause.Column{{Name: "agent_id"}},
+		UpdateAll: true,
+	}).Create(po)
 	if err != nil {
 		return errorx.WrapByCode(err, errno.ErrAgentUpdateCode)
 	}
@@ -120,7 +127,10 @@ func (sa *SingleAgentDraftDAO) Update(ctx context.Context, agentInfo *entity.Sin
 	po := sa.singleAgentDraftDo2Po(agentInfo)
 	singleAgentDAOModel := sa.dbQuery.SingleAgentDraft
 
-	err = singleAgentDAOModel.Where(singleAgentDAOModel.AgentID.Eq(agentInfo.AgentID)).Save(po)
+	err = singleAgentDAOModel.WithContext(ctx).Clauses(clause.OnConflict{
+		Columns:   []clause.Column{{Name: "agent_id"}},
+		UpdateAll: true,
+	}).Create(po)
 	if err != nil {
 		return errorx.WrapByCode(err, errno.ErrAgentUpdateCode)
 	}

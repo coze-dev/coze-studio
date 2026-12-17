@@ -49,20 +49,19 @@ Coze Studio 的后端采用 Golang 开发，前端使用 React + TypeScript，�
 
    ```Bash
    # 克隆代码
-   git clone https://github.com/coze-dev/coze-studio.git
+   git clone https://github.com/newcoze/newcoze.git
    ```
 
-2. 部署并启动服务。
-   首次部署并启动 Coze Studio 需要拉取镜像、构建本地镜像，可能耗时较久，请耐心等待。如果看到提示 "Container coze-server Started"，表示 Coze Studio 服务已成功启动。 
-   
+2. 部署并启动单实例快速开始服务。
+   后端镜像（`coze-studio-server:local`）和前端镜像（`coze-studio-web:local`）均从本仓库源码本地构建，同时启动 PostgreSQL、Redis 和 Gotenberg。首次构建需要编译前后端源码，可能耗时较久，请耐心等待。
+
    ```Bash
-   cd coze-studio
-   # start service
+   cd newcoze
    # for macOS or Linux
-   make web  
-   # for windows
-   cp ./docker/.env.example ./docker/.env
-   docker compose -f ./docker/docker-compose.yml up
+   make web
+   # for windows（或手动执行）
+   cp ./docker/.env.postgres.example ./docker/.env
+   docker compose -f ./docker/docker-compose-postgres.yml up -d --build
    ```
    
    **启动失败常见问题可参考[常见问题](https://github.com/coze-dev/coze-studio/wiki/9.-%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)**。

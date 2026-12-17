@@ -51,6 +51,18 @@ func ToParseConfig(fileExtension parser.FileExtension, ps *entity.ParsingStrateg
 	}
 
 	var c *parser.ChunkingStrategy
+	if cs == nil {
+		// Historical documents may have no chunking strategy persisted (NULL in parse_rule).
+		// Fall back to the default strategy so parsers never dereference a nil pointer.
+		cs = &entity.ChunkingStrategy{
+			ChunkType:       parser.ChunkTypeDefault,
+			ChunkSize:       consts.DefaultChunkSize,
+			Separator:       consts.DefaultSeparator,
+			Overlap:         consts.DefaultOverlap,
+			TrimSpace:       consts.DefaultTrimSpace,
+			TrimURLAndEmail: consts.DefaultTrimURLAndEmail,
+		}
+	}
 	if cs != nil {
 		c = &parser.ChunkingStrategy{
 			ChunkType:       cs.ChunkType,

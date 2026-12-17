@@ -30,6 +30,7 @@ type Document struct {
 	RawContent       string               // User-defined original content
 	URI              string               // Document URI
 	URL              string               // Document URL
+	PreviewURL       string               // Browser-renderable preview URL (PDF for doc/docx)
 	Size             int64                // Document bytes
 	SliceCount       int64                // Number of slices
 	CharCount        int64                // Number of document characters

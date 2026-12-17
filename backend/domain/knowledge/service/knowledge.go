@@ -48,6 +48,7 @@ import (
 	"github.com/coze-dev/coze-studio/backend/infra/document/messages2query"
 	"github.com/coze-dev/coze-studio/backend/infra/document/nl2sql"
 	"github.com/coze-dev/coze-studio/backend/infra/document/parser"
+	"github.com/coze-dev/coze-studio/backend/infra/document/preview"
 	"github.com/coze-dev/coze-studio/backend/infra/document/progressbar"
 	"github.com/coze-dev/coze-studio/backend/infra/document/rerank"
 	"github.com/coze-dev/coze-studio/backend/infra/document/searchstore"
@@ -304,10 +305,10 @@ func (k *knowledgeSVC) checkRequest(request *CreateDocumentRequest) error {
 				return errors.New("auto caption type is not supported")
 			}
 		}
-		if request.Documents[i].ChunkingStrategy != nil {
-			if request.Documents[i].ChunkingStrategy.ChunkType == parser.ChunkTypeDefault {
-				request.Documents[i].ChunkingStrategy = getDefaultChunkStrategy()
-			}
+		if request.Documents[i].ChunkingStrategy == nil {
+			request.Documents[i].ChunkingStrategy = getDefaultChunkStrategy()
+		} else if request.Documents[i].ChunkingStrategy.ChunkType == parser.ChunkTypeDefault {
+			request.Documents[i].ChunkingStrategy = getDefaultChunkStrategy()
 		}
 	}
 	return nil
@@ -1078,6 +1079,30 @@ func (k *knowledgeSVC) MGetDocumentReview(ctx context.Context, request *MGetDocu
 				return nil, errorx.New(errno.ErrKnowledgeGetObjectURLFailCode, errorx.KV("msg", err.Error()))
 			}
 		}
+		reviewPreviewTosURL := reviewTosURL
+		if preview.Supports(review.Type) {
+			// docx/doc are rendered by react-pdf on the frontend, which only accepts
+			// a PDF URL. Never fall back to the original Office file URL, otherwise
+			// the PDF viewer fails silently and spins forever.
+			reviewPreviewTosURL = ""
+			if preview.Enabled() && review.Status == int32(entity.ReviewStatus_Enable) {
+				previewKey := preview.ReviewObjectKey(review.ID)
+				// Conversion is best-effort and can fail/timeout while the review is
+				// still marked Enable. Verify the PDF object exists before signing a
+				// URL (and caching it), otherwise the browser gets a 404 and the
+				// preview spinner never stops.
+				if _, headErr := k.storage.HeadObject(ctx, previewKey); headErr != nil {
+					logs.CtxWarnf(ctx, "review preview object not found, review_id=%d key=%s err=%v", review.ID, previewKey, headErr)
+				} else {
+					previewTosURL, previewErr := k.getObjectURL(ctx, previewKey)
+					if previewErr != nil {
+						logs.CtxWarnf(ctx, "get review preview url failed, review_id=%d err=%v", review.ID, previewErr)
+					} else {
+						reviewPreviewTosURL = previewTosURL
+					}
+				}
+			}
+		}
 		reviewEntity = append(reviewEntity, &entity.Review{
 			ReviewID:      &review.ID,
 			DocumentName:  review.Name,
@@ -1085,7 +1110,7 @@ func (k *knowledgeSVC) MGetDocumentReview(ctx context.Context, request *MGetDocu
 			Url:           reviewTosURL,
 			Status:        &status,
 			DocTreeTosUrl: ptr.Of(reviewChunkRespTosURL),
-			PreviewTosUrl: ptr.Of(reviewTosURL),
+			PreviewTosUrl: ptr.Of(reviewPreviewTosURL),
 		})
 	}
 	return &MGetDocumentReviewResponse{
@@ -1282,6 +1307,22 @@ func (k *knowledgeSVC) fromModelDocument(ctx context.Context, document *model.Kn
 			return nil, errorx.New(errno.ErrKnowledgeGetObjectURLFailCode, errorx.KV("msg", err.Error()))
 		}
 		documentEntity.URL = objUrl
+	}
+	if preview.Supports(document.FileExtension) {
+		documentEntity.PreviewURL = ""
+		if preview.Enabled() && document.Status == int32(entity.DocumentStatusEnable) {
+			previewKey := preview.DocumentObjectKey(document.ID)
+			if _, headErr := k.storage.HeadObject(ctx, previewKey); headErr != nil {
+				logs.CtxWarnf(ctx, "document preview object not found, document_id=%d key=%s err=%v", document.ID, previewKey, headErr)
+			} else {
+				previewUrl, err := k.storage.GetObjectUrl(ctx, previewKey)
+				if err != nil {
+					logs.CtxWarnf(ctx, "get document preview url failed, document_id=%d err=%v", document.ID, err)
+				} else {
+					documentEntity.PreviewURL = previewUrl
+				}
+			}
+		}
 	}
 	return documentEntity, nil
 }

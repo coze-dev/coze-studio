@@ -48,18 +48,17 @@ Deployment steps:
 1. Retrieve the source code.
    ```Bash
    # Clone code
-   git clone https://github.com/coze-dev/coze-studio.git
+   git clone https://github.com/newcoze/newcoze.git
    ```
-2. Deploy and start the service. When deploying and starting Coze Studio for the first time, it may take a while to retrieve images and build local images. Please be patient. If you see the message "Container coze-server Started," it means the Coze Studio service has started successfully.
+2. Deploy and start the single-instance quick-start service. The backend image (`coze-studio-server:local`) and frontend image (`coze-studio-web:local`) are built locally from this repository; PostgreSQL, Redis and Gotenberg are started alongside them. The first build compiles the frontend and backend from source, so it may take a while.
 
    ```Bash
-   cd coze-studio
-   # start service
+   cd newcoze
    # for macOS or Linux
-   make web  
-   # for windows
-   cp ./docker/.env.example ./docker/.env
-   docker compose -f ./docker/docker-compose.yml up
+   make web
+   # for Windows (or to run the commands manually)
+   cp ./docker/.env.postgres.example ./docker/.env
+   docker compose -f ./docker/docker-compose-postgres.yml up -d --build
    ```
 
    For common startup failure issues, **please refer to the [FAQ](https://github.com/coze-dev/coze-studio/wiki/9.-FAQ)**.
