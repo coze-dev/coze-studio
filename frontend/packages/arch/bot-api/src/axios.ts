@@ -56,4 +56,18 @@ axiosInstance.interceptors.response.use(
   },
 );
 
-export { axiosInstance };
+/**
+ * axios >= 1.22 types `request` as a deferred conditional (`AxiosResponseResult`)
+ * which cannot be assigned to the generic `request?<R>(...): Promise<R>`
+ * signature expected by the generated API services. Re-type the exported
+ * instance so the generic services keep working without changing runtime code.
+ */
+type ApiAxiosInstance = Omit<typeof axiosInstance, 'request'> & {
+  request: <R>(
+    config: Parameters<typeof axiosInstance.request>[0],
+  ) => Promise<R>;
+};
+
+const apiAxiosInstance = axiosInstance as unknown as ApiAxiosInstance;
+
+export { apiAxiosInstance as axiosInstance };

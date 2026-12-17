@@ -60,20 +60,20 @@ func TestToolExecutorProcessWithInvalidRespProcessStrategyOfReturnDefault(t *tes
 	assert.NoError(t, err)
 
 	paramSchema := &openapi3.Schema{
-		Type: openapi3.TypeObject,
+		Type: &openapi3.Types{openapi3.TypeObject},
 		Properties: map[string]*openapi3.SchemaRef{
 			"a1": {
 				Value: &openapi3.Schema{
-					Type: openapi3.TypeInteger,
+					Type: &openapi3.Types{openapi3.TypeInteger},
 				},
 			},
 			"b1": {
 				Value: &openapi3.Schema{
-					Type: openapi3.TypeObject,
+					Type: &openapi3.Types{openapi3.TypeObject},
 					Properties: map[string]*openapi3.SchemaRef{
 						"a2": {
 							Value: &openapi3.Schema{
-								Type: openapi3.TypeNumber,
+								Type: &openapi3.Types{openapi3.TypeNumber},
 							},
 						},
 					},
@@ -81,14 +81,14 @@ func TestToolExecutorProcessWithInvalidRespProcessStrategyOfReturnDefault(t *tes
 			},
 			"c1": {
 				Value: &openapi3.Schema{
-					Type: openapi3.TypeArray,
+					Type: &openapi3.Types{openapi3.TypeArray},
 					Items: &openapi3.SchemaRef{
 						Value: &openapi3.Schema{
-							Type: openapi3.TypeObject,
+							Type: &openapi3.Types{openapi3.TypeObject},
 							Properties: map[string]*openapi3.SchemaRef{
 								"a2": {
 									Value: &openapi3.Schema{
-										Type: openapi3.TypeNumber,
+										Type: &openapi3.Types{openapi3.TypeNumber},
 									},
 								},
 							},
@@ -98,12 +98,12 @@ func TestToolExecutorProcessWithInvalidRespProcessStrategyOfReturnDefault(t *tes
 			},
 			"d1": {
 				Value: &openapi3.Schema{
-					Type: openapi3.TypeString,
+					Type: &openapi3.Types{openapi3.TypeString},
 				},
 			},
 			"f1": {
 				Value: &openapi3.Schema{
-					Type: openapi3.TypeBoolean,
+					Type: &openapi3.Types{openapi3.TypeBoolean},
 				},
 			},
 		},
@@ -138,11 +138,11 @@ func TestToolExecutorProcessWithInvalidRespProcessStrategyOfReturnErr(t *testing
 		assert.NoError(t, err)
 
 		paramSchema := &openapi3.Schema{
-			Type: openapi3.TypeObject,
+			Type: &openapi3.Types{openapi3.TypeObject},
 			Properties: map[string]*openapi3.SchemaRef{
 				"a": {
 					Value: &openapi3.Schema{
-						Type: openapi3.TypeString,
+						Type: &openapi3.Types{openapi3.TypeString},
 					},
 				},
 			},
@@ -153,11 +153,11 @@ func TestToolExecutorProcessWithInvalidRespProcessStrategyOfReturnErr(t *testing
 		assert.Equal(t, "execute tool failed : expected 'a' to be of type 'string', but got 'json.Number'", customErr.Msg())
 
 		paramSchema = &openapi3.Schema{
-			Type: openapi3.TypeObject,
+			Type: &openapi3.Types{openapi3.TypeObject},
 			Properties: map[string]*openapi3.SchemaRef{
 				"a1": {
 					Value: &openapi3.Schema{
-						Type: openapi3.TypeInteger,
+						Type: &openapi3.Types{openapi3.TypeInteger},
 					},
 				},
 			},
@@ -180,11 +180,11 @@ func TestToolExecutorProcessWithInvalidRespProcessStrategyOfReturnErr(t *testing
 		assert.NoError(t, err)
 
 		paramSchema := &openapi3.Schema{
-			Type: openapi3.TypeObject,
+			Type: &openapi3.Types{openapi3.TypeObject},
 			Properties: map[string]*openapi3.SchemaRef{
 				"a": {
 					Value: &openapi3.Schema{
-						Type: openapi3.TypeInteger,
+						Type: &openapi3.Types{openapi3.TypeInteger},
 					},
 				},
 			},
@@ -195,11 +195,11 @@ func TestToolExecutorProcessWithInvalidRespProcessStrategyOfReturnErr(t *testing
 		assert.Equal(t, "execute tool failed : expected 'a' to be of type 'integer', but got 'string'", customErr.Msg())
 
 		paramSchema = &openapi3.Schema{
-			Type: openapi3.TypeObject,
+			Type: &openapi3.Types{openapi3.TypeObject},
 			Properties: map[string]*openapi3.SchemaRef{
 				"a": {
 					Value: &openapi3.Schema{
-						Type: openapi3.TypeString,
+						Type: &openapi3.Types{openapi3.TypeString},
 					},
 				},
 			},
@@ -222,11 +222,11 @@ func TestToolExecutorProcessWithInvalidRespProcessStrategyOfReturnErr(t *testing
 		assert.NoError(t, err)
 
 		paramSchema := &openapi3.Schema{
-			Type: openapi3.TypeObject,
+			Type: &openapi3.Types{openapi3.TypeObject},
 			Properties: map[string]*openapi3.SchemaRef{
 				"a": {
 					Value: &openapi3.Schema{
-						Type: openapi3.TypeString,
+						Type: &openapi3.Types{openapi3.TypeString},
 					},
 				},
 			},
@@ -237,11 +237,11 @@ func TestToolExecutorProcessWithInvalidRespProcessStrategyOfReturnErr(t *testing
 		assert.Equal(t, "execute tool failed : expected 'a' to be of type 'string', but got 'bool'", customErr.Msg())
 
 		paramSchema = &openapi3.Schema{
-			Type: openapi3.TypeObject,
+			Type: &openapi3.Types{openapi3.TypeObject},
 			Properties: map[string]*openapi3.SchemaRef{
 				"a": {
 					Value: &openapi3.Schema{
-						Type: openapi3.TypeBoolean,
+						Type: &openapi3.Types{openapi3.TypeBoolean},
 					},
 				},
 			},

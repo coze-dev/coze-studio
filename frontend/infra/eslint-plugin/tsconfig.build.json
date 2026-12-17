@@ -14,7 +14,7 @@
   "$schema": "https://json.schemastore.org/tsconfig",
   "references": [
     {
-      "path": "../../config/ts-config/tsconfig.build.json"
+      "path": "..\\..\\config\\ts-config\\tsconfig.build.json"
     }
   ]
 }

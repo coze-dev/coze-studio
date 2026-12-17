@@ -165,26 +165,32 @@ func TestTransformMessagePart(t *testing.T) {
 
 		for _, tt := range tests {
 			t.Run(tt.name, func(t *testing.T) {
-				if tt.mockB64 {
-					t.Cleanup(mockey.UnPatchAll)
-					var u, m string
-					switch tt.part.Type {
-					case schema.ChatMessagePartTypeImageURL:
-						u, m = tt.expectedPart.ImageURL.URL, tt.expectedPart.ImageURL.MIMEType
-					case schema.ChatMessagePartTypeAudioURL:
-						u, m = tt.expectedPart.AudioURL.URL, tt.expectedPart.AudioURL.MIMEType
-					case schema.ChatMessagePartTypeVideoURL:
-						u, m = tt.expectedPart.VideoURL.URL, tt.expectedPart.VideoURL.MIMEType
-					case schema.ChatMessagePartTypeFileURL:
-						u, m = tt.expectedPart.FileURL.URL, tt.expectedPart.FileURL.MIMEType
-					}
+				run := func() {
+					result := transformMessagePart(tt.part, tt.supportedModals, tt.enableTransferBase64)
+					assert.Equal(t, tt.expectedPart, result)
+				}
+				if !tt.mockB64 {
+					run()
+					return
+				}
+				var u, m string
+				switch tt.part.Type {
+				case schema.ChatMessagePartTypeImageURL:
+					u, m = tt.expectedPart.ImageURL.URL, tt.expectedPart.ImageURL.MIMEType
+				case schema.ChatMessagePartTypeAudioURL:
+					u, m = tt.expectedPart.AudioURL.URL, tt.expectedPart.AudioURL.MIMEType
+				case schema.ChatMessagePartTypeVideoURL:
+					u, m = tt.expectedPart.VideoURL.URL, tt.expectedPart.VideoURL.MIMEType
+				case schema.ChatMessagePartTypeFileURL:
+					u, m = tt.expectedPart.FileURL.URL, tt.expectedPart.FileURL.MIMEType
+				}
+				mockey.PatchRun(func() {
 					mockey.Mock(urltobase64url.URLToBase64).Return(&urltobase64url.FileData{
 						Base64Url: u,
 						MimeType:  m,
 					}, nil).Build()
-				}
-				result := transformMessagePart(tt.part, tt.supportedModals, tt.enableTransferBase64)
-				assert.Equal(t, tt.expectedPart, result)
+					run()
+				})
 			})
 		}
 	})

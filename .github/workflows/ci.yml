@@ -20,8 +20,8 @@ jobs:
     strategy:
       matrix:
         include:
-          - NodeVersion: 22.16.0
-            NodeVersionDisplayName: 22
+          - NodeVersion: 24
+            NodeVersionDisplayName: 24
             OS: ubuntu-latest
     name: Setup and Install Dependencies
     runs-on: ${{ matrix.OS }}

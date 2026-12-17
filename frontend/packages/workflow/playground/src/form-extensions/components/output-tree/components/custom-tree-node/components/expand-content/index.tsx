@@ -60,7 +60,9 @@ export const ExpandContent: FC<ExpandContentProps> = props => {
       defaultValue={data.description}
       maxLength={disabledDesc ? undefined : 1000}
       onBlur={e => {
-        onDescChange(e.target.value);
+        if (e.target instanceof HTMLTextAreaElement) {
+          onDescChange(e.target.value);
+        }
       }}
       placeholder={I18n.t('wf_chatflow_98')}
     />

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import path, { relative } from 'path';
+import path from 'path';
 import { Rule } from 'eslint';
 import readPkgUp from 'eslint-module-utils/readPkgUp';
 import resolve from 'eslint-module-utils/resolve';
@@ -96,11 +96,11 @@ export const noPkgDirImport: Rule.RuleModule = {
           const validSubPath = Object.keys(pkg.exports);
           if (
             !validSubPath.some(p => {
-              const pkgExportPath = path.join(pkg.name, p);
+              const pkgExportPath = path.posix.join(pkg.name, p);
               return exportPathMatch(importPath, pkgExportPath);
             })
           ) {
-            const subPath = relative(pkg.name, importPath);
+            const subPath = path.posix.relative(pkg.name, importPath);
             context.report({
               messageId: 'invalidSubpath',
               data: {

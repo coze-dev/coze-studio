@@ -28,7 +28,7 @@ jobs:
 
       - uses: actions/setup-node@v3
         with:
-          node-version: 22.16.0
+          node-version: 24
 
       - name: Install Dependencies
         run: node common/scripts/install-run-rush.js install

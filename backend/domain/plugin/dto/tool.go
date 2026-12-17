@@ -43,7 +43,7 @@ type UpdateDraftToolRequest struct {
 	Method       *string
 	Parameters   openapi3.Parameters
 	RequestBody  *openapi3.RequestBodyRef
-	Responses    openapi3.Responses
+	Responses    *openapi3.Responses
 	Disabled     *bool
 	SaveExample  *bool
 	DebugExample *common.DebugExample
@@ -68,7 +68,7 @@ type UpdateBotDefaultParamsRequest struct {
 	ToolName     string
 	Parameters   openapi3.Parameters
 	RequestBody  *openapi3.RequestBodyRef
-	Responses    openapi3.Responses
+	Responses    *openapi3.Responses
 	PluginFormat *common.PluginDataFormat
 }
 type UniqueToolAPI struct {

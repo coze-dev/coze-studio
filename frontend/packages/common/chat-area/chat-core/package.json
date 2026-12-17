@@ -45,13 +45,13 @@
     "@coze-studio/slardar-adapter": "workspace:*",
     "@coze-studio/uploader-adapter": "workspace:*",
     "@mattiasbuelens/web-streams-adapter": "~0.1.0",
-    "axios": "^1.4.0",
-    "eventemitter3": "^5.0.1",
-    "eventsource-parser": "^1.0.0",
-    "lodash-es": "^4.17.21",
+    "axios": "^1.22.0",
+    "eventemitter3": "^5.0.4",
+    "eventsource-parser": "^1.1.2",
+    "lodash-es": "^4.18.1",
     "md5": "^2.3.0",
     "nanoid": "^4.0.2",
-    "web-streams-polyfill": "~3.3.2"
+    "web-streams-polyfill": "~3.3.3"
   },
   "devDependencies": {
     "@coze-arch/bot-api": "workspace:*",
@@ -59,15 +59,15 @@
     "@coze-arch/eslint-config": "workspace:*",
     "@coze-arch/ts-config": "workspace:*",
     "@coze-arch/vitest-config": "workspace:*",
-    "@types/lodash-es": "^4.17.10",
-    "@types/md5": "^2.3.2",
+    "@types/lodash-es": "^4.17.12",
+    "@types/md5": "^2.3.6",
     "@types/mockjs": "~1.0.10",
-    "@types/node": "^18",
-    "@vitest/coverage-v8": "~3.0.5",
-    "debug": "^4.3.4",
+    "@types/node": "^18.19.130",
+    "@vitest/coverage-v8": "~3.2.7",
+    "debug": "^4.4.3",
     "mockjs": "~1.1.0",
-    "sucrase": "^3.32.0",
-    "vitest": "~3.0.5"
+    "sucrase": "^3.35.1",
+    "vitest": "~3.2.7"
   },
   "// deps": "debug@^4.3.4 为脚本自动补齐，请勿改动"
 }

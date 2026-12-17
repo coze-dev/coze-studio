@@ -12,17 +12,17 @@
     "test:cov": "exit"
   },
   "dependencies": {
-    "@csstools/postcss-is-pseudo-class": "^4.0.5",
+    "@csstools/postcss-is-pseudo-class": "^4.0.8",
     "@tailwindcss/nesting": "latest",
-    "postcss": "^8.4.32",
-    "postcss-import": "^16.1.0",
-    "postcss-loader": "^7.3.3",
-    "postcss-nesting": "^12.1.0"
+    "postcss": "^8.5.35",
+    "postcss-import": "^16.2.0",
+    "postcss-loader": "^7.3.4",
+    "postcss-nesting": "^12.1.5"
   },
   "devDependencies": {
     "@coze-arch/eslint-config": "workspace:*",
     "@coze-arch/ts-config": "workspace:*",
-    "@types/node": "^18"
+    "@types/node": "^18.19.130"
   }
 }
 

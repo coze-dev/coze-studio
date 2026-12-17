@@ -83,14 +83,14 @@ func (p *PluginApplicationService) getPluginCodeInfo(ctx context.Context, draftP
 		return nil, errorx.Wrapf(err, "GetPluginAllDraftTools failed, pluginID=%d", draftPlugin.ID)
 	}
 
-	paths := openapi3.Paths{}
+	paths := openapi3.NewPaths()
 	for _, tool := range tools {
 		if tool.IsDeactivated() {
 			continue
 		}
 		item := &openapi3.PathItem{}
 		item.SetOperation(tool.GetMethod(), tool.Operation.Operation)
-		paths[tool.GetSubURL()] = item
+		paths.Set(tool.GetSubURL(), item)
 	}
 	draftPlugin.OpenapiDoc.Paths = paths
 

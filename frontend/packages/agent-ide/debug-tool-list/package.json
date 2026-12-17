@@ -13,16 +13,16 @@
     "test:cov": "npm run test -- --coverage"
   },
   "dependencies": {
-    "@blueprintjs/core": "^5.1.5",
+    "@blueprintjs/core": "^5.19.1",
     "@coze-arch/bot-hooks": "workspace:*",
     "@coze-arch/bot-semi": "workspace:*",
-    "@coze-arch/coze-design": "0.0.6-alpha.346d77",
+    "@coze-arch/coze-design": "0.0.7",
     "@coze-arch/i18n": "workspace:*",
     "@coze-studio/bot-detail-store": "workspace:*",
-    "ahooks": "^3.7.8",
-    "classnames": "^2.3.2",
-    "lodash-es": "^4.17.21",
-    "zustand": "^4.4.7"
+    "ahooks": "^3.11.0",
+    "classnames": "^2.5.1",
+    "lodash-es": "^4.18.1",
+    "zustand": "^4.5.7"
   },
   "devDependencies": {
     "@coze-arch/bot-typings": "workspace:*",
@@ -30,18 +30,18 @@
     "@coze-arch/stylelint-config": "workspace:*",
     "@coze-arch/ts-config": "workspace:*",
     "@coze-arch/vitest-config": "workspace:*",
-    "@testing-library/jest-dom": "^6.1.5",
-    "@testing-library/react": "^14.1.2",
+    "@testing-library/jest-dom": "^6.10.0",
+    "@testing-library/react": "^14.3.1",
     "@testing-library/react-hooks": "^8.0.1",
-    "@types/lodash-es": "^4.17.10",
-    "@types/react": "18.2.37",
-    "@types/react-dom": "18.2.15",
-    "@vitest/coverage-v8": "~3.0.5",
-    "react": "~18.2.0",
-    "react-dom": "~18.2.0",
+    "@types/lodash-es": "^4.17.12",
+    "@types/react": "18.3.33",
+    "@types/react-dom": "18.3.7",
+    "@vitest/coverage-v8": "~3.2.7",
+    "react": "~18.3.1",
+    "react-dom": "~18.3.1",
     "stylelint": "^15.11.0",
     "vite-plugin-svgr": "~3.3.0",
-    "vitest": "~3.0.5"
+    "vitest": "~3.2.7"
   },
   "peerDependencies": {
     "react": ">=18.2.0",

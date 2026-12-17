@@ -86,7 +86,7 @@
     "@coze-arch/bot-space-api": "workspace:*",
     "@coze-arch/bot-studio-store": "workspace:*",
     "@coze-arch/bot-utils": "workspace:*",
-    "@coze-arch/coze-design": "0.0.6-alpha.346d77",
+    "@coze-arch/coze-design": "0.0.7",
     "@coze-arch/i18n": "workspace:*",
     "@coze-arch/idl": "workspace:*",
     "@coze-arch/logger": "workspace:*",
@@ -97,13 +97,13 @@
     "@coze-studio/bot-utils": "workspace:*",
     "@flowgram-adapter/common": "workspace:*",
     "@flowgram-adapter/free-layout-editor": "workspace:*",
-    "ahooks": "^3.7.8",
-    "dayjs": "^1.11.7",
+    "ahooks": "^3.11.0",
+    "dayjs": "^1.11.23",
     "deep-diff": "~1.0.2",
-    "immer": "^10.0.3",
-    "lodash-es": "^4.17.21",
+    "immer": "^10.2.0",
+    "lodash-es": "^4.18.1",
     "nanoid": "^4.0.2",
-    "zustand": "^4.4.7"
+    "zustand": "^4.5.7"
   },
   "devDependencies": {
     "@coze-arch/bot-env": "workspace:*",
@@ -112,18 +112,18 @@
     "@coze-arch/ts-config": "workspace:*",
     "@coze-arch/vitest-config": "workspace:*",
     "@coze-common/chat-core": "workspace:*",
-    "@testing-library/jest-dom": "^6.1.5",
-    "@testing-library/react": "^14.1.2",
+    "@testing-library/jest-dom": "^6.10.0",
+    "@testing-library/react": "^14.3.1",
     "@testing-library/react-hooks": "^8.0.1",
-    "@types/lodash-es": "^4.17.10",
-    "@types/node": "^18",
-    "@vitest/coverage-v8": "~3.0.5",
+    "@types/lodash-es": "^4.17.12",
+    "@types/node": "^18.19.130",
+    "@vitest/coverage-v8": "~3.2.7",
     "less": "^3.13.1",
-    "react": "~18.2.0",
-    "react-dom": "~18.2.0",
+    "react": "~18.3.1",
+    "react-dom": "~18.3.1",
     "scheduler": ">=0.19.0",
-    "sucrase": "^3.32.0",
-    "vitest": "~3.0.5"
+    "sucrase": "^3.35.1",
+    "vitest": "~3.2.7"
   }
 }
 

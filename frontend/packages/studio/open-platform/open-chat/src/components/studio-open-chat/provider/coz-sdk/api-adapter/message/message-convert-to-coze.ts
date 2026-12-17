@@ -77,17 +77,14 @@ class MessageConverseToCoze {
     }
 
     return {
-      // @ts-expect-error -- linter-disable-autofix, 新添加参数，sdk中还未支持到
-      reasoning_content: message.reasoning_content,
+            reasoning_content: message.reasoning_content,
       content,
       content_time: (message.created_at || 0) * microSeconds,
       content_type,
       message_id: messageId,
       reply_id: replyId,
       role: message.role,
-
-      // @ts-expect-error -- linter-disable-autofix, 新添加参数，sdk中还未支持到
-      section_id: message.section_id,
+            section_id: message.section_id,
       sender_id: senderId, // todo 用户id添加
       source: 0, //...
       status: '',

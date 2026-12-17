@@ -13,17 +13,17 @@
     "test:cov": "npm run test -- --coverage"
   },
   "devDependencies": {
-    "@coze-arch/coze-design": "0.0.6-alpha.346d77",
+    "@coze-arch/coze-design": "0.0.7",
     "@coze-arch/eslint-config": "workspace:*",
     "@coze-arch/idl": "workspace:*",
     "@coze-arch/ts-config": "workspace:*",
     "@coze-arch/vitest-config": "workspace:*",
-    "@types/node": "^18",
-    "@types/react": "18.2.37",
-    "@vitest/coverage-v8": "~3.0.5",
-    "sucrase": "^3.32.0",
-    "vitest": "~3.0.5",
-    "zustand": "^4.4.7"
+    "@types/node": "^18.19.130",
+    "@types/react": "18.3.33",
+    "@vitest/coverage-v8": "~3.2.7",
+    "sucrase": "^3.35.1",
+    "vitest": "~3.2.7",
+    "zustand": "^4.5.7"
   }
 }
 

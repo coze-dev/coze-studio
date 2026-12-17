@@ -14,10 +14,10 @@
   },
   "dependencies": {
     "@coze-arch/bot-error": "workspace:*",
-    "@formily/core": "^2.3.0",
-    "@formily/react": "^2.3.0",
-    "classnames": "^2.3.2",
-    "immer": "^10.0.3"
+    "@formily/core": "^2.3.7",
+    "@formily/react": "^2.3.7",
+    "classnames": "^2.5.1",
+    "immer": "^10.2.0"
   },
   "devDependencies": {
     "@coze-agent-ide/bot-editor-context-store": "workspace:*",
@@ -33,7 +33,7 @@
     "@coze-arch/bot-space-api": "workspace:*",
     "@coze-arch/bot-typings": "workspace:*",
     "@coze-arch/bot-utils": "workspace:*",
-    "@coze-arch/coze-design": "0.0.6-alpha.346d77",
+    "@coze-arch/coze-design": "0.0.7",
     "@coze-arch/eslint-config": "workspace:*",
     "@coze-arch/i18n": "workspace:*",
     "@coze-arch/stylelint-config": "workspace:*",
@@ -43,23 +43,23 @@
     "@coze-studio/bot-detail-store": "workspace:*",
     "@coze-studio/bot-utils": "workspace:*",
     "@coze-studio/components": "workspace:*",
-    "@testing-library/jest-dom": "^6.1.5",
-    "@testing-library/react": "^14.1.2",
+    "@testing-library/jest-dom": "^6.10.0",
+    "@testing-library/react": "^14.3.1",
     "@testing-library/react-hooks": "^8.0.1",
-    "@types/lodash-es": "^4.17.10",
-    "@types/react": "18.2.37",
-    "@types/react-dom": "18.2.15",
-    "@vitest/coverage-v8": "~3.0.5",
-    "ahooks": "^3.7.8",
-    "lodash-es": "^4.17.21",
+    "@types/lodash-es": "^4.17.12",
+    "@types/react": "18.3.33",
+    "@types/react-dom": "18.3.7",
+    "@vitest/coverage-v8": "~3.2.7",
+    "ahooks": "^3.11.0",
+    "lodash-es": "^4.18.1",
     "nanoid": "^4.0.2",
-    "react": "~18.2.0",
-    "react-dom": "~18.2.0",
+    "react": "~18.3.1",
+    "react-dom": "~18.3.1",
     "stylelint": "^15.11.0",
     "use-event-callback": "~0.1.0",
     "vite-plugin-svgr": "~3.3.0",
-    "vitest": "~3.0.5",
-    "zustand": "^4.4.7"
+    "vitest": "~3.2.7",
+    "zustand": "^4.5.7"
   },
   "peerDependencies": {
     "@coze-agent-ide/tool": "workspace:*",
@@ -73,13 +73,13 @@
     "@coze-arch/i18n": "workspace:*",
     "@coze-common/chat-uikit": "workspace:*",
     "@coze-studio/bot-detail-store": "workspace:*",
-    "@douyinfe/semi-webpack-plugin": "^2.38.1",
-    "ahooks": "^3.7.8",
-    "lodash-es": "^4.17.21",
+    "@douyinfe/semi-webpack-plugin": "^2.105.2",
+    "ahooks": "^3.11.0",
+    "lodash-es": "^4.18.1",
     "nanoid": "^4.0.2",
     "react": ">=18.2.0",
     "react-dom": ">=18.2.0",
-    "zustand": "^4.4.7"
+    "zustand": "^4.5.7"
   }
 }
 

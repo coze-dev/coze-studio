@@ -99,8 +99,8 @@ export const TimezoneCascader: FC<TimezoneCascaderProps> = props => {
   };
 
   const filterSorter = (
-    first: CascaderData,
-    second: CascaderData,
+    first: CascaderData[],
+    second: CascaderData[],
     inputValue: string,
   ) => {
     if (
@@ -110,10 +110,8 @@ export const TimezoneCascader: FC<TimezoneCascaderProps> = props => {
       second.length > 1
     ) {
       const keyword: string = (inputValue || '').toLowerCase();
-      const firstLabelLowerCase: string = (first[1].label || '').toLowerCase();
-      const secondLabelLowerCase: string = (
-        second[1].label || ''
-      ).toLowerCase();
+      const firstLabelLowerCase: string = String(first[1].label ?? '').toLowerCase();
+      const secondLabelLowerCase: string = String(second[1].label ?? '').toLowerCase();
       const firstLabelArray = firstLabelLowerCase.split(' ');
       const secondLabelArray = secondLabelLowerCase.split(' ');
       if (firstLabelArray.findIndex(e => e === keyword) === 0) {

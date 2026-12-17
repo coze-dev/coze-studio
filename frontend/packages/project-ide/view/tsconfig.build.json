@@ -17,16 +17,16 @@
   "include": ["./src", "./src/**/*.json", "tsup.config.ts"],
   "references": [
     {
-      "path": "../../common/flowgram-adapter/common/tsconfig.build.json"
+      "path": "..\\..\\..\\config\\eslint-config\\tsconfig.build.json"
     },
     {
-      "path": "../../../config/eslint-config/tsconfig.build.json"
+      "path": "..\\..\\..\\config\\ts-config\\tsconfig.build.json"
     },
     {
-      "path": "../../../config/ts-config/tsconfig.build.json"
+      "path": "..\\..\\common\\flowgram-adapter\\common\\tsconfig.build.json"
     },
     {
-      "path": "../core/tsconfig.build.json"
+      "path": "..\\core\\tsconfig.build.json"
     }
   ]
 }

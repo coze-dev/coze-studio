@@ -101,9 +101,9 @@ export const PluginInfoConfirm: React.FC<PluginInfoConfirmProps> = props => {
   const [submitting, setSubmitting] = useState(false);
 
   const header = importInfo?.metaInfo?.common_params?.[4] || [];
-  const initialFormValues = importInfo
+  const initialFormValues = (importInfo
     ? { ...importInfo?.metaInfo, headerList: header || [] }
-    : INITIAL_FORM_VALUES;
+    : INITIAL_FORM_VALUES) as ConfirmFormProps;
 
   const formApi = useRef<FormApi<ConfirmFormProps>>();
 
@@ -270,8 +270,7 @@ export const PluginInfoConfirm: React.FC<PluginInfoConfirmProps> = props => {
             )
           }
         >
-          <Form<typeof initialFormValues>
-            // @ts-expect-error -- linter-disable-autofix
+          <Form<ConfirmFormProps>
             getFormApi={api => (formApi.current = api)}
             showValidateIcon={false}
             initValues={{ ...(initialFormValues || {}) }}

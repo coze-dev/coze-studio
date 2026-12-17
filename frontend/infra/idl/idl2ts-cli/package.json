@@ -15,25 +15,25 @@
     "test:cov": "npm run test -- --coverage"
   },
   "dependencies": {
-    "@babel/types": "^7.20.7",
+    "@babel/types": "^7.29.20",
     "@coze-arch/idl2ts-generator": "workspace:*",
     "@coze-arch/idl2ts-helper": "workspace:*",
     "@coze-arch/idl2ts-plugin": "workspace:*",
-    "@faker-js/faker": "~9.3.0",
-    "commander": "^12.0.0",
-    "dayjs": "^1.11.7",
-    "ora": "^5.3.1",
-    "prettier": "~3.3.3"
+    "@faker-js/faker": "~9.9.0",
+    "commander": "^12.1.0",
+    "dayjs": "^1.11.23",
+    "ora": "^5.4.1",
+    "prettier": "~3.10.3"
   },
   "devDependencies": {
     "@coze-arch/eslint-config": "workspace:*",
     "@coze-arch/ts-config": "workspace:*",
     "@coze-arch/vitest-config": "workspace:*",
-    "@types/node": "^18",
-    "@vitest/coverage-v8": "~3.0.5",
-    "sucrase": "^3.32.0",
-    "tsx": "^4.19.2",
-    "vitest": "~3.0.5"
+    "@types/node": "^18.19.130",
+    "@vitest/coverage-v8": "~3.2.7",
+    "sucrase": "^3.35.1",
+    "tsx": "^4.23.16",
+    "vitest": "~3.2.7"
   }
 }
 

@@ -384,13 +384,13 @@ func parametersDo2Vo(op *model.Openapi3Operation) []*playground.PluginParameter 
 
 		paramInfo := &playground.PluginParameter{
 			Name:        ptr.Of(paramName),
-			Type:        ptr.Of(sc.Type),
+			Type:        ptr.Of(model.SchemaTypeName(sc)),
 			Description: ptr.Of(sc.Description),
 			IsRequired:  ptr.Of(isRequired),
 			AssistType:  assistType,
 		}
 
-		switch sc.Type {
+		switch model.SchemaTypeName(sc) {
 		case openapi3.TypeObject:
 			required := slices.ToMap(sc.Required, func(e string) (string, bool) {
 				return e, true
@@ -408,8 +408,8 @@ func parametersDo2Vo(op *model.Openapi3Operation) []*playground.PluginParameter 
 
 			return paramInfo
 		case openapi3.TypeArray:
-			paramInfo.SubType = ptr.Of(sc.Items.Value.Type)
-			if sc.Items.Value.Type != openapi3.TypeObject {
+			paramInfo.SubType = ptr.Of(model.SchemaTypeName(sc.Items.Value))
+			if !sc.Items.Value.Type.Is(openapi3.TypeObject) {
 				return paramInfo
 			}
 
@@ -438,7 +438,7 @@ func parametersDo2Vo(op *model.Openapi3Operation) []*playground.PluginParameter 
 	for _, prop := range op.Parameters {
 		paramVal := prop.Value
 		schemaVal := paramVal.Schema.Value
-		if schemaVal.Type == openapi3.TypeObject || schemaVal.Type == openapi3.TypeArray {
+		if schemaVal.Type.Is(openapi3.TypeObject) || schemaVal.Type.Is(openapi3.TypeArray) {
 			continue
 		}
 
@@ -457,7 +457,7 @@ func parametersDo2Vo(op *model.Openapi3Operation) []*playground.PluginParameter 
 			Name:        ptr.Of(paramVal.Name),
 			Description: ptr.Of(paramVal.Description),
 			IsRequired:  ptr.Of(paramVal.Required),
-			Type:        ptr.Of(schemaVal.Type),
+			Type:        ptr.Of(model.SchemaTypeName(schemaVal)),
 			AssistType:  assistType,
 		})
 	}

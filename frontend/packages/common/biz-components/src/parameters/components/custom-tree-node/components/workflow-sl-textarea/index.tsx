@@ -80,7 +80,9 @@ export default function WorkflowSLTextArea(props: WorkflowSLTextAreaProps) {
     props?.handleFocus?.($state.value || '');
   };
 
-  const onBlur = (e: React.FocusEvent<HTMLTextAreaElement>) => {
+  const onBlur = (
+    e: React.FocusEvent<HTMLTextAreaElement> | React.MouseEvent<HTMLDivElement>,
+  ) => {
     $state.inputOnFocus = false;
     props?.handleBlur?.($state.value || '');
     props?.onBlur?.(e);

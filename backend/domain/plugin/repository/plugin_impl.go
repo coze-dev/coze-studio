@@ -583,7 +583,7 @@ func (p *pluginRepoImpl) UpdateDraftPluginWithCode(ctx context.Context, req *Upd
 		return err
 	}
 
-	newDoc.Paths = openapi3.Paths{} // reset paths
+	newDoc.Paths = openapi3.NewPaths() // reset paths
 
 	updatedPlugin := entity.NewPluginInfo(&model.PluginInfo{
 		ID:         req.PluginID,
@@ -635,8 +635,8 @@ func (p *pluginRepoImpl) CreateDraftPluginWithCode(ctx context.Context, req *Cre
 		OpenapiDoc:  doc,
 	})
 
-	tools := make([]*entity.ToolInfo, 0, len(doc.Paths))
-	for subURL, pathItem := range doc.Paths {
+	tools := make([]*entity.ToolInfo, 0, doc.Paths.Len())
+	for subURL, pathItem := range doc.Paths.Map() {
 		for method, op := range pathItem.Operations() {
 			tools = append(tools, &entity.ToolInfo{
 				ActivatedStatus: ptr.Of(consts.ActivateTool),

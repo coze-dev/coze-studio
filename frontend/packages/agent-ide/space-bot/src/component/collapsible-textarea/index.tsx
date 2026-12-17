@@ -42,7 +42,7 @@ interface ChatflowCustomTextareaProps extends TextAreaProps {
   value: string;
   onChange: (
     value: string,
-    e: React.MouseEvent<HTMLTextAreaElement, MouseEvent>,
+    e: React.ChangeEvent<HTMLTextAreaElement> | React.MouseEvent<HTMLDivElement>,
   ) => void;
   /** Configuration of presentation mode (i.e. when omitted)  */
   ellipse?: {

@@ -48,8 +48,8 @@ frontend/
 
 ### Prerequisites
 - Node.js >= 21
-- PNPM 8.15.8
-- Rush 5.147.1
+- PNPM 12.29.0
+- Rush 5.182.2
 
 ### Install Dependencies
 ```bash

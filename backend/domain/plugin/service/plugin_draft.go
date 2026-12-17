@@ -236,10 +236,10 @@ func (p *pluginServiceImpl) UpdateDraftPluginWithCode(ctx context.Context, req *
 		return err
 	}
 
-	apiSchemas := make(map[dto.UniqueToolAPI]*model.Openapi3Operation, len(doc.Paths))
-	apis := make([]dto.UniqueToolAPI, 0, len(doc.Paths))
+	apiSchemas := make(map[dto.UniqueToolAPI]*model.Openapi3Operation, doc.Paths.Len())
+	apis := make([]dto.UniqueToolAPI, 0, doc.Paths.Len())
 
-	for subURL, pathItem := range doc.Paths {
+	for subURL, pathItem := range doc.Paths.Map() {
 		for method, op := range pathItem.Operations() {
 			api := dto.UniqueToolAPI{
 				SubURL: subURL,
@@ -410,7 +410,7 @@ func isJsonSchemaEqual(nsc, osc *openapi3.Schema) bool {
 		return false
 	}
 
-	switch nsc.Type {
+	switch model.SchemaTypeName(nsc) {
 	case openapi3.TypeObject:
 		if len(nsc.Required) != len(osc.Required) {
 			return false
@@ -681,8 +681,8 @@ func (p *pluginServiceImpl) updateDraftTool(ctx context.Context, req *dto.Update
 	if req.Responses == nil {
 		op.Responses = draftTool.Operation.Responses
 	} else {
-		newRespRef, ok := req.Responses[strconv.Itoa(http.StatusOK)]
-		if !ok {
+		newRespRef := req.Responses.Value(strconv.Itoa(http.StatusOK))
+		if newRespRef == nil {
 			return fmt.Errorf("the '%d' status code is not defined in responses", http.StatusOK)
 		}
 		newMIMEType, ok := newRespRef.Value.Content[consts.MediaTypeJson]
@@ -691,17 +691,17 @@ func (p *pluginServiceImpl) updateDraftTool(ctx context.Context, req *dto.Update
 		}
 
 		if op.Responses == nil {
-			op.Responses = map[string]*openapi3.ResponseRef{}
+			op.Responses = openapi3.NewResponses()
 		}
 
-		oldRespRef, ok := op.Responses[strconv.Itoa(http.StatusOK)]
-		if !ok {
+		oldRespRef := op.Responses.Value(strconv.Itoa(http.StatusOK))
+		if oldRespRef == nil {
 			oldRespRef = &openapi3.ResponseRef{
 				Value: &openapi3.Response{
 					Content: map[string]*openapi3.MediaType{},
 				},
 			}
-			op.Responses[strconv.Itoa(http.StatusOK)] = oldRespRef
+			op.Responses.Set(strconv.Itoa(http.StatusOK), oldRespRef)
 		}
 
 		if oldRespRef.Value.Content == nil {
@@ -884,8 +884,8 @@ func (p *pluginServiceImpl) CreateDraftToolsWithCode(ctx context.Context, req *d
 		return nil, err
 	}
 
-	toolAPIs := make([]dto.UniqueToolAPI, 0, len(req.OpenapiDoc.Paths))
-	for path, item := range req.OpenapiDoc.Paths {
+	toolAPIs := make([]dto.UniqueToolAPI, 0, req.OpenapiDoc.Paths.Len())
+	for path, item := range req.OpenapiDoc.Paths.Map() {
 		for method := range item.Operations() {
 			toolAPIs = append(toolAPIs, dto.UniqueToolAPI{
 				SubURL: path,
@@ -916,7 +916,7 @@ func (p *pluginServiceImpl) CreateDraftToolsWithCode(ctx context.Context, req *d
 	}
 
 	tools := make([]*entity.ToolInfo, 0, len(toolAPIs))
-	for path, item := range req.OpenapiDoc.Paths {
+	for path, item := range req.OpenapiDoc.Paths.Map() {
 		for method, op := range item.Operations() {
 			tools = append(tools, &entity.ToolInfo{
 				PluginID:        req.PluginID,

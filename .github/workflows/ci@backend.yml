@@ -18,7 +18,7 @@ on:
 
 
 env:
-  DEFAULT_GO_VERSION: "1.24"
+  DEFAULT_GO_VERSION: "1.27"
 
 jobs:
   backend-unit-test:

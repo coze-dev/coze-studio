@@ -1,5 +1,5 @@
 # Build stage
-FROM node:22-alpine AS builder
+FROM node:24-alpine AS builder
 
 WORKDIR /app
 
@@ -37,7 +37,7 @@ RUN chmod +x scripts/hooks/post-rush-install.sh && rm -rf /app/common/temp && ru
 RUN rush build --to @coze-studio/app
 
 # Production image stage
-FROM nginx:1.25-alpine
+FROM nginx:1.28-alpine
 
 
 # if you located in China, you can use aliyun mirror to speed up

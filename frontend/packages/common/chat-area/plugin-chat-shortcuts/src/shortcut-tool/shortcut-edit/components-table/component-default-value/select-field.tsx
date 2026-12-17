@@ -18,11 +18,12 @@ import React, { type FC } from 'react';
 
 import { type CommonFieldProps } from '@coze-arch/bot-semi/Form';
 import { Select, withField } from '@coze-arch/bot-semi';
+import { type SelectProps } from '@coze-arch/bot-semi/Select';
 import { InputType } from '@coze-arch/bot-api/playground_api';
 type InputWithInputTypeProps = {
   value?: { type: InputType; value: string };
   onSelect?: (value: { type: InputType; value: string }) => void;
-} & Omit<React.ComponentProps<typeof Select>, 'value' | 'onSelect'>;
+} & Omit<SelectProps, 'value' | 'onSelect'>;
 
 const SelectWithInputType: FC<InputWithInputTypeProps> = props => {
   const { value, onSelect, ...rest } = props;

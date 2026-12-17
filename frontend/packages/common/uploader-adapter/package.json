@@ -14,16 +14,16 @@
   },
   "dependencies": {
     "@coze-arch/uploader-interface": "workspace:*",
-    "tt-uploader": "1.5.0"
+    "tt-uploader": "1.6.2"
   },
   "devDependencies": {
     "@coze-arch/eslint-config": "workspace:*",
     "@coze-arch/ts-config": "workspace:*",
     "@coze-arch/vitest-config": "workspace:*",
-    "@types/node": "^18",
-    "@vitest/coverage-v8": "~3.0.5",
-    "sucrase": "^3.32.0",
-    "vitest": "~3.0.5"
+    "@types/node": "^18.19.130",
+    "@vitest/coverage-v8": "~3.2.7",
+    "sucrase": "^3.35.1",
+    "vitest": "~3.2.7"
   }
 }
 

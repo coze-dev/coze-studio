@@ -18,7 +18,7 @@ import { type ReactCropperElement } from 'react-cropper';
 import { type RefObject } from 'react';
 
 import { floor, pick } from 'lodash-es';
-import ColorThief from 'colorthief';
+import ColorThiefModule from 'colorthief';
 import { MODE_CONFIG } from '@coze-common/chat-uikit';
 import { I18n } from '@coze-arch/i18n';
 import { Toast } from '@coze-arch/coze-design';
@@ -28,6 +28,12 @@ import {
   type CanvasPosition,
   type GradientPosition,
 } from '@coze-arch/bot-api/developer_api';
+
+// colorthief@2.7.0 points `types` at the Node entry (named exports), while bundlers
+// resolve the browser build whose default export is the ColorThief class.
+const colorThiefCtor = ColorThiefModule as unknown as new () => {
+  getColor: (img: HTMLImageElement) => [number, number, number] | null;
+};
 
 const MIN_HEIGHT = 640;
 
@@ -120,7 +126,7 @@ export const canvasPosition = (
 
 export function getImageThemeColor(url: string): Promise<string> {
   return new Promise((resolve, reject) => {
-    const colorThief = new ColorThief();
+    const colorThief = new colorThiefCtor();
     const img = new Image();
     img.src = url;
     img.onload = () => {

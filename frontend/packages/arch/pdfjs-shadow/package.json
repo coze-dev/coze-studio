@@ -23,13 +23,13 @@
     "@coze-arch/stylelint-config": "workspace:*",
     "@coze-arch/ts-config": "workspace:*",
     "@coze-arch/vitest-config": "workspace:*",
-    "@types/node": "^18",
-    "@vitest/coverage-v8": "~3.0.5",
-    "core-js": "^3.37.1",
+    "@types/node": "^18.19.130",
+    "@vitest/coverage-v8": "~3.2.7",
+    "core-js": "^3.51.0",
     "esbuild": "^0.15.18",
-    "pdfjs-dist": "4.3.136",
-    "sucrase": "^3.32.0",
-    "vitest": "~3.0.5"
+    "pdfjs-dist": "4.10.38",
+    "sucrase": "^3.35.1",
+    "vitest": "~3.2.7"
   },
   "// deps": "@types/react-dom@^18.2.7 为脚本自动补齐，请勿改动",
   "botPublishConfig": {

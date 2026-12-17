@@ -293,7 +293,7 @@ func setParameterDefaultValues(ctx context.Context, dic map[string]any, paramSch
 			continue
 		}
 
-		if valueSchema.Schema.Value.Type == openapi3.TypeObject {
+		if valueSchema.Schema.Value.Type.Is(openapi3.TypeObject) {
 			return nil, fmt.Errorf("the type of '%s' parameter '%s' cannot be 'object'", valueSchema.In, key)
 		}
 
@@ -324,7 +324,7 @@ func setBodyDefaultValues(ctx context.Context, dic map[string]any, sc *openapi3.
 
 	for paramName, prop := range sc.Properties {
 		paramSchema := prop.Value
-		if paramSchema.Type == openapi3.TypeObject {
+		if paramSchema.Type.Is(openapi3.TypeObject) {
 			val := dic[paramName]
 			if val == nil {
 				val = map[string]any{}
@@ -489,7 +489,7 @@ func convertURItoURL(ctx context.Context, uri string, oss storage.Storage) (newA
 }
 
 func isFileSchema(valueSchema *openapi3.Schema) bool {
-	if valueSchema.Type != openapi3.TypeString {
+	if !valueSchema.Type.Is(openapi3.TypeString) {
 		// file value must be string
 		return false
 	}

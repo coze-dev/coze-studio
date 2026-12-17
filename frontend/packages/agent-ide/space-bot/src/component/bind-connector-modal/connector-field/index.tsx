@@ -149,7 +149,7 @@ export const ConnectorField = (props: ConnectorFieldProps) => {
                   color="highlight"
                   size="small"
                   icon={<IconCozPlus />}
-                  onClick={add}
+                  onClick={() => add()}
                 >
                   {I18n.t('binding_add_card')}
                 </Button>

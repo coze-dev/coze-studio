@@ -11,34 +11,34 @@
   "include": ["src"],
   "references": [
     {
-      "path": "../bot-api/tsconfig.build.json"
+      "path": "..\\..\\..\\config\\eslint-config\\tsconfig.build.json"
     },
     {
-      "path": "../bot-error/tsconfig.build.json"
+      "path": "..\\..\\..\\config\\ts-config\\tsconfig.build.json"
     },
     {
-      "path": "../bot-flags/tsconfig.build.json"
+      "path": "..\\..\\..\\config\\vitest-config\\tsconfig.build.json"
     },
     {
-      "path": "../bot-store/tsconfig.build.json"
+      "path": "..\\bot-api\\tsconfig.build.json"
     },
     {
-      "path": "../bot-typings/tsconfig.build.json"
+      "path": "..\\bot-error\\tsconfig.build.json"
     },
     {
-      "path": "../../../config/eslint-config/tsconfig.build.json"
+      "path": "..\\bot-flags\\tsconfig.build.json"
     },
     {
-      "path": "../../../config/ts-config/tsconfig.build.json"
+      "path": "..\\bot-store\\tsconfig.build.json"
     },
     {
-      "path": "../../../config/vitest-config/tsconfig.build.json"
+      "path": "..\\bot-typings\\tsconfig.build.json"
     },
     {
-      "path": "../report-events/tsconfig.build.json"
+      "path": "..\\report-events\\tsconfig.build.json"
     },
     {
-      "path": "../web-context/tsconfig.build.json"
+      "path": "..\\web-context\\tsconfig.build.json"
     }
   ]
 }

@@ -93,9 +93,7 @@ func CurlToOpenapi3Doc(ctx context.Context, rawCURL string) (doc *model.Openapi3
 
 	pathItem := &openapi3.PathItem{}
 	pathItem.SetOperation(strings.ToUpper(curlReq.Method), op)
-	doc.Paths = openapi3.Paths{
-		urlSchema.Path: pathItem,
-	}
+	doc.Paths = openapi3.NewPaths(openapi3.WithPath(urlSchema.Path, pathItem))
 
 	fillNecessaryInfoForOpenapi3Doc(doc)
 
@@ -410,10 +408,10 @@ func curlHeaderToOpenAPI(_ context.Context, header http.Header, op *openapi3.Ope
 		if len(v) > 1 {
 			paramSchema.Schema = &openapi3.SchemaRef{
 				Value: &openapi3.Schema{
-					Type: openapi3.TypeArray,
+					Type: &openapi3.Types{openapi3.TypeArray},
 					Items: &openapi3.SchemaRef{
 						Value: &openapi3.Schema{
-							Type:        openapi3.TypeString,
+							Type:        &openapi3.Types{openapi3.TypeString},
 							Description: k,
 						},
 					},
@@ -422,7 +420,7 @@ func curlHeaderToOpenAPI(_ context.Context, header http.Header, op *openapi3.Ope
 		} else {
 			paramSchema.Schema = &openapi3.SchemaRef{
 				Value: &openapi3.Schema{
-					Type:        openapi3.TypeString,
+					Type:        &openapi3.Types{openapi3.TypeString},
 					Description: k,
 				},
 			}
@@ -452,10 +450,10 @@ func curlQueryToOpenAPI(_ context.Context, queryParams url.Values, op *openapi3.
 		if len(v) > 1 {
 			paramSchema.Schema = &openapi3.SchemaRef{
 				Value: &openapi3.Schema{
-					Type: openapi3.TypeArray,
+					Type: &openapi3.Types{openapi3.TypeArray},
 					Items: &openapi3.SchemaRef{
 						Value: &openapi3.Schema{
-							Type:        openapi3.TypeString,
+							Type:        &openapi3.Types{openapi3.TypeString},
 							Description: k,
 						},
 					},
@@ -464,7 +462,7 @@ func curlQueryToOpenAPI(_ context.Context, queryParams url.Values, op *openapi3.
 		} else {
 			paramSchema.Schema = &openapi3.SchemaRef{
 				Value: &openapi3.Schema{
-					Type:        openapi3.TypeString,
+					Type:        &openapi3.Types{openapi3.TypeString},
 					Description: k,
 				},
 			}
@@ -483,7 +481,7 @@ func parseRequestToBodySchemaRef(ctx context.Context, desc string, value any) (*
 	case string:
 		return &openapi3.SchemaRef{
 			Value: &openapi3.Schema{
-				Type:        openapi3.TypeString,
+				Type:        &openapi3.Types{openapi3.TypeString},
 				Description: desc,
 			},
 		}, nil
@@ -491,7 +489,7 @@ func parseRequestToBodySchemaRef(ctx context.Context, desc string, value any) (*
 	case bool:
 		return &openapi3.SchemaRef{
 			Value: &openapi3.Schema{
-				Type:        openapi3.TypeBoolean,
+				Type:        &openapi3.Types{openapi3.TypeBoolean},
 				Description: desc,
 			},
 		}, nil
@@ -499,7 +497,7 @@ func parseRequestToBodySchemaRef(ctx context.Context, desc string, value any) (*
 	case float64: // in most cases, it's integer
 		return &openapi3.SchemaRef{
 			Value: &openapi3.Schema{
-				Type:        openapi3.TypeInteger,
+				Type:        &openapi3.Types{openapi3.TypeInteger},
 				Description: desc,
 			},
 		}, nil
@@ -525,7 +523,7 @@ func parseRequestToBodySchemaRef(ctx context.Context, desc string, value any) (*
 
 		return &openapi3.SchemaRef{
 			Value: &openapi3.Schema{
-				Type:       openapi3.TypeObject,
+				Type:       &openapi3.Types{openapi3.TypeObject},
 				Properties: properties,
 				Required:   required,
 			},
@@ -546,7 +544,7 @@ func parseRequestToBodySchemaRef(ctx context.Context, desc string, value any) (*
 
 		return &openapi3.SchemaRef{
 			Value: &openapi3.Schema{
-				Type:        openapi3.TypeArray,
+				Type:        &openapi3.Types{openapi3.TypeArray},
 				Description: desc,
 				Items:       item,
 			},
@@ -657,12 +655,12 @@ func PostmanToOpenapi3Doc(ctx context.Context, rawPostman string) (doc *model.Op
 		pathItem.SetOperation(strings.ToUpper(string(item.Request.Method)), op)
 		path := "/" + strings.Join(item.Request.URL.Path, "/")
 
-		if doc.Paths[path] != nil {
+		if doc.Paths.Value(path) != nil {
 			return errorx.New(errno.ErrPluginConvertProtocolFailed, errorx.KVf(errno.PluginMsgKey,
 				"duplicated tool '[%s]:%s'", itemReq.Method, path))
 		}
 
-		doc.Paths[path] = pathItem
+		doc.Paths.Set(path, pathItem)
 
 		for _, sub := range item.Items {
 			err = buildOperation(sub)
@@ -713,7 +711,7 @@ func postmanHeaderToOpenAPI(_ context.Context, headers []*postman.Header, op *op
 				Schema: &openapi3.SchemaRef{
 					Value: &openapi3.Schema{
 						Description: desc,
-						Type:        openapi3.TypeString,
+						Type:        &openapi3.Types{openapi3.TypeString},
 					},
 				},
 			},
@@ -742,7 +740,7 @@ func postmanQueryToOpenAPI(_ context.Context, queryParams []*postman.QueryParam,
 				Required:    true,
 				Schema: &openapi3.SchemaRef{
 					Value: &openapi3.Schema{
-						Type:        openapi3.TypeString,
+						Type:        &openapi3.Types{openapi3.TypeString},
 						Description: desc,
 					},
 				},
@@ -970,7 +968,7 @@ func fillNecessaryInfoForOpenapi3Doc(doc *model.Openapi3T) {
 		doc.Info.Version = "v1"
 	}
 
-	for _, pathItem := range doc.Paths {
+	for _, pathItem := range doc.Paths.Map() {
 		for _, op := range pathItem.Operations() {
 			if op.OperationID == "" {
 				op.OperationID = gonanoid.MustID(6)
@@ -982,13 +980,13 @@ func fillNecessaryInfoForOpenapi3Doc(doc *model.Openapi3T) {
 
 			if op.Responses != nil {
 				defaultResp := model.DefaultOpenapi3Responses()
-				respRef := op.Responses[strconv.Itoa(http.StatusOK)]
+				respRef := op.Responses.Value(strconv.Itoa(http.StatusOK))
 				if respRef == nil || respRef.Value == nil || respRef.Value.Content == nil {
 					op.Responses = defaultResp
-					respRef = op.Responses[strconv.Itoa(http.StatusOK)]
+					respRef = op.Responses.Value(strconv.Itoa(http.StatusOK))
 				}
 				if respRef.Value.Content[consts.MediaTypeJson] == nil {
-					respRef.Value.Content[consts.MediaTypeJson] = defaultResp[strconv.Itoa(http.StatusOK)].Value.Content[consts.MediaTypeJson]
+					respRef.Value.Content[consts.MediaTypeJson] = defaultResp.Value(strconv.Itoa(http.StatusOK)).Value.Content[consts.MediaTypeJson]
 				}
 			}
 		}

@@ -10,17 +10,17 @@
     "lint": "eslint ./ --cache --quiet"
   },
   "dependencies": {
-    "vite-tsconfig-paths": "^4.2.1"
+    "vite-tsconfig-paths": "^4.3.2"
   },
   "devDependencies": {
     "@coze-arch/eslint-config": "workspace:*",
     "@coze-arch/ts-config": "workspace:*",
-    "@types/node": "^18",
-    "@vitejs/plugin-react": "^4.2.1",
-    "@vitest/coverage-v8": "~3.0.5",
+    "@types/node": "^18.19.130",
+    "@vitejs/plugin-react": "^4.7.0",
+    "@vitest/coverage-v8": "~3.2.7",
     "happy-dom": "^12.10.3",
-    "sucrase": "^3.32.0",
-    "vitest": "~3.0.5"
+    "sucrase": "^3.35.1",
+    "vitest": "~3.2.7"
   }
 }
 

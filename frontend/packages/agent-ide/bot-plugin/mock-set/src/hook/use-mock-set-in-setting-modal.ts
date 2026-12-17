@@ -145,7 +145,8 @@ const useMockSetInSettingModalController = ({
     if (obj) {
       preSelectionRef.current = selectedMockSet;
       setSelectedMockSet(obj);
-      changeMockSet(obj);
+      // ahooks v3.11 rejects with CancelledError when a newer request supersedes this one
+      void changeMockSet(obj).catch(() => undefined);
     }
   };
 

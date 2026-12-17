@@ -27,14 +27,14 @@
     "@coze-agent-ide/space-bot": "workspace:*",
     "@coze-arch/bot-api": "workspace:*",
     "@coze-arch/bot-tea": "workspace:*",
-    "@coze-arch/coze-design": "0.0.6-alpha.346d77",
+    "@coze-arch/coze-design": "0.0.7",
     "@coze-arch/i18n": "workspace:*",
     "@coze-common/coze-mitt": "workspace:*",
     "@coze-foundation/account-adapter": "workspace:*",
     "@coze-foundation/account-ui-adapter": "workspace:*",
     "@coze-studio/project-entity-adapter": "workspace:*",
     "@coze-studio/user-store": "workspace:*",
-    "classnames": "^2.3.2"
+    "classnames": "^2.5.1"
   },
   "devDependencies": {
     "@coze-arch/bot-typings": "workspace:*",
@@ -42,17 +42,17 @@
     "@coze-arch/stylelint-config": "workspace:*",
     "@coze-arch/ts-config": "workspace:*",
     "@coze-arch/vitest-config": "workspace:*",
-    "@testing-library/jest-dom": "^6.1.5",
-    "@testing-library/react": "^14.1.2",
+    "@testing-library/jest-dom": "^6.10.0",
+    "@testing-library/react": "^14.3.1",
     "@testing-library/react-hooks": "^8.0.1",
-    "@types/react": "18.2.37",
-    "@types/react-dom": "18.2.15",
-    "@vitest/coverage-v8": "~3.0.5",
-    "react": "~18.2.0",
-    "react-dom": "~18.2.0",
+    "@types/react": "18.3.33",
+    "@types/react-dom": "18.3.7",
+    "@vitest/coverage-v8": "~3.2.7",
+    "react": "~18.3.1",
+    "react-dom": "~18.3.1",
     "stylelint": "^15.11.0",
     "vite-plugin-svgr": "~3.3.0",
-    "vitest": "~3.0.5"
+    "vitest": "~3.2.7"
   },
   "peerDependencies": {
     "react": ">=18.2.0",

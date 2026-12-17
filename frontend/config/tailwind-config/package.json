@@ -19,18 +19,18 @@
   },
   "dependencies": {
     "@coze-arch/monorepo-kits": "workspace:*",
-    "@tailwindcss/forms": "^0.5.7",
+    "@tailwindcss/forms": "^0.5.11",
     "@tailwindcss/nesting": "latest",
-    "autoprefixer": "^10.4.16",
-    "fast-glob": "^3.2.11",
-    "postcss": "^8.4.32",
-    "postcss-loader": "^7.3.3",
-    "tailwindcss": "~3.3.3"
+    "autoprefixer": "^10.7.1",
+    "fast-glob": "^3.3.3",
+    "postcss": "^8.5.35",
+    "postcss-loader": "^7.3.4",
+    "tailwindcss": "~3.4.19"
   },
   "devDependencies": {
     "@coze-arch/eslint-config": "workspace:*",
     "@coze-arch/ts-config": "workspace:*",
-    "@types/node": "^18"
+    "@types/node": "^18.19.130"
   }
 }
 

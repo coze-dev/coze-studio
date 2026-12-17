@@ -15,10 +15,10 @@
   },
   "dependencies": {
     "@coze-devops/json-link-preview": "workspace:*",
-    "immer": "^10.0.3",
+    "immer": "^10.2.0",
     "json-bigint": "~1.0.0",
-    "qs": "^6.11.2",
-    "re-resizable": "~6.9.11",
+    "qs": "^6.17.2",
+    "re-resizable": "~6.11.3",
     "react-json-view": "~1.21.3"
   },
   "devDependencies": {
@@ -29,7 +29,7 @@
     "@coze-arch/bot-semi": "workspace:*",
     "@coze-arch/bot-tea": "workspace:*",
     "@coze-arch/bot-typings": "workspace:*",
-    "@coze-arch/coze-design": "0.0.6-alpha.346d77",
+    "@coze-arch/coze-design": "0.0.7",
     "@coze-arch/eslint-config": "workspace:*",
     "@coze-arch/i18n": "workspace:*",
     "@coze-arch/logger": "workspace:*",
@@ -37,21 +37,21 @@
     "@coze-arch/ts-config": "workspace:*",
     "@coze-arch/vitest-config": "workspace:*",
     "@coze-devops/common-modules": "workspace:*",
-    "@testing-library/jest-dom": "^6.1.5",
-    "@testing-library/react": "^14.1.2",
+    "@testing-library/jest-dom": "^6.10.0",
+    "@testing-library/react": "^14.3.1",
     "@testing-library/react-hooks": "^8.0.1",
     "@types/json-bigint": "~1.0.4",
-    "@types/lodash-es": "^4.17.10",
-    "@types/react": "18.2.37",
-    "@types/react-dom": "18.2.15",
-    "@vitest/coverage-v8": "~3.0.5",
+    "@types/lodash-es": "^4.17.12",
+    "@types/react": "18.3.33",
+    "@types/react-dom": "18.3.7",
+    "@vitest/coverage-v8": "~3.2.7",
     "copy-to-clipboard": "^3.3.3",
-    "react": "~18.2.0",
-    "react-dom": "~18.2.0",
+    "react": "~18.3.1",
+    "react-dom": "~18.3.1",
     "stylelint": "^15.11.0",
-    "tailwindcss": "~3.3.3",
+    "tailwindcss": "~3.4.19",
     "vite-plugin-svgr": "~3.3.0",
-    "vitest": "~3.0.5"
+    "vitest": "~3.2.7"
   },
   "peerDependencies": {
     "@coze-arch/bot-api": "workspace:*",
@@ -62,15 +62,15 @@
     "@coze-arch/bot-tea": "workspace:*",
     "@coze-arch/i18n": "workspace:*",
     "@coze-devops/common-modules": "workspace:*",
-    "@douyinfe/semi-icons": "^2.36.0",
-    "@douyinfe/semi-illustrations": "^2.36.0",
-    "ahooks": "^3.7.8",
-    "classnames": "^2.3.2",
-    "dayjs": "^1.11.7",
-    "lodash-es": "^4.17.21",
+    "@douyinfe/semi-icons": "^2.105.2",
+    "@douyinfe/semi-illustrations": "^2.105.2",
+    "ahooks": "^3.11.0",
+    "classnames": "^2.5.1",
+    "dayjs": "^1.11.23",
+    "lodash-es": "^4.18.1",
     "react": ">=18.2.0",
     "react-dom": ">=18.2.0",
-    "zustand": "^4.4.7"
+    "zustand": "^4.5.7"
   }
 }
 

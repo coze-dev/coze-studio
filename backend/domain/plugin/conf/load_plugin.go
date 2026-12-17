@@ -195,8 +195,8 @@ func loadPluginProductMeta(ctx context.Context, basePath string) (err error) {
 
 		pluginProducts[m.PluginID] = pi
 
-		apis := make(map[dto.UniqueToolAPI]*model.Openapi3Operation, len(doc.Paths))
-		for subURL, pathItem := range doc.Paths {
+		apis := make(map[dto.UniqueToolAPI]*model.Openapi3Operation, doc.Paths.Len())
+		for subURL, pathItem := range doc.Paths.Map() {
 			for method, op := range pathItem.Operations() {
 				api := dto.UniqueToolAPI{
 					SubURL: subURL,

@@ -84,7 +84,7 @@ services:
       - coze-network
 
   redis:
-    image: redis:7.2-alpine
+    image: redis:7.4-alpine
     restart: always
     command: ["redis-server", "--appendonly", "yes", "--maxmemory", "512mb", "--maxmemory-policy", "volatile-lru"]
     volumes:

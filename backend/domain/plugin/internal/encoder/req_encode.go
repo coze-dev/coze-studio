@@ -21,6 +21,7 @@ import (
 	"fmt"
 	"net/url"
 	"strconv"
+	"strings"
 
 	"github.com/bytedance/sonic"
 	"github.com/getkin/kin-openapi/openapi3"
@@ -268,7 +269,7 @@ func TryCorrectValueType(paramName string, schemaRef *openapi3.SchemaRef, value 
 		return "", fmt.Errorf("value of '%s' is nil", paramName)
 	}
 
-	switch schemaRef.Value.Type {
+	switch schemaTypeName(schemaRef.Value) {
 	case openapi3.TypeString:
 		return tryCorrectString(value)
 	case openapi3.TypeNumber:
@@ -315,8 +316,22 @@ func TryCorrectValueType(paramName string, schemaRef *openapi3.SchemaRef, value 
 
 		return mapVal, nil
 	default:
-		return nil, fmt.Errorf("[TryCorrectValueType] unsupported schema type '%s'", schemaRef.Value.Type)
+		return nil, fmt.Errorf("[TryCorrectValueType] unsupported schema type '%s'", schemaTypeString(schemaRef.Value))
 	}
+}
+
+func schemaTypeName(sc *openapi3.Schema) string {
+	if sc == nil || sc.Type == nil || len(*sc.Type) != 1 {
+		return ""
+	}
+	return (*sc.Type)[0]
+}
+
+func schemaTypeString(sc *openapi3.Schema) string {
+	if sc == nil || sc.Type == nil {
+		return ""
+	}
+	return strings.Join(sc.Type.Slice(), ",")
 }
 
 func tryCorrectString(value any) (string, error) {

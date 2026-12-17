@@ -27,15 +27,15 @@
     "@coze-arch/bot-api": "workspace:*",
     "@coze-arch/logger": "workspace:*",
     "@coze-arch/tea": "workspace:*",
-    "query-string": "^8.1.0"
+    "query-string": "^8.2.0"
   },
   "devDependencies": {
     "@coze-arch/bot-typings": "workspace:*",
     "@coze-arch/eslint-config": "workspace:*",
     "@coze-arch/ts-config": "workspace:*",
     "@coze-arch/vitest-config": "workspace:*",
-    "@vitest/coverage-v8": "~3.0.5",
-    "vitest": "~3.0.5"
+    "@vitest/coverage-v8": "~3.2.7",
+    "vitest": "~3.2.7"
   }
 }
 

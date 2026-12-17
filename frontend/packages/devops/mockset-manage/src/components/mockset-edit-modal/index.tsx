@@ -285,7 +285,7 @@ export const MockSetEditModal = ({
                 >
                   {I18n.t('auto_generate')}
                 </Form.Checkbox>
-                {formState.values.autoGenerate ? (
+                {formState.values?.autoGenerate ? (
                   <AutoGenerateSelect
                     onInit={handleAutoGenerateSelect}
                     onChange={handleAutoGenerateSelect}

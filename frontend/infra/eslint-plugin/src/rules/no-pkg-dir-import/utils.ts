@@ -20,14 +20,14 @@ export function exportPathMatch(importPath: string, pkgExportPath: string) {
   if (importPath === pkgExportPath) {
     return true;
   }
-  const pkgExportBasename = path.basename(pkgExportPath);
+  const pkgExportBasename = path.posix.basename(pkgExportPath);
 
-  if (importPath.startsWith(path.dirname(pkgExportPath))) {
+  if (importPath.startsWith(path.posix.dirname(pkgExportPath))) {
     if (pkgExportBasename === '*') {
       return true;
     }
-    if (path.dirname(importPath) === path.dirname(pkgExportPath)) {
-      return pkgExportBasename === `*${path.extname(importPath)}`;
+    if (path.posix.dirname(importPath) === path.posix.dirname(pkgExportPath)) {
+      return pkgExportBasename === `*${path.posix.extname(importPath)}`;
     }
   }
   return false;

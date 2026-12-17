@@ -13,36 +13,36 @@
     "test:cov": "npm run test -- --coverage"
   },
   "dependencies": {
-    "@babel/core": "^7.20.2",
+    "@babel/core": "^7.29.20",
     "@babel/generator": "^7",
-    "@babel/helpers": "^7.6.2",
-    "@babel/parser": "^7.12.14",
-    "@babel/plugin-transform-typescript": "^7.7.2",
-    "@babel/preset-typescript": "^7.7.2",
-    "@babel/template": "^7.6.0",
+    "@babel/helpers": "^7.29.20",
+    "@babel/parser": "^7.29.20",
+    "@babel/plugin-transform-typescript": "^7.29.20",
+    "@babel/preset-typescript": "^7.29.17",
+    "@babel/template": "^7.29.17",
     "@babel/traverse": "^7",
-    "@babel/types": "^7.20.7",
+    "@babel/types": "^7.29.20",
     "@coze-arch/idl-parser": "workspace:*",
     "@coze-arch/idl2ts-helper": "workspace:*",
     "@coze-arch/idl2ts-plugin": "workspace:*",
-    "@faker-js/faker": "~9.3.0",
-    "ajv": "~8.12.0",
-    "camelcase": "^6.2.0",
+    "@faker-js/faker": "~9.9.0",
+    "ajv": "~8.20.0",
+    "camelcase": "^6.3.0",
     "fs-extra": "^9.1.0",
-    "lodash": "^4.17.21"
+    "lodash": "^4.18.1"
   },
   "devDependencies": {
     "@coze-arch/eslint-config": "workspace:*",
     "@coze-arch/ts-config": "workspace:*",
     "@coze-arch/vitest-config": "workspace:*",
-    "@types/fs-extra": "^9.0.5",
+    "@types/fs-extra": "^9.0.13",
     "@types/jssha": "^2.0.0",
-    "@types/lodash": "^4.14.137",
-    "@types/node": "^18",
-    "@types/yaml": "^1.2.0",
-    "@vitest/coverage-v8": "~3.0.5",
-    "tsx": "^4.19.2",
-    "vitest": "~3.0.5"
+    "@types/lodash": "^4.17.28",
+    "@types/node": "^18.19.130",
+    "@types/yaml": "^1.9.7",
+    "@vitest/coverage-v8": "~3.2.7",
+    "tsx": "^4.23.16",
+    "vitest": "~3.2.7"
   }
 }
 

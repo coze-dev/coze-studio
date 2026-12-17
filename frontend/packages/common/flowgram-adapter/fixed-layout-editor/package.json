@@ -30,28 +30,28 @@
     "test:cov": "npm run test -- --coverage"
   },
   "dependencies": {
-    "@flowgram.ai/fixed-layout-editor": "0.1.28",
-    "reflect-metadata": "^0.1.13"
+    "@flowgram.ai/fixed-layout-editor": "0.1.31",
+    "reflect-metadata": "^0.1.14"
   },
   "devDependencies": {
-    "@babel/core": "^7.26.0",
+    "@babel/core": "^7.29.20",
     "@coze-arch/eslint-config": "workspace:*",
     "@coze-arch/stylelint-config": "workspace:*",
     "@coze-arch/ts-config": "workspace:*",
     "@coze-arch/vitest-config": "workspace:*",
-    "@testing-library/jest-dom": "^6.1.5",
-    "@testing-library/react": "^14.1.2",
+    "@testing-library/jest-dom": "^6.10.0",
+    "@testing-library/react": "^14.3.1",
     "@testing-library/react-hooks": "^8.0.1",
-    "@types/node": "^18",
-    "@types/react": "18.2.37",
-    "@types/react-dom": "18.2.15",
-    "@vitest/coverage-v8": "~3.0.5",
-    "react": "~18.2.0",
-    "react-dom": "~18.2.0",
+    "@types/node": "^18.19.130",
+    "@types/react": "18.3.33",
+    "@types/react-dom": "18.3.7",
+    "@vitest/coverage-v8": "~3.2.7",
+    "react": "~18.3.1",
+    "react-dom": "~18.3.1",
     "react-is": ">= 16.8.0",
     "styled-components": ">=4",
     "stylelint": "^15.11.0",
-    "vitest": "~3.0.5"
+    "vitest": "~3.2.7"
   },
   "peerDependencies": {
     "react": ">=18.2.0",

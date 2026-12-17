@@ -1,0 +1,9 @@
+allowBuilds:
+  esbuild: true
+  '@swc/core': true
+  core-js: true
+  core-js-pure: true
+  highlight.js: true
+  sharp: true
+overrides:
+  lodash: ^4.17.21

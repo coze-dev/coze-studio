@@ -2,10 +2,10 @@
   "$schema": "https://developer.microsoft.com/json-schemas/rush/v5/common-versions.schema.json",
   "ensureConsistentVersions": true,
   "preferredVersions": {
-    "@coze-arch/coze-design": "0.0.7-alpha.985c0d"
+    "@coze-arch/coze-design": "0.0.7"
   },
   "allowedAlternativeVersions": {
-    "@coze-arch/coze-design": ["0.0.7-alpha.985c0d"],
+    "@coze-arch/coze-design": ["0.0.7"],
     "@rspack/cli": ["0.6.0"],
     "@rspack/core": ["0.6.0", ">=0.7"],
     "@rspack/plugin-react-refresh": ["0.6.0"],
@@ -26,7 +26,7 @@
     "@storybook/blocks": ["~8.4.2"],
     "@storybook/react": ["~8.4.2"],
     "@swc/helpers": ["0.5.3"],
-    "@rushstack/rush-sdk": ["5.147.1"],
+    "@rushstack/rush-sdk": ["5.182.2"],
     "@douyinfe/semi-ui": ["2.49.2", "2.61.0"],
     "styled-components": [">= 2", ">=4"],
     "less": ["^3.13.1"],

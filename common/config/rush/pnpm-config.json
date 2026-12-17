@@ -10,27 +10,66 @@
     }
   },
   "globalOverrides": {
+    "@coze-arch/coze-design": "0.0.7",
+    "inversify": "6.0.2",
     "sass@1.74.1>immutable": "3.8.2",
-    "web-streams-polyfill": "3.3.2",
+    "web-streams-polyfill": "3.3.3",
     "vitest@1.4.0>vite": "5.1.6",
-    "debug": "4.3.3",
+    "debug": "4.4.3",
     "type-fest": "3.13.1",
-    "@types/node": "18.18.9",
+    "@types/node": "18.19.130",
     "leveldown": "6.1.1",
-    "ahooks": "3.7.8",
+    "ahooks": "3.11.0",
     "terser-webpack-plugin@5.3.10>webpack": "5.89.0",
-    "react": "18.2.0",
-    "react-dom": "18.2.0",
-    "tailwindcss@3.3.6>postcss": "8.4.49",
-    "@types/react": "18.2.37",
-    "@types/react-dom": "18.2.15",
-    "@coze-arch/coze-design": "0.0.7-alpha.985c0d",
-    "typescript": "5.8.2"
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "tailwindcss@3.3.6>postcss": "8.5.35",
+    "@types/react": "18.3.33",
+    "@types/react-dom": "18.3.7",
+    "typescript": "5.9.3",
+    "mdast-util-gfm>mdast-util-gfm-autolink-literal": "2.0.0",
+    "@douyinfe/semi-ui": "2.105.2",
+    "@douyinfe/semi-foundation": "2.105.2",
+    "@douyinfe/semi-icons": "2.105.2",
+    "@douyinfe/semi-illustrations": "2.105.2",
+    "@douyinfe/semi-animation": "2.105.2",
+    "@douyinfe/semi-animation-react": "2.105.2",
+    "@douyinfe/semi-animation-styled": "2.105.2",
+    "@douyinfe/semi-theme-default": "2.105.2",
+    "@douyinfe/semi-json-viewer-core": "2.105.2",
+    "@douyinfe/semi-rspack-plugin": "2.105.2",
+    "@douyinfe/semi-webpack-plugin": "2.105.2"
   },
-  "globalPeerDependencyRules": {},
+  "globalPeerDependencyRules": {
+    "allowedVersions": {
+      "@types/react": "18.3.33",
+      "@types/react-dom": "18.3.7"
+    }
+  },
   "globalPackageExtensions": {},
-  "globalNeverBuiltDependencies": ["canvas", "better-sqlite3"],
   "globalAllowedDeprecatedVersions": {},
   "globalPatchedDependencies": {},
-  "unsupportedPackageJsonSettings": {}
+  "unsupportedPackageJsonSettings": {},
+  "globalAllowBuilds": {
+    "esbuild": true,
+    "@swc/core": true,
+    "core-js": true,
+    "sass": true,
+    "sharp": true,
+    "unrs-resolver": true,
+    "@parcel/watcher": true,
+    "lmdb": true,
+    "msgpackr-extract": true,
+    "@swc/core-linux-x64-gnu": true,
+    "protobufjs": true,
+    "fsevents": true,
+    "canvas": false,
+    "better-sqlite3": false,
+    "core-js-pure": true,
+    "es5-ext": true
+  },
+  "minimumReleaseAgeExclude": [
+    "@radix-ui/react-presence@1.1.14",
+    "@radix-ui/react-scroll-area@1.4.4"
+  ]
 }

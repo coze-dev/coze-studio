@@ -19,7 +19,7 @@
 import * as path from 'path';
 import * as fs from 'fs';
 import { parse as thriftParse } from '@lancewuz/thrift-parser';
-import { logAndThrowError } from '../utils';
+import { logAndThrowError, getPosixPath } from '../utils';
 import {
   type ThriftDocument,
   type ThriftErrors,
@@ -257,7 +257,7 @@ export function parse(source: string, option?: ParseOption): ThriftDocument {
   if ((document as ThriftErrors).type === SyntaxType.ThriftErrors) {
     const error = (document as ThriftErrors).errors[0];
     const { start } = error.loc;
-    const message = `${error.message}(${filePath}:${start.line}:${start.column})`;
+    const message = `${error.message}(${getPosixPath(filePath)}:${start.line}:${start.column})`;
     logAndThrowError(message);
   }
 

@@ -15,6 +15,7 @@
  */
 
 import {
+  type ComponentProps,
   type PropsWithChildren,
   useCallback,
   useEffect,
@@ -33,7 +34,6 @@ import {
   type CTrace,
 } from '@coze-devops/common-modules/query-trace';
 import { I18n } from '@coze-arch/i18n';
-import { type TabsProps } from '@coze-arch/bot-semi/Tabs';
 import { TabPane, Tabs } from '@coze-arch/bot-semi';
 
 import { DebugPanelLayout } from '../../../typings';
@@ -45,6 +45,8 @@ import {
 } from '../../../consts/static';
 
 import s from './index.module.less';
+
+type TabsProps = ComponentProps<typeof Tabs>;
 
 interface PanelChartProps {
   rootSpan: CTrace;
