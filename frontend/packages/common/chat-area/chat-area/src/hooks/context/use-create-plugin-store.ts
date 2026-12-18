@@ -15,8 +15,8 @@
  */
 
 import { useCreation } from 'ahooks';
-import { type Scene } from '@coze-common/chat-core';
-import { exhaustiveCheckForRecord } from '@coze-common/chat-area-utils';
+import { type Scene } from '@newcoze-common/chat-core';
+import { exhaustiveCheckForRecord } from '@newcoze-common/chat-area-utils';
 
 import { createPluginStore } from '../../store/plugins';
 import { retrieveAndClearLifecycleExtendedData } from '../../service/extend-data-lifecycle';

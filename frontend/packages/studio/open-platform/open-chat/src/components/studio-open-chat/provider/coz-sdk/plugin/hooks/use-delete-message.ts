@@ -14,17 +14,17 @@
  * limitations under the License.
  */
 
-import { useChatActionLockService } from '@coze-common/chat-area/context/chat-action-lock';
-import { useChatAreaStoreSet } from '@coze-common/chat-area';
-import { I18n } from '@coze-arch/i18n';
+import { useChatActionLockService } from '@newcoze-common/chat-area/context/chat-action-lock';
+import { useChatAreaStoreSet } from '@newcoze-common/chat-area';
+import { I18n } from '@newcoze-arch/i18n';
 import { Toast } from '@coze-arch/coze-design';
 
-import { useChatCozeSdk } from '../../context';
+import { useChatNewcozeSdk } from '../../context';
 
 export const useDeleteMessage = () => {
   const storeSet = useChatAreaStoreSet();
   const chatActionLockService = useChatActionLockService();
-  const { cozeApiSdk } = useChatCozeSdk();
+  const { newcozeApiSdk } = useChatNewcozeSdk();
 
   return async (conversationId: string, messageId: string) => {
     if (!messageId || !conversationId) {
@@ -38,7 +38,7 @@ export const useDeleteMessage = () => {
     const messageInfo = findMessage(messageId);
     const groupId = messageInfo?.reply_id;
     // @ts-expect-error -- linter-disable-autofix, 新添加参数，接口未支持
-    const cozeApiMessageId = messageInfo?.extra_info?.coze_api_message_id;
+    const newcozeApiMessageId = messageInfo?.extra_info?.newcoze_api_message_id;
     if (!messageInfo || !groupId) {
       throw new Error(`message not found, id: ${messageId}`);
     }
@@ -59,9 +59,9 @@ export const useDeleteMessage = () => {
     const { deleteMessageById } = useMessagesStore.getState();
 
     try {
-      await cozeApiSdk?.conversations.messages.delete(
+      await newcozeApiSdk?.conversations.messages.delete(
         conversationId,
-        cozeApiMessageId,
+        newcozeApiMessageId,
       );
       deleteMessageById(messageId);
       if (isLast) {

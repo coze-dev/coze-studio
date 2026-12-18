@@ -18,8 +18,8 @@ import { type ReactNode, useMemo } from 'react';
 
 import { groupBy } from 'lodash-es';
 import cls from 'classnames';
-import { I18n } from '@coze-arch/i18n';
-import { type Model } from '@coze-arch/bot-api/developer_api';
+import { I18n } from '@newcoze-arch/i18n';
+import { type Model } from '@newcoze-arch/bot-api/developer_api';
 
 import { ModelOptionGroup } from '../model-option-group';
 import { ModelOption } from '../model-option';

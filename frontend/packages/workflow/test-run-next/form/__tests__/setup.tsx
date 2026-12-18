@@ -15,7 +15,7 @@
  */
 
 import '@testing-library/jest-dom/vitest';
-vi.mock('@coze-arch/i18n', () => ({
+vi.mock('@newcoze-arch/i18n', () => ({
   I18n: {
     t: vi.fn(),
   },

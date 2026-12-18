@@ -23,14 +23,14 @@ import (
 	"github.com/cloudwego/eino/schema"
 	"github.com/google/uuid"
 
-	agentrun "github.com/coze-dev/coze-studio/backend/crossdomain/agentrun/model"
-	crossplugin "github.com/coze-dev/coze-studio/backend/crossdomain/plugin"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/plugin/consts"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/plugin/model"
-	crossworkflow "github.com/coze-dev/coze-studio/backend/crossdomain/workflow"
-	workflowModel "github.com/coze-dev/coze-studio/backend/crossdomain/workflow/model"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
+	agentrun "github.com/newcoze/newcoze/backend/crossdomain/agentrun/model"
+	crossplugin "github.com/newcoze/newcoze/backend/crossdomain/plugin"
+	"github.com/newcoze/newcoze/backend/crossdomain/plugin/consts"
+	"github.com/newcoze/newcoze/backend/crossdomain/plugin/model"
+	crossworkflow "github.com/newcoze/newcoze/backend/crossdomain/workflow"
+	workflowModel "github.com/newcoze/newcoze/backend/crossdomain/workflow/model"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
 )
 
 type toolPreCallConf struct{}

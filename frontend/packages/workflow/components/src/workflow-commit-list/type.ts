@@ -17,7 +17,7 @@
 import {
   type VersionMetaInfo,
   type OperateType,
-} from '@coze-workflow/base/api';
+} from '@newcoze-workflow/base/api';
 
 /** Process Submission History List Component */
 export interface WorkflowCommitListProps {

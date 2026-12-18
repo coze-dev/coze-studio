@@ -18,16 +18,16 @@ import { type FC, type ReactNode } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
 import copy from 'copy-to-clipboard';
-import { ToolItem, ToolItemList } from '@coze-agent-ide/tool';
-import { REPORT_EVENTS as ReportEventNames } from '@coze-arch/report-events';
-import { I18n } from '@coze-arch/i18n';
-import { type BotPageFromEnum } from '@coze-arch/bot-typings/common';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { type WorkFlowItemType } from '@coze-studio/bot-detail-store';
-import { SceneType } from '@coze-arch/bot-hooks';
-import { CustomError } from '@coze-arch/bot-error';
-import { getApiUniqueId } from '@coze-agent-ide/plugin-shared';
-import { useNavigateWorkflowEditPage } from '@coze-agent-ide/navigate';
+import { ToolItem, ToolItemList } from '@newcoze-agent-ide/tool';
+import { REPORT_EVENTS as ReportEventNames } from '@newcoze-arch/report-events';
+import { I18n } from '@newcoze-arch/i18n';
+import { type BotPageFromEnum } from '@newcoze-arch/bot-typings/common';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { type WorkFlowItemType } from '@newcoze/bot-detail-store';
+import { SceneType } from '@newcoze-arch/bot-hooks';
+import { CustomError } from '@newcoze-arch/bot-error';
+import { getApiUniqueId } from '@newcoze-agent-ide/plugin-shared';
+import { useNavigateWorkflowEditPage } from '@newcoze-agent-ide/navigate';
 import { Toast } from '@coze-arch/coze-design';
 
 import { useNavigateWorkflowOrBlockwise } from '../../hooks/use-navigate-workflow';
@@ -54,7 +54,7 @@ export interface WorkflowItemProps {
   ) => ReactNode;
 }
 
-export const WorkFlowItemCozeDesign: FC<WorkflowItemProps> = ({
+export const WorkFlowItemNewcozeDesign: FC<WorkflowItemProps> = ({
   list,
   removeWorkFlow,
   isReadonly,

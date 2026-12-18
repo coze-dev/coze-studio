@@ -19,7 +19,7 @@ package model
 import (
 	"github.com/cloudwego/eino/schema"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/conversation/message"
+	"github.com/newcoze/newcoze/backend/api/model/conversation/message"
 )
 
 type Message struct {

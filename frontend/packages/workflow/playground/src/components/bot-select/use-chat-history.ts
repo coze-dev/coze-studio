@@ -15,8 +15,8 @@
  */
 
 import { useQuery } from '@tanstack/react-query';
-import { Scene } from '@coze-arch/bot-api/developer_api';
-import { DeveloperApi } from '@coze-arch/bot-api';
+import { Scene } from '@newcoze-arch/bot-api/developer_api';
+import { DeveloperApi } from '@newcoze-arch/bot-api';
 
 import { transformBotInfo, useBotInfo } from './use-bot-info';
 

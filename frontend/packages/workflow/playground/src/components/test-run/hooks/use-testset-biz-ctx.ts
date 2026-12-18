@@ -16,8 +16,8 @@
 
 import { useMemo } from 'react';
 
-import { userStoreService } from '@coze-studio/user-store';
-import { type infra } from '@coze-arch/bot-api/debugger_api';
+import { userStoreService } from '@newcoze/user-store';
+import { type infra } from '@newcoze-arch/bot-api/debugger_api';
 
 import { TESTSET_CONNECTOR_ID } from '../constants';
 import { useGlobalState } from '../../../hooks';

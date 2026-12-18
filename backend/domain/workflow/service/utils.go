@@ -22,13 +22,13 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/workflow"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/entity/vo"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/internal/canvas/adaptor"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/internal/canvas/validate"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/variable"
-	"github.com/coze-dev/coze-studio/backend/pkg/sonic"
-	"github.com/coze-dev/coze-studio/backend/types/errno"
+	"github.com/newcoze/newcoze/backend/api/model/workflow"
+	"github.com/newcoze/newcoze/backend/domain/workflow/entity/vo"
+	"github.com/newcoze/newcoze/backend/domain/workflow/internal/canvas/adaptor"
+	"github.com/newcoze/newcoze/backend/domain/workflow/internal/canvas/validate"
+	"github.com/newcoze/newcoze/backend/domain/workflow/variable"
+	"github.com/newcoze/newcoze/backend/pkg/sonic"
+	"github.com/newcoze/newcoze/backend/types/errno"
 )
 
 func validateWorkflowTree(ctx context.Context, config vo.ValidateTreeConfig) ([]*validate.Issue, error) {

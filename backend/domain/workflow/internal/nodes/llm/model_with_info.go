@@ -25,9 +25,9 @@ import (
 	"github.com/cloudwego/eino/components/model"
 	"github.com/cloudwego/eino/schema"
 
-	"github.com/coze-dev/coze-studio/backend/bizpkg/config/modelmgr"
-	"github.com/coze-dev/coze-studio/backend/bizpkg/llm/modelbuilder"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/internal/execute"
+	"github.com/newcoze/newcoze/backend/bizpkg/config/modelmgr"
+	"github.com/newcoze/newcoze/backend/bizpkg/llm/modelbuilder"
+	"github.com/newcoze/newcoze/backend/domain/workflow/internal/execute"
 )
 
 type ModelWithInfo interface {

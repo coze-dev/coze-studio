@@ -21,9 +21,9 @@ import {
   type LibraryResourceListResponse,
   type LibraryResourceListRequest,
   ResType,
-} from '@coze-arch/idl/plugin_develop';
-import { type GetOfficialPromptResourceListResponse } from '@coze-arch/idl/playground_api';
-import { PlaygroundApi, PluginDevelopApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/idl/plugin_develop';
+import { type GetOfficialPromptResourceListResponse } from '@newcoze-arch/idl/playground_api';
+import { PlaygroundApi, PluginDevelopApi } from '@newcoze-arch/bot-api';
 
 interface LibraryInfo {
   id: string;

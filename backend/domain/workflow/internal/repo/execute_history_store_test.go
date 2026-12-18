@@ -26,10 +26,10 @@ import (
 	"github.com/stretchr/testify/suite"
 	"gorm.io/gorm"
 
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/internal/repo/dal/query"
-	cachepostgres "github.com/coze-dev/coze-studio/backend/infra/cache/impl/postgres"
-	ormPostgres "github.com/coze-dev/coze-studio/backend/infra/orm/impl/postgres"
+	"github.com/newcoze/newcoze/backend/domain/workflow/entity"
+	"github.com/newcoze/newcoze/backend/domain/workflow/internal/repo/dal/query"
+	cachepostgres "github.com/newcoze/newcoze/backend/infra/cache/impl/postgres"
+	ormPostgres "github.com/newcoze/newcoze/backend/infra/orm/impl/postgres"
 )
 
 type ExecuteHistoryStoreSuite struct {

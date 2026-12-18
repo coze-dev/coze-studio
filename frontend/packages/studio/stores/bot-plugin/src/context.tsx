@@ -25,8 +25,8 @@ import {
 import { useStoreWithEqualityFn } from 'zustand/traditional';
 import { shallow } from 'zustand/shallow';
 import { useCreation } from 'ahooks';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { CustomError } from '@coze-arch/bot-error';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { CustomError } from '@newcoze-arch/bot-error';
 
 import { type BotPluginStateAction } from './types/store/plugin';
 import { type BotPluginStore } from './types/store';

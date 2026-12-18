@@ -19,8 +19,8 @@ import { useMemo } from 'react';
 import {
   type ExpressionEditorTreeNode,
   ExpressionEditorTreeHelper,
-} from '@coze-workflow/components';
-import { useWorkflowNode } from '@coze-workflow/base';
+} from '@newcoze-workflow/components';
+import { useWorkflowNode } from '@newcoze-workflow/base';
 
 import { convertInputs } from '@/form-extensions/setters/expression-editor/utils/convert-inputs';
 import { useNodeAvailableVariablesWithNode } from '@/form-extensions/hooks';

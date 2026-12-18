@@ -22,13 +22,13 @@ import (
 	"github.com/cloudwego/eino/components/tool"
 	"github.com/cloudwego/eino/components/tool/utils"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/data/variable/kvmemory"
-	"github.com/coze-dev/coze-studio/backend/api/model/data/variable/project_memory"
-	crossvariables "github.com/coze-dev/coze-studio/backend/crossdomain/variables"
-	variables "github.com/coze-dev/coze-studio/backend/crossdomain/variables/model"
-	"github.com/coze-dev/coze-studio/backend/domain/agent/singleagent/entity"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/conv"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/api/model/data/variable/kvmemory"
+	"github.com/newcoze/newcoze/backend/api/model/data/variable/project_memory"
+	crossvariables "github.com/newcoze/newcoze/backend/crossdomain/variables"
+	variables "github.com/newcoze/newcoze/backend/crossdomain/variables/model"
+	"github.com/newcoze/newcoze/backend/domain/agent/singleagent/entity"
+	"github.com/newcoze/newcoze/backend/pkg/lang/conv"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
 )
 
 type variableConf struct {

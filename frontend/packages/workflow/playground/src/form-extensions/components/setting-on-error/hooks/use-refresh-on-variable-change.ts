@@ -20,7 +20,7 @@ import {
   useRefresh,
   type FlowNodeEntity,
 } from '@flowgram-adapter/free-layout-editor';
-import { WorkflowNodeOutputVariablesData } from '@coze-workflow/variable';
+import { WorkflowNodeOutputVariablesData } from '@newcoze-workflow/variable';
 
 export function useRefreshOnVariableChange(node: FlowNodeEntity) {
   const refresh = useRefresh();

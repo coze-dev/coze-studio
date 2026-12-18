@@ -21,18 +21,18 @@ import (
 	"encoding/json"
 	"strconv"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/conversation/message"
-	"github.com/coze-dev/coze-studio/backend/api/model/conversation/run"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/message/model"
+	"github.com/newcoze/newcoze/backend/api/model/conversation/message"
+	"github.com/newcoze/newcoze/backend/api/model/conversation/run"
+	"github.com/newcoze/newcoze/backend/crossdomain/message/model"
 
-	"github.com/coze-dev/coze-studio/backend/application/base/ctxutil"
-	convEntity "github.com/coze-dev/coze-studio/backend/domain/conversation/conversation/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/conversation/message/entity"
-	uploadService "github.com/coze-dev/coze-studio/backend/domain/upload/service"
-	"github.com/coze-dev/coze-studio/backend/pkg/errorx"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/slices"
-	"github.com/coze-dev/coze-studio/backend/types/errno"
+	"github.com/newcoze/newcoze/backend/application/base/ctxutil"
+	convEntity "github.com/newcoze/newcoze/backend/domain/conversation/conversation/entity"
+	"github.com/newcoze/newcoze/backend/domain/conversation/message/entity"
+	uploadService "github.com/newcoze/newcoze/backend/domain/upload/service"
+	"github.com/newcoze/newcoze/backend/pkg/errorx"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/pkg/lang/slices"
+	"github.com/newcoze/newcoze/backend/types/errno"
 )
 
 type OpenapiMessageApplication struct {

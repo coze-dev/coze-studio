@@ -57,8 +57,8 @@ export enum EvaluatorProcessType {
   BuiltinSpecTest = 9,
   /** fornax平台Prompt开发中的prompt */
   FornaxPrompt = 10,
-  /** coze2.0 裁判模型评估器 */
-  CozePrompt = 11,
+  /** newcoze2.0 裁判模型评估器 */
+  NewcozePrompt = 11,
 }
 
 export enum LLMResponseFormat {
@@ -102,7 +102,7 @@ export interface BuildinPromptRule {
   ModelInfo?: flow_devops_evaluation_entity.ModelInfo;
 }
 
-export interface CozePromptRule {
+export interface NewcozePromptRule {
   model_info: ModelInfo;
   prompt: string;
 }
@@ -199,7 +199,7 @@ export interface Rule {
   custom_metrics?: CustomMetricsRule;
   spec_test_rule?: SpecTestRule;
   fornax_prompt_rule?: FornaxPromptRule;
-  coze_prompt_rule?: CozePromptRule;
+  newcoze_prompt_rule?: NewcozePromptRule;
 }
 
 export interface SpecTestRule {

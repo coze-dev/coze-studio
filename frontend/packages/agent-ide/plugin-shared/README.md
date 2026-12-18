@@ -1,4 +1,4 @@
-# @coze-agent-ide/plugin-shared
+# @newcoze-agent-ide/plugin-shared
 
 > Project template for react component with storybook.
 

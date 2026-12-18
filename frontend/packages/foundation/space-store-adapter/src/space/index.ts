@@ -14,21 +14,21 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 /* eslint-disable max-lines-per-function */
 import { devtools } from 'zustand/middleware';
 import { create } from 'zustand';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { CustomError } from '@coze-arch/bot-error';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { CustomError } from '@newcoze-arch/bot-error';
 import {
   type SaveSpaceRet,
   type SaveSpaceV2Request,
   type TransferSpaceV2Request,
   type ExitSpaceV2Request,
   type SpaceInfo,
-} from '@coze-arch/bot-api/playground_api';
-import { type BotSpace, SpaceType } from '@coze-arch/bot-api/developer_api';
-import { PlaygroundApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/playground_api';
+import { type BotSpace, SpaceType } from '@newcoze-arch/bot-api/developer_api';
+import { PlaygroundApi } from '@newcoze-arch/bot-api';
 
 import { polling, reportSpaceListPollingRes } from './utils';
 

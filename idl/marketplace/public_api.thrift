@@ -229,7 +229,7 @@ enum PluginAuthMode {
     Configured = 2, // Authorization is required and has been configured
     Supported  = 3, // Authorization is required, but the authorization configuration may be user-level and can be configured by the user himself
 
-    NeedInstalled = 9, // the third-party of coze saas plugin needs to be installed in the saas before it can be used.
+    NeedInstalled = 9, // the third-party of newcoze saas plugin needs to be installed in the saas before it can be used.
 }
 
 struct PluginExtraInfo {
@@ -250,7 +250,7 @@ struct PluginExtraInfo {
     15: list<PluginConnectorInfo> Connectors (agw.key = "connectors", api.body= "connectors"),
     16: optional product_common.PluginType PluginType (agw.key = "plugin_type", api.body= "plugin_type"),
 
-    // for opencoze
+    // for newcoze
     50: optional PluginAuthMode AuthMode (agw.key = "auth_mode", api.body= "auth_mode"),
     51: optional string JumpSaasURL (agw.key = "jump_saas_url", api.body= "jump_saas_url"),
 }

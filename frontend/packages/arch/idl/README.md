@@ -1,10 +1,10 @@
-# @coze-arch/idl
+# @newcoze-arch/idl
 
-Interface Definition Language (IDL) package providing TypeScript type definitions and API client services for the Coze platform ecosystem.
+Interface Definition Language (IDL) package providing TypeScript type definitions and API client services for the Newcoze platform ecosystem.
 
 ## Project Overview
 
-`@coze-arch/idl` is a comprehensive package that contains auto-generated TypeScript interfaces, types, and service clients derived from Thrift IDL definitions. It serves as the central type system for the Coze platform, providing strongly-typed API contracts for over 60+ services including bot management, workflow orchestration, plugin systems, evaluation frameworks, and more.
+`@newcoze-arch/idl` is a comprehensive package that contains auto-generated TypeScript interfaces, types, and service clients derived from Thrift IDL definitions. It serves as the central type system for the Newcoze platform, providing strongly-typed API contracts for over 60+ services including bot management, workflow orchestration, plugin systems, evaluation frameworks, and more.
 
 ## Features
 
@@ -13,7 +13,7 @@ Interface Definition Language (IDL) package providing TypeScript type definition
 - **Modular Structure**: Each service is packaged as a separate export for selective importing
 - **Strong Type Safety**: Full TypeScript support with detailed interface definitions
 - **Auto-Generated**: Maintained through automated code generation from Thrift IDL files
-- **Extensive Coverage**: Covers all major Coze platform services:
+- **Extensive Coverage**: Covers all major Newcoze platform services:
   - **Bot Services**: Bot management, connector APIs, open APIs
   - **Workflow Services**: Fornax workflow engine, automation, evaluation
   - **Plugin Services**: Plugin development, marketplace, operation APIs
@@ -30,7 +30,7 @@ Interface Definition Language (IDL) package providing TypeScript type definition
 rush update
 
 # Or using workspace protocol
-npm install @coze-arch/idl@workspace:*
+npm install @newcoze-arch/idl@workspace:*
 ```
 
 ### Basic Usage
@@ -39,24 +39,24 @@ Import specific service types and clients:
 
 ```typescript
 // Import specific service types
-import { SuggestReplyMode } from '@coze-arch/idl';
-import { TaskType as CopyTaskType } from '@coze-arch/idl';
-import { ModelInfo as BotCommonModelInfo } from '@coze-arch/idl';
+import { SuggestReplyMode } from '@newcoze-arch/idl';
+import { TaskType as CopyTaskType } from '@newcoze-arch/idl';
+import { ModelInfo as BotCommonModelInfo } from '@newcoze-arch/idl';
 
 // Import service-specific types
-import * as AppBuilderAPI from '@coze-arch/idl/app_builder';
-import * as FornaxAPI from '@coze-arch/idl/fornax_api';
-import * as BotConnectorAPI from '@coze-arch/idl/bot_connector';
+import * as AppBuilderAPI from '@newcoze-arch/idl/app_builder';
+import * as FornaxAPI from '@newcoze-arch/idl/fornax_api';
+import * as BotConnectorAPI from '@newcoze-arch/idl/bot_connector';
 ```
 
 ### Service Client Example
 
 ```typescript
-import AppBuilderService from '@coze-arch/idl/app_builder';
+import AppBuilderService from '@newcoze-arch/idl/app_builder';
 
 // Initialize service client
 const appBuilder = new AppBuilderService({
-  baseURL: 'https://api.coze.com',
+  baseURL: 'https://api.newcoze.com',
   request: async (params, options) => {
     // Your HTTP client implementation
     return fetch(params.url, {
@@ -77,7 +77,7 @@ const response = await appBuilder.GetPackage({
 ### Type Usage Examples
 
 ```typescript
-import * as BotAPI from '@coze-arch/idl/bot_open_api';
+import * as BotAPI from '@newcoze-arch/idl/bot_open_api';
 
 // Use interface types
 const botRequest: BotAPI.CreateBotRequest = {
@@ -187,7 +187,7 @@ src/
 
 The package uses TypeScript project references:
 
-- `tsconfig.build.json` - Build configuration extending `@coze-arch/ts-config`
+- `tsconfig.build.json` - Build configuration extending `@newcoze-arch/ts-config`
 - `tsconfig.misc.json` - Additional configurations
 - Composite builds enabled for incremental compilation
 
@@ -206,8 +206,8 @@ This package contains auto-generated code from Thrift IDL definitions. The sourc
 ## Dependencies
 
 ### Development Dependencies
-- `@coze-arch/eslint-config@workspace:*` - Shared ESLint configuration
-- `@coze-arch/ts-config@workspace:*` - Shared TypeScript configuration
+- `@newcoze-arch/eslint-config@workspace:*` - Shared ESLint configuration
+- `@newcoze-arch/ts-config@workspace:*` - Shared TypeScript configuration
 - `@types/node` - Node.js type definitions
 
 ### Runtime Dependencies

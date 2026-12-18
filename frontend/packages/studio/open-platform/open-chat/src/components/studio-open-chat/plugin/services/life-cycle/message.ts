@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type WriteableMessageLifeCycleServiceGenerator } from '@coze-common/chat-area';
-import { Toast } from '@coze-arch/bot-semi';
+import { type WriteableMessageLifeCycleServiceGenerator } from '@newcoze-common/chat-area';
+import { Toast } from '@newcoze-arch/bot-semi';
 
 import { catchParse } from '@/util';
 

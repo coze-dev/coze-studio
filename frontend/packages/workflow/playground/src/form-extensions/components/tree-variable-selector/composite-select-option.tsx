@@ -17,10 +17,10 @@
 import React from 'react';
 
 import classnames from 'classnames';
-import { isGlobalVariableKey } from '@coze-workflow/variable';
-import { useNodeTestId, type ViewVariableType } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
-import { type TreeNodeData } from '@coze-arch/bot-semi/Tree';
+import { isGlobalVariableKey } from '@newcoze-workflow/variable';
+import { useNodeTestId, type ViewVariableType } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
+import { type TreeNodeData } from '@newcoze-arch/bot-semi/Tree';
 import { IconCozArrowRight } from '@coze-arch/coze-design/icons';
 import { Popover } from '@coze-arch/coze-design';
 

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type KnowledgeIDENavBarProps } from '@coze-data/knowledge-ide-base/components/knowledge-nav-bar';
+import { type KnowledgeIDENavBarProps } from '@newcoze-data/knowledge-ide-base/components/knowledge-nav-bar';
 
 import { type BaseKnowledgeIDEProps } from '../base/types';
 

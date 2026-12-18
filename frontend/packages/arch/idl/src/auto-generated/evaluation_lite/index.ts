@@ -21,10 +21,10 @@
 
 import * as base from './namespaces/base';
 import * as bot from './namespaces/bot';
-import * as flow_devops_coze_evaluation from './namespaces/flow_devops_coze_evaluation';
-import * as flow_devops_coze_evaluation_entity from './namespaces/flow_devops_coze_evaluation_entity';
-import * as flow_devops_coze_evaluation_evaluator from './namespaces/flow_devops_coze_evaluation_evaluator';
-import * as flow_devops_coze_evaluation_v2 from './namespaces/flow_devops_coze_evaluation_v2';
+import * as flow_devops_newcoze_evaluation from './namespaces/flow_devops_newcoze_evaluation';
+import * as flow_devops_newcoze_evaluation_entity from './namespaces/flow_devops_newcoze_evaluation_entity';
+import * as flow_devops_newcoze_evaluation_evaluator from './namespaces/flow_devops_newcoze_evaluation_evaluator';
+import * as flow_devops_newcoze_evaluation_v2 from './namespaces/flow_devops_newcoze_evaluation_v2';
 import * as flow_devops_evaluation_callback_common from './namespaces/flow_devops_evaluation_callback_common';
 import * as flow_devops_evaluation_dataset from './namespaces/flow_devops_evaluation_dataset';
 import * as flow_devops_evaluation_entity from './namespaces/flow_devops_evaluation_entity';
@@ -40,10 +40,10 @@ import * as user from './namespaces/user';
 export {
   base,
   bot,
-  flow_devops_coze_evaluation,
-  flow_devops_coze_evaluation_entity,
-  flow_devops_coze_evaluation_evaluator,
-  flow_devops_coze_evaluation_v2,
+  flow_devops_newcoze_evaluation,
+  flow_devops_newcoze_evaluation_entity,
+  flow_devops_newcoze_evaluation_evaluator,
+  flow_devops_newcoze_evaluation_v2,
   flow_devops_evaluation_callback_common,
   flow_devops_evaluation_dataset,
   flow_devops_evaluation_entity,
@@ -58,10 +58,10 @@ export {
 };
 export * from './namespaces/base';
 export * from './namespaces/bot';
-export * from './namespaces/flow_devops_coze_evaluation';
-export * from './namespaces/flow_devops_coze_evaluation_entity';
-export * from './namespaces/flow_devops_coze_evaluation_evaluator';
-export * from './namespaces/flow_devops_coze_evaluation_v2';
+export * from './namespaces/flow_devops_newcoze_evaluation';
+export * from './namespaces/flow_devops_newcoze_evaluation_entity';
+export * from './namespaces/flow_devops_newcoze_evaluation_evaluator';
+export * from './namespaces/flow_devops_newcoze_evaluation_v2';
 export * from './namespaces/flow_devops_evaluation_callback_common';
 export * from './namespaces/flow_devops_evaluation_dataset';
 export * from './namespaces/flow_devops_evaluation_entity';
@@ -106,16 +106,16 @@ export default class EvaluationLiteService<T> {
   }
 
   /**
-   * POST /api/devops/coze_evaluation/task/kill
+   * POST /api/devops/newcoze_evaluation/task/kill
    *
    * 终止评测任务
    */
   KillTask(
-    req: flow_devops_coze_evaluation.KillTaskReq,
+    req: flow_devops_newcoze_evaluation.KillTaskReq,
     options?: T,
-  ): Promise<flow_devops_coze_evaluation.KillTaskResp> {
+  ): Promise<flow_devops_newcoze_evaluation.KillTaskResp> {
     const _req = req;
-    const url = this.genBaseURL('/api/devops/coze_evaluation/task/kill');
+    const url = this.genBaseURL('/api/devops/newcoze_evaluation/task/kill');
     const method = 'POST';
     const data = {
       space_id: _req['space_id'],
@@ -127,16 +127,16 @@ export default class EvaluationLiteService<T> {
   }
 
   /**
-   * POST /api/devops/coze_evaluation/task/retry
+   * POST /api/devops/newcoze_evaluation/task/retry
    *
    * 重试评测任务
    */
   RetryTask(
-    req: flow_devops_coze_evaluation.RetryTaskReq,
+    req: flow_devops_newcoze_evaluation.RetryTaskReq,
     options?: T,
-  ): Promise<flow_devops_coze_evaluation.RetryTaskResp> {
+  ): Promise<flow_devops_newcoze_evaluation.RetryTaskResp> {
     const _req = req;
-    const url = this.genBaseURL('/api/devops/coze_evaluation/task/retry');
+    const url = this.genBaseURL('/api/devops/newcoze_evaluation/task/retry');
     const method = 'POST';
     const data = {
       space_id: _req['space_id'],
@@ -148,16 +148,16 @@ export default class EvaluationLiteService<T> {
   }
 
   /**
-   * POST /api/devops/coze_evaluation/task/submit
+   * POST /api/devops/newcoze_evaluation/task/submit
    *
    * 提交评测任务
    */
   SubmitTask(
-    req: flow_devops_coze_evaluation.SubmitTaskReq,
+    req: flow_devops_newcoze_evaluation.SubmitTaskReq,
     options?: T,
-  ): Promise<flow_devops_coze_evaluation.SubmitTaskResp> {
+  ): Promise<flow_devops_newcoze_evaluation.SubmitTaskResp> {
     const _req = req;
-    const url = this.genBaseURL('/api/devops/coze_evaluation/task/submit');
+    const url = this.genBaseURL('/api/devops/newcoze_evaluation/task/submit');
     const method = 'POST';
     const data = {
       space_id: _req['space_id'],
@@ -169,16 +169,16 @@ export default class EvaluationLiteService<T> {
   }
 
   /**
-   * POST /api/devops/coze_evaluation/scene/list
+   * POST /api/devops/newcoze_evaluation/scene/list
    *
    * 查看评测用例列表
    */
   ListScene(
-    req: flow_devops_coze_evaluation.ListSceneReq,
+    req: flow_devops_newcoze_evaluation.ListSceneReq,
     options?: T,
-  ): Promise<flow_devops_coze_evaluation.ListSceneResp> {
+  ): Promise<flow_devops_newcoze_evaluation.ListSceneResp> {
     const _req = req;
-    const url = this.genBaseURL('/api/devops/coze_evaluation/scene/list');
+    const url = this.genBaseURL('/api/devops/newcoze_evaluation/scene/list');
     const method = 'POST';
     const data = {
       space_id: _req['space_id'],
@@ -189,16 +189,16 @@ export default class EvaluationLiteService<T> {
   }
 
   /**
-   * POST /api/devops/coze_evaluation/task/list
+   * POST /api/devops/newcoze_evaluation/task/list
    *
    * 筛选评测任务
    */
   ListBatchTask(
-    req: flow_devops_coze_evaluation.ListBatchTaskReq,
+    req: flow_devops_newcoze_evaluation.ListBatchTaskReq,
     options?: T,
-  ): Promise<flow_devops_coze_evaluation.ListBatchTaskResp> {
+  ): Promise<flow_devops_newcoze_evaluation.ListBatchTaskResp> {
     const _req = req;
-    const url = this.genBaseURL('/api/devops/coze_evaluation/task/list');
+    const url = this.genBaseURL('/api/devops/newcoze_evaluation/task/list');
     const method = 'POST';
     const data = {
       space_id: _req['space_id'],
@@ -212,17 +212,17 @@ export default class EvaluationLiteService<T> {
   }
 
   /**
-   * POST /api/devops/coze_evaluation/task/report/overall
+   * POST /api/devops/newcoze_evaluation/task/report/overall
    *
    * 查看评测任务报告汇总信息
    */
   GetBatchTaskReportOverall(
-    req: flow_devops_coze_evaluation.GetBatchTaskReportOverallReq,
+    req: flow_devops_newcoze_evaluation.GetBatchTaskReportOverallReq,
     options?: T,
-  ): Promise<flow_devops_coze_evaluation.GetBatchTaskReportOverallResp> {
+  ): Promise<flow_devops_newcoze_evaluation.GetBatchTaskReportOverallResp> {
     const _req = req;
     const url = this.genBaseURL(
-      '/api/devops/coze_evaluation/task/report/overall',
+      '/api/devops/newcoze_evaluation/task/report/overall',
     );
     const method = 'POST';
     const data = {
@@ -236,17 +236,17 @@ export default class EvaluationLiteService<T> {
   }
 
   /**
-   * POST /api/devops/coze_evaluation/task/report/detail
+   * POST /api/devops/newcoze_evaluation/task/report/detail
    *
    * 查看评测明细
    */
   GetBatchTaskReportDetail(
-    req: flow_devops_coze_evaluation.GetBatchTaskReportDetailReq,
+    req: flow_devops_newcoze_evaluation.GetBatchTaskReportDetailReq,
     options?: T,
-  ): Promise<flow_devops_coze_evaluation.GetBatchTaskReportDetailResp> {
+  ): Promise<flow_devops_newcoze_evaluation.GetBatchTaskReportDetailResp> {
     const _req = req;
     const url = this.genBaseURL(
-      '/api/devops/coze_evaluation/task/report/detail',
+      '/api/devops/newcoze_evaluation/task/report/detail',
     );
     const method = 'POST';
     const data = {
@@ -262,17 +262,17 @@ export default class EvaluationLiteService<T> {
   }
 
   /**
-   * POST /api/devops/coze_evaluation/task/report/score
+   * POST /api/devops/newcoze_evaluation/task/report/score
    *
    * 查看评测打分
    */
   GetBatchTaskScore(
-    req: flow_devops_coze_evaluation.GetBatchTaskScoreReq,
+    req: flow_devops_newcoze_evaluation.GetBatchTaskScoreReq,
     options?: T,
-  ): Promise<flow_devops_coze_evaluation.GetBatchTaskScoreResp> {
+  ): Promise<flow_devops_newcoze_evaluation.GetBatchTaskScoreResp> {
     const _req = req;
     const url = this.genBaseURL(
-      '/api/devops/coze_evaluation/task/report/score',
+      '/api/devops/newcoze_evaluation/task/report/score',
     );
     const method = 'POST';
     const data = {
@@ -285,17 +285,17 @@ export default class EvaluationLiteService<T> {
   }
 
   /**
-   * POST /api/devops/coze_evaluation/task/status/check
+   * POST /api/devops/newcoze_evaluation/task/status/check
    *
    * 轮询查看批量任务状态
    */
   CheckBatchTask(
-    req: flow_devops_coze_evaluation.CheckBatchTaskReq,
+    req: flow_devops_newcoze_evaluation.CheckBatchTaskReq,
     options?: T,
-  ): Promise<flow_devops_coze_evaluation.CheckBatchTaskResp> {
+  ): Promise<flow_devops_newcoze_evaluation.CheckBatchTaskResp> {
     const _req = req;
     const url = this.genBaseURL(
-      '/api/devops/coze_evaluation/task/status/check',
+      '/api/devops/newcoze_evaluation/task/status/check',
     );
     const method = 'POST';
     const data = {
@@ -308,16 +308,16 @@ export default class EvaluationLiteService<T> {
   }
 
   /**
-   * POST /api/devops/coze_evaluation/task/delete
+   * POST /api/devops/newcoze_evaluation/task/delete
    *
    * 删除评测任务
    */
   DeleteTask(
-    req: flow_devops_coze_evaluation.DeleteTaskReq,
+    req: flow_devops_newcoze_evaluation.DeleteTaskReq,
     options?: T,
-  ): Promise<flow_devops_coze_evaluation.DeleteTaskResp> {
+  ): Promise<flow_devops_newcoze_evaluation.DeleteTaskResp> {
     const _req = req;
-    const url = this.genBaseURL('/api/devops/coze_evaluation/task/delete');
+    const url = this.genBaseURL('/api/devops/newcoze_evaluation/task/delete');
     const method = 'POST';
     const data = {
       space_id: _req['space_id'],
@@ -329,18 +329,18 @@ export default class EvaluationLiteService<T> {
   }
 
   /**
-   * POST /api/devops/coze_evaluation/version/list
+   * POST /api/devops/newcoze_evaluation/version/list
    *
    * 查看评测任务列表（组合使用 查看快照版本、筛选评测任务）
    *
    * 查看快照版本
    */
   ListEvalVersion(
-    req: flow_devops_coze_evaluation.ListEvalVersionReq,
+    req: flow_devops_newcoze_evaluation.ListEvalVersionReq,
     options?: T,
-  ): Promise<flow_devops_coze_evaluation.ListEvalVersionResp> {
+  ): Promise<flow_devops_newcoze_evaluation.ListEvalVersionResp> {
     const _req = req;
-    const url = this.genBaseURL('/api/devops/coze_evaluation/version/list');
+    const url = this.genBaseURL('/api/devops/newcoze_evaluation/version/list');
     const method = 'POST';
     const data = {
       space_id: _req['space_id'],
@@ -351,17 +351,17 @@ export default class EvaluationLiteService<T> {
   }
 
   /**
-   * POST /api/devops/coze_evaluation/task/report/filter_meta
+   * POST /api/devops/newcoze_evaluation/task/report/filter_meta
    *
    * 查看评测任务报告筛选字段meta
    */
   GetTaskReportFilterMeta(
-    req: flow_devops_coze_evaluation.GetTaskReportFilterMetaReq,
+    req: flow_devops_newcoze_evaluation.GetTaskReportFilterMetaReq,
     options?: T,
-  ): Promise<flow_devops_coze_evaluation.GetTaskReportFilterMetaResp> {
+  ): Promise<flow_devops_newcoze_evaluation.GetTaskReportFilterMetaResp> {
     const _req = req;
     const url = this.genBaseURL(
-      '/api/devops/coze_evaluation/task/report/filter_meta',
+      '/api/devops/newcoze_evaluation/task/report/filter_meta',
     );
     const method = 'POST';
     const data = {
@@ -373,32 +373,32 @@ export default class EvaluationLiteService<T> {
   }
 
   /**
-   * POST /api/devops/coze_evaluation/setup
+   * POST /api/devops/newcoze_evaluation/setup
    *
    * 初始化用例配置
    */
   Setup(
-    req?: flow_devops_coze_evaluation.SetupReq,
+    req?: flow_devops_newcoze_evaluation.SetupReq,
     options?: T,
-  ): Promise<flow_devops_coze_evaluation.SetupResp> {
+  ): Promise<flow_devops_newcoze_evaluation.SetupResp> {
     const _req = req || {};
-    const url = this.genBaseURL('/api/devops/coze_evaluation/setup');
+    const url = this.genBaseURL('/api/devops/newcoze_evaluation/setup');
     const method = 'POST';
     const data = { config: _req['config'], Base: _req['Base'] };
     return this.request({ url, method, data }, options);
   }
 
   /**
-   * POST /api/devops/coze_evaluation/gray/get
+   * POST /api/devops/newcoze_evaluation/gray/get
    *
    * 获取新版评测灰度状态
    */
-  GetCozeEvalGray(
-    req: flow_devops_coze_evaluation.GetCozeEvalGrayReq,
+  GetNewcozeEvalGray(
+    req: flow_devops_newcoze_evaluation.GetNewcozeEvalGrayReq,
     options?: T,
-  ): Promise<flow_devops_coze_evaluation.GetCozeEvalGrayResp> {
+  ): Promise<flow_devops_newcoze_evaluation.GetNewcozeEvalGrayResp> {
     const _req = req;
-    const url = this.genBaseURL('/api/devops/coze_evaluation/gray/get');
+    const url = this.genBaseURL('/api/devops/newcoze_evaluation/gray/get');
     const method = 'POST';
     const data = {
       space_id: _req['space_id'],
@@ -409,17 +409,17 @@ export default class EvaluationLiteService<T> {
   }
 
   /**
-   * DELETE /api/devops/coze_evaluation/v2/dataset/:dataset_id
+   * DELETE /api/devops/newcoze_evaluation/v2/dataset/:dataset_id
    *
    * 删除评估集
    */
   DeleteDataset(
-    req: flow_devops_coze_evaluation_v2.DeleteDatasetReq,
+    req: flow_devops_newcoze_evaluation_v2.DeleteDatasetReq,
     options?: T,
-  ): Promise<flow_devops_coze_evaluation_v2.DeleteDatasetResp> {
+  ): Promise<flow_devops_newcoze_evaluation_v2.DeleteDatasetResp> {
     const _req = req;
     const url = this.genBaseURL(
-      `/api/devops/coze_evaluation/v2/dataset/${_req['dataset_id']}`,
+      `/api/devops/newcoze_evaluation/v2/dataset/${_req['dataset_id']}`,
     );
     const method = 'DELETE';
     const data = {
@@ -430,14 +430,14 @@ export default class EvaluationLiteService<T> {
     return this.request({ url, method, data, params }, options);
   }
 
-  /** POST /api/devops/coze_evaluation/template/judge/optimize */
+  /** POST /api/devops/newcoze_evaluation/template/judge/optimize */
   OptimizeJudgePrompt(
-    req: flow_devops_coze_evaluation_evaluator.OptimizeJudgePromptRequest,
+    req: flow_devops_newcoze_evaluation_evaluator.OptimizeJudgePromptRequest,
     options?: T,
-  ): Promise<flow_devops_coze_evaluation_evaluator.OptimizeJudgePromptResponse> {
+  ): Promise<flow_devops_newcoze_evaluation_evaluator.OptimizeJudgePromptResponse> {
     const _req = req;
     const url = this.genBaseURL(
-      '/api/devops/coze_evaluation/template/judge/optimize',
+      '/api/devops/newcoze_evaluation/template/judge/optimize',
     );
     const method = 'POST';
     const data = {
@@ -450,17 +450,17 @@ export default class EvaluationLiteService<T> {
   }
 
   /**
-   * POST /api/devops/coze_evaluation/v2/batch_task/retry
+   * POST /api/devops/newcoze_evaluation/v2/batch_task/retry
    *
    * 重试任务
    */
   RetryBatchTask(
-    req: flow_devops_coze_evaluation_v2.RetryBatchTaskReq,
+    req: flow_devops_newcoze_evaluation_v2.RetryBatchTaskReq,
     options?: T,
-  ): Promise<flow_devops_coze_evaluation_v2.RetryBatchTaskResp> {
+  ): Promise<flow_devops_newcoze_evaluation_v2.RetryBatchTaskResp> {
     const _req = req;
     const url = this.genBaseURL(
-      '/api/devops/coze_evaluation/v2/batch_task/retry',
+      '/api/devops/newcoze_evaluation/v2/batch_task/retry',
     );
     const method = 'POST';
     const data = {
@@ -472,17 +472,17 @@ export default class EvaluationLiteService<T> {
   }
 
   /**
-   * GET /api/devops/coze_evaluation/v2/batch_task/:task_id/dashboard
+   * GET /api/devops/newcoze_evaluation/v2/batch_task/:task_id/dashboard
    *
    * 下载评测结果
    */
   DashboardTask(
-    req: flow_devops_coze_evaluation_v2.DashboardTaskRequest,
+    req: flow_devops_newcoze_evaluation_v2.DashboardTaskRequest,
     options?: T,
-  ): Promise<flow_devops_coze_evaluation_v2.DashboardTaskResponse> {
+  ): Promise<flow_devops_newcoze_evaluation_v2.DashboardTaskResponse> {
     const _req = req;
     const url = this.genBaseURL(
-      `/api/devops/coze_evaluation/v2/batch_task/${_req['task_id']}/dashboard`,
+      `/api/devops/newcoze_evaluation/v2/batch_task/${_req['task_id']}/dashboard`,
     );
     const method = 'GET';
     const params = {
@@ -497,19 +497,19 @@ export default class EvaluationLiteService<T> {
   }
 
   /**
-   * POST /api/devops/coze_evaluation/v2/batch_task/submit
+   * POST /api/devops/newcoze_evaluation/v2/batch_task/submit
    *
    * // 任务运行
    *
    * 提交批量任务
    */
   SubmitBatchTask(
-    req: flow_devops_coze_evaluation_v2.SubmitBatchTaskReq,
+    req: flow_devops_newcoze_evaluation_v2.SubmitBatchTaskReq,
     options?: T,
-  ): Promise<flow_devops_coze_evaluation_v2.SubmitBatchTaskResp> {
+  ): Promise<flow_devops_newcoze_evaluation_v2.SubmitBatchTaskResp> {
     const _req = req;
     const url = this.genBaseURL(
-      '/api/devops/coze_evaluation/v2/batch_task/submit',
+      '/api/devops/newcoze_evaluation/v2/batch_task/submit',
     );
     const method = 'POST';
     const data = {
@@ -522,19 +522,19 @@ export default class EvaluationLiteService<T> {
   }
 
   /**
-   * POST /api/devops/coze_evaluation/v2/object/get_operable_bot
+   * POST /api/devops/newcoze_evaluation/v2/object/get_operable_bot
    *
    * // 评估对象管理
    *
    * 查询可操作bot
    */
   GetOperableBot(
-    req: flow_devops_coze_evaluation_v2.GetOperableBotReq,
+    req: flow_devops_newcoze_evaluation_v2.GetOperableBotReq,
     options?: T,
-  ): Promise<flow_devops_coze_evaluation_v2.GetOperableBotResp> {
+  ): Promise<flow_devops_newcoze_evaluation_v2.GetOperableBotResp> {
     const _req = req;
     const url = this.genBaseURL(
-      '/api/devops/coze_evaluation/v2/object/get_operable_bot',
+      '/api/devops/newcoze_evaluation/v2/object/get_operable_bot',
     );
     const method = 'POST';
     const data = {
@@ -546,17 +546,17 @@ export default class EvaluationLiteService<T> {
   }
 
   /**
-   * POST /api/devops/coze_evaluation/v2/object/bind_bot
+   * POST /api/devops/newcoze_evaluation/v2/object/bind_bot
    *
-   * 绑定Cozebot
+   * 绑定Newcozebot
    */
-  BindCozeBot(
-    req: flow_devops_coze_evaluation_v2.BindCozeBotReq,
+  BindNewcozeBot(
+    req: flow_devops_newcoze_evaluation_v2.BindNewcozeBotReq,
     options?: T,
-  ): Promise<flow_devops_coze_evaluation_v2.BindCozeBotResp> {
+  ): Promise<flow_devops_newcoze_evaluation_v2.BindNewcozeBotResp> {
     const _req = req;
     const url = this.genBaseURL(
-      '/api/devops/coze_evaluation/v2/object/bind_bot',
+      '/api/devops/newcoze_evaluation/v2/object/bind_bot',
     );
     const method = 'POST';
     const data = {
@@ -569,13 +569,13 @@ export default class EvaluationLiteService<T> {
     return this.request({ url, method, data }, options);
   }
 
-  /** POST /api/devops/coze_evaluation/template/judge */
+  /** POST /api/devops/newcoze_evaluation/template/judge */
   PullJudgePromptTemplate(
-    req: flow_devops_coze_evaluation_evaluator.PullJudgePromptTemplateRequest,
+    req: flow_devops_newcoze_evaluation_evaluator.PullJudgePromptTemplateRequest,
     options?: T,
-  ): Promise<flow_devops_coze_evaluation_evaluator.PullJudgePromptTemplateResponse> {
+  ): Promise<flow_devops_newcoze_evaluation_evaluator.PullJudgePromptTemplateResponse> {
     const _req = req;
-    const url = this.genBaseURL('/api/devops/coze_evaluation/template/judge');
+    const url = this.genBaseURL('/api/devops/newcoze_evaluation/template/judge');
     const method = 'POST';
     const data = {
       space_id: _req['space_id'],
@@ -587,17 +587,17 @@ export default class EvaluationLiteService<T> {
   }
 
   /**
-   * POST /api/devops/coze_evaluation/v2/dataset/create
+   * POST /api/devops/newcoze_evaluation/v2/dataset/create
    *
    * 创建并导入评估集，并绑定BatchTask
    */
   CreateDataset(
-    req: flow_devops_coze_evaluation_v2.CreateDatasetReq,
+    req: flow_devops_newcoze_evaluation_v2.CreateDatasetReq,
     options?: T,
-  ): Promise<flow_devops_coze_evaluation_v2.CreateDatasetResp> {
+  ): Promise<flow_devops_newcoze_evaluation_v2.CreateDatasetResp> {
     const _req = req;
     const url = this.genBaseURL(
-      '/api/devops/coze_evaluation/v2/dataset/create',
+      '/api/devops/newcoze_evaluation/v2/dataset/create',
     );
     const method = 'POST';
     const data = {
@@ -615,19 +615,19 @@ export default class EvaluationLiteService<T> {
   }
 
   /**
-   * POST /api/devops/coze_evaluation/v2/batch_task/list
+   * POST /api/devops/newcoze_evaluation/v2/batch_task/list
    *
    * // 任务管理
    *
    * 根据space_id查询批量评测任务列表
    */
-  ListCozeBatchTask(
-    req: flow_devops_coze_evaluation_v2.ListCozeBatchTaskReq,
+  ListNewcozeBatchTask(
+    req: flow_devops_newcoze_evaluation_v2.ListNewcozeBatchTaskReq,
     options?: T,
-  ): Promise<flow_devops_coze_evaluation_v2.ListCozeBatchTaskResp> {
+  ): Promise<flow_devops_newcoze_evaluation_v2.ListNewcozeBatchTaskResp> {
     const _req = req;
     const url = this.genBaseURL(
-      '/api/devops/coze_evaluation/v2/batch_task/list',
+      '/api/devops/newcoze_evaluation/v2/batch_task/list',
     );
     const method = 'POST';
     const data = {
@@ -644,17 +644,17 @@ export default class EvaluationLiteService<T> {
   }
 
   /**
-   * DELETE /api/devops/coze_evaluation/v2/batch_task/:batch_task_id
+   * DELETE /api/devops/newcoze_evaluation/v2/batch_task/:batch_task_id
    *
    * 删除任务
    */
-  DeleteCozeBatchTask(
-    req: flow_devops_coze_evaluation_v2.DeleteCozeBatchTaskReq,
+  DeleteNewcozeBatchTask(
+    req: flow_devops_newcoze_evaluation_v2.DeleteNewcozeBatchTaskReq,
     options?: T,
-  ): Promise<flow_devops_coze_evaluation_v2.DeleteCozeBatchTaskResp> {
+  ): Promise<flow_devops_newcoze_evaluation_v2.DeleteNewcozeBatchTaskResp> {
     const _req = req;
     const url = this.genBaseURL(
-      `/api/devops/coze_evaluation/v2/batch_task/${_req['batch_task_id']}`,
+      `/api/devops/newcoze_evaluation/v2/batch_task/${_req['batch_task_id']}`,
     );
     const method = 'DELETE';
     const data = { space_id: _req['space_id'] };
@@ -663,18 +663,18 @@ export default class EvaluationLiteService<T> {
   }
 
   /**
-   * POST /api/devops/coze_evaluation/v2/dataset/list
+   * POST /api/devops/newcoze_evaluation/v2/dataset/list
    *
    * // 评估集管理
    *
    * 下载评估集模板，或查询评估集列表（包括内置/非内置评估集）
    */
   ListDataset(
-    req: flow_devops_coze_evaluation_v2.ListDatasetReq,
+    req: flow_devops_newcoze_evaluation_v2.ListDatasetReq,
     options?: T,
-  ): Promise<flow_devops_coze_evaluation_v2.ListDatasetResp> {
+  ): Promise<flow_devops_newcoze_evaluation_v2.ListDatasetResp> {
     const _req = req;
-    const url = this.genBaseURL('/api/devops/coze_evaluation/v2/dataset/list');
+    const url = this.genBaseURL('/api/devops/newcoze_evaluation/v2/dataset/list');
     const method = 'POST';
     const data = {
       space_id: _req['space_id'],
@@ -688,17 +688,17 @@ export default class EvaluationLiteService<T> {
   }
 
   /**
-   * POST /api/devops/coze_evaluation/v2/batch_task/clone
+   * POST /api/devops/newcoze_evaluation/v2/batch_task/clone
    *
    * clone批量任务
    */
-  CloneCozeBatchTask(
-    req: flow_devops_coze_evaluation_v2.CloneCozeBatchTaskReq,
+  CloneNewcozeBatchTask(
+    req: flow_devops_newcoze_evaluation_v2.CloneNewcozeBatchTaskReq,
     options?: T,
-  ): Promise<flow_devops_coze_evaluation_v2.CloneCozeBatchTaskResp> {
+  ): Promise<flow_devops_newcoze_evaluation_v2.CloneNewcozeBatchTaskResp> {
     const _req = req;
     const url = this.genBaseURL(
-      '/api/devops/coze_evaluation/v2/batch_task/clone',
+      '/api/devops/newcoze_evaluation/v2/batch_task/clone',
     );
     const method = 'POST';
     const data = {
@@ -710,17 +710,17 @@ export default class EvaluationLiteService<T> {
   }
 
   /**
-   * POST /api/devops/coze_evaluation/v2/batch_task/kill
+   * POST /api/devops/newcoze_evaluation/v2/batch_task/kill
    *
    * 终止任务
    */
   KillBatchTask(
-    req: flow_devops_coze_evaluation_v2.KillBatchTaskReq,
+    req: flow_devops_newcoze_evaluation_v2.KillBatchTaskReq,
     options?: T,
-  ): Promise<flow_devops_coze_evaluation_v2.KillBatchTaskResp> {
+  ): Promise<flow_devops_newcoze_evaluation_v2.KillBatchTaskResp> {
     const _req = req;
     const url = this.genBaseURL(
-      '/api/devops/coze_evaluation/v2/batch_task/kill',
+      '/api/devops/newcoze_evaluation/v2/batch_task/kill',
     );
     const method = 'POST';
     const data = {
@@ -733,17 +733,17 @@ export default class EvaluationLiteService<T> {
   }
 
   /**
-   * POST /api/devops/coze_evaluation/v2/batch_task/create
+   * POST /api/devops/newcoze_evaluation/v2/batch_task/create
    *
    * 新建批量任务
    */
-  CreateCozeBatchTask(
-    req: flow_devops_coze_evaluation_v2.CreateCozeBatchTaskReq,
+  CreateNewcozeBatchTask(
+    req: flow_devops_newcoze_evaluation_v2.CreateNewcozeBatchTaskReq,
     options?: T,
-  ): Promise<flow_devops_coze_evaluation_v2.CreateCozeBatchTaskResp> {
+  ): Promise<flow_devops_newcoze_evaluation_v2.CreateNewcozeBatchTaskResp> {
     const _req = req;
     const url = this.genBaseURL(
-      '/api/devops/coze_evaluation/v2/batch_task/create',
+      '/api/devops/newcoze_evaluation/v2/batch_task/create',
     );
     const method = 'POST';
     const data = {
@@ -755,17 +755,17 @@ export default class EvaluationLiteService<T> {
   }
 
   /**
-   * GET /api/devops/coze_evaluation/v2/dataset/:dataset_id/row_group/list
+   * GET /api/devops/newcoze_evaluation/v2/dataset/:dataset_id/row_group/list
    *
    * 下载评估集，csv格式前端处理
    */
   ListRowGroups(
-    req: flow_devops_coze_evaluation_v2.ListRowGroupsReq,
+    req: flow_devops_newcoze_evaluation_v2.ListRowGroupsReq,
     options?: T,
-  ): Promise<flow_devops_coze_evaluation_v2.ListRowGroupsResp> {
+  ): Promise<flow_devops_newcoze_evaluation_v2.ListRowGroupsResp> {
     const _req = req;
     const url = this.genBaseURL(
-      `/api/devops/coze_evaluation/v2/dataset/${_req['dataset_id']}/row_group/list`,
+      `/api/devops/newcoze_evaluation/v2/dataset/${_req['dataset_id']}/row_group/list`,
     );
     const method = 'GET';
     const params = {
@@ -778,17 +778,17 @@ export default class EvaluationLiteService<T> {
   }
 
   /**
-   * GET /api/devops/coze_evaluation/v2/batch_task/:batch_task_id
+   * GET /api/devops/newcoze_evaluation/v2/batch_task/:batch_task_id
    *
    * 根据space_id和id查询批量评测任务详情
    */
-  GetCozeBatchTask(
-    req: flow_devops_coze_evaluation_v2.GetCozeBatchTaskReq,
+  GetNewcozeBatchTask(
+    req: flow_devops_newcoze_evaluation_v2.GetNewcozeBatchTaskReq,
     options?: T,
-  ): Promise<flow_devops_coze_evaluation_v2.GetCozeBatchTaskResp> {
+  ): Promise<flow_devops_newcoze_evaluation_v2.GetNewcozeBatchTaskResp> {
     const _req = req;
     const url = this.genBaseURL(
-      `/api/devops/coze_evaluation/v2/batch_task/${_req['batch_task_id']}`,
+      `/api/devops/newcoze_evaluation/v2/batch_task/${_req['batch_task_id']}`,
     );
     const method = 'GET';
     const params = { space_id: _req['space_id'], Base: _req['Base'] };
@@ -796,17 +796,17 @@ export default class EvaluationLiteService<T> {
   }
 
   /**
-   * POST /api/devops/coze_evaluation/v2/batch_task/batch_get_progress
+   * POST /api/devops/newcoze_evaluation/v2/batch_task/batch_get_progress
    *
    * 根据space_id和id查询批量评测任务状态
    */
-  BatchGetCozeBatchTaskProgress(
-    req: flow_devops_coze_evaluation_v2.BatchGetCozeBatchTaskProgressReq,
+  BatchGetNewcozeBatchTaskProgress(
+    req: flow_devops_newcoze_evaluation_v2.BatchGetNewcozeBatchTaskProgressReq,
     options?: T,
-  ): Promise<flow_devops_coze_evaluation_v2.BatchGetCozeBatchTaskProgressResp> {
+  ): Promise<flow_devops_newcoze_evaluation_v2.BatchGetNewcozeBatchTaskProgressResp> {
     const _req = req;
     const url = this.genBaseURL(
-      '/api/devops/coze_evaluation/v2/batch_task/batch_get_progress',
+      '/api/devops/newcoze_evaluation/v2/batch_task/batch_get_progress',
     );
     const method = 'POST';
     const data = {
@@ -819,17 +819,17 @@ export default class EvaluationLiteService<T> {
   }
 
   /**
-   * POST /api/devops/coze_evaluation/v2/batch_task/update
+   * POST /api/devops/newcoze_evaluation/v2/batch_task/update
    *
    * 更新批量任务
    */
-  UpdateCozeBatchTask(
-    req: flow_devops_coze_evaluation_v2.UpdateCozeBatchTaskReq,
+  UpdateNewcozeBatchTask(
+    req: flow_devops_newcoze_evaluation_v2.UpdateNewcozeBatchTaskReq,
     options?: T,
-  ): Promise<flow_devops_coze_evaluation_v2.UpdateCozeBatchTaskResp> {
+  ): Promise<flow_devops_newcoze_evaluation_v2.UpdateNewcozeBatchTaskResp> {
     const _req = req;
     const url = this.genBaseURL(
-      '/api/devops/coze_evaluation/v2/batch_task/update',
+      '/api/devops/newcoze_evaluation/v2/batch_task/update',
     );
     const method = 'POST';
     const data = {
@@ -843,14 +843,14 @@ export default class EvaluationLiteService<T> {
     return this.request({ url, method, data }, options);
   }
 
-  /** POST /api/devops/coze_evaluation/v2/dataset/:dataset_id/row_group/insert */
+  /** POST /api/devops/newcoze_evaluation/v2/dataset/:dataset_id/row_group/insert */
   InsertRowGroups(
-    req: flow_devops_coze_evaluation_v2.InsertRowGroupsReq,
+    req: flow_devops_newcoze_evaluation_v2.InsertRowGroupsReq,
     options?: T,
-  ): Promise<flow_devops_coze_evaluation_v2.InsertRowGroupsResp> {
+  ): Promise<flow_devops_newcoze_evaluation_v2.InsertRowGroupsResp> {
     const _req = req;
     const url = this.genBaseURL(
-      `/api/devops/coze_evaluation/v2/dataset/${_req['dataset_id']}/row_group/insert`,
+      `/api/devops/newcoze_evaluation/v2/dataset/${_req['dataset_id']}/row_group/insert`,
     );
     const method = 'POST';
     const data = {
@@ -862,14 +862,14 @@ export default class EvaluationLiteService<T> {
     return this.request({ url, method, data }, options);
   }
 
-  /** POST /api/devops/coze_evaluation/v2/dataset/bind_dataset */
+  /** POST /api/devops/newcoze_evaluation/v2/dataset/bind_dataset */
   BindDataset(
-    req: flow_devops_coze_evaluation_v2.BindDatasetReq,
+    req: flow_devops_newcoze_evaluation_v2.BindDatasetReq,
     options?: T,
-  ): Promise<flow_devops_coze_evaluation_v2.BindDatasetResp> {
+  ): Promise<flow_devops_newcoze_evaluation_v2.BindDatasetResp> {
     const _req = req;
     const url = this.genBaseURL(
-      '/api/devops/coze_evaluation/v2/dataset/bind_dataset',
+      '/api/devops/newcoze_evaluation/v2/dataset/bind_dataset',
     );
     const method = 'POST';
     const data = {
@@ -883,17 +883,17 @@ export default class EvaluationLiteService<T> {
   }
 
   /**
-   * POST /api/devops/coze_evaluation/v2/dataset/generate_test_run
+   * POST /api/devops/newcoze_evaluation/v2/dataset/generate_test_run
    *
    * 创建试运行评估集，并绑定BatchTask
    */
   GenerateTestRunDataset(
-    req: flow_devops_coze_evaluation_v2.GenerateTestRunDatasetReq,
+    req: flow_devops_newcoze_evaluation_v2.GenerateTestRunDatasetReq,
     options?: T,
-  ): Promise<flow_devops_coze_evaluation_v2.GenerateTestRunDatasetResp> {
+  ): Promise<flow_devops_newcoze_evaluation_v2.GenerateTestRunDatasetResp> {
     const _req = req;
     const url = this.genBaseURL(
-      '/api/devops/coze_evaluation/v2/dataset/generate_test_run',
+      '/api/devops/newcoze_evaluation/v2/dataset/generate_test_run',
     );
     const method = 'POST';
     const data = {
@@ -904,14 +904,14 @@ export default class EvaluationLiteService<T> {
     return this.request({ url, method, data }, options);
   }
 
-  /** POST /api/devops/coze_evaluation/evaluator/rule/overwrite */
+  /** POST /api/devops/newcoze_evaluation/evaluator/rule/overwrite */
   OverwriteRule(
-    req: flow_devops_coze_evaluation_evaluator.OverwriteRuleRequest,
+    req: flow_devops_newcoze_evaluation_evaluator.OverwriteRuleRequest,
     options?: T,
-  ): Promise<flow_devops_coze_evaluation_evaluator.OverwriteRuleResponse> {
+  ): Promise<flow_devops_newcoze_evaluation_evaluator.OverwriteRuleResponse> {
     const _req = req;
     const url = this.genBaseURL(
-      '/api/devops/coze_evaluation/evaluator/rule/overwrite',
+      '/api/devops/newcoze_evaluation/evaluator/rule/overwrite',
     );
     const method = 'POST';
     const data = {
@@ -925,19 +925,19 @@ export default class EvaluationLiteService<T> {
   }
 
   /**
-   * GET /api/devops/coze_evaluation/v2/batch_task/credits_check
+   * GET /api/devops/newcoze_evaluation/v2/batch_task/credits_check
    *
    * // 成本计算
    *
    * 余额校验&成本预估
    */
   CreditsCheck(
-    req: flow_devops_coze_evaluation_v2.CreditsCheckRequest,
+    req: flow_devops_newcoze_evaluation_v2.CreditsCheckRequest,
     options?: T,
-  ): Promise<flow_devops_coze_evaluation_v2.CreditsCheckResponse> {
+  ): Promise<flow_devops_newcoze_evaluation_v2.CreditsCheckResponse> {
     const _req = req;
     const url = this.genBaseURL(
-      '/api/devops/coze_evaluation/v2/batch_task/credits_check',
+      '/api/devops/newcoze_evaluation/v2/batch_task/credits_check',
     );
     const method = 'GET';
     const params = {
@@ -949,13 +949,13 @@ export default class EvaluationLiteService<T> {
     return this.request({ url, method, params }, options);
   }
 
-  /** POST /api/devops/coze_evaluation/v2/dataset/clear */
+  /** POST /api/devops/newcoze_evaluation/v2/dataset/clear */
   ClearTaskDataset(
-    req: flow_devops_coze_evaluation_v2.ClearTaskDatasetReq,
+    req: flow_devops_newcoze_evaluation_v2.ClearTaskDatasetReq,
     options?: T,
-  ): Promise<flow_devops_coze_evaluation_v2.ClearTaskDatasetResp> {
+  ): Promise<flow_devops_newcoze_evaluation_v2.ClearTaskDatasetResp> {
     const _req = req;
-    const url = this.genBaseURL('/api/devops/coze_evaluation/v2/dataset/clear');
+    const url = this.genBaseURL('/api/devops/newcoze_evaluation/v2/dataset/clear');
     const method = 'POST';
     const data = {
       batch_task_id: _req['batch_task_id'],

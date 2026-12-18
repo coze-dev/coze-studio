@@ -27,9 +27,9 @@ import (
 	"github.com/eino-contrib/jsonschema"
 	"github.com/cloudwego/eino/schema"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/app/bot_common"
-	crossknowledge "github.com/coze-dev/coze-studio/backend/crossdomain/knowledge"
-	knowledgeEntity "github.com/coze-dev/coze-studio/backend/domain/knowledge/entity"
+	"github.com/newcoze/newcoze/backend/api/model/app/bot_common"
+	crossknowledge "github.com/newcoze/newcoze/backend/crossdomain/knowledge"
+	knowledgeEntity "github.com/newcoze/newcoze/backend/domain/knowledge/entity"
 )
 
 const (

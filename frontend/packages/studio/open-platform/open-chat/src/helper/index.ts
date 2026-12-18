@@ -22,5 +22,5 @@ export {
   type UploadFileApi,
   type UploadFileData,
   createSDKUploadPluginClass,
-} from './coze-api-upload';
+} from './newcoze-api-upload';
 export { isShowFeedback } from './is-show-feedback';

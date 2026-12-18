@@ -20,16 +20,16 @@ import classNames from 'classnames';
 import {
   type UnitItem,
   UnitType,
-} from '@coze-data/knowledge-resource-processor-core';
-import { ActionRenderByDelete } from '@coze-data/knowledge-resource-processor-base/components/upload-unit-table';
+} from '@newcoze-data/knowledge-resource-processor-core';
+import { ActionRenderByDelete } from '@newcoze-data/knowledge-resource-processor-base/components/upload-unit-table';
 import {
   UploadUnitFile,
   UploadUnitTable,
-} from '@coze-data/knowledge-resource-processor-base';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-data/knowledge-resource-processor-base';
+import { I18n } from '@newcoze-arch/i18n';
 import { Typography } from '@coze-arch/coze-design';
-import { type TableType } from '@coze-arch/bot-api/memory';
-import { MemoryApi } from '@coze-arch/bot-api';
+import { type TableType } from '@newcoze-arch/bot-api/memory';
+import { MemoryApi } from '@newcoze-arch/bot-api';
 
 export interface StepUploadProps {
   databaseId: string;

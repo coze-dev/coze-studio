@@ -14,4 +14,4 @@
  * limitations under the License.
  */
 
-window.CozeWebSDK = window.CozeWebSDK || {};
+window.NewcozeWebSDK = window.NewcozeWebSDK || {};

@@ -17,8 +17,8 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 /* eslint-disable complexity */
 import { toNumber, isUndefined } from 'lodash-es';
-import { safeJsonParse } from '@coze-workflow/test-run-next';
-import { ViewVariableType } from '@coze-workflow/base';
+import { safeJsonParse } from '@newcoze-workflow/test-run-next';
+import { ViewVariableType } from '@newcoze-workflow/base';
 
 const generateJsonSchemaFileValue = (value: string) => {
   if (!value) {

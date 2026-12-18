@@ -25,32 +25,32 @@ import {
   WorkflowBatchService,
   WorkflowVariableService,
   WorkflowVariableValidationService,
-} from '@coze-workflow/variable';
+} from '@newcoze-workflow/variable';
 import {
   type NodeTemplateInfo,
   WorkflowNodesService,
   type PlaygroundContext,
-} from '@coze-workflow/nodes';
-import { NODE_ORDER, StandardNodeType } from '@coze-workflow/base/types';
+} from '@newcoze-workflow/nodes';
+import { NODE_ORDER, StandardNodeType } from '@newcoze-workflow/base/types';
 import {
   workflowApi,
   WorkflowMode,
   type NodeTemplateListResponse,
-} from '@coze-workflow/base/api';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { CustomError } from '@coze-arch/bot-error';
+} from '@newcoze-workflow/base/api';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { CustomError } from '@newcoze-arch/bot-error';
 import {
   type NodeCategory as ServerNodeCategory,
   type PluginCategory,
   type PluginAPINode,
-} from '@coze-arch/bot-api/workflow_api';
+} from '@newcoze-arch/bot-api/workflow_api';
 import {
   ProductEntityType,
   SortType,
   type GetUserFavoriteListData,
-} from '@coze-arch/bot-api/product_api';
-import { type Model } from '@coze-arch/bot-api/developer_api';
-import { ProductApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/product_api';
+import { type Model } from '@newcoze-arch/bot-api/developer_api';
+import { ProductApi } from '@newcoze-arch/bot-api';
 
 import {
   type NodeTemplate,

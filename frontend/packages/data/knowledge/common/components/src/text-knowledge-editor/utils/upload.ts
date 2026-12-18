@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Toast } from '@coze-arch/coze-design';
-import { CustomError } from '@coze-arch/bot-error';
+import { CustomError } from '@newcoze-arch/bot-error';
 
 // eslint-disable-next-line @typescript-eslint/no-magic-numbers
 const LIMIT_SIZE = 20 * 1024 * 1024;

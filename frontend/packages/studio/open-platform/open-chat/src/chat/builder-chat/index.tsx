@@ -15,7 +15,7 @@
  */
 
 //import { TaroBuilderChat } from './taro-chat';
-import { BuilderChatWeb } from './coze-chat';
+import { BuilderChatWeb } from './newcoze-chat';
 export type {
   BuilderChatRef,
   IWorkflow,

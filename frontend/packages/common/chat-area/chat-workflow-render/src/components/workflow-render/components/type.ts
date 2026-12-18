@@ -17,7 +17,7 @@
 import {
   type IEventCallbacks,
   type IMessage,
-} from '@coze-common/chat-uikit-shared';
+} from '@newcoze-common/chat-uikit-shared';
 
 export interface QuestionWorkflowNode {
   type: 'question';

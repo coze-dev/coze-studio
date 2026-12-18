@@ -17,8 +17,8 @@
 import {
   type PluginStatus,
   type PluginType,
-} from '@coze-arch/idl/plugin_develop';
-import { type WorkflowMode } from '@coze-arch/bot-api/workflow_api';
+} from '@newcoze-arch/idl/plugin_develop';
+import { type WorkflowMode } from '@newcoze-arch/bot-api/workflow_api';
 import {
   type HookInfo,
   type LayoutInfo,
@@ -28,9 +28,9 @@ import {
   type RecallStrategy,
   type DefaultUserInputType,
   type PluginFrom,
-} from '@coze-arch/bot-api/playground_api';
-import { type BotTableRWMode, type FieldItem } from '@coze-arch/bot-api/memory';
-import { type Dataset } from '@coze-arch/bot-api/knowledge';
+} from '@newcoze-arch/bot-api/playground_api';
+import { type BotTableRWMode, type FieldItem } from '@newcoze-arch/bot-api/memory';
+import { type Dataset } from '@newcoze-arch/bot-api/knowledge';
 import type {
   FileboxInfo,
   PluginApi,
@@ -38,8 +38,8 @@ import type {
   TaskInfoData,
   TaskInfo,
   SuggestReplyMode,
-} from '@coze-arch/bot-api/developer_api';
-import { type ShortCutStruct } from '@coze-agent-ide/tool-config/src/shortcut-config/type';
+} from '@newcoze-arch/bot-api/developer_api';
+import { type ShortCutStruct } from '@newcoze-agent-ide/tool-config/src/shortcut-config/type';
 
 interface DefaultPluginApi extends PluginApi {
   isAuto?: boolean;

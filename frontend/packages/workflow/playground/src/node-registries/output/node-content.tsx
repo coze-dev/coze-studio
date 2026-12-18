@@ -15,10 +15,10 @@
  */
 
 import { InputParameters } from '../common/components';
-import { useFlags } from '@coze-arch/bot-flags';
+import { useFlags } from '@newcoze-arch/bot-flags';
 import { MessageContent as OutputContentOld } from '@/components/node-render/node-render-new/content/message-content';
 import { OutputTextContent } from './components/output-text-content';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 
 export function OutputContent() {
   const [FLAGS] = useFlags();

@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-import { useIDENavigate } from '@coze-project-ide/framework';
+import { useIDENavigate } from '@newcoze-project-ide/framework';
 
-import { type BizResourceTypeEnum } from '@/resource-folder-coze/type';
+import { type BizResourceTypeEnum } from '@/resource-folder-newcoze/type';
 
 export const useOpenResource = () => {
   const navigate = useIDENavigate();

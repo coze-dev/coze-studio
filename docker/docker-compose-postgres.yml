@@ -1,6 +1,6 @@
-name: coze-studio
+name: newcoze
 
-# Coze Studio quick-start single-instance deployment (PostgreSQL-only data plane).
+# Newcoze quick-start single-instance deployment (PostgreSQL-only data plane).
 #
 # Topology:
 #   - postgres            : PostgreSQL 18 + pgvector + pg_trgm; holds business data,
@@ -10,8 +10,8 @@ name: coze-studio
 #   - redis               : required runtime cache / workflow checkpoint / signal store
 #                           (enable AOF + primary/replica or managed Redis in production).
 #   - gotenberg           : doc/docx -> PDF conversion for document preview.
-#   - coze-server         : backend, built locally from backend/Dockerfile.
-#   - coze-web            : frontend + nginx reverse proxy, built locally from
+#   - newcoze-server         : backend, built locally from backend/Dockerfile.
+#   - newcoze-web            : frontend + nginx reverse proxy, built locally from
 #                           frontend/Dockerfile; serves the SPA and proxies the API.
 #
 # Both application images are built locally from this repository:
@@ -23,21 +23,21 @@ name: coze-studio
 x-env-file: &env_file
   - .env
 
-x-coze-server-common: &coze-server-common
+x-newcoze-server-common: &newcoze-server-common
   build:
     context: ..
     dockerfile: backend/Dockerfile
-  image: coze-studio-server:local
+  image: newcoze-server:local
   restart: always
   env_file: *env_file
   networks:
-    - coze-network
+    - newcoze-network
   volumes:
     - .env:/app/.env:ro
     - ../backend/conf:/app/resources/conf:ro
     # Shared file storage for STORAGE_TYPE=localfs (use an NFS / RWX volume in production).
     # Ignored when STORAGE_TYPE=s3 / tos / minio.
-    - coze-files:/data/coze-files
+    - newcoze-files:/data/newcoze-files
   depends_on:
     postgres:
       condition: service_healthy
@@ -45,16 +45,16 @@ x-coze-server-common: &coze-server-common
       condition: service_healthy
     gotenberg:
       condition: service_started
-  command: ['/app/opencoze']
+  command: ['/app/newcoze']
 
 services:
   postgres:
     image: pgvector/pgvector:pg18
     restart: always
     environment:
-      POSTGRES_USER: ${POSTGRES_USER:-coze}
-      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-coze123}
-      POSTGRES_DB: ${POSTGRES_DB:-opencoze}
+      POSTGRES_USER: ${POSTGRES_USER:-newcoze}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-newcoze123}
+      POSTGRES_DB: ${POSTGRES_DB:-newcoze}
       # Tuning for OLTP + vector workloads; adjust to host size.
       POSTGRES_INITDB_ARGS: "--encoding=UTF8 --locale=C"
     command: >
@@ -75,13 +75,13 @@ services:
       # -h 127.0.0.1 forces a TCP check: the entrypoint's temporary init server only
       # listens on the Unix socket, so a socket check would report healthy before
       # schema initialization finishes.
-      test: ['CMD-SHELL', 'pg_isready -h 127.0.0.1 -U ${POSTGRES_USER:-coze} -d ${POSTGRES_DB:-opencoze}']
+      test: ['CMD-SHELL', 'pg_isready -h 127.0.0.1 -U ${POSTGRES_USER:-newcoze} -d ${POSTGRES_DB:-newcoze}']
       interval: 5s
       timeout: 5s
       retries: 20
       start_period: 30s
     networks:
-      - coze-network
+      - newcoze-network
 
   redis:
     image: redis:7.4-alpine
@@ -95,7 +95,7 @@ services:
       timeout: 3s
       retries: 10
     networks:
-      - coze-network
+      - newcoze-network
 
   gotenberg:
     image: gotenberg/gotenberg:8
@@ -103,19 +103,19 @@ services:
     cpus: 2.0
     mem_limit: 1536m
     networks:
-      - coze-network
+      - newcoze-network
 
-  coze-server:
-    <<: *coze-server-common
+  newcoze-server:
+    <<: *newcoze-server-common
     environment:
       LISTEN_ADDR: ":8888"
-      INSTANCE_ID: "coze-server"
+      INSTANCE_ID: "newcoze-server"
 
-  coze-web:
+  newcoze-web:
     build:
       context: ..
       dockerfile: frontend/Dockerfile
-    image: coze-studio-web:local
+    image: newcoze-web:local
     restart: always
     ports:
       - "${WEB_LISTEN_ADDR:-127.0.0.1:8888}:80"
@@ -123,13 +123,13 @@ services:
       - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
       - ./nginx-postgres/conf.d/default.conf:/etc/nginx/conf.d/default.conf:ro
     depends_on:
-      - coze-server
+      - newcoze-server
     networks:
-      - coze-network
+      - newcoze-network
 
 networks:
-  coze-network:
+  newcoze-network:
     driver: bridge
 
 volumes:
-  coze-files:
+  newcoze-files:

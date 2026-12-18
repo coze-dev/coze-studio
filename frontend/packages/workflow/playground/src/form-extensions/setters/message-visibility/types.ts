@@ -16,8 +16,8 @@
 
 import type React from 'react';
 
-import { type ValueExpression } from '@coze-workflow/variable';
-import { type RoleType } from '@coze-arch/idl/social_api';
+import { type ValueExpression } from '@newcoze-workflow/variable';
+import { type RoleType } from '@newcoze-arch/idl/social_api';
 
 export interface RoleInformation {
   /** The unique ID of the character in the scene. */

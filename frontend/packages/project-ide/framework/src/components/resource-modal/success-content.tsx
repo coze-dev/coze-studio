@@ -16,12 +16,12 @@
 
 import React, { useMemo } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Button } from '@coze-arch/coze-design';
 import {
   ResourceCopyScene,
   type ResType,
-} from '@coze-arch/bot-api/plugin_develop';
+} from '@newcoze-arch/bot-api/plugin_develop';
 
 import { useNavigateResource } from './use-navigate-resource';
 

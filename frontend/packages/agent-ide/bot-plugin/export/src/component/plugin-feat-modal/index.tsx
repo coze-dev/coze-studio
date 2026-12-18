@@ -18,15 +18,15 @@ import { type FC, useCallback, useEffect, useRef, useState } from 'react';
 
 import { debounce } from 'lodash-es';
 import { useRequest } from 'ahooks';
-import { I18n } from '@coze-arch/i18n';
-import { SortType, ProductEntityType } from '@coze-arch/bot-api/product_api';
-import { FeedbackType } from '@coze-arch/bot-api/plugin_develop';
-import { ProductApi, PluginDevelopApi } from '@coze-arch/bot-api';
+import { I18n } from '@newcoze-arch/i18n';
+import { SortType, ProductEntityType } from '@newcoze-arch/bot-api/product_api';
+import { FeedbackType } from '@newcoze-arch/bot-api/plugin_develop';
+import { ProductApi, PluginDevelopApi } from '@newcoze-arch/bot-api';
 import {
   Modal,
   Form,
   type FormApi,
-  Button as CozeButton,
+  Button as NewcozeButton,
   type SelectProps,
   type CommonFieldProps,
   type ButtonProps,
@@ -166,16 +166,16 @@ export const usePluginFeatModal = () => {
       width={562}
       footer={
         <>
-          <CozeButton
+          <NewcozeButton
             color="secondary"
             onClick={() => setVisible(false)}
             className="mr-[12px]"
           >
-            {I18n.t('coze_home_delete_modal_btn_cancel')}
-          </CozeButton>
-          <CozeButton onClick={onSubmit} loading={submitting}>
+            {I18n.t('newcoze_home_delete_modal_btn_cancel')}
+          </NewcozeButton>
+          <NewcozeButton onClick={onSubmit} loading={submitting}>
             {I18n.t('feedback_submit')}
-          </CozeButton>
+          </NewcozeButton>
         </>
       }
     >
@@ -234,9 +234,9 @@ export const usePluginFeatModal = () => {
   const EntryButton = useCallback<FC<ButtonProps>>(
     props => (
       <Tooltip content={I18n.t('plugin_feedback_entry_tip')}>
-        <CozeButton onClick={open} size="large" color="primary" {...props}>
+        <NewcozeButton onClick={open} size="large" color="primary" {...props}>
           {I18n.t('plugin_feedback_entry_button')}
-        </CozeButton>
+        </NewcozeButton>
       </Tooltip>
     ),
     [],

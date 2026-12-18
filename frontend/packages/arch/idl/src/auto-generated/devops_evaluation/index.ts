@@ -1976,16 +1976,16 @@ export default class DevopsEvaluationService<T> {
   }
 
   /**
-   * POST /api/evaluation/v1/coze_bot/version/list
+   * POST /api/evaluation/v1/newcoze_bot/version/list
    *
-   * 查询CozeBot预发布的版本列表
+   * 查询NewcozeBot预发布的版本列表
    */
-  ListCozeBotVersions(
-    req: flow_devops_evaluation_object.ListCozeBotVersionsRequest,
+  ListNewcozeBotVersions(
+    req: flow_devops_evaluation_object.ListNewcozeBotVersionsRequest,
     options?: T,
-  ): Promise<flow_devops_evaluation_object.ListCozeBotVersionsResponse> {
+  ): Promise<flow_devops_evaluation_object.ListNewcozeBotVersionsResponse> {
     const _req = req;
-    const url = this.genBaseURL('/api/evaluation/v1/coze_bot/version/list');
+    const url = this.genBaseURL('/api/evaluation/v1/newcoze_bot/version/list');
     const method = 'POST';
     const data = {
       bot_id: _req['bot_id'],

@@ -22,16 +22,16 @@ import (
 	"slices"
 	"strconv"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/app/bot_common"
-	"github.com/coze-dev/coze-studio/backend/api/model/marketplace/product_common"
-	pluginAPI "github.com/coze-dev/coze-studio/backend/api/model/plugin_develop"
-	common "github.com/coze-dev/coze-studio/backend/api/model/plugin_develop/common"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/plugin/convert"
-	"github.com/coze-dev/coze-studio/backend/domain/plugin/dto"
-	"github.com/coze-dev/coze-studio/backend/domain/plugin/entity"
-	"github.com/coze-dev/coze-studio/backend/pkg/errorx"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/api/model/app/bot_common"
+	"github.com/newcoze/newcoze/backend/api/model/marketplace/product_common"
+	pluginAPI "github.com/newcoze/newcoze/backend/api/model/plugin_develop"
+	common "github.com/newcoze/newcoze/backend/api/model/plugin_develop/common"
+	"github.com/newcoze/newcoze/backend/crossdomain/plugin/convert"
+	"github.com/newcoze/newcoze/backend/domain/plugin/dto"
+	"github.com/newcoze/newcoze/backend/domain/plugin/entity"
+	"github.com/newcoze/newcoze/backend/pkg/errorx"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
 )
 
 func (p *PluginApplicationService) GetPlaygroundPluginList(ctx context.Context, req *pluginAPI.GetPlaygroundPluginListRequest) (resp *pluginAPI.GetPlaygroundPluginListResponse, err error) {
@@ -223,7 +223,7 @@ func (p *PluginApplicationService) toPluginInfoForPlayground(ctx context.Context
 	pluginInfo := &common.PluginInfoForPlayground{
 		Auth:           int32(authType),
 		CreateTime:     strconv.FormatInt(pl.CreatedAt/1000, 10),
-		CreationMethod: common.CreationMethod_COZE,
+		CreationMethod: common.CreationMethod_NEWCOZE,
 		Creator:        creator,
 		DescForHuman:   pl.GetDesc(),
 		ID:             strconv.FormatInt(pl.ID, 10),

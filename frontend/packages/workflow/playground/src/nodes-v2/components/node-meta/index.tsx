@@ -19,7 +19,7 @@ import {
   type FieldRenderProps,
   useCurrentEntity,
 } from '@flowgram-adapter/free-layout-editor';
-import { WorkflowNode } from '@coze-workflow/base';
+import { WorkflowNode } from '@newcoze-workflow/base';
 
 import { useDefaultNodeMeta } from '@/nodes-v2/hooks/use-default-node-meta';
 import { type NodeHeaderValue } from '@/nodes-v2/components/node-header';

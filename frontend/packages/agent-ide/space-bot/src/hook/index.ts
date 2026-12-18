@@ -19,19 +19,19 @@ import { useEffect, useMemo } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
 import { size } from 'lodash-es';
-import { usePageRuntimeStore } from '@coze-studio/bot-detail-store/page-runtime';
-import { useBotDetailIsReadonly } from '@coze-studio/bot-detail-store';
+import { usePageRuntimeStore } from '@newcoze/bot-detail-store/page-runtime';
+import { useBotDetailIsReadonly } from '@newcoze/bot-detail-store';
 import {
   messageReportEvent,
   skillKeyToApiStatusKeyTransformer,
-} from '@coze-arch/bot-utils';
-import { type DynamicParams } from '@coze-arch/bot-typings/teamspace';
-import { type TRouteConfigGlobal, useRouteConfig } from '@coze-arch/bot-hooks';
+} from '@newcoze-arch/bot-utils';
+import { type DynamicParams } from '@newcoze-arch/bot-typings/teamspace';
+import { type TRouteConfigGlobal, useRouteConfig } from '@newcoze-arch/bot-hooks';
 import {
   type TabDisplayItems,
   TabStatus,
-} from '@coze-arch/bot-api/developer_api';
-import { type SkillKeyEnum } from '@coze-agent-ide/tool-config';
+} from '@newcoze-arch/bot-api/developer_api';
+import { type SkillKeyEnum } from '@newcoze-agent-ide/tool-config';
 
 /**hook */
 export {

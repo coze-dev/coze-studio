@@ -18,12 +18,12 @@ import { type ReactNode } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
 import classNames from 'classnames';
-import { SingleSheet } from '@coze-agent-ide/space-bot/component';
-import { I18n } from '@coze-arch/i18n';
-import { type BotPageFromEnum } from '@coze-arch/bot-typings/common';
-import { usePageRuntimeStore } from '@coze-studio/bot-detail-store/page-runtime';
-import { useBotSkillStore } from '@coze-studio/bot-detail-store/bot-skill';
-import { BotDebugChatArea } from '@coze-agent-ide/chat-debug-area';
+import { SingleSheet } from '@newcoze-agent-ide/space-bot/component';
+import { I18n } from '@newcoze-arch/i18n';
+import { type BotPageFromEnum } from '@newcoze-arch/bot-typings/common';
+import { usePageRuntimeStore } from '@newcoze/bot-detail-store/page-runtime';
+import { useBotSkillStore } from '@newcoze/bot-detail-store/bot-skill';
+import { BotDebugChatArea } from '@newcoze-agent-ide/chat-debug-area';
 
 import s from '../../../index.module.less';
 

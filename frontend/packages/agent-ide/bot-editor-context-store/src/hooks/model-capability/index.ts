@@ -15,10 +15,10 @@
  */
 
 import { useShallow } from 'zustand/react/shallow';
-import { useMultiAgentStore } from '@coze-studio/bot-detail-store/multi-agent';
-import { useModelStore as useBotDetailModelStore } from '@coze-studio/bot-detail-store/model';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
-import { BotMode } from '@coze-arch/bot-api/developer_api';
+import { useMultiAgentStore } from '@newcoze/bot-detail-store/multi-agent';
+import { useModelStore as useBotDetailModelStore } from '@newcoze/bot-detail-store/model';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
+import { BotMode } from '@newcoze-arch/bot-api/developer_api';
 
 import {
   defaultModelCapConfig,

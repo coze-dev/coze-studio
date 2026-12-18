@@ -15,7 +15,7 @@
  */
 
 import { useShallow } from 'zustand/react/shallow';
-import { useKnowledgeStore } from '@coze-data/knowledge-stores';
+import { useKnowledgeStore } from '@newcoze-data/knowledge-stores';
 
 /**
  * Hooks that handle document fragment counting

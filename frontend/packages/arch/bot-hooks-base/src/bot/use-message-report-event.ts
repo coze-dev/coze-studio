@@ -17,8 +17,8 @@
 import { useParams } from 'react-router-dom';
 import { useEffect } from 'react';
 
-import { messageReportEvent } from '@coze-arch/bot-utils';
-import { type DynamicParams } from '@coze-arch/bot-typings/teamspace';
+import { messageReportEvent } from '@newcoze-arch/bot-utils';
+import { type DynamicParams } from '@newcoze-arch/bot-typings/teamspace';
 
 export const useMessageReportEvent = () => {
   const params = useParams<DynamicParams>();

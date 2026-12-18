@@ -14,22 +14,22 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import React, { type FC, useContext } from 'react';
 
 import isNil from 'lodash-es/isNil';
 import { unix } from 'dayjs';
 import classNames from 'classnames';
-import { OrderBy, WorkFlowListStatus } from '@coze-workflow/base/api';
-import { I18n } from '@coze-arch/i18n';
+import { OrderBy, WorkFlowListStatus } from '@newcoze-workflow/base/api';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozClockFill,
   IconCozCheckMarkCircleFill,
 } from '@coze-arch/coze-design/icons';
 import { Typography, LoadingButton } from '@coze-arch/coze-design';
-import { Avatar, Image, Tooltip } from '@coze-arch/bot-semi';
-import { CheckType } from '@coze-arch/bot-api/workflow_api';
-import { type Int64, SpaceType } from '@coze-arch/bot-api/developer_api';
+import { Avatar, Image, Tooltip } from '@newcoze-arch/bot-semi';
+import { CheckType } from '@newcoze-arch/bot-api/workflow_api';
+import { type Int64, SpaceType } from '@newcoze-arch/bot-api/developer_api';
 
 import { LibButton } from '@/workflow-modal/content/card/lib-button';
 

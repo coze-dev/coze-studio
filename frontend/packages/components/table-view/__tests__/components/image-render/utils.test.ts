@@ -24,7 +24,7 @@ import {
 } from '../../../src/components/renders/image-render/utils';
 
 // Simulate CustomError
-vi.mock('@coze-arch/bot-error', () => ({
+vi.mock('@newcoze-arch/bot-error', () => ({
   CustomError: class CustomError extends Error {
     constructor(event: string, message: string) {
       super(message);

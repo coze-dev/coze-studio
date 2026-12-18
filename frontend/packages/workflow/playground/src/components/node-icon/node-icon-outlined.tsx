@@ -33,7 +33,7 @@ export const NodeIconOutlined: FC<NodeIconOutlinedProps> = ({
   icon,
   size = 18,
   hideOutline,
-  borderRadius = 'var(--coze-3)',
+  borderRadius = 'var(--newcoze-3)',
   outlineColor = 'var(--coz-stroke-primary)',
   className,
   style,

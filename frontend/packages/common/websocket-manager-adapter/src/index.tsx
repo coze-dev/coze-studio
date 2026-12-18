@@ -18,7 +18,7 @@
 /* eslint-disable @typescript-eslint/no-useless-constructor */
 /* eslint-disable @typescript-eslint/no-explicit-any */
 export interface ConnectionOptions {
-  // The business parameters of the call, corresponding to headers in the message structure ['X-Coze-Biz']
+  // The business parameters of the call, corresponding to headers in the message structure ['X-Newcoze-Biz']
   biz: string;
   // The ID of the service sent to
   service?: number;

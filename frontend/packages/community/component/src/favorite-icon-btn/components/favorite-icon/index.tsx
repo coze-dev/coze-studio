@@ -18,7 +18,7 @@ import React from 'react';
 
 import cls from 'classnames';
 import { IconButton } from '@coze-arch/coze-design';
-import { IconCollectFilled, IconCollectStroked } from '@coze-arch/bot-icons';
+import { IconCollectFilled, IconCollectStroked } from '@newcoze-arch/bot-icons';
 
 import styles from './index.module.less';
 

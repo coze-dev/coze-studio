@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { MemoryApi } from '@coze-arch/bot-api';
+import { MemoryApi } from '@newcoze-arch/bot-api';
 import { FlowNodeFormData } from '@flowgram-adapter/free-layout-editor';
 
 import { generateParametersToProperties } from '@/test-run-kit';

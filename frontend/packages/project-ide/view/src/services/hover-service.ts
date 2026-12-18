@@ -22,7 +22,7 @@ import {
   type Disposable,
   DisposableCollection,
 } from '@flowgram-adapter/common';
-import { LabelService } from '@coze-project-ide/core';
+import { LabelService } from '@newcoze-project-ide/core';
 
 import { HOVER_TOOLTIP_LABEL } from '../constants';
 

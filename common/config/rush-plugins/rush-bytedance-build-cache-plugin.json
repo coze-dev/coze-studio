@@ -10,7 +10,7 @@
     "CUSTOM_VERSION",
     "CI",
     "CI_LIGHTING",
-    // Coze cli builds need to differentiate between inhouse/release environments
+    // Newcoze cli builds need to differentiate between inhouse/release environments
     "PUBLIC_INHOUSE"
   ]
 }

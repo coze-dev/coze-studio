@@ -1,4 +1,4 @@
-# @coze-agent-ide/entry-adapter
+# @newcoze-agent-ide/entry-adapter
 
 > Project template for react component with storybook.
 

@@ -15,7 +15,7 @@
  */
 
 import { vi } from 'vitest';
-import { fetchStream, FetchStreamErrorCode } from '@coze-arch/fetch-stream';
+import { fetchStream, FetchStreamErrorCode } from '@newcoze-arch/fetch-stream';
 
 import { RequestScene } from '@/request-manager/types';
 import { type RequestManager } from '@/request-manager';
@@ -42,8 +42,8 @@ vi.mock('@/channel/http-chunk/utils', async () => {
   };
 });
 
-vi.mock('@coze-arch/fetch-stream', async () => {
-  const actual = await vi.importActual('@coze-arch/fetch-stream');
+vi.mock('@newcoze-arch/fetch-stream', async () => {
+  const actual = await vi.importActual('@newcoze-arch/fetch-stream');
   return {
     ...actual,
     fetchStream: vi.fn(),

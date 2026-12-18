@@ -17,12 +17,12 @@
 import React, { type RefObject, useMemo, useRef, useState } from 'react';
 
 import cls from 'classnames';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
-import { type Agent } from '@coze-studio/bot-detail-store';
-import { I18n } from '@coze-arch/i18n';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { type Form, Popover, Typography, Input } from '@coze-arch/bot-semi';
-import { PlaygroundApi } from '@coze-arch/bot-api';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
+import { type Agent } from '@newcoze/bot-detail-store';
+import { I18n } from '@newcoze-arch/i18n';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { type Form, Popover, Typography, Input } from '@newcoze-arch/bot-semi';
+import { PlaygroundApi } from '@newcoze-arch/bot-api';
 import { IconChevronDown } from '@douyinfe/semi-icons';
 
 import styles from '../index.module.less';

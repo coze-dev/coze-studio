@@ -20,7 +20,7 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
 )
 
 type TableSchema struct {

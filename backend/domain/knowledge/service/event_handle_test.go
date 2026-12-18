@@ -24,8 +24,8 @@ import (
 	. "github.com/bytedance/mockey"
 	"github.com/smartystreets/goconvey/convey"
 
-	"github.com/coze-dev/coze-studio/backend/domain/knowledge/entity"
-	"github.com/coze-dev/coze-studio/backend/infra/eventbus"
+	"github.com/newcoze/newcoze/backend/domain/knowledge/entity"
+	"github.com/newcoze/newcoze/backend/infra/eventbus"
 )
 
 func TestEventHandle(t *testing.T) {

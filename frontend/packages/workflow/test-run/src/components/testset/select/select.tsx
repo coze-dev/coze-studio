@@ -26,7 +26,7 @@ import React, {
 import { debounce } from 'lodash-es';
 import cls from 'classnames';
 import { useInViewport } from 'ahooks';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   Select,
   Modal,
@@ -34,8 +34,8 @@ import {
   type SelectProps,
   Tag,
 } from '@coze-arch/coze-design';
-import { type CaseDataDetail } from '@coze-arch/bot-api/debugger_api';
-import { debuggerApi } from '@coze-arch/bot-api';
+import { type CaseDataDetail } from '@newcoze-arch/bot-api/debugger_api';
+import { debuggerApi } from '@newcoze-arch/bot-api';
 
 import { useTestsetManageStore } from '../use-testset-manage-store';
 import { getTestDataByTestset } from '../../../utils';

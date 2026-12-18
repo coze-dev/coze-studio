@@ -19,7 +19,7 @@ import {
   type InputValueVO,
   type InputValueDTO,
   type VariableMetaDTO,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import type { NodeMeta } from '@/typing';
 

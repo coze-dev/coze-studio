@@ -15,7 +15,7 @@
  */
 
 import type { SchemaObject, JSONSchemaType } from 'ajv';
-import { type Ctxs } from '@coze-arch/idl2ts-plugin';
+import { type Ctxs } from '@newcoze-arch/idl2ts-plugin';
 import {
   type ProcessIdlCtx,
   type IParseEntryCtx,
@@ -29,10 +29,10 @@ import {
   type ServiceDefinition,
   type FunctionDefinition,
   type IMeta,
-} from '@coze-arch/idl2ts-helper';
+} from '@newcoze-arch/idl2ts-helper';
 import type * as t from '@babel/types';
 
-export * from '@coze-arch/idl2ts-plugin';
+export * from '@newcoze-arch/idl2ts-plugin';
 
 export enum HOOK {
   PARSE_ENTRY = 'PARSE_ENTRY',

@@ -17,9 +17,9 @@
 import React, { useEffect } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
-import { useErrorHandler } from '@coze-arch/logger';
+import { useErrorHandler } from '@newcoze-arch/logger';
 import { Form, Spin } from '@coze-arch/coze-design';
-import { type DynamicParams } from '@coze-arch/bot-typings/teamspace';
+import { type DynamicParams } from '@newcoze-arch/bot-typings/teamspace';
 import { useParams } from 'react-router-dom';
 
 import { useProjectPublishStore } from '../store';

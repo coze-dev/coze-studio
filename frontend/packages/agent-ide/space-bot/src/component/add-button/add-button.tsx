@@ -17,10 +17,10 @@
 import { type CSSProperties, type PropsWithChildren } from 'react';
 
 import classNames from 'classnames';
-import { useBotDetailIsReadonly } from '@coze-studio/bot-detail-store';
-import { type ButtonProps, type Theme } from '@coze-arch/bot-semi/Button';
-import { UIButton } from '@coze-arch/bot-semi';
-import { BotE2e } from '@coze-data/e2e';
+import { useBotDetailIsReadonly } from '@newcoze/bot-detail-store';
+import { type ButtonProps, type Theme } from '@newcoze-arch/bot-semi/Button';
+import { UIButton } from '@newcoze-arch/bot-semi';
+import { BotE2e } from '@newcoze-data/e2e';
 
 import s from './index.module.less';
 

@@ -17,9 +17,9 @@
 import React, { forwardRef, useState } from 'react';
 
 import { isString } from 'lodash-es';
-import { type ToastReactProps } from '@coze-arch/bot-semi/Toast';
-import { type ButtonProps } from '@coze-arch/bot-semi/Button';
-import { UIButton, Toast, Spin } from '@coze-arch/bot-semi';
+import { type ToastReactProps } from '@newcoze-arch/bot-semi/Toast';
+import { type ButtonProps } from '@newcoze-arch/bot-semi/Button';
+import { UIButton, Toast, Spin } from '@newcoze-arch/bot-semi';
 
 export type LoadingButtonProps = ButtonProps & {
   /** Loading toast copy */

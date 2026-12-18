@@ -29,29 +29,29 @@ import { nanoid } from 'nanoid';
 import { noop } from 'lodash-es';
 import classNames from 'classnames';
 import { useBoolean } from 'ahooks';
-import { type DatabaseInfo } from '@coze-studio/bot-detail-store';
-import { DataNamespace, dataReporter } from '@coze-data/reporter';
-import { BotE2e } from '@coze-data/e2e';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { I18n } from '@coze-arch/i18n';
+import { type DatabaseInfo } from '@newcoze/bot-detail-store';
+import { DataNamespace, dataReporter } from '@newcoze-data/reporter';
+import { BotE2e } from '@newcoze-data/e2e';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { I18n } from '@newcoze-arch/i18n';
 import { Button, Switch, Form } from '@coze-arch/coze-design';
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
 import {
   UITable,
   UITableAction,
   Tooltip,
   Image,
   Banner,
-} from '@coze-arch/bot-semi';
-import { IconAdd } from '@coze-arch/bot-icons';
-import { isApiError } from '@coze-arch/bot-http';
+} from '@newcoze-arch/bot-semi';
+import { IconAdd } from '@newcoze-arch/bot-icons';
+import { isApiError } from '@newcoze-arch/bot-http';
 import {
   type UpdateDatabaseRequest,
   type AddDatabaseRequest,
   BotTableRWMode,
   type FieldItemType,
-} from '@coze-arch/bot-api/memory';
-import { MemoryApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/memory';
+import { MemoryApi } from '@newcoze-arch/bot-api';
 
 import { SLSelect } from '../singleline-select';
 import { FormSLInput, SLInput } from '../singleline-input';
@@ -138,7 +138,7 @@ export interface DatabaseTableStructureRef {
 export const DatabaseTableStructure = forwardRef<
   DatabaseTableStructureRef,
   DatabaseTableStructureProps
-  // eslint-disable-next-line max-lines-per-function, @coze-arch/max-line-per-function, complexity -- historical file copy
+  // eslint-disable-next-line max-lines-per-function, @newcoze-arch/max-line-per-function, complexity -- historical file copy
 >((props, ref) => {
   const {
     data: initialData,

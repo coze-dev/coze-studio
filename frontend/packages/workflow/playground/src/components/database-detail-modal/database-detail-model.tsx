@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
-import { Modal } from '@coze-arch/bot-semi';
-import { DatabaseDetailComponent } from '@coze-data/database-v2';
+import { I18n } from '@newcoze-arch/i18n';
+import { Modal } from '@newcoze-arch/bot-semi';
+import { DatabaseDetailComponent } from '@newcoze-data/database-v2';
 
 import { useGlobalState } from '@/hooks';
 

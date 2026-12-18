@@ -18,10 +18,10 @@ import { useMemo } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
 import { useMemoizedFn, useRequest } from 'ahooks';
-import { logger } from '@coze-arch/logger';
-import { OAuthStatus } from '@coze-arch/bot-api/plugin_develop';
-import { PluginDevelopApi } from '@coze-arch/bot-api';
-import { usePluginStore } from '@coze-studio/bot-plugin-store';
+import { logger } from '@newcoze-arch/logger';
+import { OAuthStatus } from '@newcoze-arch/bot-api/plugin_develop';
+import { PluginDevelopApi } from '@newcoze-arch/bot-api';
+import { usePluginStore } from '@newcoze/bot-plugin-store';
 
 const useAuthForApiTool = () => {
   const { pluginInfo, canEdit } = usePluginStore(

@@ -17,7 +17,7 @@
 import { useEffect } from 'react';
 
 import { uniqBy } from 'lodash-es';
-import { useWorkflowNode } from '@coze-workflow/base';
+import { useWorkflowNode } from '@newcoze-workflow/base';
 import { useCurrentEntity } from '@flowgram-adapter/free-layout-editor';
 
 import {

@@ -16,7 +16,7 @@
 
 import { type FC, type ReactNode, type PropsWithChildren } from 'react';
 
-import { UIIconButton } from '@coze-arch/bot-semi';
+import { UIIconButton } from '@newcoze-arch/bot-semi';
 
 import styles from './index.module.less';
 

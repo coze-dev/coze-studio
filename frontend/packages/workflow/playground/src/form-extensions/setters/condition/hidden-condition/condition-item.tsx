@@ -18,7 +18,7 @@ import { type FC } from 'react';
 
 import { useService } from '@flowgram-adapter/free-layout-editor';
 import { WorkflowDocument } from '@flowgram-adapter/free-layout-editor';
-import { useVariableTypeChange } from '@coze-workflow/variable';
+import { useVariableTypeChange } from '@newcoze-workflow/variable';
 
 import { type ConditionItem } from '../multi-condition/types';
 interface HiddenConditionItemProps {

@@ -16,14 +16,14 @@
 
 import { type PropsWithChildren } from 'react';
 
-import { DataNamespace, dataReporter } from '@coze-data/reporter';
-import { REPORT_EVENTS as ReportEventNames } from '@coze-arch/report-events';
-import { I18n } from '@coze-arch/i18n';
+import { DataNamespace, dataReporter } from '@newcoze-data/reporter';
+import { REPORT_EVENTS as ReportEventNames } from '@newcoze-arch/report-events';
+import { I18n } from '@newcoze-arch/i18n';
 import { Upload, Toast, type customRequestArgs } from '@coze-arch/coze-design';
-import { type UploadProps } from '@coze-arch/bot-semi/Upload';
-import { CustomError } from '@coze-arch/bot-error';
-import { FileBizType } from '@coze-arch/bot-api/developer_api';
-import { DeveloperApi } from '@coze-arch/bot-api';
+import { type UploadProps } from '@newcoze-arch/bot-semi/Upload';
+import { CustomError } from '@newcoze-arch/bot-error';
+import { FileBizType } from '@newcoze-arch/bot-api/developer_api';
+import { DeveloperApi } from '@newcoze-arch/bot-api';
 
 import {
   getBase64,

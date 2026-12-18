@@ -14,5 +14,5 @@
  * limitations under the License.
  */
 
-export * from '@coze-arch/idl/card';
-export { default as default } from '@coze-arch/idl/card';
+export * from '@newcoze-arch/idl/card';
+export { default as default } from '@newcoze-arch/idl/card';

@@ -16,7 +16,7 @@
 
 import type { LayoutNode } from '@flowgram-adapter/free-layout-editor';
 import { FlowNodeBaseType } from '@flowgram-adapter/free-layout-editor';
-import type { WorkflowNodeMeta } from '@coze-workflow/nodes';
+import type { WorkflowNodeMeta } from '@newcoze-workflow/nodes';
 
 export const subCanvasHandler = (node: LayoutNode) => {
   if (node.entity.flowNodeType !== FlowNodeBaseType.SUB_CANVAS) {

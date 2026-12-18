@@ -17,8 +17,8 @@
 import { useState, useEffect } from 'react';
 
 import { useService } from '@flowgram-adapter/free-layout-editor';
-import { type MessageBizType } from '@coze-workflow/base';
-import type { Model } from '@coze-arch/bot-api/developer_api';
+import { type MessageBizType } from '@newcoze-workflow/base';
+import type { Model } from '@newcoze-arch/bot-api/developer_api';
 
 import { bizTypeToDependencyTypeMap } from '@/services/workflow-dependency-service';
 import { DependencySourceType } from '@/constants';

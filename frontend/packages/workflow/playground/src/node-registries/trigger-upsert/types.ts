@@ -20,8 +20,8 @@ import {
   type OutputValueVO,
   type ValueExpression,
   type ViewVariableMeta,
-} from '@coze-workflow/base/types';
-import { type InputValueVO } from '@coze-workflow/base';
+} from '@newcoze-workflow/base/types';
+import { type InputValueVO } from '@newcoze-workflow/base';
 
 export interface FormData {
   inputs: { inputParameters: InputValueVO[] };

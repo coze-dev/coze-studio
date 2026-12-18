@@ -32,7 +32,7 @@ func CreateMySQLInstance(vpcID, subnetID, zoneID, ts string) (string, error) {
 	}
 	svc := vedbm.New(sess)
 	reqTags := &vedbm.TagForCreateDBInstanceInput{
-		Key:   volcengine.String("opencoze"),
+		Key:   volcengine.String("newcoze"),
 		Value: volcengine.String("1"),
 	}
 
@@ -140,7 +140,7 @@ func CreateMySQLWhiteList(mysqlInstanceID, ts string) (string, error) {
 	svc := vedbm.New(sess)
 	createAllowListInput := &vedbm.CreateAllowListInput{
 		AllowList:     volcengine.String("172.16.0.0/12"),
-		AllowListName: volcengine.String("opencoze-mysql-" + ts),
+		AllowListName: volcengine.String("newcoze-mysql-" + ts),
 		ProjectName:   volcengine.String(projectName),
 	}
 

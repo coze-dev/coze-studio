@@ -19,8 +19,8 @@ import { useState, type CSSProperties } from 'react';
 
 import useResizeObserver from 'use-resize-observer';
 import cls from 'classnames';
-import { type ILevelSegment } from '@coze-data/knowledge-stores';
-import { I18n } from '@coze-arch/i18n';
+import { type ILevelSegment } from '@newcoze-data/knowledge-stores';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozArrowRight } from '@coze-arch/coze-design/icons';
 import { IconButton, Toast } from '@coze-arch/coze-design';
 

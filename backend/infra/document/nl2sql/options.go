@@ -16,7 +16,7 @@
 
 package nl2sql
 
-import "github.com/coze-dev/coze-studio/backend/bizpkg/llm/modelbuilder"
+import "github.com/newcoze/newcoze/backend/bizpkg/llm/modelbuilder"
 
 type Option func(o *Options)
 

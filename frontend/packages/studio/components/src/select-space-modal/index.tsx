@@ -17,9 +17,9 @@
 import { useState, type PropsWithChildren, useEffect, useRef } from 'react';
 
 import classNames from 'classnames';
-import { I18n } from '@coze-arch/i18n';
-import { BotPageFromEnum } from '@coze-arch/bot-typings/common';
-import { useSpaceList, useSpaceStore } from '@coze-arch/bot-studio-store';
+import { I18n } from '@newcoze-arch/i18n';
+import { BotPageFromEnum } from '@newcoze-arch/bot-typings/common';
+import { useSpaceList, useSpaceStore } from '@newcoze-arch/bot-studio-store';
 import {
   UIModal,
   UITag,
@@ -27,12 +27,12 @@ import {
   Avatar,
   UIFormSelect,
   Banner,
-} from '@coze-arch/bot-semi';
-import { type BotSpace, SpaceType } from '@coze-arch/bot-api/developer_api';
-import { usePageRuntimeStore } from '@coze-studio/bot-detail-store/page-runtime';
-import { useBotSkillStore } from '@coze-studio/bot-detail-store/bot-skill';
-import { IconTeamDefault, IconWarningInfo } from '@coze-arch/bot-icons';
-import { botInputLengthService } from '@coze-agent-ide/bot-input-length-limit';
+} from '@newcoze-arch/bot-semi';
+import { type BotSpace, SpaceType } from '@newcoze-arch/bot-api/developer_api';
+import { usePageRuntimeStore } from '@newcoze/bot-detail-store/page-runtime';
+import { useBotSkillStore } from '@newcoze/bot-detail-store/bot-skill';
+import { IconTeamDefault, IconWarningInfo } from '@newcoze-arch/bot-icons';
+import { botInputLengthService } from '@newcoze-agent-ide/bot-input-length-limit';
 
 import { InputWithCountField } from '../input-with-count';
 

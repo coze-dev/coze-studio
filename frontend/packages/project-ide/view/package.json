@@ -1,5 +1,5 @@
 {
-  "name": "@coze-project-ide/view",
+  "name": "@newcoze-project-ide/view",
   "version": "0.0.1",
   "author": "chenjiawei.inizio@bytedance.com",
   "main": "./src/index.ts",
@@ -16,7 +16,7 @@
     "watch": "npm run build:fast -- --dts-resolve --watch --ignore-watch dist"
   },
   "dependencies": {
-    "@coze-project-ide/core": "workspace:*",
+    "@newcoze-project-ide/core": "workspace:*",
     "@flowgram-adapter/common": "workspace:*",
     "@vscode/codicons": "*",
     "clsx": "^1.2.1",
@@ -27,8 +27,8 @@
     "react-error-boundary": "^4.1.2"
   },
   "devDependencies": {
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
     "@types/lodash": "^4.17.28",
     "@types/node": "^18.19.130",
     "@types/react": "18.3.33",

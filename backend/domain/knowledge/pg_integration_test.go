@@ -25,9 +25,9 @@ import (
 	"gorm.io/gorm"
 	"gorm.io/gorm/clause"
 
-	"github.com/coze-dev/coze-studio/backend/domain/knowledge/internal/dal/model"
-	"github.com/coze-dev/coze-studio/backend/domain/knowledge/internal/dal/query"
-	"github.com/coze-dev/coze-studio/backend/infra/orm/impl/postgres"
+	"github.com/newcoze/newcoze/backend/domain/knowledge/internal/dal/model"
+	"github.com/newcoze/newcoze/backend/domain/knowledge/internal/dal/query"
+	"github.com/newcoze/newcoze/backend/infra/orm/impl/postgres"
 )
 
 func openPG(t *testing.T) *gorm.DB {

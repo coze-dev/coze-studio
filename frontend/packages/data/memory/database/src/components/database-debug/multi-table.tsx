@@ -19,14 +19,14 @@ import { TabPane, Tabs, Typography, Divider } from '@coze-arch/coze-design';
 
 const { Text } = Typography;
 
-import { BotE2e } from '@coze-data/e2e';
+import { BotE2e } from '@newcoze-data/e2e';
 
 import ResetBtn from './table/reset-btn';
 import { DataTable, type DataTableRef } from './table';
 
 import s from './index.module.less';
 
-import type { DatabaseInfo, DatabaseList } from '@coze-studio/bot-detail-store';
+import type { DatabaseInfo, DatabaseList } from '@newcoze/bot-detail-store';
 
 import {
   forwardRef,

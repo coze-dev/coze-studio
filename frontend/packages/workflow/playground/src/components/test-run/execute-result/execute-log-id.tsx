@@ -15,10 +15,10 @@
  */
 
 import copy from 'copy-to-clipboard';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozCopy } from '@coze-arch/coze-design/icons';
 import { Typography, Toast } from '@coze-arch/coze-design';
-import { UIIconButton } from '@coze-arch/bot-semi';
+import { UIIconButton } from '@newcoze-arch/bot-semi';
 
 import { useExecStateEntity } from '../../../hooks';
 

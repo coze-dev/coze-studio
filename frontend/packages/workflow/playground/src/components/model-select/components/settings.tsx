@@ -18,12 +18,12 @@
 import React, { Suspense, lazy } from 'react';
 
 import { InputNumber, Tooltip } from '@coze-arch/coze-design';
-import { Slider } from '@coze-arch/bot-semi';
-import { IconInfo } from '@coze-arch/bot-icons';
+import { Slider } from '@newcoze-arch/bot-semi';
+import { IconInfo } from '@newcoze-arch/bot-icons';
 
 import styles from '../index.module.less';
 const LazyMdbox = lazy(async () => {
-  const { MdBoxLazy } = await import('@coze-arch/bot-md-box-adapter/lazy');
+  const { MdBoxLazy } = await import('@newcoze-arch/bot-md-box-adapter/lazy');
   return {
     default: MdBoxLazy,
   };

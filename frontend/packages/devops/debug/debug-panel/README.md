@@ -1,4 +1,4 @@
-# @coze-devops/debug-panel
+# @newcoze-devops/debug-panel
 
 > Project template for react component with storybook.
 

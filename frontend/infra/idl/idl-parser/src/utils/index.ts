@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { logger } from '@coze-arch/rush-logger';
+import { logger } from '@newcoze-arch/rush-logger';
 
 export const logAndThrowError = (logMessage: string, errorMessage?: string) => {
   logger.error(logMessage);

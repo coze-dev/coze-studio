@@ -48,7 +48,7 @@ export const useNodeRenderData = () => {
 
   return {
     ...nodeRenderData,
-    expanded: true, // Coze V2 has no node folding
+    expanded: true, // Newcoze V2 has no node folding
     toggleNodeExpand: initialRenderData.toggleExpand.bind(initialRenderData),
   };
 };

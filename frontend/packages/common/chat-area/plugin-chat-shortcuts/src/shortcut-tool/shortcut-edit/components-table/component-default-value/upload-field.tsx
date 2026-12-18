@@ -14,6 +14,6 @@
  * limitations under the License.
  */
 
-import { UIInput } from '@coze-arch/bot-semi';
+import { UIInput } from '@newcoze-arch/bot-semi';
 
 export const UploadField = () => <UIInput disabled />;

@@ -20,12 +20,12 @@ import { useShallow } from 'zustand/react/shallow';
 import {
   DotStatus,
   useGenerateImageStore,
-} from '@coze-studio/bot-detail-store';
-import { I18n } from '@coze-arch/i18n';
-import { UIModal } from '@coze-arch/bot-semi';
-import { type BackgroundImageInfo } from '@coze-arch/bot-api/developer_api';
-import { useBackgroundContent } from '@coze-agent-ide/chat-background-shared';
-import { BackgroundConfigContent } from '@coze-agent-ide/chat-background-config-content-adapter';
+} from '@newcoze/bot-detail-store';
+import { I18n } from '@newcoze-arch/i18n';
+import { UIModal } from '@newcoze-arch/bot-semi';
+import { type BackgroundImageInfo } from '@newcoze-arch/bot-api/developer_api';
+import { useBackgroundContent } from '@newcoze-agent-ide/chat-background-shared';
+import { BackgroundConfigContent } from '@newcoze-agent-ide/chat-background-config-content-adapter';
 
 import s from './index.module.less';
 export interface UseChatBackgroundUploaderProps {

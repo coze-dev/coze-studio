@@ -17,12 +17,12 @@
 import { type FC, type ReactNode } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
-import { I18n } from '@coze-arch/i18n';
-import { Popover } from '@coze-arch/bot-semi';
-import { CollapsibleIconButton } from '@coze-studio/components/collapsible-icon-button';
-import { InputSlider } from '@coze-studio/components';
-import { useModelStore } from '@coze-studio/bot-detail-store/model';
-import { ModelFormItem } from '@coze-agent-ide/model-manager';
+import { I18n } from '@newcoze-arch/i18n';
+import { Popover } from '@newcoze-arch/bot-semi';
+import { CollapsibleIconButton } from '@newcoze/components/collapsible-icon-button';
+import { InputSlider } from '@newcoze/components';
+import { useModelStore } from '@newcoze/bot-detail-store/model';
+import { ModelFormItem } from '@newcoze-agent-ide/model-manager';
 import { IconCozChatSetting } from '@coze-arch/coze-design/icons';
 
 const DialogueConfig: FC<{ tips: ReactNode }> = ({ tips }) => {

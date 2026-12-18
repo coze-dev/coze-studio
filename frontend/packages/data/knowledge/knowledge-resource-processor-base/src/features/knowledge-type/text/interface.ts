@@ -17,14 +17,14 @@
 import {
   type UploadBaseAction,
   type UploadBaseState,
-} from '@coze-data/knowledge-resource-processor-core';
+} from '@newcoze-data/knowledge-resource-processor-core';
 import {
   type DocumentInfo,
   type IndexStrategy,
   type ParsingStrategy,
   type StorageLocation,
   type OpenSearchConfig,
-} from '@coze-arch/idl/knowledge';
+} from '@newcoze-arch/idl/knowledge';
 
 import type { SegmentMode, CustomSegmentRule } from '@/types';
 

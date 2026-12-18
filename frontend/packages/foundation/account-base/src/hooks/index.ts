@@ -45,7 +45,7 @@ export const useUserInfo = () => useUserStore(state => state.userInfo);
  */
 export const useHasError = () => useUserStore(state => state.hasError);
 
-const currentUidLSKey = 'coze_current_uid';
+const currentUidLSKey = 'newcoze_current_uid';
 /**
  * It is used to detect logout events that occur under other tabs when multiple tabs are opened and trigger a prompt at the current time
  * @Param alert trigger prompt specific implementation

@@ -16,7 +16,7 @@
 
 import { useEffect, useState } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Tooltip } from '@coze-arch/coze-design';
 import {
   usePlayground,
@@ -28,7 +28,7 @@ import {
   MousePadSelector,
   getPreferInteractiveType,
   // setPreferInteractiveType,
-} from '@coze-common/mouse-pad-selector';
+} from '@newcoze-common/mouse-pad-selector';
 
 export enum EditorCursorState {
   GRAB = 'GRAB',

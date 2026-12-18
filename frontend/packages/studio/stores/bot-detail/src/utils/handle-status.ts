@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type Branch, type Committer } from '@coze-arch/bot-api/developer_api';
+import { type Branch, type Committer } from '@newcoze-arch/bot-api/developer_api';
 
 import { useCollaborationStore } from '../store/collaboration';
 

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { PromptType } from '@coze-arch/idl/developer_api';
+import { PromptType } from '@newcoze-arch/idl/developer_api';
 
 import {
   getDefaultPersonaStore,

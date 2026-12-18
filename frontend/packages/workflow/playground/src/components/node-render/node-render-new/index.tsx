@@ -15,8 +15,8 @@
  */
 
 import cx from 'classnames';
-import { useWorkflowNode } from '@coze-workflow/base';
-import { ErrorBoundary, logger } from '@coze-arch/logger';
+import { useWorkflowNode } from '@newcoze-workflow/base';
+import { ErrorBoundary, logger } from '@newcoze-arch/logger';
 import {
   useNodeRender,
   type WorkflowNodeRenderProps,

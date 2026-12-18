@@ -20,13 +20,13 @@ import { create } from 'zustand';
 import { nanoid } from 'nanoid';
 import { produce } from 'immer';
 import { type Conversation, type CozeAPI } from '@coze/api';
-import { type ShortCutCommand } from '@coze-common/chat-area-plugins-chat-shortcuts';
-import { type MixInitResponse } from '@coze-common/chat-area';
+import { type ShortCutCommand } from '@newcoze-common/chat-area-plugins-chat-shortcuts';
+import { type MixInitResponse } from '@newcoze-common/chat-area';
 
 import { type SDKInitError } from '@/util/error';
 import { getStorageKey, LocalStorageKey, storageUtil } from '@/util';
 import { type OpenUserInfo } from '@/types/user';
-import { EInputMode, type CozeChatConfig } from '@/types/props';
+import { EInputMode, type NewcozeChatConfig } from '@/types/props';
 import { AuthType } from '@/types/client';
 
 type ErrorState = boolean | SDKInitError;
@@ -57,7 +57,7 @@ export interface ChatState {
     isLargeWidth: boolean;
   };
   conversations: Conversation[];
-  cozeApi?: CozeAPI;
+  newcozeApi?: CozeAPI;
   hasRefusedCallByUser?: boolean;
 }
 
@@ -97,7 +97,7 @@ export interface ChatAction {
     conversations: Conversation[],
     operate: 'replace' | 'add' | 'remove' | 'update',
   ) => void;
-  setCozeApi: (cozeApi: CozeAPI) => void;
+  setNewcozeApi: (newcozeApi: CozeAPI) => void;
 }
 export type ChatStateAction = ChatState & ChatAction;
 
@@ -114,7 +114,7 @@ const getDefaultUserInfo = (userInfo?: OpenUserInfo) => {
 };
 
 export const createChatStore = (
-  chatConfig: CozeChatConfig,
+  chatConfig: NewcozeChatConfig,
   userInfo?: OpenUserInfo,
 ) => {
   const isNeedToken = chatConfig?.auth?.type === AuthType.TOKEN;
@@ -131,7 +131,7 @@ export const createChatStore = (
         initError: false,
         voiceInfoList: [],
         lastGroupFeedbackInfo: {
-          cozeApiMessageId: '',
+          newcozeApiMessageId: '',
           isShowCustomPanel: false,
         },
         backgroundInfo: {},
@@ -140,7 +140,7 @@ export const createChatStore = (
         feedbackInfo: {},
         currentConversationInfo: undefined,
         conversations: [],
-        cozeApi: undefined,
+        newcozeApi: undefined,
         hasRefusedCallByUser: false,
         setHasRefusedCallByUser: (hasRefusedCallByUser: boolean) => {
           set(
@@ -274,13 +274,13 @@ export const createChatStore = (
             currentConversationInfo,
             updateCurrentConversationInfo,
             updateConversations,
-            cozeApi,
+            newcozeApi,
           } = get();
           if (!currentConversationInfo || currentConversationInfo.name) {
             return Promise.resolve(false);
           }
           try {
-            const res = (await cozeApi?.put(
+            const res = (await newcozeApi?.put(
               `/v1/conversations/${currentConversationInfo.id}`,
               {
                 name,
@@ -335,17 +335,17 @@ export const createChatStore = (
             }),
           );
         },
-        setCozeApi: (cozeApi: CozeAPI) => {
+        setNewcozeApi: (newcozeApi: CozeAPI) => {
           set(
             produce<ChatStateAction>(s => {
-              s.cozeApi = cozeApi;
+              s.newcozeApi = newcozeApi;
             }),
           );
         },
       })),
       {
         enabled: IS_DEV_MODE,
-        name: 'CozeChatApp.global',
+        name: 'NewcozeChatApp.global',
       },
     ),
   );

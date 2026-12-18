@@ -1,10 +1,10 @@
-# @coze-studio/uploader-adapter
+# @newcoze/uploader-adapter
 
 uploader adapter
 
 ## Overview
 
-This package is part of the Coze Studio monorepo and provides utilities functionality. It serves as a core component in the Coze ecosystem.
+This package is part of the Newcoze monorepo and provides utilities functionality. It serves as a core component in the Newcoze ecosystem.
 
 ## Getting Started
 
@@ -15,7 +15,7 @@ Add this package to your `package.json`:
 ```json
 {
   "dependencies": {
-    "@coze-studio/uploader-adapter": "workspace:*"
+    "@newcoze/uploader-adapter": "workspace:*"
   }
 }
 ```
@@ -29,7 +29,7 @@ rush update
 ### Usage
 
 ```typescript
-import { /* exported functions/components */ } from '@coze-studio/uploader-adapter';
+import { /* exported functions/components */ } from '@newcoze/uploader-adapter';
 
 // Example usage
 // TODO: Add specific usage examples
@@ -37,7 +37,7 @@ import { /* exported functions/components */ } from '@coze-studio/uploader-adapt
 
 ## Features
 
-- Core functionality for Coze Studio
+- Core functionality for Newcoze
 - TypeScript support
 - Modern ES modules
 
@@ -62,7 +62,7 @@ This package is built with:
 
 ## Contributing
 
-This package is part of the Coze Studio monorepo. Please follow the monorepo contribution guidelines.
+This package is part of the Newcoze monorepo. Please follow the monorepo contribution guidelines.
 
 ## License
 

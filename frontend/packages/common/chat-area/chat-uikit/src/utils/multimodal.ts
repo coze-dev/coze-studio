@@ -22,7 +22,7 @@ import {
   type TextMixItem,
   type FileModel,
   type FileMixItem,
-} from '@coze-common/chat-core/message/types';
+} from '@newcoze-common/chat-core/message/types';
 
 export const isMultimodalContentListLike = (
   value: unknown,

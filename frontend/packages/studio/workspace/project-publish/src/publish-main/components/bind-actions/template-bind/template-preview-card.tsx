@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-import { AvatarName } from '@coze-studio/components';
-import { type UserInfo } from '@coze-arch/idl/product_api';
-import { I18n } from '@coze-arch/i18n';
+import { AvatarName } from '@newcoze/components';
+import { type UserInfo } from '@newcoze-arch/idl/product_api';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozImage } from '@coze-arch/coze-design/icons';
 import { Image, Typography } from '@coze-arch/coze-design';
 

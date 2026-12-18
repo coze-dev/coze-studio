@@ -17,7 +17,7 @@
 import {
   type SettingOnErrorValue,
   useTimeoutConfig,
-} from '@coze-workflow/nodes';
+} from '@newcoze-workflow/nodes';
 
 /**
  * Whether to expand

@@ -18,7 +18,7 @@
 import { set } from 'lodash-es';
 import { inject, injectable } from 'inversify';
 import { type WorkflowJSON } from '@flowgram-adapter/free-layout-editor';
-import { PUBLIC_SPACE_ID } from '@coze-workflow/base/constants';
+import { PUBLIC_SPACE_ID } from '@newcoze-workflow/base/constants';
 import {
   workflowApi,
   WorkflowMode,
@@ -31,10 +31,10 @@ import {
   type WorkflowNodeTypeData,
   type WorkflowNodeDebugV2Request,
   VCSCanvasType,
-} from '@coze-workflow/base/api';
-import { reporter } from '@coze-arch/logger';
-import { getFlags } from '@coze-arch/bot-flags';
-import { type PublishWorkflowRequest } from '@coze-arch/bot-api/workflow_api';
+} from '@newcoze-workflow/base/api';
+import { reporter } from '@newcoze-arch/logger';
+import { getFlags } from '@newcoze-arch/bot-flags';
+import { type PublishWorkflowRequest } from '@newcoze-arch/bot-api/workflow_api';
 
 enum MockTrafficEnabled {
   DISABLE = 0,

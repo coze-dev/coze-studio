@@ -14,12 +14,12 @@
  * limitations under the License.
  */
 
-import { type ShortCutCommand } from '@coze-agent-ide/tool-config';
+import { type ShortCutCommand } from '@newcoze-agent-ide/tool-config';
 import {
   type SendMessageOptions,
   type TextAndFileMixMessageProps,
   type TextMessageProps,
-} from '@coze-common/chat-core';
+} from '@newcoze-common/chat-core';
 
 export interface ChatShortCutBarProps {
   shortcuts: ShortCutCommand[]; // Currently supports two shortcuts

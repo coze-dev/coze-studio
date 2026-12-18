@@ -1,4 +1,4 @@
-# @coze-studio/mockset-editor
+# @newcoze/mockset-editor
 
 > Project template for react component with storybook.
 

@@ -23,21 +23,21 @@ import {
 } from 'react';
 
 import cs from 'classnames';
-import { useDnDSortableItem } from '@coze-studio/components/sortable-list-hooks';
-import { type OnMove } from '@coze-studio/components';
-import { I18n } from '@coze-arch/i18n';
+import { useDnDSortableItem } from '@newcoze/components/sortable-list-hooks';
+import { type OnMove } from '@newcoze/components';
+import { I18n } from '@newcoze-arch/i18n';
 import { Switch } from '@coze-arch/coze-design';
-import { type TooltipProps } from '@coze-arch/bot-semi/Tooltip';
+import { type TooltipProps } from '@newcoze-arch/bot-semi/Tooltip';
 import {
   type ColumnProps,
   type TableComponents,
-} from '@coze-arch/bot-semi/Table';
-import { Form, IconButton, Tooltip } from '@coze-arch/bot-semi';
-import { IconShortcutTrash, IconSvgShortcutDrag } from '@coze-arch/bot-icons';
+} from '@newcoze-arch/bot-semi/Table';
+import { Form, IconButton, Tooltip } from '@newcoze-arch/bot-semi';
+import { IconShortcutTrash, IconSvgShortcutDrag } from '@newcoze-arch/bot-icons';
 import {
   shortcut_command,
   type ToolInfo,
-} from '@coze-arch/bot-api/playground_api';
+} from '@newcoze-arch/bot-api/playground_api';
 
 import { type UploadItemType } from '../../../utils/file-const';
 import { type ComponentsWithId } from './types';

@@ -1,4 +1,4 @@
--- Coze Studio PostgreSQL infrastructure schema
+-- Newcoze PostgreSQL infrastructure schema
 -- Replaces MQ (sys_event_queue), Redis cache (sys_kv_cache), Redis ID generator
 -- (sys_id_segment), Milvus + Elasticsearch knowledge index (sys_knowledge_chunks).
 -- Default embedding dimension: 1536 (adjust to match the embedding model).
@@ -94,7 +94,7 @@ CREATE INDEX IF NOT EXISTS idx_project_draft_space_update
     ON project_draft (space_id, update_time_ms DESC);
 CREATE INDEX IF NOT EXISTS idx_project_draft_owner ON project_draft (owner_id);
 
-CREATE TABLE IF NOT EXISTS coze_resource (
+CREATE TABLE IF NOT EXISTS newcoze_resource (
     res_id BIGINT PRIMARY KEY,
     res_type INT NOT NULL DEFAULT 0,
     res_sub_type INT,
@@ -109,8 +109,8 @@ CREATE TABLE IF NOT EXISTS coze_resource (
     publish_time_ms BIGINT NOT NULL DEFAULT 0,
     updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
 );
-CREATE INDEX IF NOT EXISTS idx_coze_resource_name_trgm
-    ON coze_resource USING GIN (name gin_trgm_ops);
-CREATE INDEX IF NOT EXISTS idx_coze_resource_space
-    ON coze_resource (space_id, app_id, res_type, update_time_ms DESC);
-CREATE INDEX IF NOT EXISTS idx_coze_resource_owner ON coze_resource (owner_id);
+CREATE INDEX IF NOT EXISTS idx_newcoze_resource_name_trgm
+    ON newcoze_resource USING GIN (name gin_trgm_ops);
+CREATE INDEX IF NOT EXISTS idx_newcoze_resource_space
+    ON newcoze_resource (space_id, app_id, res_type, update_time_ms DESC);
+CREATE INDEX IF NOT EXISTS idx_newcoze_resource_owner ON newcoze_resource (owner_id);

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { exhaustiveCheckSimple } from '@coze-common/chat-area-utils';
+import { exhaustiveCheckSimple } from '@newcoze-common/chat-area-utils';
 
 import { type MessageBoxInnerVariantProps } from '../../../variants/message-box-inner-variants';
 import { type MessageBoxTheme } from './type';

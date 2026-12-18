@@ -15,7 +15,7 @@
  */
 
 import { get } from 'lodash-es';
-import { StandardNodeType } from '@coze-workflow/base';
+import { StandardNodeType } from '@newcoze-workflow/base';
 
 import {
   type UnionNodeTemplate,

@@ -44,10 +44,10 @@ import {
   DataTypeSelect,
   getDataTypeOptions,
   getDataTypeText,
-} from '@coze-data/utils';
-import { OptType } from '@coze-data/knowledge-resource-processor-core';
-import { KnowledgeE2e } from '@coze-data/e2e';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-data/utils';
+import { OptType } from '@newcoze-data/knowledge-resource-processor-core';
+import { KnowledgeE2e } from '@newcoze-data/e2e';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozInfoCircle,
   IconCozTrashCan,
@@ -59,11 +59,11 @@ import {
   Checkbox,
   type CheckboxProps,
 } from '@coze-arch/coze-design';
-import { type ColumnProps, type TableProps } from '@coze-arch/bot-semi/Table';
-import { UIButton, Typography } from '@coze-arch/bot-semi';
-import { IconDragOutlined } from '@coze-arch/bot-icons';
-import { type DocTableColumn } from '@coze-arch/bot-api/memory';
-import { ColumnType } from '@coze-arch/bot-api/knowledge';
+import { type ColumnProps, type TableProps } from '@newcoze-arch/bot-semi/Table';
+import { UIButton, Typography } from '@newcoze-arch/bot-semi';
+import { IconDragOutlined } from '@newcoze-arch/bot-icons';
+import { type DocTableColumn } from '@newcoze-arch/bot-api/memory';
+import { ColumnType } from '@newcoze-arch/bot-api/knowledge';
 
 import { type IValidateRes, validateField, useOptFromQuery } from '@/utils';
 import { type TableItem } from '@/types/table';
@@ -222,7 +222,7 @@ const InputRender = ({
 };
 
 // TODO to be solved
-// eslint-disable-next-line @coze-arch/max-line-per-function
+// eslint-disable-next-line @newcoze-arch/max-line-per-function
 export const TableStructure: React.FC<TableStructureProps> = ({
   data = [],
   setData,

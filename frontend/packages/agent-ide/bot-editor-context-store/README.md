@@ -1,4 +1,4 @@
-# @coze-agent-ide/bot-editor-context-store
+# @newcoze-agent-ide/bot-editor-context-store
 
 限定在 bot 编辑页面 context 的 store。通过 react context 下发。
 

@@ -18,12 +18,12 @@ import { useMemo, useRef } from 'react';
 
 import cls from 'classnames';
 import { useSize } from 'ahooks';
-import { useMessageBoxContext } from '@coze-common/chat-area';
+import { useMessageBoxContext } from '@newcoze-common/chat-area';
 import {
   ActionBarHoverContainer,
   CopyTextMessage,
   QuoteMessage,
-} from '@coze-common/chat-answer-action';
+} from '@newcoze-common/chat-answer-action';
 
 import { useChatAppProps } from '@/components/studio-open-chat/store';
 
@@ -67,7 +67,7 @@ const UIKitMessageBoxHoverSlotContent = () => {
   const { width: actionBarSize } = useSize(actionBarRef) || {};
   const actionBarLeft = useMemo(() => {
     let containerSize = actionBarRef.current?.closest(
-      '.coze-chat-hover-message-wrapper',
+      '.newcoze-chat-hover-message-wrapper',
     )?.clientWidth;
 
     if (containerSize && isMultiMessage) {

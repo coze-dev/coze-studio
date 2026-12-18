@@ -17,8 +17,8 @@
 import {
   type FooterControlsProps,
   type UploadConfig,
-} from '@coze-data/knowledge-resource-processor-core';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-data/knowledge-resource-processor-core';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { useImageDisplayAnnotationStepCheck } from '@/hooks/common';
 import { UploadFooter } from '@/components';

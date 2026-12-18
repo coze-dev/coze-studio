@@ -17,9 +17,9 @@
 import React from 'react';
 
 import classNames from 'classnames';
-import { PublicScopeProvider } from '@coze-workflow/variable';
-import { useNodeTestId } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+import { PublicScopeProvider } from '@newcoze-workflow/variable';
+import { useNodeTestId } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozImport } from '@coze-arch/coze-design/icons';
 import { IconButton, Tooltip } from '@coze-arch/coze-design';
 

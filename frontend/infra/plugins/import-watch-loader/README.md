@@ -1,10 +1,10 @@
-# @coze-arch/import-watch-loader
+# @newcoze-arch/import-watch-loader
 
-A architecture package for the Coze Studio monorepo
+A architecture package for the Newcoze monorepo
 
 ## Overview
 
-This package is part of the Coze Studio monorepo and provides architecture functionality. It serves as a core component in the Coze ecosystem.
+This package is part of the Newcoze monorepo and provides architecture functionality. It serves as a core component in the Newcoze ecosystem.
 
 ## Getting Started
 
@@ -15,7 +15,7 @@ Add this package to your `package.json`:
 ```json
 {
   "dependencies": {
-    "@coze-arch/import-watch-loader": "workspace:*"
+    "@newcoze-arch/import-watch-loader": "workspace:*"
   }
 }
 ```
@@ -29,7 +29,7 @@ rush update
 ### Usage
 
 ```typescript
-import { /* exported functions/components */ } from '@coze-arch/import-watch-loader';
+import { /* exported functions/components */ } from '@newcoze-arch/import-watch-loader';
 
 // Example usage
 // TODO: Add specific usage examples
@@ -37,7 +37,7 @@ import { /* exported functions/components */ } from '@coze-arch/import-watch-loa
 
 ## Features
 
-- Core functionality for Coze Studio
+- Core functionality for Newcoze
 - TypeScript support
 - Modern ES modules
 
@@ -56,7 +56,7 @@ This package is built with:
 
 ## Contributing
 
-This package is part of the Coze Studio monorepo. Please follow the monorepo contribution guidelines.
+This package is part of the Newcoze monorepo. Please follow the monorepo contribution guidelines.
 
 ## License
 

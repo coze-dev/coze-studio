@@ -15,8 +15,8 @@
  */
 
 import { injectable } from 'inversify';
-import { StandardNodeType } from '@coze-workflow/base/types';
-import { I18n } from '@coze-arch/i18n';
+import { StandardNodeType } from '@newcoze-workflow/base/types';
+import { I18n } from '@newcoze-arch/i18n';
 
 import {
   EncapsulateValidateErrorCode,

@@ -18,10 +18,10 @@ import {
   type BindConnectorResponse,
   type GetBindConnectorConfigResponse,
   type SaveBindConnectorConfigResponse,
-} from '@coze-arch/idl/developer_api';
-import { I18n } from '@coze-arch/i18n';
-import { Form, Typography } from '@coze-arch/bot-semi';
-import { type ApiError } from '@coze-arch/bot-http';
+} from '@newcoze-arch/idl/developer_api';
+import { I18n } from '@newcoze-arch/i18n';
+import { Form, Typography } from '@newcoze-arch/bot-semi';
+import { type ApiError } from '@newcoze-arch/bot-http';
 
 import styles from './index.module.less';
 

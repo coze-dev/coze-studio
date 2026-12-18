@@ -17,7 +17,7 @@
 import {
   type FetchSteamConfig,
   FetchStreamErrorCode,
-} from '@coze-arch/fetch-stream';
+} from '@newcoze-arch/fetch-stream';
 
 import { type FetchDataHelper } from '../utils';
 import { type HttpChunkEvents } from '../events/http-chunk-events';

@@ -20,7 +20,7 @@ import { Helmet } from 'react-helmet';
 import React, { PropsWithChildren, useContext } from 'react';
 
 import classNames from 'classnames';
-import { type I18nContext, i18nContext } from '@coze-arch/i18n/i18n-provider';
+import { type I18nContext, i18nContext } from '@newcoze-arch/i18n/i18n-provider';
 
 import UIHeader, { UIHeaderProps } from '../ui-header';
 import UIFooter, { UIFooterProps } from '../ui-footer';

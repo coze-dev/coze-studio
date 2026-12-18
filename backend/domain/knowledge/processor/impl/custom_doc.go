@@ -17,8 +17,8 @@
 package impl
 
 import (
-	"github.com/coze-dev/coze-studio/backend/infra/storage"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/infra/storage"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
 )
 
 // Create a document after the user enters custom content

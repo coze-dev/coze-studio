@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { REPORT_EVENTS as ReportEventNames } from '@coze-arch/report-events';
-import { CustomError } from '@coze-arch/bot-error';
+import { REPORT_EVENTS as ReportEventNames } from '@newcoze-arch/report-events';
+import { CustomError } from '@newcoze-arch/bot-error';
 
 function getBase64(file: Blob): Promise<string> {
   return new Promise((resolve, reject) => {

@@ -16,7 +16,7 @@
 
 import { describe, it, expect, vi } from 'vitest';
 import { renderHook } from '@testing-library/react-hooks';
-import { SpaceRoleType } from '@coze-arch/idl/developer_api';
+import { SpaceRoleType } from '@newcoze-arch/idl/developer_api';
 
 import { ESpacePermisson } from '../../src/space/constants';
 

@@ -17,13 +17,13 @@
 import { type MouseEvent, type CSSProperties } from 'react';
 
 import cls from 'classnames';
-import { I18n } from '@coze-arch/i18n';
-import { Tooltip, Typography } from '@coze-arch/bot-semi';
+import { I18n } from '@newcoze-arch/i18n';
+import { Tooltip, Typography } from '@newcoze-arch/bot-semi';
 import {
   IconDeleteOutline,
   IconEdit,
   IconWarningInfo,
-} from '@coze-arch/bot-icons';
+} from '@newcoze-arch/bot-icons';
 
 import { type TestsetData } from '../../types';
 

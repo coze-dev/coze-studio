@@ -20,8 +20,8 @@ import { extractEnvValue } from './utils/config-helper';
 import { volcanoConfigs } from './configs/volcano';
 
 const domainMap = {
-  DOMAIN_RELEASE_CN: 'www.coze.cn',
-  DOMAIN_RELEASE_OVERSEA: 'www.coze.com',
+  DOMAIN_RELEASE_CN: 'www.newcoze.com',
+  DOMAIN_RELEASE_OVERSEA: 'www.newcoze.com',
 };
 
 const APP_ID = extractEnvValue<number>({
@@ -71,16 +71,16 @@ const FLOW_BRAND_NAME = extractEnvValue<string>({
 
 const BOT_BRAND_NAME = extractEnvValue<string>({
   cn: {
-    boe: '扣子',
-    inhouse: '扣子',
-    release: '扣子',
+    boe: '纽扣',
+    inhouse: '纽扣',
+    release: '纽扣',
   },
   sg: {
-    inhouse: 'Coze',
-    release: 'Coze',
+    inhouse: 'Newcoze',
+    release: 'Newcoze',
   },
   va: {
-    release: 'Coze',
+    release: 'Newcoze',
   },
 });
 
@@ -390,7 +390,7 @@ export const SAMI_WS_ORIGIN = extractEnvValue<string>({
   },
 });
 
-export const COZE_API_TTS_BASE_URL = extractEnvValue<string>({
+export const NEWCOZE_API_TTS_BASE_URL = extractEnvValue<string>({
   cn: {
     boe: '',
     inhouse: '',
@@ -420,7 +420,7 @@ export const SAMI_CHAT_WS_URL = extractEnvValue<string>({
   },
 });
 
-export const COZE_FEISHU_APP = extractEnvValue<string>({
+export const NEWCOZE_FEISHU_APP = extractEnvValue<string>({
   cn: {
     boe: '',
     inhouse: '',
@@ -435,7 +435,7 @@ export const COZE_FEISHU_APP = extractEnvValue<string>({
   },
 });
 
-export const COZE_LARK_APP = extractEnvValue<string>({
+export const NEWCOZE_LARK_APP = extractEnvValue<string>({
   cn: {
     boe: '',
     inhouse: '',
@@ -452,10 +452,10 @@ export const COZE_LARK_APP = extractEnvValue<string>({
 
 const legalEnvs = {
   TERMS_OF_SERVICE:
-    'https://www.coze.com/docs/guides/terms_of_service?_lang=en',
-  PRIVATE_POLICY: 'https://www.coze.com/docs/guides/policy?_lang=en',
-  CN_TERMS_OF_SERVICE: 'https://www.coze.cn/docs/guides/terms-of-service',
-  CN_PRIVATE_POLICY: 'https://www.coze.cn/docs/guides/privacy',
+    'https://www.newcoze.com/docs/guides/terms_of_service?_lang=en',
+  PRIVATE_POLICY: 'https://www.newcoze.com/docs/guides/policy?_lang=en',
+  CN_TERMS_OF_SERVICE: 'https://www.newcoze.com/docs/guides/terms-of-service',
+  CN_PRIVATE_POLICY: 'https://www.newcoze.com/docs/guides/privacy',
   VOLC_TERMS_OF_SERVICE: 'https://www.volcengine.com/docs/6256/64903',
   VOLC_PRIVATE_POLICY: 'https://www.volcengine.com/docs/6256/64902',
 };
@@ -469,11 +469,11 @@ const FEEL_GOOD_HOST = extractEnvValue<string>({
     release: '',
   },
   sg: {
-    inhouse: 'survey.coze.com',
-    release: 'survey.coze.com',
+    inhouse: 'survey.newcoze.com',
+    release: 'survey.newcoze.com',
   },
   va: {
-    release: 'survey.coze.com',
+    release: 'survey.newcoze.com',
   },
 });
 const feelGoodEnvs = {
@@ -615,18 +615,18 @@ const FORNAX_DOMAIN = extractEnvValue<string | null>({
   },
 });
 
-const COZE_DOMAIN = extractEnvValue<string | null>({
+const NEWCOZE_DOMAIN = extractEnvValue<string | null>({
   cn: {
     boe: '',
     inhouse: '',
-    release: 'www.coze.cn',
+    release: 'www.newcoze.com',
   },
   sg: {
     inhouse: '',
-    release: 'www.coze.com',
+    release: 'www.newcoze.com',
   },
   va: {
-    release: 'www.coze.com',
+    release: 'www.newcoze.com',
   },
 });
 
@@ -661,13 +661,13 @@ export const configs = {
   OPEN_WEB_SDK_BOT_ID,
   OPEN_DOCS_APP_ID,
   OPEN_DOCS_LIB_ID,
-  COZE_FEISHU_APP,
-  COZE_LARK_APP,
+  NEWCOZE_FEISHU_APP,
+  NEWCOZE_LARK_APP,
   PLUGIN_IDE_EDITION,
   EMBEDDED_PAGE_URL,
   SOCIAL_SCENE_FRONTIER_SERVICE_KEY,
   CUSTOM_PLAT_APPLY_PUBLIC_PLAT_FORM_LINK,
-  COZE_API_TTS_BASE_URL,
+  NEWCOZE_API_TTS_BASE_URL,
   FORNAX_DOMAIN,
-  COZE_DOMAIN,
+  NEWCOZE_DOMAIN,
 };

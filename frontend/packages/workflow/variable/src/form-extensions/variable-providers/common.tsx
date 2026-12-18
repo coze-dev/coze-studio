@@ -16,7 +16,7 @@
 
 import { uniqBy } from 'lodash-es';
 import { type PropertyJSON } from '@flowgram-adapter/free-layout-editor';
-import { type RefExpression } from '@coze-workflow/base/types';
+import { type RefExpression } from '@newcoze-workflow/base/types';
 
 export interface InputItem {
   name: string;

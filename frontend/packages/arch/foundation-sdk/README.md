@@ -1,10 +1,10 @@
-# @coze-arch/foundation-sdk
+# @newcoze-arch/foundation-sdk
 
 SDK for interaction between the foundation and the business.
 
 ## Overview
 
-This package is part of the Coze Studio monorepo and provides architecture functionality. It includes api.
+This package is part of the Newcoze monorepo and provides architecture functionality. It includes api.
 
 ## Getting Started
 
@@ -15,7 +15,7 @@ Add this package to your `package.json`:
 ```json
 {
   "dependencies": {
-    "@coze-arch/foundation-sdk": "workspace:*"
+    "@newcoze-arch/foundation-sdk": "workspace:*"
   }
 }
 ```
@@ -29,7 +29,7 @@ rush update
 ### Usage
 
 ```typescript
-import { /* exported functions/components */ } from '@coze-arch/foundation-sdk';
+import { /* exported functions/components */ } from '@newcoze-arch/foundation-sdk';
 
 // Example usage
 // TODO: Add specific usage examples
@@ -76,7 +76,7 @@ This package is built with:
 
 ## Contributing
 
-This package is part of the Coze Studio monorepo. Please follow the monorepo contribution guidelines.
+This package is part of the Newcoze monorepo. Please follow the monorepo contribution guidelines.
 
 ## License
 

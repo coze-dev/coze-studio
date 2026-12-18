@@ -1,5 +1,5 @@
 {
-  "name": "@coze-studio/api-schema",
+  "name": "@newcoze/api-schema",
   "version": "0.0.1",
   "description": "api scheme for open source",
   "license": "Apache-2.0",
@@ -29,14 +29,14 @@
     "update": "idl2ts gen ./"
   },
   "dependencies": {
-    "@coze-arch/bot-http": "workspace:*",
-    "@coze-arch/idl2ts-runtime": "workspace:*"
+    "@newcoze-arch/bot-http": "workspace:*",
+    "@newcoze-arch/idl2ts-runtime": "workspace:*"
   },
   "devDependencies": {
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/idl2ts-cli": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
-    "@coze-arch/vitest-config": "workspace:*",
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/idl2ts-cli": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/vitest-config": "workspace:*",
     "@types/node": "^18.19.130",
     "@vitest/coverage-v8": "~3.2.7",
     "sucrase": "^3.35.1",

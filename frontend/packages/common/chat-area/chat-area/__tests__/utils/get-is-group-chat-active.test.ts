@@ -17,7 +17,7 @@
 import { getIsGroupChatActive } from '../../src/utils/message-group/get-is-group-chat-active';
 import { WaitingPhase } from '../../src/store/waiting';
 
-vi.mock('@coze-common/chat-core', () => ({
+vi.mock('@newcoze-common/chat-core', () => ({
   ContentType: vi.fn(),
   VerboseMsgType: vi.fn(),
 }));

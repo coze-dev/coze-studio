@@ -15,8 +15,8 @@
  */
 
 import { describe, expect, it } from 'vitest';
-import { ToolType } from '@coze-arch/bot-api/playground_api';
-import type { ShortcutCommand } from '@coze-arch/bot-api/playground_api';
+import { ToolType } from '@newcoze-arch/bot-api/playground_api';
+import type { ShortcutCommand } from '@newcoze-arch/bot-api/playground_api';
 
 import { getStrictShortcuts } from '../../src/shortcut-config/get-strict-shortcuts';
 

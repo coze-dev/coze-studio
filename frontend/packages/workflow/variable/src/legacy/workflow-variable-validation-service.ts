@@ -16,8 +16,8 @@
 
 import { inject, injectable } from 'inversify';
 import { type WorkflowNodeEntity } from '@flowgram-adapter/free-layout-editor';
-import { type RefExpression } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+import { type RefExpression } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { WorkflowVariableFacadeService } from '../core';
 import { WorkflowVariableService } from './workflow-variable-service';

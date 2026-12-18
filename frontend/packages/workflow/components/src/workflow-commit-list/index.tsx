@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 
 import { useEffect, type FC, useRef } from 'react';
 
@@ -24,8 +24,8 @@ import {
   OperateType,
   type VersionMetaInfo,
   withQueryClient,
-} from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozFocus } from '@coze-arch/coze-design/icons';
 import { EmptyState, Spin, Timeline, Typography } from '@coze-arch/coze-design';
 

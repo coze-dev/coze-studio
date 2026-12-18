@@ -15,12 +15,12 @@
  */
 
 import dayjs from 'dayjs';
-import { REPORT_EVENTS as ReportEventNames } from '@coze-arch/report-events';
-import { reporter } from '@coze-arch/logger';
-import { type BotInfoForUpdate } from '@coze-arch/idl/playground_api';
-import { BotPageFromEnum } from '@coze-arch/bot-typings/common';
-import { type UpdateDraftBotResponse } from '@coze-arch/bot-api/developer_api';
-import { PlaygroundApi } from '@coze-arch/bot-api';
+import { REPORT_EVENTS as ReportEventNames } from '@newcoze-arch/report-events';
+import { reporter } from '@newcoze-arch/logger';
+import { type BotInfoForUpdate } from '@newcoze-arch/idl/playground_api';
+import { BotPageFromEnum } from '@newcoze-arch/bot-typings/common';
+import { type UpdateDraftBotResponse } from '@newcoze-arch/bot-api/developer_api';
+import { PlaygroundApi } from '@newcoze-arch/bot-api';
 
 import { useBotInfoStore } from '@/store/bot-info';
 

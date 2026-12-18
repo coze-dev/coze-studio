@@ -1,4 +1,4 @@
-# @coze-common/biz-tooltip-ui
+# @newcoze-common/biz-tooltip-ui
 
 > Project template for react component with storybook.
 

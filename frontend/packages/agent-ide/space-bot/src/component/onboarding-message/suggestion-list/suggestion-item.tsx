@@ -22,17 +22,17 @@ import React, {
 } from 'react';
 
 import classNames from 'classnames';
-import { type ConnectDnd } from '@coze-studio/components';
-import { I18n } from '@coze-arch/i18n';
-import { emitEvent, OpenBlockEvent } from '@coze-arch/bot-utils';
-import { TextArea, UIIconButton } from '@coze-arch/bot-semi';
+import { type ConnectDnd } from '@newcoze/components';
+import { I18n } from '@newcoze-arch/i18n';
+import { emitEvent, OpenBlockEvent } from '@newcoze-arch/bot-utils';
+import { TextArea, UIIconButton } from '@newcoze-arch/bot-semi';
 import {
   type ExtendOnboardingContent,
   type SuggestQuestionMessage,
   useBotDetailIsReadonly,
-} from '@coze-studio/bot-detail-store';
-import { IconShortcutTrash } from '@coze-arch/bot-icons';
-import { botInputLengthService } from '@coze-agent-ide/bot-input-length-limit';
+} from '@newcoze/bot-detail-store';
+import { IconShortcutTrash } from '@newcoze-arch/bot-icons';
+import { botInputLengthService } from '@newcoze-agent-ide/bot-input-length-limit';
 import { IconCozHandle } from '@coze-arch/coze-design/icons';
 import { Tooltip } from '@coze-arch/coze-design';
 

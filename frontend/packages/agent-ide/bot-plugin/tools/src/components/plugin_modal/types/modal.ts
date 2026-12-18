@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type APIParameter } from '@coze-arch/bot-api/plugin_develop';
+import { type APIParameter } from '@newcoze-arch/bot-api/plugin_develop';
 
 export enum STATUS {
   PASS = 'PASS',

@@ -18,11 +18,11 @@
  * Test form correlation constants
  */
 import get from 'lodash-es/get';
-import { FILE_TYPES, ViewVariableType } from '@coze-workflow/base';
-import { TimeCapsuleMode } from '@coze-arch/idl/playground_api';
-import { IntelligenceType } from '@coze-arch/idl/intelligence_api';
-import { I18n } from '@coze-arch/i18n';
-import { PlaygroundApi } from '@coze-arch/bot-api';
+import { FILE_TYPES, ViewVariableType } from '@newcoze-workflow/base';
+import { TimeCapsuleMode } from '@newcoze-arch/idl/playground_api';
+import { IntelligenceType } from '@newcoze-arch/idl/intelligence_api';
+import { I18n } from '@newcoze-arch/i18n';
+import { PlaygroundApi } from '@newcoze-arch/bot-api';
 
 import { getAccept } from '@/hooks/use-upload';
 import { type ValueType } from '@/components/bot-project-select/types';
@@ -31,7 +31,7 @@ import { genFileTypeByViewVarType } from '../utils/common';
 import { type TestFormField } from '../types';
 
 /** The agreed key for testset */
-export { TESTSET_BOT_NAME } from '@coze-workflow/test-run/constants';
+export { TESTSET_BOT_NAME } from '@newcoze-workflow/test-run/constants';
 
 /** Engage the dialogue key for testset */
 export const TESTSET_CHAT_NAME = '_WORKFLOW_VARIABLE_NODE_CHAT_ID';

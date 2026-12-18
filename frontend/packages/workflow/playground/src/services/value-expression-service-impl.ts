@@ -24,8 +24,8 @@ import {
   ValueExpressionType,
   WorkflowVariableService,
   variableUtils,
-} from '@coze-workflow/variable';
-import { ValueExpression as ValueExpressionUtils } from '@coze-workflow/base';
+} from '@newcoze-workflow/variable';
+import { ValueExpression as ValueExpressionUtils } from '@newcoze-workflow/base';
 
 import { type ValueExpressionService } from './value-expression-service';
 

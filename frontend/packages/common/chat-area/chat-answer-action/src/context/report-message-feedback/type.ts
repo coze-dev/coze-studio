@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type ChatCore } from '@coze-common/chat-core';
+import { type ChatCore } from '@newcoze-common/chat-core';
 export type ReportMessageFeedbackFn = ChatCore['reportMessage'];
 
 export interface ReportMessageFeedbackFnProviderProps {

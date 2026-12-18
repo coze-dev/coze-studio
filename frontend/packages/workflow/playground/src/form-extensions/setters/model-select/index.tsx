@@ -19,14 +19,14 @@ import { useCallback, useMemo, type FC } from 'react';
 import { type SetterComponentProps } from '@flowgram-adapter/free-layout-editor';
 import { useEntityFromContext } from '@flowgram-adapter/free-layout-editor';
 import { type WorkflowNodeEntity } from '@flowgram-adapter/free-layout-editor';
-import { JsonViewer } from '@coze-common/json-viewer';
+import { JsonViewer } from '@newcoze-common/json-viewer';
 import {
   GenerationDiversity,
   type ResponseFormat,
   useNodeTestId,
-} from '@coze-workflow/base';
-import { type OptionItem } from '@coze-arch/bot-semi/Radio';
-import { type Model } from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-workflow/base';
+import { type OptionItem } from '@newcoze-arch/bot-semi/Radio';
+import { type Model } from '@newcoze-arch/bot-api/developer_api';
 import { IconCozSetting } from '@coze-arch/coze-design/icons';
 import { IconButton, Popover } from '@coze-arch/coze-design';
 

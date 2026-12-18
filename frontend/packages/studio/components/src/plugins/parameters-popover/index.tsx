@@ -18,14 +18,14 @@ import { type PropsWithChildren } from 'react';
 
 import { sortBy } from 'lodash-es';
 import classNames from 'classnames';
-import { I18n } from '@coze-arch/i18n';
-import { type PopoverProps } from '@coze-arch/bot-semi/Popover';
-import { Popover, Space } from '@coze-arch/bot-semi';
+import { I18n } from '@newcoze-arch/i18n';
+import { type PopoverProps } from '@newcoze-arch/bot-semi/Popover';
+import { Popover, Space } from '@newcoze-arch/bot-semi';
 import {
   PluginParamTypeFormat,
   type PluginApi,
   type PluginParameter,
-} from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-api/developer_api';
 
 import s from './index.module.less';
 

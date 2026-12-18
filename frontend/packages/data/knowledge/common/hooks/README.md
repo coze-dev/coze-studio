@@ -1,4 +1,4 @@
-# @coze-data/knowledge-common-hooks
+# @newcoze-data/knowledge-common-hooks
 
 > Project template for react component with storybook.
 

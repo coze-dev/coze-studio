@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { messageSource, taskType } from '@coze-common/chat-core';
-import { type Message, type MessageMeta } from '@coze-common/chat-area';
+import { messageSource, taskType } from '@newcoze-common/chat-core';
+import { type Message, type MessageMeta } from '@newcoze-common/chat-area';
 
 import { getIsLastGroup } from './get-is-last-group';
 

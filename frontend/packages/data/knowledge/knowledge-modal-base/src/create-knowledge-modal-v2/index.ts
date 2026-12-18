@@ -15,9 +15,9 @@
  */
 
 export {
-  CozeKnowledgeAddTypeContent,
-  type CozeKnowledgeAddTypeContentFormData,
-} from './features/add-type-content/coze-knowledge';
+  NewcozeKnowledgeAddTypeContent,
+  type NewcozeKnowledgeAddTypeContentFormData,
+} from './features/add-type-content/newcoze-knowledge';
 
 export {
   TableCustom,

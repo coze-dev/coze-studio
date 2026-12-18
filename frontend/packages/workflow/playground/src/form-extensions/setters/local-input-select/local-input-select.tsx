@@ -19,10 +19,10 @@ import { type FC } from 'react';
 import classnames from 'classnames';
 import { type SetterComponentProps } from '@flowgram-adapter/free-layout-editor';
 import { IconTick } from '@douyinfe/semi-icons';
-import { type ViewVariableType } from '@coze-workflow/variable';
-import { VARIABLE_TYPE_ALIAS_MAP } from '@coze-workflow/base/types';
-import { I18n } from '@coze-arch/i18n';
-import { type SelectProps } from '@coze-arch/bot-semi/Select';
+import { type ViewVariableType } from '@newcoze-workflow/variable';
+import { VARIABLE_TYPE_ALIAS_MAP } from '@newcoze-workflow/base/types';
+import { I18n } from '@newcoze-arch/i18n';
+import { type SelectProps } from '@newcoze-arch/bot-semi/Select';
 import { Select, Space, Dropdown } from '@coze-arch/coze-design';
 
 import { useGetCurrentInputsParameters } from '../../hooks/use-get-current-input-parameters';

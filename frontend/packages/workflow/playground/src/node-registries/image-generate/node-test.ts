@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { I18n, type I18nKeysNoOptionsType } from '@coze-arch/i18n';
+import { I18n, type I18nKeysNoOptionsType } from '@newcoze-arch/i18n';
 import { FlowNodeFormData } from '@flowgram-adapter/free-layout-editor';
 
 import { generateParametersToProperties } from '@/test-run-kit';

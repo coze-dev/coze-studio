@@ -17,8 +17,8 @@
 import { type ReactNode } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
-import { I18n } from '@coze-arch/i18n';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozPeopleFill,
   IconCozTeamFill,
@@ -31,10 +31,10 @@ import {
   Popover,
   IconButton,
 } from '@coze-arch/coze-design';
-import { formatDate } from '@coze-arch/bot-utils';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { IconEditNew } from '@coze-arch/bot-icons';
-import { SpaceType } from '@coze-arch/bot-api/developer_api';
+import { formatDate } from '@newcoze-arch/bot-utils';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { IconEditNew } from '@newcoze-arch/bot-icons';
+import { SpaceType } from '@newcoze-arch/bot-api/developer_api';
 
 import { BotPublishStatus } from '../bot-publish-status';
 

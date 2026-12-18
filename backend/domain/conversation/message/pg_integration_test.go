@@ -21,9 +21,9 @@ import (
 	"os"
 	"testing"
 
-	"github.com/coze-dev/coze-studio/backend/domain/conversation/message/internal/dal/model"
-	"github.com/coze-dev/coze-studio/backend/domain/conversation/message/internal/dal/query"
-	"github.com/coze-dev/coze-studio/backend/infra/orm/impl/postgres"
+	"github.com/newcoze/newcoze/backend/domain/conversation/message/internal/dal/model"
+	"github.com/newcoze/newcoze/backend/domain/conversation/message/internal/dal/query"
+	"github.com/newcoze/newcoze/backend/infra/orm/impl/postgres"
 )
 
 func TestMessageCRUDWithPostgres(t *testing.T) {

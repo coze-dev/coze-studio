@@ -20,13 +20,13 @@ import (
 	"context"
 	"fmt"
 
-	database "github.com/coze-dev/coze-studio/backend/crossdomain/database/model"
+	database "github.com/newcoze/newcoze/backend/crossdomain/database/model"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/data/database/table"
-	"github.com/coze-dev/coze-studio/backend/domain/memory/database/internal/convertor"
-	"github.com/coze-dev/coze-studio/backend/infra/rdb"
-	entity3 "github.com/coze-dev/coze-studio/backend/infra/rdb/entity"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/api/model/data/database/table"
+	"github.com/newcoze/newcoze/backend/domain/memory/database/internal/convertor"
+	"github.com/newcoze/newcoze/backend/infra/rdb"
+	entity3 "github.com/newcoze/newcoze/backend/infra/rdb/entity"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
 )
 
 func CreatePhysicalTable(ctx context.Context, db rdb.RDB, columns []*entity3.Column) (*rdb.CreateTableResponse, error) {

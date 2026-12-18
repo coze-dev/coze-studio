@@ -22,10 +22,10 @@ import classnames from 'classnames';
 import {
   TOOL_KEY_TO_API_STATUS_KEY_MAP,
   type ToolGroupKey,
-} from '@coze-agent-ide/tool-config';
-import { usePageRuntimeStore } from '@coze-studio/bot-detail-store/page-runtime';
-import { useLayoutContext } from '@coze-arch/bot-hooks';
-import { TabStatus } from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-agent-ide/tool-config';
+import { usePageRuntimeStore } from '@newcoze/bot-detail-store/page-runtime';
+import { useLayoutContext } from '@newcoze-arch/bot-hooks';
+import { TabStatus } from '@newcoze-arch/bot-api/developer_api';
 
 import { useRegisteredToolKeyConfigList } from '../../hooks/builtin/use-register-tool-key';
 import { usePreference } from '../../context/preference-context';

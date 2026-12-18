@@ -14,5 +14,5 @@
  * limitations under the License.
  */
 
-export * from '@coze-arch/idl/developer_backend';
-export { default as default } from '@coze-arch/idl/developer_backend';
+export * from '@newcoze-arch/idl/developer_backend';
+export { default as default } from '@newcoze-arch/idl/developer_backend';

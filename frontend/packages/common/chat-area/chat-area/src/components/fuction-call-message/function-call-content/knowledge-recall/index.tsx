@@ -14,11 +14,11 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
-import { RecallSlices } from '@coze-data/llmPlugins';
+import { I18n } from '@newcoze-arch/i18n';
+import { RecallSlices } from '@newcoze-data/llmPlugins';
 
 import { ProcessContent } from '../process-content';
-// eslint-disable-next-line @coze-arch/no-deep-relative-import
+// eslint-disable-next-line @newcoze-arch/no-deep-relative-import
 import { type KnowledgeRecallSlice } from '../../../../store/types';
 
 const getRecallEmptyText = () => I18n.t('recall_knowledge_no_related_slices');

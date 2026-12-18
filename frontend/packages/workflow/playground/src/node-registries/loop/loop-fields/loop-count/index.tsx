@@ -19,8 +19,8 @@ import {
   type ValueExpression,
   ValueExpressionType,
   ViewVariableType,
-} from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { ValueExpressionInput } from '@/form-extensions/components/value-expression-input';
 import { FormItem } from '@/form-extensions/components/form-item';

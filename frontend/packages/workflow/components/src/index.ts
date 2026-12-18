@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/no-batch-import-or-export */
+/* eslint-disable @newcoze-arch/no-batch-import-or-export */
 export { CreateWorkflowModal } from './workflow-edit';
 export { FlowShortcutsHelp } from './flow-shortcuts-help';
 export { WorkflowCommitList } from './workflow-commit-list';

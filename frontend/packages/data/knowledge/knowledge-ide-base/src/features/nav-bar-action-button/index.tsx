@@ -16,22 +16,22 @@
 
 import { useEffect, useState } from 'react';
 
-import { useKnowledgeParams } from '@coze-data/knowledge-stores';
-import { I18n } from '@coze-arch/i18n';
-import { SceneType, usePageJumpService } from '@coze-arch/bot-hooks';
+import { useKnowledgeParams } from '@newcoze-data/knowledge-stores';
+import { I18n } from '@newcoze-arch/i18n';
+import { SceneType, usePageJumpService } from '@newcoze-arch/bot-hooks';
 import {
   type Knowledge,
   type GetDraftBotInfoAgwData,
   type KnowledgeInfo,
   ReferenceUpdateType,
   BotMode,
-} from '@coze-arch/bot-api/playground_api';
+} from '@newcoze-arch/bot-api/playground_api';
 import {
   type Dataset,
   DatasetStatus,
   StorageLocation,
-} from '@coze-arch/bot-api/knowledge';
-import { PlaygroundApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/knowledge';
+import { PlaygroundApi } from '@newcoze-arch/bot-api';
 import { Toast, Button } from '@coze-arch/coze-design';
 
 import { ActionType } from '@/types';

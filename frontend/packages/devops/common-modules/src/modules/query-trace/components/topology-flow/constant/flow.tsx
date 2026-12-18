@@ -16,7 +16,7 @@
 
 import { type EdgeProps } from 'reactflow';
 
-import { SpanCategory } from '@coze-arch/bot-api/ob_query_api';
+import { SpanCategory } from '@newcoze-arch/bot-api/ob_query_api';
 
 import { CommonNode } from '../custom-nodes';
 import { CommonEdge } from '../custom-edges';

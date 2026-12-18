@@ -17,9 +17,9 @@
 import { type FC, useState, useRef, useEffect } from 'react';
 
 import classnames from 'classnames';
-import { getFileInfo } from '@coze-common/chat-core';
-import { I18n } from '@coze-arch/i18n';
-import { type FileItem } from '@coze-arch/bot-semi/Upload';
+import { getFileInfo } from '@newcoze-common/chat-core';
+import { I18n } from '@newcoze-arch/i18n';
+import { type FileItem } from '@newcoze-arch/bot-semi/Upload';
 import {
   IconButton,
   Toast,
@@ -29,14 +29,14 @@ import {
   Upload,
   useFieldApi,
   withField,
-} from '@coze-arch/bot-semi';
+} from '@newcoze-arch/bot-semi';
 import {
   IconAdd,
   IconClose,
   IconCloseNoCycle,
   IconCopyLink,
-} from '@coze-arch/bot-icons';
-import { type shortcut_command } from '@coze-arch/bot-api/playground_api';
+} from '@newcoze-arch/bot-icons';
+import { type shortcut_command } from '@newcoze-arch/bot-api/playground_api';
 
 import {
   type DSLFormFieldCommonProps,

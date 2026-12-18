@@ -17,7 +17,7 @@
 import { useEffect, type FC, useMemo, useState, useCallback } from 'react';
 
 import { type IElement } from '@visactor/vgrammar';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 
 import Flamethread, {
   type LabelText,

@@ -24,13 +24,13 @@ import (
 
 	"github.com/cloudwego/eino/schema"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/app/bot_common"
-	crossknowledge "github.com/coze-dev/coze-studio/backend/crossdomain/knowledge"
-	knowledgeModel "github.com/coze-dev/coze-studio/backend/crossdomain/knowledge/model"
-	knowledgeEntity "github.com/coze-dev/coze-studio/backend/domain/knowledge/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/knowledge/service"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/conv"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/slices"
+	"github.com/newcoze/newcoze/backend/api/model/app/bot_common"
+	crossknowledge "github.com/newcoze/newcoze/backend/crossdomain/knowledge"
+	knowledgeModel "github.com/newcoze/newcoze/backend/crossdomain/knowledge/model"
+	knowledgeEntity "github.com/newcoze/newcoze/backend/domain/knowledge/entity"
+	"github.com/newcoze/newcoze/backend/domain/knowledge/service"
+	"github.com/newcoze/newcoze/backend/pkg/lang/conv"
+	"github.com/newcoze/newcoze/backend/pkg/lang/slices"
 )
 
 type retrieverConfig struct {

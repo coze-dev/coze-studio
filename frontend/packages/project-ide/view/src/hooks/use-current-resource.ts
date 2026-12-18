@@ -20,7 +20,7 @@ import {
   type Resource,
   useIDEService,
   ResourceService,
-} from '@coze-project-ide/core';
+} from '@newcoze-project-ide/core';
 
 import { useCurrentWidget } from './use-current-widget';
 

@@ -14,12 +14,12 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/no-deep-relative-import -- pure ui rendering  */
+/* eslint-disable @newcoze-arch/no-deep-relative-import -- pure ui rendering  */
 import { type PropsWithChildren, type ComponentProps } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
-import { IconButton, Popover, Table } from '@coze-arch/bot-semi';
-import { IconCloseNoCycle } from '@coze-arch/bot-icons';
+import { I18n } from '@newcoze-arch/i18n';
+import { IconButton, Popover, Table } from '@newcoze-arch/bot-semi';
+import { IconCloseNoCycle } from '@newcoze-arch/bot-icons';
 
 import { ReactComponent as Strikethrough } from '../../../../assets/markdown-icon/strikethrough.svg';
 import { ReactComponent as Quote } from '../../../../assets/markdown-icon/quote.svg';

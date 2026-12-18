@@ -19,16 +19,16 @@ package impl
 import (
 	"context"
 
-	knowledge "github.com/coze-dev/coze-studio/backend/crossdomain/knowledge/model"
-	model "github.com/coze-dev/coze-studio/backend/crossdomain/knowledge/model"
-	"github.com/coze-dev/coze-studio/backend/domain/knowledge/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/knowledge/processor"
-	"github.com/coze-dev/coze-studio/backend/domain/knowledge/repository"
-	"github.com/coze-dev/coze-studio/backend/infra/document/parser"
-	"github.com/coze-dev/coze-studio/backend/infra/eventbus"
-	"github.com/coze-dev/coze-studio/backend/infra/idgen"
-	"github.com/coze-dev/coze-studio/backend/infra/rdb"
-	"github.com/coze-dev/coze-studio/backend/infra/storage"
+	knowledge "github.com/newcoze/newcoze/backend/crossdomain/knowledge/model"
+	model "github.com/newcoze/newcoze/backend/crossdomain/knowledge/model"
+	"github.com/newcoze/newcoze/backend/domain/knowledge/entity"
+	"github.com/newcoze/newcoze/backend/domain/knowledge/processor"
+	"github.com/newcoze/newcoze/backend/domain/knowledge/repository"
+	"github.com/newcoze/newcoze/backend/infra/document/parser"
+	"github.com/newcoze/newcoze/backend/infra/eventbus"
+	"github.com/newcoze/newcoze/backend/infra/idgen"
+	"github.com/newcoze/newcoze/backend/infra/rdb"
+	"github.com/newcoze/newcoze/backend/infra/storage"
 )
 
 type DocProcessorConfig struct {

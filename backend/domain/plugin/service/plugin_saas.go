@@ -22,22 +22,22 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/app/bot_common"
+	"github.com/newcoze/newcoze/backend/api/model/app/bot_common"
 
-	pluginCommon "github.com/coze-dev/coze-studio/backend/api/model/plugin_develop/common"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/plugin/consts"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/plugin/model"
-	"github.com/coze-dev/coze-studio/backend/domain/plugin/dto"
-	domainDto "github.com/coze-dev/coze-studio/backend/domain/plugin/dto"
-	"github.com/coze-dev/coze-studio/backend/domain/plugin/entity"
-	"github.com/coze-dev/coze-studio/backend/pkg/errorx"
-	"github.com/coze-dev/coze-studio/backend/types/errno"
+	pluginCommon "github.com/newcoze/newcoze/backend/api/model/plugin_develop/common"
+	"github.com/newcoze/newcoze/backend/crossdomain/plugin/consts"
+	"github.com/newcoze/newcoze/backend/crossdomain/plugin/model"
+	"github.com/newcoze/newcoze/backend/domain/plugin/dto"
+	domainDto "github.com/newcoze/newcoze/backend/domain/plugin/dto"
+	"github.com/newcoze/newcoze/backend/domain/plugin/entity"
+	"github.com/newcoze/newcoze/backend/pkg/errorx"
+	"github.com/newcoze/newcoze/backend/types/errno"
 
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
-	"github.com/coze-dev/coze-studio/backend/pkg/saasapi"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/pkg/saasapi"
 )
 
-type CozePlugin struct {
+type NewcozePlugin struct {
 	PluginID        string `json:"plugin_id"`
 	Name            string `json:"name"`
 	NameForModel    string `json:"name_for_model"`
@@ -60,7 +60,7 @@ func (p *pluginServiceImpl) ListSaasPluginProducts(ctx context.Context, req *dom
 	if len(req.CategoryIDs) > 0 {
 		searchReq.CategoryIDs = req.CategoryIDs
 	}
-	plugins, hasMore, err := p.fetchSaasPluginsFromCoze(ctx, searchReq)
+	plugins, hasMore, err := p.fetchSaasPluginsFromNewcoze(ctx, searchReq)
 	if err != nil {
 		return nil, err
 	}
@@ -75,7 +75,7 @@ func (p *pluginServiceImpl) BatchGetSaasPluginToolsInfo(ctx context.Context, plu
 	return p.toolRepo.BatchGetSaasPluginToolsInfo(ctx, pluginIDs)
 }
 
-func (p *pluginServiceImpl) fetchSaasPluginsFromCoze(ctx context.Context, searchReq *domainDto.SearchSaasPluginRequest) ([]*entity.PluginInfo, bool, error) {
+func (p *pluginServiceImpl) fetchSaasPluginsFromNewcoze(ctx context.Context, searchReq *domainDto.SearchSaasPluginRequest) ([]*entity.PluginInfo, bool, error) {
 
 	searchResp, err := p.searchSaasPlugin(ctx, searchReq)
 	if err != nil {
@@ -154,22 +154,22 @@ func convertSaasPluginItemToEntity(item *domainDto.SaasPluginItem) *entity.Plugi
 	return entity.NewPluginInfo(pluginInfo)
 }
 
-func convertCozePluginToEntity(cozePlugin *dto.SaasPluginToolsList) *entity.PluginInfo {
+func convertNewcozePluginToEntity(newcozePlugin *dto.SaasPluginToolsList) *entity.PluginInfo {
 	var pluginID int64
-	if id, err := strconv.ParseInt(cozePlugin.PluginID, 10, 64); err == nil {
+	if id, err := strconv.ParseInt(newcozePlugin.PluginID, 10, 64); err == nil {
 		pluginID = id
 	}
 
 	manifest := &model.PluginManifest{
 		SchemaVersion:       "v1",
-		NameForModel:        cozePlugin.Name,
-		NameForHuman:        cozePlugin.Name,
-		DescriptionForModel: cozePlugin.Description,
-		DescriptionForHuman: cozePlugin.Description,
-		LogoURL:             cozePlugin.IconURL,
+		NameForModel:        newcozePlugin.Name,
+		NameForHuman:        newcozePlugin.Name,
+		DescriptionForModel: newcozePlugin.Description,
+		DescriptionForHuman: newcozePlugin.Description,
+		LogoURL:             newcozePlugin.IconURL,
 		Auth: &model.AuthV2{
 			Type: func() consts.AuthzType {
-				if !cozePlugin.IsCallAvailable {
+				if !newcozePlugin.IsCallAvailable {
 					return consts.AuthTypeOfSaasInstalled
 				}
 				return consts.AuthzTypeOfNone
@@ -186,10 +186,10 @@ func convertCozePluginToEntity(cozePlugin *dto.SaasPluginToolsList) *entity.Plug
 		SpaceID:     0,
 		DeveloperID: 0,
 		APPID:       nil,
-		IconURL:     &cozePlugin.IconURL,
-		ServerURL:   ptr.Of("https://api.coze.cn"),
-		CreatedAt:   cozePlugin.CreatedAt,
-		UpdatedAt:   cozePlugin.UpdatedAt,
+		IconURL:     &newcozePlugin.IconURL,
+		ServerURL:   ptr.Of("https://api.newcoze.com"),
+		CreatedAt:   newcozePlugin.CreatedAt,
+		UpdatedAt:   newcozePlugin.UpdatedAt,
 		Manifest:    manifest,
 		Source:      ptr.Of(bot_common.PluginFrom_FromSaas),
 	}
@@ -198,7 +198,7 @@ func convertCozePluginToEntity(cozePlugin *dto.SaasPluginToolsList) *entity.Plug
 }
 
 func (p *pluginServiceImpl) GetSaasPluginInfo(ctx context.Context, pluginIDs []int64) (plugin []*entity.PluginInfo, err error) {
-	client := saasapi.NewCozeAPIClient()
+	client := saasapi.NewNewcozeAPIClient()
 
 	var idStrings []string
 	for _, id := range pluginIDs {
@@ -212,18 +212,18 @@ func (p *pluginServiceImpl) GetSaasPluginInfo(ctx context.Context, pluginIDs []i
 
 	resp, err := client.GetWithQuery(ctx, "/v1/plugins/mget", queryParams)
 	if err != nil {
-		return nil, errorx.WrapByCode(err, errno.ErrPluginCallCozeAPIFailed)
+		return nil, errorx.WrapByCode(err, errno.ErrPluginCallNewcozeAPIFailed)
 	}
 
 	var apiResp dto.SaasPluginToolsListResponse
 
 	if err := json.Unmarshal(resp.Data, &apiResp); err != nil {
-		return nil, errorx.WrapByCode(err, errno.ErrPluginParseCozeAPIResponseFailed)
+		return nil, errorx.WrapByCode(err, errno.ErrPluginParseNewcozeAPIResponseFailed)
 	}
 
 	plugins := make([]*entity.PluginInfo, 0, len(idStrings))
-	for _, cozePlugin := range apiResp.Items {
-		plugin := convertCozePluginToEntity(&cozePlugin)
+	for _, newcozePlugin := range apiResp.Items {
+		plugin := convertNewcozePluginToEntity(&newcozePlugin)
 		plugins = append(plugins, plugin)
 	}
 
@@ -231,7 +231,7 @@ func (p *pluginServiceImpl) GetSaasPluginInfo(ctx context.Context, pluginIDs []i
 }
 
 func (p *pluginServiceImpl) searchSaasPlugin(ctx context.Context, req *domainDto.SearchSaasPluginRequest) (resp *domainDto.SearchSaasPluginResponse, err error) {
-	client := saasapi.NewCozeAPIClient()
+	client := saasapi.NewNewcozeAPIClient()
 
 	// 构建查询参数
 	queryParams := make(map[string]any)
@@ -260,19 +260,19 @@ func (p *pluginServiceImpl) searchSaasPlugin(ctx context.Context, req *domainDto
 
 	apiResp, err := client.GetWithQuery(ctx, "/v1/stores/plugins", queryParams)
 	if err != nil {
-		return nil, errorx.WrapByCode(err, errno.ErrPluginCallCozeSearchAPIFailed)
+		return nil, errorx.WrapByCode(err, errno.ErrPluginCallNewcozeSearchAPIFailed)
 	}
 
 	var searchResp domainDto.SearchSaasPluginResponse
 	if err := json.Unmarshal(apiResp.Data, &searchResp.Data); err != nil {
-		return nil, errorx.WrapByCode(err, errno.ErrPluginParseCozeSearchAPIResponseFailed)
+		return nil, errorx.WrapByCode(err, errno.ErrPluginParseNewcozeSearchAPIResponseFailed)
 	}
 
 	return &searchResp, nil
 }
 
 func (p *pluginServiceImpl) ListSaasPluginCategories(ctx context.Context, req *domainDto.ListPluginCategoriesRequest) (resp *domainDto.ListPluginCategoriesResponse, err error) {
-	client := saasapi.NewCozeAPIClient()
+	client := saasapi.NewNewcozeAPIClient()
 
 	queryParams := make(map[string]any)
 	if req.PageNum != nil {
@@ -287,12 +287,12 @@ func (p *pluginServiceImpl) ListSaasPluginCategories(ctx context.Context, req *d
 
 	apiResp, err := client.GetWithQuery(ctx, "/v1/stores/categories", queryParams)
 	if err != nil {
-		return nil, errorx.WrapByCode(err, errno.ErrPluginCallCozeCategoriesAPIFailed)
+		return nil, errorx.WrapByCode(err, errno.ErrPluginCallNewcozeCategoriesAPIFailed)
 	}
 
 	var categoriesResp domainDto.ListPluginCategoriesResponse
 	if err := json.Unmarshal(apiResp.Data, &categoriesResp.Data); err != nil {
-		return nil, errorx.WrapByCode(err, errno.ErrPluginParseCozeCategoriesAPIResponseFailed)
+		return nil, errorx.WrapByCode(err, errno.ErrPluginParseNewcozeCategoriesAPIResponseFailed)
 	}
 
 	categoriesResp.Code = apiResp.Code

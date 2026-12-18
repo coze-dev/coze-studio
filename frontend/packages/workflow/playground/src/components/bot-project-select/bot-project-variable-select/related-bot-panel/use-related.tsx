@@ -17,13 +17,13 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 
 import { debounce } from 'lodash-es';
-import { PUBLIC_SPACE_ID } from '@coze-workflow/base';
+import { PUBLIC_SPACE_ID } from '@newcoze-workflow/base';
 import {
   type DraftIntelligenceListData,
   IntelligenceStatus,
   IntelligenceType,
-} from '@coze-arch/idl/intelligence_api';
-import { intelligenceApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/idl/intelligence_api';
+import { intelligenceApi } from '@newcoze-arch/bot-api';
 
 import { useGlobalState } from '@/hooks';
 

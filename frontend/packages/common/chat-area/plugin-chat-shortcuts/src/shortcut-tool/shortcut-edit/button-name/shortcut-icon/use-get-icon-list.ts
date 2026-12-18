@@ -15,8 +15,8 @@
  */
 
 import { useRequest } from 'ahooks';
-import { GetFileUrlsScene } from '@coze-arch/bot-api/playground_api';
-import { PlaygroundApi } from '@coze-arch/bot-api';
+import { GetFileUrlsScene } from '@newcoze-arch/bot-api/playground_api';
+import { PlaygroundApi } from '@newcoze-arch/bot-api';
 export const useGetIconList = () => {
   const { data, loading, error } = useRequest(
     async () =>

@@ -18,7 +18,7 @@
 import { type RefObject, useEffect, useRef, useState } from 'react';
 
 import { useDebounceFn } from 'ahooks';
-import { ConnectorClassification } from '@coze-arch/idl/intelligence_api';
+import { ConnectorClassification } from '@newcoze-arch/idl/intelligence_api';
 
 import { usePublishContainer } from '../../context/publish-container-context';
 
@@ -31,8 +31,8 @@ const useConnectorRefMap = (): ConnectorRefMap => ({
   [ConnectorClassification.APIOrSDK]: useRef<HTMLDivElement>(null),
   [ConnectorClassification.MiniProgram]: useRef<HTMLDivElement>(null),
   [ConnectorClassification.SocialPlatform]: useRef<HTMLDivElement>(null),
-  [ConnectorClassification.Coze]: useRef<HTMLDivElement>(null),
-  [ConnectorClassification.CozeSpaceExtensionLibrary]:
+  [ConnectorClassification.Newcoze]: useRef<HTMLDivElement>(null),
+  [ConnectorClassification.NewcozeSpaceExtensionLibrary]:
     useRef<HTMLDivElement>(null),
 });
 
@@ -92,8 +92,8 @@ export const useConnectorScroll = () => {
     [ConnectorClassification.APIOrSDK]: false,
     [ConnectorClassification.MiniProgram]: false,
     [ConnectorClassification.SocialPlatform]: false,
-    [ConnectorClassification.Coze]: false,
-    [ConnectorClassification.CozeSpaceExtensionLibrary]: false,
+    [ConnectorClassification.Newcoze]: false,
+    [ConnectorClassification.NewcozeSpaceExtensionLibrary]: false,
   });
 
   /**

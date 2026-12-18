@@ -17,7 +17,7 @@
 import { useCallback } from 'react';
 
 import { IconButton } from '@coze-arch/coze-design';
-import { IconCozeCross } from '@coze-arch/bot-icons';
+import { IconNewcozeCross } from '@newcoze-arch/bot-icons';
 
 import { useTestFormState } from '@/hooks';
 
@@ -36,7 +36,7 @@ export const CommonSideSheetHeaderV2: React.FC<React.PropsWithChildren> = ({
     <div className={styles['common-side-sheet-header']}>
       <div className={styles['sheet-header-title']}>{children}</div>
       <IconButton
-        icon={<IconCozeCross />}
+        icon={<IconNewcozeCross />}
         color="secondary"
         onClick={handleClose}
       />

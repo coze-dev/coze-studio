@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
-import { CustomError } from '@coze-arch/bot-error';
+import { I18n } from '@newcoze-arch/i18n';
+import { CustomError } from '@newcoze-arch/bot-error';
 import { Toast } from '@coze-arch/coze-design';
 
 export const getEllipsisCount = (num: number, max: number): string =>

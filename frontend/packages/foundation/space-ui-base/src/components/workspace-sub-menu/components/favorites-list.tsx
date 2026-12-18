@@ -19,19 +19,19 @@ import { type FC, useRef, useEffect, useMemo } from 'react';
 import { useShallow } from 'zustand/react/shallow';
 import classNames from 'classnames';
 import { useInfiniteScroll } from 'ahooks';
-import { reporter } from '@coze-arch/logger';
+import { reporter } from '@newcoze-arch/logger';
 import {
   type Intelligence,
   IntelligenceStatus,
   SearchScope,
   search,
-} from '@coze-arch/idl/intelligence_api';
-import { I18n } from '@coze-arch/i18n';
-import { type SpaceType } from '@coze-arch/bot-api/developer_api';
-import { intelligenceApi } from '@coze-arch/bot-api';
-import { useSpaceStore } from '@coze-foundation/space-store';
-import { cozeMitt, type RefreshFavListParams } from '@coze-common/coze-mitt';
-import { CustomError } from '@coze-arch/bot-error';
+} from '@newcoze-arch/idl/intelligence_api';
+import { I18n } from '@newcoze-arch/i18n';
+import { type SpaceType } from '@newcoze-arch/bot-api/developer_api';
+import { intelligenceApi } from '@newcoze-arch/bot-api';
+import { useSpaceStore } from '@newcoze-foundation/space-store';
+import { newcozeMitt, type RefreshFavListParams } from '@newcoze-common/newcoze-mitt';
+import { CustomError } from '@newcoze-arch/bot-error';
 import { Space, Loading } from '@coze-arch/coze-design';
 
 import { FavoritesListItem } from './favorites-list-item';
@@ -172,8 +172,8 @@ export const FavoritesList: FC = () => {
       // Use mutate silent loading to update the view directly without displaying the loading effect
       req.mutate(mutateData);
     };
-    cozeMitt.on('refreshFavList', handler);
-    return () => cozeMitt.off('refreshFavList', handler);
+    newcozeMitt.on('refreshFavList', handler);
+    return () => newcozeMitt.off('refreshFavList', handler);
   }, [spaceId, spaceType]);
 
   return (

@@ -16,7 +16,7 @@
 
 import React from 'react';
 
-import { useWorkflowNode } from '@coze-workflow/base';
+import { useWorkflowNode } from '@newcoze-workflow/base';
 import { type SetterComponentProps } from '@flowgram-adapter/free-layout-editor';
 
 import { useDataSetInfos } from '@/hooks';

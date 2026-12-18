@@ -17,11 +17,11 @@
 import React from 'react';
 
 import classNames from 'classnames';
-import { type Model } from '@coze-arch/bot-api/developer_api';
+import { type Model } from '@newcoze-arch/bot-api/developer_api';
 import {
   ModelSelect,
   type ModelSelectProps,
-} from '@coze-agent-ide/model-manager/model-select-v2';
+} from '@newcoze-agent-ide/model-manager/model-select-v2';
 
 import { useGlobalState } from '@/hooks';
 

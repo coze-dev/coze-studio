@@ -19,12 +19,12 @@ import preset, { languages, themes } from '@coze-editor/editor/preset-code';
 import { json } from '@coze-editor/editor/language-json';
 import { EditorView, tooltips } from '@codemirror/view';
 
-import { cozeLight } from '../../../code-editor/themes/coze-light';
-import { cozeDark } from '../../../code-editor/themes/coze-dark';
+import { newcozeLight } from '../../../code-editor/themes/newcoze-light';
+import { newcozeDark } from '../../../code-editor/themes/newcoze-dark';
 
 languages.register('json', json);
-themes.register('coze-light', cozeLight);
-themes.register('coze-dark', cozeDark);
+themes.register('newcoze-light', newcozeLight);
+themes.register('newcoze-dark', newcozeDark);
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 const JSONEditor: any = createRenderer(preset, [

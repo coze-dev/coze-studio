@@ -20,15 +20,15 @@ import (
 
 	"gorm.io/gorm"
 
-	database "github.com/coze-dev/coze-studio/backend/domain/memory/database/service"
-	"github.com/coze-dev/coze-studio/backend/domain/memory/variables/repository"
-	variables "github.com/coze-dev/coze-studio/backend/domain/memory/variables/service"
-	search "github.com/coze-dev/coze-studio/backend/domain/search/service"
-	"github.com/coze-dev/coze-studio/backend/infra/cache"
-	"github.com/coze-dev/coze-studio/backend/infra/idgen"
-	"github.com/coze-dev/coze-studio/backend/infra/rdb"
-	rdbService "github.com/coze-dev/coze-studio/backend/infra/rdb/impl/rdb"
-	"github.com/coze-dev/coze-studio/backend/infra/storage"
+	database "github.com/newcoze/newcoze/backend/domain/memory/database/service"
+	"github.com/newcoze/newcoze/backend/domain/memory/variables/repository"
+	variables "github.com/newcoze/newcoze/backend/domain/memory/variables/service"
+	search "github.com/newcoze/newcoze/backend/domain/search/service"
+	"github.com/newcoze/newcoze/backend/infra/cache"
+	"github.com/newcoze/newcoze/backend/infra/idgen"
+	"github.com/newcoze/newcoze/backend/infra/rdb"
+	rdbService "github.com/newcoze/newcoze/backend/infra/rdb/impl/rdb"
+	"github.com/newcoze/newcoze/backend/infra/storage"
 )
 
 type MemoryApplicationServices struct {

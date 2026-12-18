@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type explore } from '@coze-studio/api-schema';
-import { type UserInfo as ProductUserInfo } from '@coze-arch/bot-api/product_api';
+import { type explore } from '@newcoze/api-schema';
+import { type UserInfo as ProductUserInfo } from '@newcoze-arch/bot-api/product_api';
 type UserInfo = explore.product_common.UserInfo;
 
 export interface CardInfoProps {
@@ -25,7 +25,7 @@ export interface CardInfoProps {
   userInfo?: UserInfo | ProductUserInfo;
 }
 
-/** for open coze */
+/** for open newcoze */
 export enum PluginAuthMode {
   /** No authorization required */
   NoAuth = 0,
@@ -38,6 +38,6 @@ export enum PluginAuthMode {
 }
 
 export interface AuthMode {
-  /** for open coze */
+  /** for open newcoze */
   auth_mode?: PluginAuthMode;
 }

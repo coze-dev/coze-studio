@@ -24,11 +24,11 @@ import (
 	"github.com/stretchr/testify/assert"
 	"go.uber.org/mock/gomock"
 
-	"github.com/coze-dev/coze-studio/backend/domain/conversation/agentrun/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/conversation/agentrun/internal/dal/model"
-	"github.com/coze-dev/coze-studio/backend/domain/conversation/agentrun/repository"
-	mock "github.com/coze-dev/coze-studio/backend/internal/mock/infra/idgen"
-	"github.com/coze-dev/coze-studio/backend/internal/mock/infra/orm"
+	"github.com/newcoze/newcoze/backend/domain/conversation/agentrun/entity"
+	"github.com/newcoze/newcoze/backend/domain/conversation/agentrun/internal/dal/model"
+	"github.com/newcoze/newcoze/backend/domain/conversation/agentrun/repository"
+	mock "github.com/newcoze/newcoze/backend/internal/mock/infra/idgen"
+	"github.com/newcoze/newcoze/backend/internal/mock/infra/orm"
 )
 
 func TestAgentRun(t *testing.T) {

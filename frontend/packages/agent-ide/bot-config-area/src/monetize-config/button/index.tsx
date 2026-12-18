@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-import { CollapsibleIconButton } from '@coze-studio/components/collapsible-icon-button';
-import { useMonetizeConfigStore } from '@coze-studio/bot-detail-store';
-import { I18n } from '@coze-arch/i18n';
+import { CollapsibleIconButton } from '@newcoze/components/collapsible-icon-button';
+import { useMonetizeConfigStore } from '@newcoze/bot-detail-store';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozWallet } from '@coze-arch/coze-design/icons';
 import { Popover } from '@coze-arch/coze-design';
 

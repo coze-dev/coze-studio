@@ -23,16 +23,16 @@ import {
 
 import classNames from 'classnames';
 import { useHover } from 'ahooks';
-import { TeaExposure } from '@coze-studio/components';
-import { type ProductInfo } from '@coze-arch/idl/product_api';
-import { I18n } from '@coze-arch/i18n';
-import { openNewWindow } from '@coze-arch/bot-utils';
-import { extractTemplateActionCommonParams } from '@coze-arch/bot-tea/utils';
+import { TeaExposure } from '@newcoze/components';
+import { type ProductInfo } from '@newcoze-arch/idl/product_api';
+import { I18n } from '@newcoze-arch/i18n';
+import { openNewWindow } from '@newcoze-arch/bot-utils';
+import { extractTemplateActionCommonParams } from '@newcoze-arch/bot-tea/utils';
 import {
   EVENT_NAMES,
   type ParamsTypeDefine,
   sendTeaEvent,
-} from '@coze-arch/bot-tea';
+} from '@newcoze-arch/bot-tea';
 import { Button, Image } from '@coze-arch/coze-design';
 
 import styles from './card.module.less';

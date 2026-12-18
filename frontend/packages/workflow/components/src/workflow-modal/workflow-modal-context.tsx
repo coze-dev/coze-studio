@@ -20,8 +20,8 @@ import {
   type BindBizType,
   type OrderBy,
   type WorkflowMode,
-} from '@coze-workflow/base/api';
-import { type SpaceType } from '@coze-arch/bot-api/playground_api';
+} from '@newcoze-workflow/base/api';
+import { type SpaceType } from '@newcoze-arch/bot-api/playground_api';
 
 import { type WorkflowModalState } from './type';
 import { type I18nKey, type ModalI18nKey } from './hooks/use-i18n-text';

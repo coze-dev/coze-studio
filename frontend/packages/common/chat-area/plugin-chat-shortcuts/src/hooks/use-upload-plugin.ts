@@ -17,8 +17,8 @@
 import {
   getFileInfo,
   type UploadPluginConstructor,
-} from '@coze-common/chat-core';
-import { useGetRegisteredPlugin } from '@coze-common/chat-area';
+} from '@newcoze-common/chat-core';
+import { useGetRegisteredPlugin } from '@newcoze-common/chat-area';
 
 // Start simulating upload progress after 1.5s delay
 const FAKE_PROGRESS_START_DELAY = 1500;

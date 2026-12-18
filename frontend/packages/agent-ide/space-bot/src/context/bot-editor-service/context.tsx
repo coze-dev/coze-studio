@@ -17,8 +17,8 @@
 import { type PropsWithChildren, createContext } from 'react';
 
 import { useCreation } from 'ahooks';
-import { sendTeaEvent } from '@coze-arch/bot-tea';
-import { useBotEditor } from '@coze-agent-ide/bot-editor-context-store';
+import { sendTeaEvent } from '@newcoze-arch/bot-tea';
+import { useBotEditor } from '@newcoze-agent-ide/bot-editor-context-store';
 
 import { EditorSharedApplyRecordService } from '../../service/shared-apply-record-service';
 import { NLPromptModalVisibilityService } from '../../service/nl-prompt-modal-visibility-service';

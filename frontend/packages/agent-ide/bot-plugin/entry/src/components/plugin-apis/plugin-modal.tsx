@@ -18,13 +18,13 @@ import { type ComponentProps } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
 import classNames from 'classnames';
-import { useBotSkillStore } from '@coze-studio/bot-detail-store/bot-skill';
-import { I18n } from '@coze-arch/i18n';
-import { UICompositionModal, type Modal } from '@coze-arch/bot-semi';
-import { OpenModeType } from '@coze-arch/bot-hooks';
-import { type PluginModalModeProps } from '@coze-agent-ide/plugin-shared';
-import { PluginFeatButton } from '@coze-agent-ide/bot-plugin-export/pluginFeatModal/featButton';
-import { usePluginModalParts } from '@coze-agent-ide/bot-plugin-export/agentSkillPluginModal/hooks';
+import { useBotSkillStore } from '@newcoze/bot-detail-store/bot-skill';
+import { I18n } from '@newcoze-arch/i18n';
+import { UICompositionModal, type Modal } from '@newcoze-arch/bot-semi';
+import { OpenModeType } from '@newcoze-arch/bot-hooks';
+import { type PluginModalModeProps } from '@newcoze-agent-ide/plugin-shared';
+import { PluginFeatButton } from '@newcoze-agent-ide/bot-plugin-export/pluginFeatModal/featButton';
+import { usePluginModalParts } from '@newcoze-agent-ide/bot-plugin-export/agentSkillPluginModal/hooks';
 
 import s from './index.module.less';
 

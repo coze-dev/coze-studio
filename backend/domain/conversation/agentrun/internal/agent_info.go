@@ -18,12 +18,12 @@ package internal
 import (
 	"context"
 
-	crossagent "github.com/coze-dev/coze-studio/backend/crossdomain/agent"
-	singleagent "github.com/coze-dev/coze-studio/backend/crossdomain/agent/model"
-	"github.com/coze-dev/coze-studio/backend/domain/conversation/agentrun/entity"
-	"github.com/coze-dev/coze-studio/backend/pkg/errorx"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
-	"github.com/coze-dev/coze-studio/backend/types/errno"
+	crossagent "github.com/newcoze/newcoze/backend/crossdomain/agent"
+	singleagent "github.com/newcoze/newcoze/backend/crossdomain/agent/model"
+	"github.com/newcoze/newcoze/backend/domain/conversation/agentrun/entity"
+	"github.com/newcoze/newcoze/backend/pkg/errorx"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/types/errno"
 )
 
 func getAgentHistoryRounds(agentInfo *singleagent.SingleAgent) int32 {

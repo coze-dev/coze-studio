@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-import { type ContentType, type Message } from '@coze-common/chat-core';
-export { type ImageMessageContent } from '@coze-common/chat-core';
-export { type OnboardingSuggestionItem } from '@coze-common/chat-area';
+import { type ContentType, type Message } from '@newcoze-common/chat-core';
+export { type ImageMessageContent } from '@newcoze-common/chat-core';
+export { type OnboardingSuggestionItem } from '@newcoze-common/chat-area';
 
 export interface ImagePreview {
   visible: boolean;

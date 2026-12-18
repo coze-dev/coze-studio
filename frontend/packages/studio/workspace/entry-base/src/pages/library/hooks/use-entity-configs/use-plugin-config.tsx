@@ -22,11 +22,11 @@ import {
   PluginType,
   ResType,
   type ResourceInfo,
-} from '@coze-arch/idl/plugin_develop';
-import { I18n } from '@coze-arch/i18n';
-import { PluginDevelopApi } from '@coze-arch/bot-api';
-import { useBotCodeEditOutPlugin } from '@coze-agent-ide/bot-plugin/hook';
-import { CreateFormPluginModal } from '@coze-agent-ide/bot-plugin/component';
+} from '@newcoze-arch/idl/plugin_develop';
+import { I18n } from '@newcoze-arch/i18n';
+import { PluginDevelopApi } from '@newcoze-arch/bot-api';
+import { useBotCodeEditOutPlugin } from '@newcoze-agent-ide/bot-plugin/hook';
+import { CreateFormPluginModal } from '@newcoze-agent-ide/bot-plugin/component';
 import { IconCozPlugin } from '@coze-arch/coze-design/icons';
 import { Menu, Tag, Toast, Table } from '@coze-arch/coze-design';
 

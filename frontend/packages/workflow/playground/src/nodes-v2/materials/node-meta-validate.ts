@@ -15,7 +15,7 @@
  */
 
 import { type Validate } from '@flowgram-adapter/free-layout-editor';
-import { nodeMetaValidator } from '@coze-workflow/nodes';
+import { nodeMetaValidator } from '@newcoze-workflow/nodes';
 
 /**
  * Node meta check

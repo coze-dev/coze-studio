@@ -25,12 +25,12 @@ import (
 	"github.com/cloudwego/eino-ext/components/embedding/openai"
 	"google.golang.org/genai"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/admin/config"
-	"github.com/coze-dev/coze-studio/backend/infra/embedding"
-	"github.com/coze-dev/coze-studio/backend/infra/embedding/impl/ark"
-	"github.com/coze-dev/coze-studio/backend/infra/embedding/impl/http"
-	"github.com/coze-dev/coze-studio/backend/infra/embedding/impl/wrap"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/api/model/admin/config"
+	"github.com/newcoze/newcoze/backend/infra/embedding"
+	"github.com/newcoze/newcoze/backend/infra/embedding/impl/ark"
+	"github.com/newcoze/newcoze/backend/infra/embedding/impl/http"
+	"github.com/newcoze/newcoze/backend/infra/embedding/impl/wrap"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
 )
 
 func GetEmbedding(ctx context.Context, cfg *config.EmbeddingConfig) (embedding.Embedder, error) {

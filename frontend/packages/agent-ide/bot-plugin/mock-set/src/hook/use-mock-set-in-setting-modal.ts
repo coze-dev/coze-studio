@@ -14,37 +14,37 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 /* eslint-disable max-lines-per-function */
 import { useEffect, useMemo, useRef, useState } from 'react';
 
 import { useMemoizedFn, useRequest } from 'ahooks';
-import { userStoreService } from '@coze-studio/user-store';
-import { logger } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
+import { userStoreService } from '@newcoze/user-store';
+import { logger } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   EVENT_NAMES,
   type PluginMockDataGenerateMode,
   sendTeaEvent,
   type ParamsTypeDefine,
-} from '@coze-arch/bot-tea';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { SceneType, usePageJumpService } from '@coze-arch/bot-hooks';
-import { SpaceType } from '@coze-arch/bot-api/playground_api';
+} from '@newcoze-arch/bot-tea';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { SceneType, usePageJumpService } from '@newcoze-arch/bot-hooks';
+import { SpaceType } from '@newcoze-arch/bot-api/playground_api';
 import {
   type MockSet,
   type BizCtx,
   infra,
   TrafficScene,
   type MockSetBinding,
-} from '@coze-arch/bot-api/debugger_api';
-import { debuggerApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/debugger_api';
+import { debuggerApi } from '@newcoze-arch/bot-api';
 import {
   getEnvironment,
   getMockSubjectInfo,
   getPluginInfo,
   type MockSetSelectProps,
-} from '@coze-studio/mockset-shared';
+} from '@newcoze/mockset-shared';
 
 import { getUsedScene, isCurrent } from '../util/index';
 import { MockTrafficEnabled } from '../util/get-mock-set-options';
@@ -89,7 +89,7 @@ const useMockSetInSettingModalController = ({
     () => ({
       ...bizSceneCtx,
       connectorUID: uid,
-      connectorID: CONNECTOR_ID, // Business line for Coze
+      connectorID: CONNECTOR_ID, // Business line for Newcoze
     }),
     [bizSceneCtx, uid, CONNECTOR_ID],
   );
@@ -321,7 +321,7 @@ const useMockSetInSettingModalController = ({
       const { id } = record || {};
       if (spaceID && pluginID && toolID && id) {
         jump(
-          trafficScene === TrafficScene.CozeWorkflowDebug
+          trafficScene === TrafficScene.NewcozeWorkflowDebug
             ? SceneType.WORKFLOW__TO__PLUGIN_MOCK_DATA
             : SceneType.BOT__TO__PLUGIN_MOCK_DATA,
           {

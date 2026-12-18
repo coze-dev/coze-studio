@@ -17,7 +17,7 @@
 import { useRef, type RefObject } from 'react';
 
 import { debounce } from 'lodash-es';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozPlus } from '@coze-arch/coze-design/icons';
 import { Button } from '@coze-arch/coze-design';
 

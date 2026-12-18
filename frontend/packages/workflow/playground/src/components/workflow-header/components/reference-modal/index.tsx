@@ -17,7 +17,7 @@
 import { ErrorBoundary } from 'react-error-boundary';
 import { useCallback } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozIllusError } from '@coze-arch/coze-design/illustrations';
 import {
   IconCozInfoCircle,
@@ -25,8 +25,8 @@ import {
   IconCozRefresh,
 } from '@coze-arch/coze-design/icons';
 import { Modal, Tooltip, Button, EmptyState } from '@coze-arch/coze-design';
-import { type DependencyTree } from '@coze-arch/bot-api/workflow_api';
-import { ResourceTree } from '@coze-common/resource-tree';
+import { type DependencyTree } from '@newcoze-arch/bot-api/workflow_api';
+import { ResourceTree } from '@newcoze-common/resource-tree';
 
 import { TooltipContent } from './tooltip-content';
 import { LinkNode } from './link-node';

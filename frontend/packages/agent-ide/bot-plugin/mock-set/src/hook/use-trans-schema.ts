@@ -16,7 +16,7 @@
 
 import { useCallback, useMemo } from 'react';
 
-import { safeJSONParse } from '@coze-arch/bot-utils';
+import { safeJSONParse } from '@newcoze-arch/bot-utils';
 
 import {
   ROOT_KEY,
@@ -26,7 +26,7 @@ import {
   transSchema2DataWithStatus,
   MockDataValueType,
   type MockDataWithStatus,
-} from '@coze-studio/mockset-shared';
+} from '@newcoze/mockset-shared';
 
 import { getMergedDataWithStatus } from '../util/utils';
 

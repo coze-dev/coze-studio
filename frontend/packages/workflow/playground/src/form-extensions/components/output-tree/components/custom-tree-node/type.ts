@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type RecursedParamDefinition } from '@coze-workflow/base';
-import { type TreeNodeData } from '@coze-arch/bot-semi/Tree';
+import { type RecursedParamDefinition } from '@newcoze-workflow/base';
+import { type TreeNodeData } from '@newcoze-arch/bot-semi/Tree';
 
 import { type LiteralValueType } from '@/form-extensions/components/literal-value-input';
 

@@ -792,16 +792,16 @@ export default class FornaxApi2Service<T> {
   }
 
   /**
-   * POST /api/app_manage/v1/coze_bot_apps
+   * POST /api/app_manage/v1/newcoze_bot_apps
    *
-   * 创建一个 coze bot 类型的 app
+   * 创建一个 newcoze bot 类型的 app
    */
-  CreateCozeBotApp(
-    req: flow_devops_fornax_appservice.CreateCozeBotAppReq,
+  CreateNewcozeBotApp(
+    req: flow_devops_fornax_appservice.CreateNewcozeBotAppReq,
     options?: T,
-  ): Promise<flow_devops_fornax_appservice.CreateCozeBotAppResp> {
+  ): Promise<flow_devops_fornax_appservice.CreateNewcozeBotAppResp> {
     const _req = req;
-    const url = this.genBaseURL('/api/app_manage/v1/coze_bot_apps');
+    const url = this.genBaseURL('/api/app_manage/v1/newcoze_bot_apps');
     const method = 'POST';
     const data = {
       spaceID: _req['spaceID'],
@@ -1608,17 +1608,17 @@ export default class FornaxApi2Service<T> {
   }
 
   /**
-   * GET /api/app_manage/v1/coze_bot_apps/:botID/permission
+   * GET /api/app_manage/v1/newcoze_bot_apps/:botID/permission
    *
    * 校验用户是否有 bot 的权限
    */
-  CheckCozeBotPermission(
-    req: flow_devops_fornax_appservice.CheckCozeBotPermissionReq,
+  CheckNewcozeBotPermission(
+    req: flow_devops_fornax_appservice.CheckNewcozeBotPermissionReq,
     options?: T,
-  ): Promise<flow_devops_fornax_appservice.CheckCozeBotPermissionResp> {
+  ): Promise<flow_devops_fornax_appservice.CheckNewcozeBotPermissionResp> {
     const _req = req;
     const url = this.genBaseURL(
-      `/api/app_manage/v1/coze_bot_apps/${_req['botID']}/permission`,
+      `/api/app_manage/v1/newcoze_bot_apps/${_req['botID']}/permission`,
     );
     const method = 'GET';
     return this.request({ url, method }, options);

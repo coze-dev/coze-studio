@@ -16,7 +16,7 @@
 
 import { devtools } from 'zustand/middleware';
 import { create } from 'zustand';
-import { type Dataset } from '@coze-arch/idl/knowledge';
+import { type Dataset } from '@newcoze-arch/idl/knowledge';
 
 interface DatasetStore {
   dataSetList: Dataset[];
@@ -36,7 +36,7 @@ export const useDatasetStore = create<DatasetStore>()(
       },
     }),
     {
-      name: 'Coze.Agent.Dataset',
+      name: 'Newcoze.Agent.Dataset',
       enabled: IS_DEV_MODE,
     },
   ),

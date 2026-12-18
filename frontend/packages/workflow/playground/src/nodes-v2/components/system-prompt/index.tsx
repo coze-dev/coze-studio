@@ -19,9 +19,9 @@ import { useMemo, type FC } from 'react';
 import type {
   ILibraryItem,
   ILibraryList,
-} from '@coze-common/editor-plugins/library-insert';
-import { NLPromptProvider } from '@coze-workflow/resources-adapter';
-import { PromptEditorProvider } from '@coze-common/prompt-kit-base/editor';
+} from '@newcoze-common/editor-plugins/library-insert';
+import { NLPromptProvider } from '@newcoze-workflow/resources-adapter';
+import { PromptEditorProvider } from '@newcoze-common/prompt-kit-base/editor';
 
 import { useReadonly } from '@/nodes-v2/hooks/use-readonly';
 import { useNodeFormPanelState } from '@/hooks/use-node-side-sheet-store';

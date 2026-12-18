@@ -16,7 +16,7 @@
 
 import { type FC, type PropsWithChildren } from 'react';
 
-import { type BotMode } from '@coze-arch/bot-api/developer_api';
+import { type BotMode } from '@newcoze-arch/bot-api/developer_api';
 
 import { InvisibleToolController } from '../invisible-tool-controller';
 import { type IEventCallbacks } from '../../typings/event-callbacks';

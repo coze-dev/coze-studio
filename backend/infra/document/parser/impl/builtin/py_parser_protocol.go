@@ -29,10 +29,10 @@ import (
 	"github.com/cloudwego/eino/components/document/parser"
 	"github.com/cloudwego/eino/schema"
 
-	"github.com/coze-dev/coze-studio/backend/infra/document"
-	"github.com/coze-dev/coze-studio/backend/infra/document/ocr"
-	contract "github.com/coze-dev/coze-studio/backend/infra/document/parser"
-	"github.com/coze-dev/coze-studio/backend/infra/storage"
+	"github.com/newcoze/newcoze/backend/infra/document"
+	"github.com/newcoze/newcoze/backend/infra/document/ocr"
+	contract "github.com/newcoze/newcoze/backend/infra/document/parser"
+	"github.com/newcoze/newcoze/backend/infra/storage"
 )
 
 const (

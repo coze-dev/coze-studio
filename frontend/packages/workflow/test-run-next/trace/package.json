@@ -1,5 +1,5 @@
 {
-  "name": "@coze-workflow/test-run-trace",
+  "name": "@newcoze-workflow/test-run-trace",
   "version": "0.0.1",
   "description": "Workflow TestRun Form",
   "author": "jiangxujin@bytedance.com",
@@ -14,11 +14,11 @@
     "test:cov": "exit 0"
   },
   "dependencies": {
-    "@coze-arch/bot-api": "workspace:*",
+    "@newcoze-arch/bot-api": "workspace:*",
     "@coze-arch/coze-design": "0.0.7",
-    "@coze-arch/i18n": "workspace:*",
-    "@coze-workflow/base": "workspace:*",
-    "@coze-workflow/test-run-shared": "workspace:*",
+    "@newcoze-arch/i18n": "workspace:*",
+    "@newcoze-workflow/base": "workspace:*",
+    "@newcoze-workflow/test-run-shared": "workspace:*",
     "@textea/json-viewer": "^3.5.0",
     "@visactor/vgrammar": "0.12.5-alpha.4",
     "ahooks": "^3.11.0",
@@ -30,9 +30,9 @@
     "zustand": "^4.5.7"
   },
   "devDependencies": {
-    "@coze-arch/bot-typings": "workspace:*",
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/bot-typings": "workspace:*",
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
     "@emotion/react": "11.14.0",
     "@emotion/styled": "11.14.1",
     "@mui/material": "^5",

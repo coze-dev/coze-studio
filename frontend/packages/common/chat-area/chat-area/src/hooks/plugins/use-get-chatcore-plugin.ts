@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type PluginKey } from '@coze-common/chat-core';
+import { type PluginKey } from '@newcoze-common/chat-core';
 
 import { useChatCore } from '../context/use-chat-core';
 

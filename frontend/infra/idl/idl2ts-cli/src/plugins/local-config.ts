@@ -16,9 +16,9 @@
 
 import path from 'path';
 
-import { type IPlugin, type Program, after } from '@coze-arch/idl2ts-plugin';
-import { type IParseEntryCtx } from '@coze-arch/idl2ts-helper';
-import { HOOK } from '@coze-arch/idl2ts-generator';
+import { type IPlugin, type Program, after } from '@newcoze-arch/idl2ts-plugin';
+import { type IParseEntryCtx } from '@newcoze-arch/idl2ts-helper';
+import { HOOK } from '@newcoze-arch/idl2ts-generator';
 
 interface Config {
   idlRoot: string;
@@ -47,7 +47,7 @@ export class LocalConfigPlugin implements IPlugin {
       // eslint-disable-next-line security/detect-non-literal-require, @typescript-eslint/no-require-imports
       const local_config = require(target);
       mockFile.mock = local_config.mock || [];
-      // eslint-disable-next-line @coze-arch/no-empty-catch, no-empty
+      // eslint-disable-next-line @newcoze-arch/no-empty-catch, no-empty
     } catch (error) {}
 
     const content = `

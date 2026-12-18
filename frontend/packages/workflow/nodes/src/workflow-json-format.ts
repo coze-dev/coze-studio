@@ -32,7 +32,7 @@ import {
   WorkflowVariableService,
   variableUtils,
   type ViewVariableMeta,
-} from '@coze-workflow/variable';
+} from '@newcoze-workflow/variable';
 import {
   StandardNodeType,
   type BatchDTOInputList,
@@ -40,7 +40,7 @@ import {
   type InputValueVO,
   type ValueExpressionDTO,
   type VariableMetaDTO,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import {
   WorkflowNodeVariablesMeta,

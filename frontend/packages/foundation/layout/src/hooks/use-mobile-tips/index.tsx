@@ -16,8 +16,8 @@
 
 import React from 'react';
 
-import { I18n } from '@coze-arch/i18n';
-import { useUIModal } from '@coze-arch/bot-semi';
+import { I18n } from '@newcoze-arch/i18n';
+import { useUIModal } from '@newcoze-arch/bot-semi';
 
 import s from './index.module.less';
 

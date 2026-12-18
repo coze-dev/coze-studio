@@ -18,13 +18,13 @@
  * This module is used to extend the lifecycle of chat area data
  */
 
-import { type Scene } from '@coze-common/chat-core';
+import { type Scene } from '@newcoze-common/chat-core';
 
 import { type InitService } from '../init-service';
 import { type StoreSet } from '../../context/chat-area-context/type';
 
 type Data = StoreSet;
-/** Make use of it first, and you can only see that coze homes have this demand in a short time. */
+/** Make use of it first, and you can only see that newcoze homes have this demand in a short time. */
 type Biz = Scene;
 
 const map = new Map<Biz, Data>();

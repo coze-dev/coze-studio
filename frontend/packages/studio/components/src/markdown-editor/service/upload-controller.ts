@@ -20,8 +20,8 @@ import {
   type UploaderInstance,
   type UploadFileV2Param,
   type FileItem,
-} from '@coze-arch/bot-utils/upload-file-v2';
-import { PlaygroundApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-utils/upload-file-v2';
+import { PlaygroundApi } from '@newcoze-arch/bot-api';
 
 export type EventPayloadMap = BaseEventPayloadMap & {
   ready: boolean;

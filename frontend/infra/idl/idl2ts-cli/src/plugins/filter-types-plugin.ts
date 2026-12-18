@@ -16,7 +16,7 @@
 
 import path from 'path';
 
-import { type Program, after } from '@coze-arch/idl2ts-plugin';
+import { type Program, after } from '@newcoze-arch/idl2ts-plugin';
 import {
   type Comment,
   type EnumDefinition,
@@ -45,9 +45,9 @@ import {
   isStructDefinition,
   parseIdFiledType,
   withExportDeclaration,
-} from '@coze-arch/idl2ts-helper';
-import { HOOK } from '@coze-arch/idl2ts-generator';
-// eslint-disable-next-line @coze-arch/no-batch-import-or-export
+} from '@newcoze-arch/idl2ts-helper';
+import { HOOK } from '@newcoze-arch/idl2ts-generator';
+// eslint-disable-next-line @newcoze-arch/no-batch-import-or-export
 import * as t from '@babel/types';
 
 export class FilterTypesPlugin {

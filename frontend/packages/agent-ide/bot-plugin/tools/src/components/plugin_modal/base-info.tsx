@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import {
   type Dispatch,
   type SetStateAction,
@@ -24,17 +24,17 @@ import {
 } from 'react';
 
 import { useMemoizedFn } from 'ahooks';
-import { withSlardarIdButton } from '@coze-studio/bot-utils';
-import { I18n } from '@coze-arch/i18n';
-import { UIFormTextArea, Toast, Form } from '@coze-arch/bot-semi';
+import { withSlardarIdButton } from '@newcoze/bot-utils';
+import { I18n } from '@newcoze-arch/i18n';
+import { UIFormTextArea, Toast, Form } from '@newcoze-arch/bot-semi';
 import {
   APIMethod,
   PluginType,
   type UpdateAPIResponse,
   type CreateAPIRequest,
   type CreateAPIResponse,
-} from '@coze-arch/bot-api/plugin_develop';
-import { PluginDevelopApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/plugin_develop';
+import { PluginDevelopApi } from '@newcoze-arch/bot-api';
 
 import { ERROR_CODE, type RenderEnhancedComponentProps } from './types';
 

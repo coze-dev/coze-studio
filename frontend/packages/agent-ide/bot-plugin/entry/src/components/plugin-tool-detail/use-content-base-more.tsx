@@ -16,15 +16,15 @@
 
 import { useState } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
-import { IconEdit } from '@coze-arch/bot-icons';
+import { I18n } from '@newcoze-arch/i18n';
+import { IconEdit } from '@newcoze-arch/bot-icons';
 import {
   type UpdateAPIResponse,
   type GetPluginInfoResponse,
   type PluginAPIInfo,
-} from '@coze-arch/bot-api/plugin_develop';
-import { useBaseMore } from '@coze-agent-ide/bot-plugin-tools/useBaseMore';
-import { REQUESTNODE } from '@coze-agent-ide/bot-plugin-tools/pluginModal/config';
+} from '@newcoze-arch/bot-api/plugin_develop';
+import { useBaseMore } from '@newcoze-agent-ide/bot-plugin-tools/useBaseMore';
+import { REQUESTNODE } from '@newcoze-agent-ide/bot-plugin-tools/pluginModal/config';
 import { Button } from '@coze-arch/coze-design';
 
 import { SecurityCheckFailed } from '@/components/check_failed';

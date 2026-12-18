@@ -18,8 +18,8 @@ import { type FC } from 'react';
 
 import classNames from 'classnames';
 import { Tooltip } from '@coze-arch/coze-design';
-import { Checkbox } from '@coze-arch/bot-semi';
-import { IconInfo } from '@coze-arch/bot-icons';
+import { Checkbox } from '@newcoze-arch/bot-semi';
+import { IconInfo } from '@newcoze-arch/bot-icons';
 
 import styles from './index.module.less';
 

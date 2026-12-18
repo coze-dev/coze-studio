@@ -19,14 +19,14 @@ package connector
 import (
 	"context"
 
-	connector "github.com/coze-dev/coze-studio/backend/crossdomain/connector/model"
-	"github.com/coze-dev/coze-studio/backend/domain/connector/entity"
-	"github.com/coze-dev/coze-studio/backend/infra/storage"
-	"github.com/coze-dev/coze-studio/backend/pkg/errorx"
-	"github.com/coze-dev/coze-studio/backend/pkg/i18n"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/conv"
-	"github.com/coze-dev/coze-studio/backend/types/consts"
-	"github.com/coze-dev/coze-studio/backend/types/errno"
+	connector "github.com/newcoze/newcoze/backend/crossdomain/connector/model"
+	"github.com/newcoze/newcoze/backend/domain/connector/entity"
+	"github.com/newcoze/newcoze/backend/infra/storage"
+	"github.com/newcoze/newcoze/backend/pkg/errorx"
+	"github.com/newcoze/newcoze/backend/pkg/i18n"
+	"github.com/newcoze/newcoze/backend/pkg/lang/conv"
+	"github.com/newcoze/newcoze/backend/types/consts"
+	"github.com/newcoze/newcoze/backend/types/errno"
 )
 
 type connectorImpl struct {
@@ -41,9 +41,9 @@ func NewService(tos storage.Storage) Connector {
 
 var i18n2ConnectorDesc = map[i18n.Locale]map[int64]string{
 	i18n.LocaleEN: {
-		consts.WebSDKConnectorID: "Deploy your project to the Chat SDK. This publishing method is supported only for projects that have created a conversation flow, please refer to [Installation Guidelines](coze://web-sdk-guide) for installation methods.",
+		consts.WebSDKConnectorID: "Deploy your project to the Chat SDK. This publishing method is supported only for projects that have created a conversation flow, please refer to [Installation Guidelines](newcoze://web-sdk-guide) for installation methods.",
 		consts.APIConnectorID:    "Supports OAuth 2.0 and personal access tokens",
-		consts.CozeConnectorID:   "Coze",
+		consts.NewcozeConnectorID:   "Newcoze",
 	},
 }
 
@@ -54,7 +54,7 @@ func (c *connectorImpl) AllConnectorInfo(ctx context.Context) []*entity.Connecto
 				ID:   consts.WebSDKConnectorID,
 				Name: "Chat SDK",
 				URI:  "default_icon/connector-chat-sdk.jpg",
-				Desc: "将项目部署到Chat SDK。仅创建过对话流的项目支持该发布方式,安装方式请查看[安装指引](coze://web-sdk-guide)",
+				Desc: "将项目部署到Chat SDK。仅创建过对话流的项目支持该发布方式,安装方式请查看[安装指引](newcoze://web-sdk-guide)",
 			},
 		},
 		{
@@ -67,10 +67,10 @@ func (c *connectorImpl) AllConnectorInfo(ctx context.Context) []*entity.Connecto
 		},
 		{
 			Connector: &connector.Connector{
-				ID:   consts.CozeConnectorID,
-				Name: "coze",
-				URI:  "default_icon/connector-coze.png",
-				Desc: "Coze",
+				ID:   consts.NewcozeConnectorID,
+				Name: "newcoze",
+				URI:  "default_icon/connector-newcoze.png",
+				Desc: "Newcoze",
 			},
 		},
 	}

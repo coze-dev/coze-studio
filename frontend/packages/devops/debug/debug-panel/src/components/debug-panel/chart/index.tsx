@@ -32,9 +32,9 @@ import {
   TraceTree,
   type InteractionEventHandler,
   type CTrace,
-} from '@coze-devops/common-modules/query-trace';
-import { I18n } from '@coze-arch/i18n';
-import { TabPane, Tabs } from '@coze-arch/bot-semi';
+} from '@newcoze-devops/common-modules/query-trace';
+import { I18n } from '@newcoze-arch/i18n';
+import { TabPane, Tabs } from '@newcoze-arch/bot-semi';
 
 import { DebugPanelLayout } from '../../../typings';
 import { useDebugPanelStore } from '../../../store';

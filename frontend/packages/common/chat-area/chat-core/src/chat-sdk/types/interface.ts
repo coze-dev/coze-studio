@@ -184,9 +184,9 @@ export type PluginValue<
  * Currently, enumeration access is used to control the access direction
  * third_part used by open_api SDK, exposed to third parties
  */
-export type Biz = 'coze_home' | 'bot_editor' | 'third_part';
+export type Biz = 'newcoze_home' | 'bot_editor' | 'third_part';
 
-export type PresetBot = 'coze_home' | 'prompt_optimize' | '';
+export type PresetBot = 'newcoze_home' | 'prompt_optimize' | '';
 
 /**
  * Interfaces also have this definition enum Scene.
@@ -197,7 +197,7 @@ export const enum Scene {
   Default = 0,
   Explore = 1,
   BotStore = 2,
-  CozeHome = 3,
+  NewcozeHome = 3,
   // Debug area, named and server level aligned
   Playground = 4,
   AgentAPP = 6,

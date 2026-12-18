@@ -16,10 +16,10 @@
 
 import { useState } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Toast } from '@coze-arch/coze-design';
-import { workflowApi } from '@coze-arch/bot-api';
-import { useIDEGlobalStore } from '@coze-project-ide/framework';
+import { workflowApi } from '@newcoze-arch/bot-api';
+import { useIDEGlobalStore } from '@newcoze-project-ide/framework';
 
 export const useCreateChat = ({
   manualRefresh,

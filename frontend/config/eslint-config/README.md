@@ -1,6 +1,6 @@
-# @coze-arch/eslint-config
+# @newcoze-arch/eslint-config
 
-A comprehensive ESLint configuration package for the Coze architecture ecosystem, providing standardized linting rules for JavaScript, TypeScript, React, and Node.js projects.
+A comprehensive ESLint configuration package for the Newcoze architecture ecosystem, providing standardized linting rules for JavaScript, TypeScript, React, and Node.js projects.
 
 ## Features
 
@@ -19,7 +19,7 @@ A comprehensive ESLint configuration package for the Coze architecture ecosystem
 
 ```bash
 # Install the package
-pnpm add @coze-arch/eslint-config --save-dev
+pnpm add @newcoze-arch/eslint-config --save-dev
 
 # Update workspace dependencies
 rush update
@@ -30,7 +30,7 @@ rush update
 Create an `eslint.config.js` file in your project root:
 
 ```javascript
-const { defineConfig } = require('@coze-arch/eslint-config');
+const { defineConfig } = require('@newcoze-arch/eslint-config');
 
 module.exports = defineConfig({
   packageRoot: __dirname,
@@ -229,17 +229,17 @@ config/eslint-config/
 
 ```bash
 # Build the package
-rush build --to @coze-arch/eslint-config
+rush build --to @newcoze-arch/eslint-config
 
 # Run linting
-rush lint --to @coze-arch/eslint-config
+rush lint --to @newcoze-arch/eslint-config
 ```
 
 ### Testing
 
 ```bash
 # Run tests
-rush test --to @coze-arch/eslint-config
+rush test --to @newcoze-arch/eslint-config
 ```
 
 ## Dependencies
@@ -257,8 +257,8 @@ rush test --to @coze-arch/eslint-config
 
 ### Internal Dependencies
 
-- **@coze-arch/eslint-plugin**: Custom rules for Coze architecture
-- **@coze-arch/ts-config**: TypeScript configuration
+- **@newcoze-arch/eslint-plugin**: Custom rules for Newcoze architecture
+- **@newcoze-arch/ts-config**: TypeScript configuration
 
 ### Build Tools
 
@@ -268,7 +268,7 @@ rush test --to @coze-arch/eslint-config
 
 ## License
 
-Internal package for Coze architecture ecosystem.
+Internal package for Newcoze architecture ecosystem.
 
 ---
 

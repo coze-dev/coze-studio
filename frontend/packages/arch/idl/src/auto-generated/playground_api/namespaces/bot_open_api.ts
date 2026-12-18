@@ -528,7 +528,7 @@ export interface OnboardingInfo {
 }
 
 export interface OnboardingInfoV2 {
-  /** 对应 Coze Opening Dialog
+  /** 对应 Newcoze Opening Dialog
 开场白 */
   prologue?: string;
   /** 建议问题 */

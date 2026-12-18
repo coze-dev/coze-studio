@@ -24,7 +24,7 @@ import React, {
   useState,
 } from 'react';
 
-import type { InputRefObject } from '@coze-common/chat-uikit';
+import type { InputRefObject } from '@newcoze-common/chat-uikit';
 
 import { ChatInputArea as BuiltinChatInputArea } from '../chat-input';
 import { useChatAreaCustomComponent } from '../../hooks/context/use-chat-area-custom-component';

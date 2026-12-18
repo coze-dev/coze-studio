@@ -16,12 +16,12 @@
 
 import { useState } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Toast } from '@coze-arch/coze-design';
 import {
   type CreatePersonalAccessTokenAndPermissionResponseData,
   type PersonalAccessToken,
-} from '@coze-arch/bot-api/pat_permission_api';
+} from '@newcoze-arch/bot-api/pat_permission_api';
 
 import {
   useDeletePAT,

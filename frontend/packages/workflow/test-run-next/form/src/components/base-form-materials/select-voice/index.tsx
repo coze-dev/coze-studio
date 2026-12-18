@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { VoiceSelect } from '@coze-workflow/components';
+import { VoiceSelect } from '@newcoze-workflow/components';
 
 interface SelectVoiceProps {
   value?: string;

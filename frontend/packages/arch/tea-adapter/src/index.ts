@@ -18,13 +18,13 @@
 import {
   type EVENT_NAMES,
   type ParamsTypeDefine,
-} from '@coze-studio/tea-interface/events';
+} from '@newcoze/tea-interface/events';
 import {
   type IInitParam as RawIInitParam,
   type IConfigParam as IConfigParamCN,
   type IConfigParamOversea,
   type Collector,
-} from '@coze-studio/tea-interface';
+} from '@newcoze/tea-interface';
 
 type IInitParam = RawIInitParam & {
   autoStart?: boolean;

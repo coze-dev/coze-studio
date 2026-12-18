@@ -21,9 +21,9 @@ import (
 
 	"github.com/getkin/kin-openapi/openapi3"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/plugin_develop/common"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/plugin/consts"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/api/model/plugin_develop/common"
+	"github.com/newcoze/newcoze/backend/crossdomain/plugin/consts"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
 )
 
 func NewDefaultPluginManifest() *PluginManifest {
@@ -40,7 +40,7 @@ func NewDefaultPluginManifest() *PluginManifest {
 			consts.ParamInHeader: {
 				{
 					Name:  "User-Agent",
-					Value: "Coze/1.0",
+					Value: "Newcoze/1.0",
 				},
 			},
 			consts.ParamInQuery: {},

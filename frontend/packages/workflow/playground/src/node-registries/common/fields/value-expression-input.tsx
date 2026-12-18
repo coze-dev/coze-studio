@@ -15,7 +15,7 @@
  */
 
 import classNames from 'classnames';
-import { type ValueExpression, useNodeTestId } from '@coze-workflow/base';
+import { type ValueExpression, useNodeTestId } from '@newcoze-workflow/base';
 
 import {
   ValueExpressionInput as ValueExpressionInputLegacy,

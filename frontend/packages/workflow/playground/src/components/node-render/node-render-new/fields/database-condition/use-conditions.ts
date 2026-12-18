@@ -19,7 +19,7 @@ import {
   useWorkflowNode,
   type DatabaseCondition,
   type ConditionLogic,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 export function useConditions(conditionFieldName: string) {
   const { data } = useWorkflowNode();

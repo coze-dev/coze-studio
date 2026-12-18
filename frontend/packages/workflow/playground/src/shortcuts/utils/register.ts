@@ -16,7 +16,7 @@
 
 import type { interfaces } from 'inversify';
 import { bindContributions } from '@flowgram-adapter/common';
-import type { WorkflowShortcutsContribution } from '@coze-workflow/render';
+import type { WorkflowShortcutsContribution } from '@newcoze-workflow/render';
 
 interface ShortcutFactory {
   new (): WorkflowShortcutsContribution;

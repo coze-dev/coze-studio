@@ -17,7 +17,7 @@
 import { type FC } from 'react';
 
 import { getCssVars } from '@/util/style';
-import { type CozeWidgetProps, type WidgetAdapterProps } from '@/types/chat';
+import { type NewcozeWidgetProps, type WidgetAdapterProps } from '@/types/chat';
 import { GlobalStoreProvider } from '@/store/context';
 import { useMessageInteract } from '@/hooks/use-message-interact';
 import { useImagePreview } from '@/hooks/use-image-preview';
@@ -40,17 +40,17 @@ const WidgetAdapter: FC<WidgetAdapterProps> = ({ client, position }) => {
     <>
       <ChatContent client={client} />
       <ImagePreview
-        zIndex={zIndexStyle['--coze-z-index-iframe'] + IFRAME_INDEX}
+        zIndex={zIndexStyle['--newcoze-z-index-iframe'] + IFRAME_INDEX}
       />
       <AstBtn client={client} position={position} />
     </>
   );
 };
 
-const CozeClientWidget: FC<CozeWidgetProps> = props => (
+const NewcozeClientWidget: FC<NewcozeWidgetProps> = props => (
   <GlobalStoreProvider globalStore={props.globalStore}>
     <WidgetAdapter {...props} />
   </GlobalStoreProvider>
 );
 
-export default CozeClientWidget;
+export default NewcozeClientWidget;

@@ -15,13 +15,13 @@
  */
 
 import { cloneDeep, merge } from 'lodash-es';
-import { usePageRuntimeStore } from '@coze-studio/bot-detail-store/page-runtime';
-import { useMultiAgentStore } from '@coze-studio/bot-detail-store/multi-agent';
+import { usePageRuntimeStore } from '@newcoze/bot-detail-store/page-runtime';
+import { useMultiAgentStore } from '@newcoze/bot-detail-store/multi-agent';
 import {
   useBotInfoStore,
   type BotInfoStore,
-} from '@coze-studio/bot-detail-store/bot-info';
-import { useManuallySwitchAgentStore } from '@coze-studio/bot-detail-store';
+} from '@newcoze/bot-detail-store/bot-info';
+import { useManuallySwitchAgentStore } from '@newcoze/bot-detail-store';
 import {
   type OnBeforeSendMessageContext,
   Scene,
@@ -29,16 +29,16 @@ import {
   type Message,
   getBotState,
   type MessageExtraInfoBotState,
-} from '@coze-common/chat-area';
-import { messageReportEvent, safeJSONParse } from '@coze-arch/bot-utils';
+} from '@newcoze-common/chat-area';
+import { messageReportEvent, safeJSONParse } from '@newcoze-arch/bot-utils';
 import {
   EVENT_NAMES,
   type ParamsTypeDefine,
   sendTeaEvent,
-} from '@coze-arch/bot-tea';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { BotMode } from '@coze-arch/bot-api/developer_api';
-import { TrafficScene } from '@coze-arch/bot-api/debugger_api';
+} from '@newcoze-arch/bot-tea';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { BotMode } from '@newcoze-arch/bot-api/developer_api';
+import { TrafficScene } from '@newcoze-arch/bot-api/debugger_api';
 
 export enum MockTrafficEnabled {
   DISABLE = 0,
@@ -50,8 +50,8 @@ export function getMockSetReqOptions(baseBotInfo: BotInfoStore) {
     headers: {
       'rpc-persist-mock-traffic-scene':
         baseBotInfo.mode === BotMode.MultiMode
-          ? TrafficScene.CozeMultiAgentDebug
-          : TrafficScene.CozeSingleAgentDebug,
+          ? TrafficScene.NewcozeMultiAgentDebug
+          : TrafficScene.NewcozeSingleAgentDebug,
       'rpc-persist-mock-traffic-caller-id': baseBotInfo.botId,
       'rpc-persist-mock-space-id': baseBotInfo?.space_id,
       'rpc-persist-mock-traffic-enable': MockTrafficEnabled.ENABLE,

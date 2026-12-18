@@ -19,18 +19,18 @@ package service
 import (
 	"context"
 
-	knowledgeModel "github.com/coze-dev/coze-studio/backend/crossdomain/knowledge/model"
-	"github.com/coze-dev/coze-studio/backend/domain/knowledge/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/knowledge/internal/consts"
-	"github.com/coze-dev/coze-studio/backend/domain/knowledge/internal/convert"
-	"github.com/coze-dev/coze-studio/backend/domain/knowledge/internal/dal/model"
-	"github.com/coze-dev/coze-studio/backend/infra/document"
-	"github.com/coze-dev/coze-studio/backend/infra/rdb"
-	rdbEntity "github.com/coze-dev/coze-studio/backend/infra/rdb/entity"
-	"github.com/coze-dev/coze-studio/backend/pkg/errorx"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
-	"github.com/coze-dev/coze-studio/backend/types/errno"
+	knowledgeModel "github.com/newcoze/newcoze/backend/crossdomain/knowledge/model"
+	"github.com/newcoze/newcoze/backend/domain/knowledge/entity"
+	"github.com/newcoze/newcoze/backend/domain/knowledge/internal/consts"
+	"github.com/newcoze/newcoze/backend/domain/knowledge/internal/convert"
+	"github.com/newcoze/newcoze/backend/domain/knowledge/internal/dal/model"
+	"github.com/newcoze/newcoze/backend/infra/document"
+	"github.com/newcoze/newcoze/backend/infra/rdb"
+	rdbEntity "github.com/newcoze/newcoze/backend/infra/rdb/entity"
+	"github.com/newcoze/newcoze/backend/pkg/errorx"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/types/errno"
 )
 
 func (k *knowledgeSVC) selectTableData(ctx context.Context, tableInfo *entity.TableInfo, slices []*model.KnowledgeDocumentSlice) (sliceEntityMap map[int64]*entity.Slice, err error) {

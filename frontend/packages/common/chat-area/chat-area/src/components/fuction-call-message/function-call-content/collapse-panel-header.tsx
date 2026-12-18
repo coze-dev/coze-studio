@@ -17,7 +17,7 @@
 import { type ReactNode } from 'react';
 
 import classNames from 'classnames';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozLoading,
   IconCozWarningCircle,
@@ -26,8 +26,8 @@ import {
   IconCozListDisorder,
 } from '@coze-arch/coze-design/icons';
 import { Typography, Tag } from '@coze-arch/coze-design';
-import { MockHitStatus } from '@coze-arch/bot-api/debugger_api';
-import { Layout } from '@coze-common/chat-uikit-shared';
+import { MockHitStatus } from '@newcoze-arch/bot-api/debugger_api';
+import { Layout } from '@newcoze-common/chat-uikit-shared';
 
 import { safeJSONParse } from '../../../utils/safe-json-parse';
 import {

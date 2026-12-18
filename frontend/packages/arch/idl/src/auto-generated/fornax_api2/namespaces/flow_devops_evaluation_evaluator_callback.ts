@@ -28,8 +28,8 @@ export enum ActionType {
   Unknown = 0,
   LLMPlanning = 1,
   ToolCall = 2,
-  /** coze agent 思考过程 */
-  CozeVerbose = 100,
+  /** newcoze agent 思考过程 */
+  NewcozeVerbose = 100,
 }
 
 export enum BuiltinEvaluatorType {
@@ -43,8 +43,8 @@ export enum BuiltinEvaluatorType {
   Manual = 7,
   /** prompt开发中的prompt */
   FornaxPrompt = 10,
-  /** coze2.0 裁判模型评估器 */
-  CozePrompt = 11,
+  /** newcoze2.0 裁判模型评估器 */
+  NewcozePrompt = 11,
   /** 以用户定制输入的 Func 静态参数 作为评估器的配置信息，对评估对象的输入输出进行测评 */
   BuiltinEquals = 10000,
   BuiltinNotEquals = 10001,
@@ -119,19 +119,19 @@ export enum BuiltinEvaluatorType {
   BuiltinSpecTestTextToImageGenerationCompleteness = 20028,
   /** 代码生成质量 */
   BuiltinSpecTestCodeGenerationScoring = 20029,
-  /** 插件调用正确性 for coze bot */
+  /** 插件调用正确性 for newcoze bot */
   BuiltinSpecTestPluginCallingCorrectness = 20030,
-  /** 插件入参正确性 for coze bot */
+  /** 插件入参正确性 for newcoze bot */
   BuiltinSpecTestPluginParametersCorrectness = 20031,
-  /** Workflow调用正确性 for coze bot */
+  /** Workflow调用正确性 for newcoze bot */
   BuiltinSpecTestWorkflowCallingCorrectness = 20032,
-  /** Workflow入参正确性 for coze bot */
+  /** Workflow入参正确性 for newcoze bot */
   BuiltinSpecTestWorkflowParametersCorrectness = 20033,
-  /** 触发器调用正确性 for coze bot */
+  /** 触发器调用正确性 for newcoze bot */
   BuiltinSpecTestTriggerCallingCorrectness = 20034,
-  /** 触发器入参正确性 for coze bot */
+  /** 触发器入参正确性 for newcoze bot */
   BuiltinSpecTestTriggerParametersCorrectness = 20035,
-  /** 流程编排准确性 for coze bot */
+  /** 流程编排准确性 for newcoze bot */
   BuiltinSpecTestChoreographyAccuracy = 20036,
   /** Fornax prompt 泄露检测 */
   BuiltinFornaxPromptLeakDetection = 20200,

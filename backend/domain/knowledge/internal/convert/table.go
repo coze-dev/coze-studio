@@ -21,10 +21,10 @@ import (
 	"reflect"
 	"time"
 
-	"github.com/coze-dev/coze-studio/backend/domain/knowledge/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/knowledge/internal/consts"
-	"github.com/coze-dev/coze-studio/backend/infra/document"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/domain/knowledge/entity"
+	"github.com/newcoze/newcoze/backend/domain/knowledge/internal/consts"
+	"github.com/newcoze/newcoze/backend/infra/document"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
 )
 
 const timeFormat = "2006-01-02 15:04:05"

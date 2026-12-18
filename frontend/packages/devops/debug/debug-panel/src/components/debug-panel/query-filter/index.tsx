@@ -21,8 +21,8 @@ import classnames from 'classnames';
 import {
   type CSpanSingle,
   type CSpan,
-} from '@coze-devops/common-modules/query-trace';
-import { I18n, type I18nKeysNoOptionsType } from '@coze-arch/i18n';
+} from '@newcoze-devops/common-modules/query-trace';
+import { I18n, type I18nKeysNoOptionsType } from '@newcoze-arch/i18n';
 import {
   Button,
   Dropdown,
@@ -31,9 +31,9 @@ import {
   Tag,
   Tooltip,
   UIButton,
-} from '@coze-arch/bot-semi';
-import { IconCalendar, IconFilter, IconSearch } from '@coze-arch/bot-icons';
-import { type SpanStatus } from '@coze-arch/bot-api/debugger_api';
+} from '@newcoze-arch/bot-semi';
+import { IconCalendar, IconFilter, IconSearch } from '@newcoze-arch/bot-icons';
+import { type SpanStatus } from '@newcoze-arch/bot-api/debugger_api';
 
 import { getPastWeekDates, getTimeInCurrentTimeZone } from '../../../utils';
 import {
@@ -97,7 +97,7 @@ const FilterDropdown = (props: PropsWithChildren<FilterDropdownProps>) => {
   );
 };
 
-// eslint-disable-next-line @coze-arch/max-line-per-function
+// eslint-disable-next-line @newcoze-arch/max-line-per-function
 export const QueryFilter = (props: QueryFilterProps) => {
   const {
     targetDateId,

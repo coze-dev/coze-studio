@@ -20,12 +20,12 @@ import {
   useCurrentEntity,
   useService,
 } from '@flowgram-adapter/free-layout-editor';
-import { WorkflowNodeData } from '@coze-workflow/nodes';
+import { WorkflowNodeData } from '@newcoze-workflow/nodes';
 import {
   type StandardNodeType,
   useWorkflowNode,
   type WorkflowDetailInfoData,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import { WorkflowPlaygroundContext } from '@/workflow-playground-context';
 import { recreateNodeForm } from '@/services/node-version-service';

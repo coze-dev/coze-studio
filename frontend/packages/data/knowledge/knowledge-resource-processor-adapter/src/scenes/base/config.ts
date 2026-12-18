@@ -21,17 +21,17 @@ import {
   OptType,
   type UploadBaseState,
   type UploadBaseAction,
-} from '@coze-data/knowledge-resource-processor-core';
-import { TextResegmentConfig } from '@coze-data/knowledge-resource-processor-base/features/resegment/text';
-import { TableResegmentConfig } from '@coze-data/knowledge-resource-processor-base/features/resegment/table';
-import { TextLocalResegmentConfig } from '@coze-data/knowledge-resource-processor-base/features/knowledge-type/text/first-party/local/resegment';
-import { TextLocalAddUpdateConfig } from '@coze-data/knowledge-resource-processor-base/features/knowledge-type/text/first-party/local/add';
-import { TextCustomAddUpdateConfig } from '@coze-data/knowledge-resource-processor-base/features/knowledge-type/text/first-party/custom/add';
-import { TableLocalIncrementalConfig } from '@coze-data/knowledge-resource-processor-base/features/knowledge-type/table/first-party/local/incremental';
-import { TableLocalAddConfig } from '@coze-data/knowledge-resource-processor-base/features/knowledge-type/table/first-party/local/add';
-import { TableCustomIncrementalConfig } from '@coze-data/knowledge-resource-processor-base/features/knowledge-type/table/first-party/custom/incremental';
-import { TableCustomAddConfig } from '@coze-data/knowledge-resource-processor-base/features/knowledge-type/table/first-party/custom/add';
-import { ImageFileAddConfig } from '@coze-data/knowledge-resource-processor-base/features/knowledge-type/image/file';
+} from '@newcoze-data/knowledge-resource-processor-core';
+import { TextResegmentConfig } from '@newcoze-data/knowledge-resource-processor-base/features/resegment/text';
+import { TableResegmentConfig } from '@newcoze-data/knowledge-resource-processor-base/features/resegment/table';
+import { TextLocalResegmentConfig } from '@newcoze-data/knowledge-resource-processor-base/features/knowledge-type/text/first-party/local/resegment';
+import { TextLocalAddUpdateConfig } from '@newcoze-data/knowledge-resource-processor-base/features/knowledge-type/text/first-party/local/add';
+import { TextCustomAddUpdateConfig } from '@newcoze-data/knowledge-resource-processor-base/features/knowledge-type/text/first-party/custom/add';
+import { TableLocalIncrementalConfig } from '@newcoze-data/knowledge-resource-processor-base/features/knowledge-type/table/first-party/local/incremental';
+import { TableLocalAddConfig } from '@newcoze-data/knowledge-resource-processor-base/features/knowledge-type/table/first-party/local/add';
+import { TableCustomIncrementalConfig } from '@newcoze-data/knowledge-resource-processor-base/features/knowledge-type/table/first-party/custom/incremental';
+import { TableCustomAddConfig } from '@newcoze-data/knowledge-resource-processor-base/features/knowledge-type/table/first-party/custom/add';
+import { ImageFileAddConfig } from '@newcoze-data/knowledge-resource-processor-base/features/knowledge-type/image/file';
 
 const getConfigV2 = () => ({
   [UnitType.TEXT]: {

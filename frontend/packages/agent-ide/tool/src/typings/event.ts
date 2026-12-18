@@ -17,7 +17,7 @@
 import {
   type AgentModalTabKey,
   type AbilityKey,
-} from '@coze-agent-ide/tool-config';
+} from '@newcoze-agent-ide/tool-config';
 
 export interface IAbilityInitialedEventParams {
   initialedAbilityKeyList: Array<AbilityKey>;

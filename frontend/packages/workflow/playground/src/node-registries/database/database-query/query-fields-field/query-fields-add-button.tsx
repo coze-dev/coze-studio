@@ -19,7 +19,7 @@ import { cloneDeep, set } from 'lodash-es';
 import {
   type ViewVariableMeta,
   type ViewVariableType,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import { SelectFieldsButton } from '@/node-registries/database/common/components';
 import { useCurrentDatabaseQuery } from '@/hooks';

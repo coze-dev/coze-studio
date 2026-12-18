@@ -14,16 +14,16 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function -- store */
+/* eslint-disable @newcoze-arch/max-line-per-function -- store */
 /* eslint-disable max-lines-per-function -- store */
 import { devtools, subscribeWithSelector } from 'zustand/middleware';
 import { create } from 'zustand';
 import { produce } from 'immer';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { I18n } from '@coze-arch/i18n';
-import { UIModal } from '@coze-arch/bot-semi';
-import { CustomError } from '@coze-arch/bot-error';
-import { PluginDevelopApi } from '@coze-arch/bot-api';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { I18n } from '@newcoze-arch/i18n';
+import { UIModal } from '@newcoze-arch/bot-semi';
+import { CustomError } from '@newcoze-arch/bot-error';
+import { PluginDevelopApi } from '@newcoze-arch/bot-api';
 
 import { getPluginErrorMessage } from '../utils/error';
 import { type BotPluginStateAction } from '../types/store/plugin';
@@ -82,7 +82,7 @@ export const createPluginStore = (options: {
           const resp = await PluginDevelopApi.GetUserAuthority({
             project_id: projectID,
             plugin_id: pluginID,
-            creation_method: CreationMethod.COZE,
+            creation_method: CreationMethod.NEWCOZE,
           });
 
           if (resp.code !== 0) {

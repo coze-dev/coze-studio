@@ -17,7 +17,7 @@
 import { useState, useEffect, useRef } from 'react';
 
 import { isEqual, cloneDeep } from 'lodash-es';
-import { type WorkflowVariableFacade } from '@coze-workflow/variable/src/core/workflow-variable-facade';
+import { type WorkflowVariableFacade } from '@newcoze-workflow/variable/src/core/workflow-variable-facade';
 
 import {
   getVariableInfoFromExpression,

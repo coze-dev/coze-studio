@@ -16,13 +16,13 @@
 
 import { useState } from 'react';
 
-import { WorkflowMode } from '@coze-workflow/base';
-import { AddWorkflowToStoreEntry } from '@coze-arch/bot-tea';
-import { type ResourceInfo, ResType } from '@coze-arch/bot-api/plugin_develop';
+import { WorkflowMode } from '@newcoze-workflow/base';
+import { AddWorkflowToStoreEntry } from '@newcoze-arch/bot-tea';
+import { type ResourceInfo, ResType } from '@newcoze-arch/bot-api/plugin_develop';
 import {
   PublishWorkflowModal,
   usePublishWorkflowModal,
-} from '@coze-workflow/resources-adapter';
+} from '@newcoze-workflow/resources-adapter';
 
 import { type CommonActionProps, type PublishActionReturn } from './type';
 

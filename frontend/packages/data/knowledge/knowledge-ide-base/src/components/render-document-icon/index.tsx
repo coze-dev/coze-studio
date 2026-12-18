@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-import { DocumentSource, FormatType } from '@coze-arch/bot-api/knowledge';
-import { isFeishuOrLarkDocumentSource } from '@coze-data/utils';
-import { IconUnitsTable, IconUnitsFile } from '@coze-arch/bot-icons';
+import { DocumentSource, FormatType } from '@newcoze-arch/bot-api/knowledge';
+import { isFeishuOrLarkDocumentSource } from '@newcoze-data/utils';
+import { IconUnitsTable, IconUnitsFile } from '@newcoze-arch/bot-icons';
 
 import { IconWithSuffix } from './suffix';
 

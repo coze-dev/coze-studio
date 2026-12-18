@@ -20,7 +20,7 @@ import locale from '../resource';
 export {
   type I18nKeysNoOptionsType,
   type I18nKeysHasOptionsType,
-} from '@coze-studio/studio-i18n-resource-adapter';
+} from '@newcoze/studio-i18n-resource-adapter';
 import { I18n } from '../intl';
 
 interface I18nConfig extends Record<string, unknown> {

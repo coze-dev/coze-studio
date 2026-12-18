@@ -18,10 +18,10 @@ import React, { useEffect, useState, useMemo } from 'react';
 
 import { debounce } from 'lodash-es';
 import { useService } from '@flowgram-adapter/free-layout-editor';
-import { CONVERSATION_NAME, workflowApi } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+import { CONVERSATION_NAME, workflowApi } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 import { Typography, Select } from '@coze-arch/coze-design';
-import { CreateMethod, CreateEnv } from '@coze-arch/bot-api/workflow_api';
+import { CreateMethod, CreateEnv } from '@newcoze-arch/bot-api/workflow_api';
 
 import { ChatflowService } from '@/services';
 

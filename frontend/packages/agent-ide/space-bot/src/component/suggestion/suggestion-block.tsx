@@ -18,24 +18,24 @@ import { useEffect, type FC } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
 import { isNil } from 'lodash-es';
-import { SkillKeyEnum } from '@coze-agent-ide/tool-config';
+import { SkillKeyEnum } from '@newcoze-agent-ide/tool-config';
 import {
   ToolContentBlock,
   useToolValidData,
   type ToolEntryCommonProps,
-} from '@coze-agent-ide/tool';
+} from '@newcoze-agent-ide/tool';
 import {
   DEFAULT_SUGGESTION_PROMPT,
   useBotSkillStore,
-} from '@coze-studio/bot-detail-store/bot-skill';
-import { useBotDetailIsReadonly } from '@coze-studio/bot-detail-store';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze/bot-detail-store/bot-skill';
+import { useBotDetailIsReadonly } from '@newcoze/bot-detail-store';
+import { I18n } from '@newcoze-arch/i18n';
 import { Select } from '@coze-arch/coze-design';
-import { OpenBlockEvent, emitEvent } from '@coze-arch/bot-utils';
-import { EVENT_NAMES } from '@coze-arch/bot-tea';
-import { useDefaultExPandCheck } from '@coze-arch/bot-hooks';
-import { SuggestReplyMode } from '@coze-arch/bot-api/developer_api';
-import { sendTeaEventInBot } from '@coze-agent-ide/agent-ide-commons';
+import { OpenBlockEvent, emitEvent } from '@newcoze-arch/bot-utils';
+import { EVENT_NAMES } from '@newcoze-arch/bot-tea';
+import { useDefaultExPandCheck } from '@newcoze-arch/bot-hooks';
+import { SuggestReplyMode } from '@newcoze-arch/bot-api/developer_api';
+import { sendTeaEventInBot } from '@newcoze-agent-ide/agent-ide-commons';
 
 import { SuggestionContent } from './suggestion-content/suggestion-content';
 

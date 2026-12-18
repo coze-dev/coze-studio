@@ -17,12 +17,12 @@
 import {
   type ResourceFolderProps,
   type ResourceType,
-} from '@coze-project-ide/framework';
+} from '@newcoze-project-ide/framework';
 import {
   type BizResourceContextMenuBtnType,
-  type ResourceFolderCozeProps,
+  type ResourceFolderNewcozeProps,
   type BizResourceType,
-} from '@coze-project-ide/biz-components';
+} from '@newcoze-project-ide/biz-components';
 
 export const useResourceActionsDemo = () => {
   const onChangeName: ResourceFolderProps['onChangeName'] =
@@ -34,14 +34,14 @@ export const useResourceActionsDemo = () => {
     await console.log('[ResourceFolder]on delete>>>', resources);
   };
 
-  const onCreate: ResourceFolderCozeProps['onCreate'] = async (
+  const onCreate: ResourceFolderNewcozeProps['onCreate'] = async (
     createEvent,
     subType,
   ) => {
     await console.log('[ResourceFolder]on create>>>', createEvent, subType);
   };
 
-  const onCustomCreate: ResourceFolderCozeProps['onCustomCreate'] = async (
+  const onCustomCreate: ResourceFolderNewcozeProps['onCustomCreate'] = async (
     resourceType,
     subType,
   ) => {

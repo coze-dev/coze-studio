@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type StandardNodeType } from '@coze-workflow/base/types';
-import { I18n } from '@coze-arch/i18n';
+import { type StandardNodeType } from '@newcoze-workflow/base/types';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { FieldName } from '../constants';
 import { useGetSceneFlowBot } from '../../../hooks/use-get-scene-flow-params';

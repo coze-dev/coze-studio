@@ -16,13 +16,13 @@
 
 import { FC, useCallback, useContext } from 'react';
 
-import { i18nContext, type I18nContext } from '@coze-arch/i18n/i18n-provider';
+import { i18nContext, type I18nContext } from '@newcoze-arch/i18n/i18n-provider';
 import {
   IconEdit,
   IconCopy,
   IconDeleteOutline,
   IconWaringRed,
-} from '@coze-arch/bot-icons';
+} from '@newcoze-arch/bot-icons';
 import { TooltipProps } from '@douyinfe/semi-ui/lib/es/tooltip';
 import { PopconfirmProps } from '@douyinfe/semi-ui/lib/es/popconfirm';
 import { Tooltip, Popconfirm } from '@douyinfe/semi-ui';

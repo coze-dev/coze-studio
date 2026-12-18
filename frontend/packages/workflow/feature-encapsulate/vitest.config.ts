@@ -16,22 +16,22 @@
 
 import { resolve } from 'path';
 
-import { defineConfig } from '@coze-arch/vitest-config';
+import { defineConfig } from '@newcoze-arch/vitest-config';
 
 const alias = {
-  '@coze-workflow/render': resolve('./__tests__/default.mock.ts'),
-  '@coze-workflow/components': resolve('./__tests__/default.mock.ts'),
-  '@coze-arch/bot-icons': resolve('./__tests__/default.mock.ts'),
-  '@coze-studio/bot-detail-store/page-runtime': resolve(
+  '@newcoze-workflow/render': resolve('./__tests__/default.mock.ts'),
+  '@newcoze-workflow/components': resolve('./__tests__/default.mock.ts'),
+  '@newcoze-arch/bot-icons': resolve('./__tests__/default.mock.ts'),
+  '@newcoze/bot-detail-store/page-runtime': resolve(
     './__tests__/default.mock.ts',
   ),
-  '@coze-studio/bot-detail-store/bot-info': resolve(
+  '@newcoze/bot-detail-store/bot-info': resolve(
     './__tests__/default.mock.ts',
   ),
-  '@coze-studio/bot-detail-store/bot-skill': resolve(
+  '@newcoze/bot-detail-store/bot-skill': resolve(
     './__tests__/default.mock.ts',
   ),
-  '@coze-studio/bot-detail-store': resolve('./__tests__/default.mock.ts'),
+  '@newcoze/bot-detail-store': resolve('./__tests__/default.mock.ts'),
 };
 
 const esbuild = {

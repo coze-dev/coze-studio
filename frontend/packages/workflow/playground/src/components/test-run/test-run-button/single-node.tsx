@@ -21,9 +21,9 @@ import {
   useService,
 } from '@flowgram-adapter/free-layout-editor';
 import { type WorkflowNodeEntity } from '@flowgram-adapter/free-layout-editor';
-import { useValidationService } from '@coze-workflow/base/services';
-import { StandardNodeType, useNodeTestId } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+import { useValidationService } from '@newcoze-workflow/base/services';
+import { StandardNodeType, useNodeTestId } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozPlayFill,
   IconCozStopCircle,

@@ -16,7 +16,7 @@
 
 import { useMemo } from 'react';
 
-import { isGlobalVariableKey } from '@coze-workflow/variable';
+import { isGlobalVariableKey } from '@newcoze-workflow/variable';
 
 import { useNodeAvailableVariablesWithNode } from '@/form-extensions/hooks';
 

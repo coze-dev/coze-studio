@@ -165,7 +165,7 @@ export interface CheckAndLockPluginEditResponse {
 export interface ConfigPluginAsyncRequest {
   /** bot id */
   bot_id: string;
-  /** 渠道id，当前只支持coze渠道，为"10000010" */
+  /** 渠道id，当前只支持newcoze渠道，为"10000010" */
   connector_id: string;
   /** 插件id，如果为workflow则为workflow id */
   plugin_id: string;
@@ -421,7 +421,7 @@ export interface GetAPIRespStructRequest {
 export interface GetAsyncPluginConfigRequest {
   /** bot id */
   bot_id: string;
-  /** 渠道id，当前只支持coze渠道，为"10000010" */
+  /** 渠道id，当前只支持newcoze渠道，为"10000010" */
   connector_id: string;
   /** 插件id，如果为workflow则为workflow id */
   plugin_id?: string;
@@ -664,7 +664,7 @@ export interface GetPluginAPIsResponse {
 export interface GetPluginAsyncTaskListRequest {
   /** bot id */
   bot_id: string;
-  /** 渠道id，当前只支持coze渠道，为"10000010" */
+  /** 渠道id，当前只支持newcoze渠道，为"10000010" */
   connector_id: string;
   /** 当前页 从1开始 */
   page: number;
@@ -825,7 +825,7 @@ export interface GetPluginPresetCardResponse {
   /** 插件预置绑定卡片的信息 */
   card_bind_info?: plugin_develop_common.CardBindInfo;
   /** 卡片本身的信息 */
-  card_info?: plugin_develop_common.CozeCardInfo;
+  card_info?: plugin_develop_common.NewcozeCardInfo;
   card_meta_info?: Array<card.CardMetaInfo>;
   BaseResp?: base.BaseResp;
 }

@@ -14,29 +14,29 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { useEffect, useRef, useState } from 'react';
 
-import { withSlardarIdButton } from '@coze-studio/bot-utils';
-import { I18n } from '@coze-arch/i18n';
+import { withSlardarIdButton } from '@newcoze/bot-utils';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   EVENT_NAMES,
   sendTeaEvent,
   type ParamsTypeDefine,
-} from '@coze-arch/bot-tea';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { type FormApi } from '@coze-arch/bot-semi/Form';
-import { UIModal, UIButton, Space, Form, UIToast } from '@coze-arch/bot-semi';
-import { IconInfoCircle } from '@coze-arch/bot-icons';
+} from '@newcoze-arch/bot-tea';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { type FormApi } from '@newcoze-arch/bot-semi/Form';
+import { UIModal, UIButton, Space, Form, UIToast } from '@newcoze-arch/bot-semi';
+import { IconInfoCircle } from '@newcoze-arch/bot-icons';
 import {
   ParameterLocation,
   PluginType,
   type PluginMetaInfo,
-} from '@coze-arch/bot-api/plugin_develop';
-import { FileBizType, IconType } from '@coze-arch/bot-api/developer_api';
-import { DeveloperApi, PluginDevelopApi } from '@coze-arch/bot-api';
-import { PictureUpload } from '@coze-common/biz-components/picture-upload';
-import { type OauthTccOpt } from '@coze-studio/plugin-shared';
+} from '@newcoze-arch/bot-api/plugin_develop';
+import { FileBizType, IconType } from '@newcoze-arch/bot-api/developer_api';
+import { DeveloperApi, PluginDevelopApi } from '@newcoze-arch/bot-api';
+import { PictureUpload } from '@newcoze-common/biz-components/picture-upload';
+import { type OauthTccOpt } from '@newcoze/plugin-shared';
 
 import { getRegisterInfo } from '../utils';
 import { ERROR_CODE, INITIAL_PLUGIN_REPORT_PARAMS } from '../const';
@@ -73,7 +73,7 @@ interface PluginInfoConfirmProps {
 }
 
 const INITIAL_FORM_VALUES = {
-  headerList: [{ name: 'User-Agent', value: 'Coze/1.0' }],
+  headerList: [{ name: 'User-Agent', value: 'Newcoze/1.0' }],
 };
 
 /**
@@ -314,7 +314,7 @@ export const PluginInfoConfirm: React.FC<PluginInfoConfirmProps> = props => {
                     <IconInfoCircle
                       style={{
                         fontSize: '16px',
-                        color: '#4D53E8',
+                        color: '#2B5CFF',
                       }}
                     />
                     <span>

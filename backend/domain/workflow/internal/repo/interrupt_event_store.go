@@ -22,11 +22,11 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/entity/vo"
-	"github.com/coze-dev/coze-studio/backend/infra/cache"
-	"github.com/coze-dev/coze-studio/backend/pkg/sonic"
-	"github.com/coze-dev/coze-studio/backend/types/errno"
+	"github.com/newcoze/newcoze/backend/domain/workflow/entity"
+	"github.com/newcoze/newcoze/backend/domain/workflow/entity/vo"
+	"github.com/newcoze/newcoze/backend/infra/cache"
+	"github.com/newcoze/newcoze/backend/pkg/sonic"
+	"github.com/newcoze/newcoze/backend/types/errno"
 )
 
 type interruptEventStoreImpl struct {

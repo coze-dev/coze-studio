@@ -21,9 +21,9 @@ import {
   ValueExpressionType,
   ViewVariableType,
   variableUtils,
-} from '@coze-workflow/variable';
-import { ConditionType } from '@coze-workflow/base/api';
-import { ValueExpression } from '@coze-workflow/base';
+} from '@newcoze-workflow/variable';
+import { ConditionType } from '@newcoze-workflow/base/api';
+import { ValueExpression } from '@newcoze-workflow/base';
 
 import { type InputType } from '@/form-extensions/components/value-expression-input/InputField';
 

@@ -20,9 +20,9 @@ import { useEffect, useRef } from 'react';
 import { useShallow } from 'zustand/react/shallow';
 import { parse } from 'qs';
 import { isNumber } from 'lodash-es';
-import { userStoreService } from '@coze-studio/user-store';
-import { usePageRuntimeStore } from '@coze-studio/bot-detail-store/page-runtime';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
+import { userStoreService } from '@newcoze/user-store';
+import { usePageRuntimeStore } from '@newcoze/bot-detail-store/page-runtime';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
 import {
   autosaveManager,
   avatarBackgroundWebSocket,
@@ -35,16 +35,16 @@ import {
   useMonetizeConfigStore,
   initBotDetailStore,
   useBotDetailStoreSet,
-} from '@coze-studio/bot-detail-store';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { useErrorHandler } from '@coze-arch/logger';
-import { BotMode } from '@coze-arch/idl/developer_api';
-import { I18n } from '@coze-arch/i18n';
-import { exhaustiveCheck } from '@coze-arch/bot-utils';
-import { type DynamicParams } from '@coze-arch/bot-typings/teamspace';
-import { BotPageFromEnum } from '@coze-arch/bot-typings/common';
-import { Toast } from '@coze-arch/bot-semi';
-import { CustomError } from '@coze-arch/bot-error';
+} from '@newcoze/bot-detail-store';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { useErrorHandler } from '@newcoze-arch/logger';
+import { BotMode } from '@newcoze-arch/idl/developer_api';
+import { I18n } from '@newcoze-arch/i18n';
+import { exhaustiveCheck } from '@newcoze-arch/bot-utils';
+import { type DynamicParams } from '@newcoze-arch/bot-typings/teamspace';
+import { BotPageFromEnum } from '@newcoze-arch/bot-typings/common';
+import { Toast } from '@newcoze-arch/bot-semi';
+import { CustomError } from '@newcoze-arch/bot-error';
 
 import { useBotPageStore } from '../store/bot-page/store';
 interface TaskParams {

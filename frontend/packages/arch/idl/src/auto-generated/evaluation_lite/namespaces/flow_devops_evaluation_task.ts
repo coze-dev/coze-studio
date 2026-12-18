@@ -262,8 +262,8 @@ export enum RowRunState {
 
 /** 表单展示元素类型 */
 export enum ShowEntityType {
-  /** 评测对象coze bot，对应使用 11:CozeEntityMap */
-  CozeBot = 1,
+  /** 评测对象newcoze bot，对应使用 11:NewcozeEntityMap */
+  NewcozeBot = 1,
   /** 评测对象prompt */
   Prompt = 2,
   /** 用户信息 */
@@ -274,18 +274,18 @@ export enum ShowEntityType {
 
 /** SpecialObjectType 后面可单独在 评估对象管理平台上进行动态注册，注册的会动态分配 */
 export enum SpecialObjectType {
-  CozeBot = 0,
+  NewcozeBot = 0,
   Prompt = 1,
   ChainTask = 2,
   /** 接入 Fornax 的应用，Eino 框架默认集成 */
   FornaxApp = 3,
   /** CloudIDE 提供的 FornaxAgent */
   FornaxAgent = 4,
-  PlaygroundCozeBot = 5,
-  PlaygroundCozeBotV2 = 6,
+  PlaygroundNewcozeBot = 5,
+  PlaygroundNewcozeBotV2 = 6,
   /** 结果集批量评测类型 */
   EvalResultDatasetCollection = 7,
-  PlaygroundCozeModel = 8,
+  PlaygroundNewcozeModel = 8,
   CiciCrawl = 9,
   /** 自定义评测规则，idgen id 不可枚举, 此 enum 仅用于搜索&过滤的 request */
   Custom = 100,
@@ -382,14 +382,14 @@ export interface ColumnRuleInfo {
   granularity?: flow_devops_evaluation_entity.EvaluatorGranularity;
 }
 
-export interface CozeAgent {
+export interface NewcozeAgent {
   AgentID: Int64;
   AgentName: string;
   ModelInfo?: flow_devops_evaluation_entity.ModelInfo;
 }
 
-/** 评测CozeBot */
-export interface CozeBot {
+/** 评测NewcozeBot */
+export interface NewcozeBot {
   bot_id?: Int64;
   /** 默认0， 是draft版本
 deprecated */
@@ -397,7 +397,7 @@ deprecated */
   /** 创建case version 为空，task实体会携带当前case run 时候 bot version */
   version?: Int64;
   /** Bot类型，默认0， 是draft版本 */
-  bot_info_type?: flow_devops_evaluation_object_callback.CozeBotInfoType;
+  bot_info_type?: flow_devops_evaluation_object_callback.NewcozeBotInfoType;
   /** 创建case connector_id 为空，task实体会携带当前case run 时候 bot connector_id */
   connector_id?: string;
   model_info?: flow_devops_evaluation_entity.ModelInfo;
@@ -405,7 +405,7 @@ deprecated */
   avatar_url?: string;
   env?: string;
   bot_version?: string;
-  Agents?: Array<CozeAgent>;
+  Agents?: Array<NewcozeAgent>;
 }
 
 export interface DashboardRow {
@@ -453,8 +453,8 @@ export interface DashboardRowGroup {
 export interface EvalObject {
   /** 评测对象的类型。每一个 RPC 接口，视为一种类型 */
   object_type: Int64;
-  /** ObjectType=0 时，传参此字段。 评测对象为 CozeBot 时, 需要设置 CozeBot 信息 */
-  coze_bot?: CozeBot;
+  /** ObjectType=0 时，传参此字段。 评测对象为 NewcozeBot 时, 需要设置 NewcozeBot 信息 */
+  newcoze_bot?: NewcozeBot;
   /** ObjectType=1 时，传参此字段。 评测对象为 EvalPrompt 时, 需要设置 Prompt 信息 */
   prompt?: EvalPrompt;
   /** ObjectType 为其他时，传参此字段 */
@@ -463,10 +463,10 @@ export interface EvalObject {
   chain_task?: ChainTask;
   fornax_app_object?: FornaxAppObject;
   fornax_agent_object?: FornaxAgentObject;
-  playground_coze_bot_v2?: PlaygroundCozeBotV2;
+  playground_newcoze_bot_v2?: PlaygroundNewcozeBotV2;
   /** EvalResultDatasetCollection 类型对象数据 */
   eval_result_dataset_collection?: EvalResultDatasetCollection;
-  playground_coze_model?: PlaygroundCozeModel;
+  playground_newcoze_model?: PlaygroundNewcozeModel;
   cici_crawl?: CiciCrawl;
 }
 
@@ -498,7 +498,7 @@ export interface EvaluateResult {
   /** 评估器错误 */
   error?: RowRunError;
   data?: EvaluateResultData;
-  /** Row 维度打分范围，如 Coze 场景下由用户 LLM Prompt 决定评估器输出打分范围 */
+  /** Row 维度打分范围，如 Newcoze 场景下由用户 LLM Prompt 决定评估器输出打分范围 */
   scoring_scope?: flow_devops_evaluation_entity.ScoringScope;
 }
 
@@ -540,20 +540,20 @@ export interface Output {
   prediction: string;
 }
 
-/** Coze2.0Bot */
-export interface PlaygroundCozeBotV2 {
+/** Newcoze2.0Bot */
+export interface PlaygroundNewcozeBotV2 {
   bot_id?: Int64;
   /** 创建case version 为空，task实体会携带当前case run 时候 bot version */
   bot_version?: string;
   /** Bot类型，默认0， 是draft版本 */
-  bot_info_type?: flow_devops_evaluation_object_callback.CozeBotInfoType;
+  bot_info_type?: flow_devops_evaluation_object_callback.NewcozeBotInfoType;
   model_info?: flow_devops_evaluation_entity.ModelInfo;
   bot_name?: string;
   avatar_url?: string;
 }
 
-/** Coze2.0 model */
-export interface PlaygroundCozeModel {
+/** Newcoze2.0 model */
+export interface PlaygroundNewcozeModel {
   /** 模型id */
   model_id?: string;
   /** 温度，模型输出随机性，值越大越随机，越小越保守(0-1] */

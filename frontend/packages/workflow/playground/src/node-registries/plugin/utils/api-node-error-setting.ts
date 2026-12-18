@@ -21,7 +21,7 @@ import {
   generateIsSuccessMeta,
   IS_SUCCESS_NAME,
   type ViewVariableTreeNode,
-} from '@coze-workflow/nodes';
+} from '@newcoze-workflow/nodes';
 
 import { type ApiNodeDTODataWhenOnInit } from '../types';
 

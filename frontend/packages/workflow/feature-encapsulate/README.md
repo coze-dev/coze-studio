@@ -1,10 +1,10 @@
-# @coze-workflow/feature-encapsulate
+# @newcoze-workflow/feature-encapsulate
 
 封装解封逻辑
 
 ## Overview
 
-This package is part of the Coze Studio monorepo and provides workflow functionality. It includes service, plugin.
+This package is part of the Newcoze monorepo and provides workflow functionality. It includes service, plugin.
 
 ## Getting Started
 
@@ -15,7 +15,7 @@ Add this package to your `package.json`:
 ```json
 {
   "dependencies": {
-    "@coze-workflow/feature-encapsulate": "workspace:*"
+    "@newcoze-workflow/feature-encapsulate": "workspace:*"
   }
 }
 ```
@@ -29,7 +29,7 @@ rush update
 ### Usage
 
 ```typescript
-import { /* exported functions/components */ } from '@coze-workflow/feature-encapsulate';
+import { /* exported functions/components */ } from '@newcoze-workflow/feature-encapsulate';
 
 // Example usage
 // TODO: Add specific usage examples
@@ -63,7 +63,7 @@ This package is built with:
 
 ## Contributing
 
-This package is part of the Coze Studio monorepo. Please follow the monorepo contribution guidelines.
+This package is part of the Newcoze monorepo. Please follow the monorepo contribution guidelines.
 
 ## License
 

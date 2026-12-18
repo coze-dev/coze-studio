@@ -18,9 +18,9 @@ import { type FC, useRef, useState } from 'react';
 
 import classnames from 'classnames';
 import { type SetterOrDecoratorContext } from '@flowgram-adapter/free-layout-editor';
-import { concatTestId } from '@coze-workflow/base';
-import { RoleType } from '@coze-arch/idl/social_api';
-import { I18n } from '@coze-arch/i18n';
+import { concatTestId } from '@newcoze-workflow/base';
+import { RoleType } from '@newcoze-arch/idl/social_api';
+import { I18n } from '@newcoze-arch/i18n';
 import { Button, Space, Form } from '@coze-arch/coze-design';
 
 import {

@@ -18,27 +18,27 @@
 
 import { useState } from 'react';
 
-import { withSlardarIdButton } from '@coze-studio/bot-utils';
-import { usePageRuntimeStore } from '@coze-studio/bot-detail-store/page-runtime';
-import { useCollaborationStore } from '@coze-studio/bot-detail-store/collaboration';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
-import { updateBotRequest } from '@coze-studio/bot-detail-store';
+import { withSlardarIdButton } from '@newcoze/bot-utils';
+import { usePageRuntimeStore } from '@newcoze/bot-detail-store/page-runtime';
+import { useCollaborationStore } from '@newcoze/bot-detail-store/collaboration';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
+import { updateBotRequest } from '@newcoze/bot-detail-store';
 import {
   REPORT_EVENTS as ReportEventNames,
   createReportEvent,
-} from '@coze-arch/report-events';
-import { logger } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-arch/report-events';
+import { logger } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
 import { Toast } from '@coze-arch/coze-design';
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { CustomError } from '@coze-arch/bot-error';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { CustomError } from '@newcoze-arch/bot-error';
 import {
   type BotSpace,
   SpaceType,
   type DraftBotCreateResponse,
-} from '@coze-arch/bot-api/developer_api';
-import { DeveloperApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/developer_api';
+import { DeveloperApi } from '@newcoze-arch/bot-api';
 
 import { type AgentInfoFormValue } from './agent-info-form';
 
@@ -64,7 +64,7 @@ export interface UseAgentPersistenceProps {
   showSpace?: boolean;
 }
 
-// eslint-disable-next-line max-lines-per-function, @coze-arch/max-line-per-function
+// eslint-disable-next-line max-lines-per-function, @newcoze-arch/max-line-per-function
 export const useAgentPersistence = ({
   mode,
   botId,

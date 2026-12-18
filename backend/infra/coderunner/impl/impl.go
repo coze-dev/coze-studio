@@ -19,10 +19,10 @@ import (
 	"os"
 	"strings"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/admin/config"
-	"github.com/coze-dev/coze-studio/backend/infra/coderunner"
-	"github.com/coze-dev/coze-studio/backend/infra/coderunner/impl/direct"
-	"github.com/coze-dev/coze-studio/backend/infra/coderunner/impl/sandbox"
+	"github.com/newcoze/newcoze/backend/api/model/admin/config"
+	"github.com/newcoze/newcoze/backend/infra/coderunner"
+	"github.com/newcoze/newcoze/backend/infra/coderunner/impl/direct"
+	"github.com/newcoze/newcoze/backend/infra/coderunner/impl/sandbox"
 )
 
 type Runner = coderunner.Runner

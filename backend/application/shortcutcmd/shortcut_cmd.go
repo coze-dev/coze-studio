@@ -21,13 +21,13 @@ import (
 	"fmt"
 	"strconv"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/playground"
-	"github.com/coze-dev/coze-studio/backend/application/base/ctxutil"
+	"github.com/newcoze/newcoze/backend/api/model/playground"
+	"github.com/newcoze/newcoze/backend/application/base/ctxutil"
 
-	"github.com/coze-dev/coze-studio/backend/domain/permission"
-	"github.com/coze-dev/coze-studio/backend/domain/shortcutcmd/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/shortcutcmd/service"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/conv"
+	"github.com/newcoze/newcoze/backend/domain/permission"
+	"github.com/newcoze/newcoze/backend/domain/shortcutcmd/entity"
+	"github.com/newcoze/newcoze/backend/domain/shortcutcmd/service"
+	"github.com/newcoze/newcoze/backend/pkg/lang/conv"
 )
 
 type ShortcutCmdApplicationService struct {

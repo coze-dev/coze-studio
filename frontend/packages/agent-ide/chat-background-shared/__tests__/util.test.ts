@@ -19,7 +19,7 @@ import '@testing-library/jest-dom';
 import React from 'react';
 
 import { describe, it, expect, vi } from 'vitest';
-import { type BackgroundImageInfo } from '@coze-arch/bot-api/developer_api';
+import { type BackgroundImageInfo } from '@newcoze-arch/bot-api/developer_api';
 
 import {
   computePosition,
@@ -27,13 +27,13 @@ import {
   getOriginImageFromBackgroundInfo,
 } from '../src/utils';
 
-vi.mock('@coze-arch/bot-semi', () => ({
+vi.mock('@newcoze-arch/bot-semi', () => ({
   UIToast: {
     error: vi.fn(),
   },
 }));
 
-vi.mock('@coze-common/chat-uikit', () => ({
+vi.mock('@newcoze-common/chat-uikit', () => ({
   MODE_CONFIG: {
     pc: {
       size: {
@@ -56,11 +56,11 @@ vi.mock('@coze-arch/coze-design', () => ({
   Avatar: vi.fn(),
   Tag: vi.fn(),
 }));
-vi.mock('@coze-arch/bot-error', () => ({
+vi.mock('@newcoze-arch/bot-error', () => ({
   CustomError: vi.fn(() => Error),
 }));
 
-vi.mock('@coze-arch/bot-error', () => ({
+vi.mock('@newcoze-arch/bot-error', () => ({
   CustomError: vi.fn(() => Error),
 }));
 

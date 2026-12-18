@@ -16,15 +16,15 @@
 
 import { useShallow } from 'zustand/react/shallow';
 import { useRequest } from 'ahooks';
-import { REPORT_EVENTS as ReportEventNames } from '@coze-arch/report-events';
-import { useErrorHandler } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { type Dataset } from '@coze-arch/bot-api/knowledge';
-import { KnowledgeApi } from '@coze-arch/bot-api';
-import { useProcessingStore } from '@coze-data/knowledge-stores';
-import { DataNamespace, dataReporter } from '@coze-data/reporter';
-import { CustomError } from '@coze-arch/bot-error';
+import { REPORT_EVENTS as ReportEventNames } from '@newcoze-arch/report-events';
+import { useErrorHandler } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { type Dataset } from '@newcoze-arch/bot-api/knowledge';
+import { KnowledgeApi } from '@newcoze-arch/bot-api';
+import { useProcessingStore } from '@newcoze-data/knowledge-stores';
+import { DataNamespace, dataReporter } from '@newcoze-data/reporter';
+import { CustomError } from '@newcoze-arch/bot-error';
 import { Toast } from '@coze-arch/coze-design';
 
 const POLLING_TIME = 1000;

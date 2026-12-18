@@ -4,15 +4,15 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-Coze Studio is an all-in-one AI agent development platform with both frontend (React + TypeScript) and backend (Go) components. The project uses a sophisticated monorepo architecture managed by Rush.js with 135+ frontend packages organized in a hierarchical dependency system.
+Newcoze is an all-in-one AI agent development platform with both frontend (React + TypeScript) and backend (Go) components. The project uses a sophisticated monorepo architecture managed by Rush.js with 135+ frontend packages organized in a hierarchical dependency system.
 
 ## Development Commands
 
 ### Environment Setup
 ```bash
 # Clone and setup
-git clone https://github.com/coze-dev/coze-studio.git
-cd coze-studio
+git clone https://github.com/newcoze/newcoze.git
+cd newcoze
 
 # Install frontend dependencies
 rush update
@@ -36,7 +36,7 @@ make down
 make server
 
 # Start frontend development server
-cd frontend/apps/coze-studio
+cd frontend/apps/newcoze
 npm run dev
 
 # Run the Go server binary locally (after frontend bundle exists)
@@ -56,7 +56,7 @@ make web
 
 # Rush monorepo commands
 rush build                    # Build all packages
-rush rebuild -o @coze-studio/app  # Build specific package
+rush rebuild -o @newcoze/app  # Build specific package
 rush test                     # Run all tests
 rush lint                     # Lint all packages
 ```
@@ -83,7 +83,7 @@ cd backend && go test ./...
   - `arch/`: Core infrastructure (level-1)
   - `common/`: Shared components and utilities (level-2)
   - `agent-ide/`, `workflow/`, `studio/`: Feature domains (level-3)
-  - `apps/coze-studio`: Main application (level-4)
+  - `apps/newcoze`: Main application (level-4)
 
 ### Backend Architecture (Go)
 - **Framework**: Hertz HTTP framework
@@ -122,9 +122,6 @@ make dump_db
 
 # Initialize SQL data
 make sql_init
-
-# Atlas migration management
-make atlas-hash
 ```
 
 ## Key Development Patterns
@@ -180,7 +177,7 @@ Before deployment, configure AI models in `backend/conf/model/`:
 
 The project uses Interface Definition Language (IDL) for API contract management:
 - IDL files in `idl/` directory (Thrift format)
-- Frontend code generation via `@coze-arch/idl2ts-*` packages
+- Frontend code generation via `@newcoze-arch/idl2ts-*` packages
 - Backend uses generated Go structs
 
 ## Plugin Development

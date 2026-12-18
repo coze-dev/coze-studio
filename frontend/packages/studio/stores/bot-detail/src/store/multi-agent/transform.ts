@@ -25,7 +25,7 @@ import {
   MultiAgentSessionType,
   type UpdateAgentV2Request,
   ReferenceUpdateType,
-} from '@coze-arch/bot-api/playground_api';
+} from '@newcoze-arch/bot-api/playground_api';
 import { LineType } from '@flowgram-adapter/free-layout-editor';
 
 import { useModelStore } from '../model';

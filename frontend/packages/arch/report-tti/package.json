@@ -1,5 +1,5 @@
 {
-  "name": "@coze-arch/report-tti",
+  "name": "@newcoze-arch/report-tti",
   "version": "0.0.1",
   "author": "tanjizhen@bytedance.com",
   "maintainers": [
@@ -24,14 +24,14 @@
     "test:cov": "npm run test -- --coverage"
   },
   "dependencies": {
-    "@coze-arch/logger": "workspace:*",
+    "@newcoze-arch/logger": "workspace:*",
     "react": "~18.3.1"
   },
   "devDependencies": {
-    "@coze-arch/bot-typings": "workspace:*",
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
-    "@coze-arch/vitest-config": "workspace:*",
+    "@newcoze-arch/bot-typings": "workspace:*",
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/vitest-config": "workspace:*",
     "@rsbuild/core": "~1.7.6",
     "@testing-library/react": "^14.3.1",
     "@testing-library/react-hooks": "^8.0.1",

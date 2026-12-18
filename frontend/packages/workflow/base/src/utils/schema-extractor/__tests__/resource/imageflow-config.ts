@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/no-deep-relative-import */
+/* eslint-disable @newcoze-arch/no-deep-relative-import */
 import { type SchemaExtractorConfig } from '../../type';
 import { SchemaExtractorParserName } from '../../constant';
 import { StandardNodeType } from '../../../../types';

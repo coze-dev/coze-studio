@@ -16,15 +16,15 @@
 
 import React, { useMemo } from 'react';
 
-import { TESTSET_CONNECTOR_ID } from '@coze-workflow/test-run/constants';
-import { TestsetSelect, TestsetManageProvider } from '@coze-workflow/test-run';
-import { userStoreService } from '@coze-studio/user-store';
+import { TESTSET_CONNECTOR_ID } from '@newcoze-workflow/test-run/constants';
+import { TestsetSelect, TestsetManageProvider } from '@newcoze-workflow/test-run';
+import { userStoreService } from '@newcoze/user-store';
 import {
   type CaseDataDetail,
   ComponentType,
   type SetDefaultTestCaseReq,
-} from '@coze-arch/idl/debugger_api';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-arch/idl/debugger_api';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozInfoCircle } from '@coze-arch/coze-design/icons';
 import { Tooltip } from '@coze-arch/coze-design';
 
@@ -55,8 +55,8 @@ export default function DefaultTestSetSelect({ onSelect }: Props) {
 
   const bizComponentSubject = useMemo(
     () => ({
-      componentType: ComponentType.CozeStartNode,
-      parentComponentType: ComponentType.CozeWorkflow,
+      componentType: ComponentType.NewcozeStartNode,
+      parentComponentType: ComponentType.NewcozeWorkflow,
       componentID: nodeId,
       parentComponentID: workflowId,
     }),

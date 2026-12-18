@@ -21,8 +21,8 @@ import {
   createLevelSegmentsSlice,
   createStorageStrategySlice,
   getDefaultLevelSegmentsState,
-} from '@coze-data/knowledge-stores';
-import { ParsingType } from '@coze-arch/idl/knowledge';
+} from '@newcoze-data/knowledge-stores';
+import { ParsingType } from '@newcoze-arch/idl/knowledge';
 
 import {
   createTextSlice,

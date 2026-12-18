@@ -15,13 +15,13 @@
  */
 
 import { injectable, inject } from 'inversify';
-import { WorkflowMode } from '@coze-workflow/base/api';
+import { WorkflowMode } from '@newcoze-workflow/base/api';
 import {
   reporter,
   StandardNodeType,
   type WorkflowJSON,
-} from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 import { Toast } from '@coze-arch/coze-design';
 import { HistoryService } from '@flowgram-adapter/free-layout-editor';
 import {

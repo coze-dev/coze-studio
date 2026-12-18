@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { useCallback, useEffect, useRef, useState } from 'react';
 
 import { throttle } from 'lodash-es';
@@ -23,8 +23,8 @@ import {
   getDocument,
   generatePdfAssetsUrl,
   type PDFDocumentProxy,
-} from '@coze-arch/pdfjs-shadow';
-import { logger } from '@coze-arch/logger';
+} from '@newcoze-arch/pdfjs-shadow';
+import { logger } from '@newcoze-arch/logger';
 import {
   IconCozDownload,
   IconCozArrowLeft,

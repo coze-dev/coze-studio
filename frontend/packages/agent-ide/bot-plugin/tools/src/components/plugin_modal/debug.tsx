@@ -16,13 +16,13 @@
 
 import { useEffect, useState } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
-import { UITag, Typography, Space, Col, Row } from '@coze-arch/bot-semi';
+import { I18n } from '@newcoze-arch/i18n';
+import { UITag, Typography, Space, Col, Row } from '@newcoze-arch/bot-semi';
 import {
   type DebugExample,
   type PluginType,
   type PluginAPIInfo,
-} from '@coze-arch/bot-api/plugin_develop';
+} from '@newcoze-arch/bot-api/plugin_develop';
 
 import { type CheckParamsProps, STATUS } from './types';
 import { DebugParams } from './debug-components/debug-params';

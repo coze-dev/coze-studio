@@ -1214,7 +1214,7 @@ export default class PluginDevelopService<T> {
   /**
    * POST /api/plugin_api/library_resource_list
    *
-   * Coze资源库列表，因新服务va访问不通，先在这里放
+   * Newcoze资源库列表，因新服务va访问不通，先在这里放
    */
   LibraryResourceList(
     req: resource.LibraryResourceListRequest,

@@ -20,7 +20,7 @@ import {
   Emitter,
   type CustomTitleType,
   type Event,
-} from '@coze-project-ide/client';
+} from '@newcoze-project-ide/client';
 
 import { ProjectIDEWidget } from '@/widgets/project-ide-widget';
 import { type WidgetTitleRender } from '@/types/client';

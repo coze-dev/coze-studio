@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { globalVars } from '@coze-arch/web-context';
+import { globalVars } from '@newcoze-arch/web-context';
 
 export const getExecuteDraftBotRequestId = (): string =>
   globalVars.LAST_EXECUTE_ID;

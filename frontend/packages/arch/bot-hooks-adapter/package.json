@@ -1,5 +1,5 @@
 {
-  "name": "@coze-arch/bot-hooks-adapter",
+  "name": "@newcoze-arch/bot-hooks-adapter",
   "version": "0.0.1",
   "description": "hooks for bot studio",
   "license": "Apache-2.0",
@@ -28,17 +28,17 @@
     "test:cov": "npm run test -- --coverage"
   },
   "dependencies": {
-    "@coze-arch/bot-hooks-base": "workspace:*",
-    "@coze-arch/bot-utils": "workspace:*"
+    "@newcoze-arch/bot-hooks-base": "workspace:*",
+    "@newcoze-arch/bot-utils": "workspace:*"
   },
   "devDependencies": {
     "@babel/core": "^7.29.20",
-    "@coze-arch/bot-typings": "workspace:*",
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/stylelint-config": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
-    "@coze-arch/vitest-config": "workspace:*",
-    "@coze-common/assets": "workspace:*",
+    "@newcoze-arch/bot-typings": "workspace:*",
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/stylelint-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/vitest-config": "workspace:*",
+    "@newcoze-common/assets": "workspace:*",
     "@rsbuild/core": "~1.7.6",
     "@testing-library/jest-dom": "^6.10.0",
     "@testing-library/react": "^14.3.1",

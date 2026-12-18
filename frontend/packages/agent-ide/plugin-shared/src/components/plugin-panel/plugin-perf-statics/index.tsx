@@ -15,7 +15,7 @@
  */
 
 import cls from 'classnames';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozPluginCitation,
   IconCozBot,
@@ -23,7 +23,7 @@ import {
   IconCozSuccessRate,
 } from '@coze-arch/coze-design/icons';
 import { Tooltip } from '@coze-arch/coze-design';
-import { formatNumber, formatPercent, formatTime } from '@coze-arch/bot-utils';
+import { formatNumber, formatPercent, formatTime } from '@newcoze-arch/bot-utils';
 
 import s from './index.module.less';
 

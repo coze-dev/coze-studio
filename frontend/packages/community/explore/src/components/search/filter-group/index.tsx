@@ -19,7 +19,7 @@ import React from 'react';
 import cls from 'classnames';
 import { IconCozCheckMarkFill } from '@coze-arch/coze-design/icons';
 import { Button, Typography } from '@coze-arch/coze-design';
-import { Space, Spin } from '@coze-arch/bot-semi';
+import { Space, Spin } from '@newcoze-arch/bot-semi';
 
 import styles from './index.module.less';
 

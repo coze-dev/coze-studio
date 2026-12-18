@@ -21,7 +21,7 @@ import {
   ChatType,
   Language,
   Layout,
-} from '@coze-studio/open-chat/types';
+} from '@newcoze/open-chat/types';
 
 import { WebChatClient } from '@/client';
 
@@ -31,14 +31,14 @@ export const TestClientDemo = () => {
       config: {
         type: ChatType.BOT,
         appInfo: {
-          appId: process.env.CHAT_APP_CHATFLOW_COZE_APP_ID || '',
-          workflowId: process.env.CHAT_APP_CHATFLOW_COZE_WORKFLOW_ID || '',
+          appId: process.env.CHAT_APP_CHATFLOW_NEWCOZE_APP_ID || '',
+          workflowId: process.env.CHAT_APP_CHATFLOW_NEWCOZE_WORKFLOW_ID || '',
         },
 
         botInfo: {
-          botId: process.env.CHAT_APP_INDEX_COZE_BOT_ID || '',
+          botId: process.env.CHAT_APP_INDEX_NEWCOZE_BOT_ID || '',
           parameters: {
-            botId: process.env.CHAT_APP_INDEX_COZE_BOT_ID || '',
+            botId: process.env.CHAT_APP_INDEX_NEWCOZE_BOT_ID || '',
             botName: '历史学教授',
           },
         },
@@ -46,8 +46,8 @@ export const TestClientDemo = () => {
 
       auth: {
         type: AuthType.TOKEN,
-        token: process.env.CHAT_APP_COZE_TOKEN || '',
-        onRefreshToken: () => process.env.CHAT_APP_COZE_TOKEN || '',
+        token: process.env.CHAT_APP_NEWCOZE_TOKEN || '',
+        onRefreshToken: () => process.env.CHAT_APP_NEWCOZE_TOKEN || '',
       },
       componentProps: {
         title: '历史学教授',
@@ -95,8 +95,8 @@ export const TestClientDemo = () => {
           expressionText: ' 由{{name}}提sdd供',
           linkvars: {
             name: {
-              text: 'Coze',
-              link: 'https://www.coze.com',
+              text: 'Newcoze',
+              link: 'https://www.newcoze.com',
             },
           },
         },
@@ -110,7 +110,7 @@ export const TestClientDemo = () => {
       },
       userInfo: {
         id: '12334',
-        url: process.env.CHAT_APP_COZE_BOT_USER_URL || '',
+        url: process.env.CHAT_APP_NEWCOZE_BOT_USER_URL || '',
         nickname: '3qweqweq4we',
       },
     });

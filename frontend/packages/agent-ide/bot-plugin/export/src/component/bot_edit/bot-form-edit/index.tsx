@@ -14,25 +14,25 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { type FC, useMemo, useState, useEffect } from 'react';
 
-import { type PluginInfoProps } from '@coze-studio/plugin-shared';
+import { type PluginInfoProps } from '@newcoze/plugin-shared';
 import {
   PluginForm,
   usePluginFormState,
   convertPluginMetaParams,
   registerPluginMeta,
   updatePluginMeta,
-} from '@coze-studio/plugin-form-adapter';
-import { withSlardarIdButton } from '@coze-studio/bot-utils';
-import { I18n } from '@coze-arch/i18n';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
+} from '@newcoze/plugin-form-adapter';
+import { withSlardarIdButton } from '@newcoze/bot-utils';
+import { I18n } from '@newcoze-arch/i18n';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
 import {
   type CreationMethod,
   type PluginType,
-} from '@coze-arch/bot-api/plugin_develop';
-import { ERROR_CODE } from '@coze-agent-ide/bot-plugin-tools/pluginModal/types';
+} from '@newcoze-arch/bot-api/plugin_develop';
+import { ERROR_CODE } from '@newcoze-agent-ide/bot-plugin-tools/pluginModal/types';
 import { IconCozInfoCircleFill } from '@coze-arch/coze-design/icons';
 import {
   Button,

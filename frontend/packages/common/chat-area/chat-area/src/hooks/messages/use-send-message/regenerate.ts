@@ -15,7 +15,7 @@
  */
 
 import { useShallow } from 'zustand/react/shallow';
-import { ContentType } from '@coze-common/chat-core';
+import { ContentType } from '@newcoze-common/chat-core';
 
 import { useCouldSendNewMessage } from '../use-stop-responding';
 import {

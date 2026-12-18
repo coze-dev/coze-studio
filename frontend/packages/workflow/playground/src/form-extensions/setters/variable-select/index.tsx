@@ -22,7 +22,7 @@ import {
   type ViewVariableType,
   type RefExpression,
   ValueExpressionType,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import { VariableSelector } from '../../components/tree-variable-selector';
 

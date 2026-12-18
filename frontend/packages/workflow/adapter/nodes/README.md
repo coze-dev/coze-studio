@@ -1,4 +1,4 @@
-# @coze-workflow/nodes-adapter
+# @newcoze-workflow/nodes-adapter
 
 > Project template for react component with storybook.
 

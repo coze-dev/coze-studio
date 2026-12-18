@@ -14,11 +14,11 @@
  * limitations under the License.
  */
 
-import { UploadImageMenu } from '@coze-data/knowledge-common-components/text-knowledge-editor/features/editor-actions/upload-image';
+import { UploadImageMenu } from '@newcoze-data/knowledge-common-components/text-knowledge-editor/features/editor-actions/upload-image';
 import {
   createEditorActionFeatureRegistry,
   type EditorActionRegistry,
-} from '@coze-data/knowledge-common-components/text-knowledge-editor/features/editor-actions';
+} from '@newcoze-data/knowledge-common-components/text-knowledge-editor/features/editor-actions';
 export const editorContextActionRegistry: EditorActionRegistry = (() => {
   const editorContextActionFeatureRegistry = createEditorActionFeatureRegistry(
     'editor-context-actions',

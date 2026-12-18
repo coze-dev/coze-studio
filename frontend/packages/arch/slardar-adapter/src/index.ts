@@ -15,7 +15,7 @@
  */
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
-import slardarInstance from '@coze-studio/default-slardar';
+import slardarInstance from '@newcoze/default-slardar';
 
 export const jsErrorPlugin = () => ({});
 

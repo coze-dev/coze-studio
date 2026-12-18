@@ -1,5 +1,5 @@
 {
-  "extends": "@coze-arch/ts-config/tsconfig.web.json",
+  "extends": "@newcoze-arch/ts-config/tsconfig.web.json",
   "compilerOptions": {
     "jsx": "preserve",
     "useUnknownInCatchVariables": false,

@@ -1,10 +1,10 @@
-# @coze-studio/tea-interface
+# @newcoze/tea-interface
 
 interface that descripts how to use tea
 
 ## Overview
 
-This package is part of the Coze Studio monorepo and provides architecture functionality. It includes hook, plugin, api and more.
+This package is part of the Newcoze monorepo and provides architecture functionality. It includes hook, plugin, api and more.
 
 ## Getting Started
 
@@ -15,7 +15,7 @@ Add this package to your `package.json`:
 ```json
 {
   "dependencies": {
-    "@coze-studio/tea-interface": "workspace:*"
+    "@newcoze/tea-interface": "workspace:*"
   }
 }
 ```
@@ -29,7 +29,7 @@ rush update
 ### Usage
 
 ```typescript
-import { /* exported functions/components */ } from '@coze-studio/tea-interface';
+import { /* exported functions/components */ } from '@newcoze/tea-interface';
 
 // Example usage
 // TODO: Add specific usage examples
@@ -65,7 +65,7 @@ This package is built with:
 
 ## Contributing
 
-This package is part of the Coze Studio monorepo. Please follow the monorepo contribution guidelines.
+This package is part of the Newcoze monorepo. Please follow the monorepo contribution guidelines.
 
 ## License
 

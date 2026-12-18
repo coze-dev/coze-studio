@@ -19,8 +19,8 @@ import { render, screen, fireEvent } from '@testing-library/react';
 
 import '@testing-library/jest-dom';
 import copy from 'copy-to-clipboard';
-import { getSlardarInstance } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
+import { getSlardarInstance } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
 import { Toast } from '@coze-arch/coze-design';
 
 import { withSlardarIdButton } from '../src/with-slardar-id-button';
@@ -29,7 +29,7 @@ const mockSlardarInstance = {
   config: vi.fn(() => ({ sessionId: 'test-session-id' })),
 };
 
-vi.mock('@coze-arch/logger', () => ({
+vi.mock('@newcoze-arch/logger', () => ({
   getSlardarInstance: vi.fn(() => mockSlardarInstance),
 }));
 
@@ -56,7 +56,7 @@ vi.mock('@coze-arch/coze-design', () => ({
   },
 }));
 
-vi.mock('@coze-arch/i18n', () => ({
+vi.mock('@newcoze-arch/i18n', () => ({
   I18n: {
     t: vi.fn(key => {
       if (key === 'copy_session_id') {

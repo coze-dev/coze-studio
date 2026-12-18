@@ -16,9 +16,9 @@
 
 import React, { type Attributes } from 'react';
 
-import { BotE2e } from '@coze-data/e2e';
-import { I18n } from '@coze-arch/i18n';
-import { TabPane, Tabs, useUIModal } from '@coze-arch/bot-semi';
+import { BotE2e } from '@newcoze-data/e2e';
+import { I18n } from '@newcoze-arch/i18n';
+import { TabPane, Tabs, useUIModal } from '@newcoze-arch/bot-semi';
 
 import {
   type MemoryModule,

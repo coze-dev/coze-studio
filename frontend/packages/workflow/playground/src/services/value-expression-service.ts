@@ -19,7 +19,7 @@ import {
   type ValueExpression,
   type ValueExpressionDTO,
   type RefExpression,
-} from '@coze-workflow/variable';
+} from '@newcoze-workflow/variable';
 
 export abstract class ValueExpressionService {
   /**

@@ -76,7 +76,7 @@ export interface OpOrder {
   order_timestamp?: string;
   /** 下单国家，可能为空 */
   submit_country?: string;
-  /** 商品类型，可能为 Premium lite,Premium,Premium plus,Coze token,Message credits, AutoCharge Coze Token */
+  /** 商品类型，可能为 Premium lite,Premium,Premium plus,Newcoze token,Message credits, AutoCharge Newcoze Token */
   goods_type_display?: string;
   /** 订单类型，1 为 TokenAutoCharge，2 为 TokenAutoCharge，3 为 SubMessageCredit */
   order_type?: bot_operation_common.OrderType;

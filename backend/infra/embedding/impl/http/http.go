@@ -29,11 +29,11 @@ import (
 
 	opt "github.com/cloudwego/eino/components/embedding"
 
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
 
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/slices"
+	"github.com/newcoze/newcoze/backend/pkg/lang/slices"
 
-	"github.com/coze-dev/coze-studio/backend/infra/embedding"
+	"github.com/newcoze/newcoze/backend/infra/embedding"
 )
 
 const (

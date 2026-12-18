@@ -20,4 +20,4 @@ export {
   MessageEventService,
   type MessageEvent,
 } from './message-event-service';
-export { WsService, OptionsService } from '@coze-project-ide/base-adapter';
+export { WsService, OptionsService } from '@newcoze-project-ide/base-adapter';

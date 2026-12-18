@@ -16,7 +16,7 @@
 
 import { useRef } from 'react';
 
-import { ContextKeyService, useIDEService } from '@coze-project-ide/client';
+import { ContextKeyService, useIDEService } from '@newcoze-project-ide/client';
 
 import { type ResourceFolderContextType } from '../type';
 import { RESOURCE_FOLDER_CONTEXT_KEY } from '../constant';

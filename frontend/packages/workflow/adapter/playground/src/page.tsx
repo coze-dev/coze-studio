@@ -17,11 +17,11 @@
 import 'reflect-metadata';
 import React, { useRef, useState } from 'react';
 
-import { WorkflowPlayground } from '@coze-workflow/playground/workflow-playground';
+import { WorkflowPlayground } from '@newcoze-workflow/playground/workflow-playground';
 import {
   type AddNodeRef,
   type WorkflowPlaygroundRef,
-} from '@coze-workflow/playground/typing';
+} from '@newcoze-workflow/playground/typing';
 
 import { usePageParams } from './hooks/use-page-params';
 import { useNavigateBack } from './hooks';

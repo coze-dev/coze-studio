@@ -22,9 +22,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/coze-dev/coze-studio/backend/infra/imagex"
-	"github.com/coze-dev/coze-studio/backend/pkg/ctxcache"
-	"github.com/coze-dev/coze-studio/backend/types/consts"
+	"github.com/newcoze/newcoze/backend/infra/imagex"
+	"github.com/newcoze/newcoze/backend/pkg/ctxcache"
+	"github.com/newcoze/newcoze/backend/types/consts"
 )
 
 func NewStorageImagex(ctx context.Context, endpoint, accessKeyID, secretAccessKey, bucketName string, useSSL bool) (imagex.ImageX, error) {

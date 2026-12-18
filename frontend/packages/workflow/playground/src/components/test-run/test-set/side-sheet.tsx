@@ -19,7 +19,7 @@ import React from 'react';
 import {
   TestsetSideSheet as OriginTestsetSideSheet,
   type TestsetSideSheetProps,
-} from '@coze-devops/testset-manage';
+} from '@newcoze-devops/testset-manage';
 
 import { useGlobalState } from '../../../hooks';
 import { Provider } from './provider';

@@ -16,7 +16,7 @@
 
 import React from 'react';
 
-import { UIBuilder as RawUIBuilder } from '@coze-project-ide/ui-adapter';
+import { UIBuilder as RawUIBuilder } from '@newcoze-project-ide/ui-adapter';
 
 import { useProjectInfo } from '../../hooks';
 

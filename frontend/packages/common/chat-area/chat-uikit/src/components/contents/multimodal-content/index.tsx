@@ -20,8 +20,8 @@ import {
   type FileMixItem,
   type TextMixItem,
   type ImageMixItem,
-} from '@coze-common/chat-core';
-import { type GetBotInfo } from '@coze-common/chat-uikit-shared';
+} from '@newcoze-common/chat-core';
+import { type GetBotInfo } from '@newcoze-common/chat-uikit-shared';
 
 import { type IImageMessageContentProps } from '../image-content';
 import { type IProps as IFileContentProps } from '../file-content';

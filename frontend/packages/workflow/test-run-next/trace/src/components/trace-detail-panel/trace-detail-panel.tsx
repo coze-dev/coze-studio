@@ -18,9 +18,9 @@ import React, { useMemo } from 'react';
 
 import { isUndefined } from 'lodash-es';
 import copy from 'copy-to-clipboard';
-import { BottomPanel } from '@coze-workflow/test-run-shared';
-import { I18n } from '@coze-arch/i18n';
-import { type TraceFrontendSpan } from '@coze-arch/bot-api/workflow_api';
+import { BottomPanel } from '@newcoze-workflow/test-run-shared';
+import { I18n } from '@newcoze-arch/i18n';
+import { type TraceFrontendSpan } from '@newcoze-arch/bot-api/workflow_api';
 import { IconCozCopy } from '@coze-arch/coze-design/icons';
 import { Divider, IconButton, Toast, Typography } from '@coze-arch/coze-design';
 

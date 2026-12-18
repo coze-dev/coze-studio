@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { shortcut_command } from '@coze-arch/bot-api/playground_api';
+import { shortcut_command } from '@newcoze-arch/bot-api/playground_api';
 
 import { shortid } from '../uuid';
 import { getAcceptByUploadItemTypes } from '../file-const';

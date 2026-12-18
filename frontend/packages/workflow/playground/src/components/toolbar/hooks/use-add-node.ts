@@ -17,7 +17,7 @@
 /* eslint-disable @typescript-eslint/no-magic-numbers -- no need to fix */
 import { useCallback } from 'react';
 
-import { StandardNodeType } from '@coze-workflow/base';
+import { StandardNodeType } from '@newcoze-workflow/base';
 import { Toast } from '@coze-arch/coze-design';
 import { WorkflowNodePanelService } from '@flowgram-adapter/free-layout-editor';
 import {

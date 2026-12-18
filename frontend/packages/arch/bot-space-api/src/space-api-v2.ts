@@ -15,14 +15,14 @@
  */
 
 import { type AxiosRequestConfig } from 'axios';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { CustomError } from '@coze-arch/bot-error';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { CustomError } from '@newcoze-arch/bot-error';
 import {
   type BotAPIRequestConfig,
   PlaygroundApi,
   type PlaygroundApiService,
-} from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api';
 
 const apiList = [
   'InviteMemberLinkV2',

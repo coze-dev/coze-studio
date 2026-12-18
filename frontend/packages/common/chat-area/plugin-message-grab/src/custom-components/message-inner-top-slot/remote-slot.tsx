@@ -14,11 +14,11 @@
  * limitations under the License.
  */
 
-import { parseMarkdownToGrabNode } from '@coze-common/text-grab';
+import { parseMarkdownToGrabNode } from '@newcoze-common/text-grab';
 import {
   ContentType,
   type CustomTextMessageInnerTopSlot,
-} from '@coze-common/chat-area';
+} from '@newcoze-common/chat-area';
 
 import { QuoteNode } from '../quote-node';
 import { getReferFromMessage } from '../../utils/get-refer-from-message';

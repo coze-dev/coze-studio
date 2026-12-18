@@ -175,7 +175,7 @@ export default class DpManageService<T> {
   }
 
   /**
-   * GET /api/devops/dp/coze/spaces/:space_id/bots/:bot_id/multi_version/rules
+   * GET /api/devops/dp/newcoze/spaces/:space_id/bots/:bot_id/multi_version/rules
    *
    * 获取当前规则列表:预发布版本只下发生效中列表，灰度版本只下发最新一条灰度版本(灰度中/已下线)
    */
@@ -185,7 +185,7 @@ export default class DpManageService<T> {
   ): Promise<flow_devops_dp_manage.GetMultiVersionActiveListResponse> {
     const _req = req;
     const url = this.genBaseURL(
-      `/api/devops/dp/coze/spaces/${_req['space_id']}/bots/${_req['bot_id']}/multi_version/rules`,
+      `/api/devops/dp/newcoze/spaces/${_req['space_id']}/bots/${_req['bot_id']}/multi_version/rules`,
     );
     const method = 'GET';
     const data = {
@@ -202,7 +202,7 @@ export default class DpManageService<T> {
   }
 
   /**
-   * GET /api/devops/dp/coze/spaces/:space_id/bots/:bot_id/multi_version/latest_param
+   * GET /api/devops/dp/newcoze/spaces/:space_id/bots/:bot_id/multi_version/latest_param
    *
    * 获取bot上次多版本发布配置
    */
@@ -212,7 +212,7 @@ export default class DpManageService<T> {
   ): Promise<flow_devops_dp_manage.GetMultiVersionLatestParamsResponse> {
     const _req = req;
     const url = this.genBaseURL(
-      `/api/devops/dp/coze/spaces/${_req['space_id']}/bots/${_req['bot_id']}/multi_version/latest_param`,
+      `/api/devops/dp/newcoze/spaces/${_req['space_id']}/bots/${_req['bot_id']}/multi_version/latest_param`,
     );
     const method = 'GET';
     const params = { Base: _req['Base'] };
@@ -220,7 +220,7 @@ export default class DpManageService<T> {
   }
 
   /**
-   * POST /api/devops/dp/coze/spaces/:space_id/bots/:bot_id/multi_version/publish
+   * POST /api/devops/dp/newcoze/spaces/:space_id/bots/:bot_id/multi_version/publish
    *
    * multi version 多版本发布
    */
@@ -230,7 +230,7 @@ export default class DpManageService<T> {
   ): Promise<flow_devops_dp_manage.PublishMultiVersionResponse> {
     const _req = req;
     const url = this.genBaseURL(
-      `/api/devops/dp/coze/spaces/${_req['space_id']}/bots/${_req['bot_id']}/multi_version/publish`,
+      `/api/devops/dp/newcoze/spaces/${_req['space_id']}/bots/${_req['bot_id']}/multi_version/publish`,
     );
     const method = 'POST';
     const data = {
@@ -249,7 +249,7 @@ export default class DpManageService<T> {
   }
 
   /**
-   * GET /api/devops/dp/coze/spaces/:space_id/bots/:bot_id/multi_version/connectors
+   * GET /api/devops/dp/newcoze/spaces/:space_id/bots/:bot_id/multi_version/connectors
    *
    * 获取允许多版本发布的渠道ID
    */
@@ -259,7 +259,7 @@ export default class DpManageService<T> {
   ): Promise<flow_devops_dp_manage.GetMultiVersionAllowedConnectorsResponse> {
     const _req = req;
     const url = this.genBaseURL(
-      `/api/devops/dp/coze/spaces/${_req['space_id']}/bots/${_req['bot_id']}/multi_version/connectors`,
+      `/api/devops/dp/newcoze/spaces/${_req['space_id']}/bots/${_req['bot_id']}/multi_version/connectors`,
     );
     const method = 'GET';
     const params = { Base: _req['Base'] };
@@ -267,7 +267,7 @@ export default class DpManageService<T> {
   }
 
   /**
-   * POST /api/devops/dp/coze/spaces/:space_id/bots/:bot_id/multi_version/rules/:rule_id/inactivate
+   * POST /api/devops/dp/newcoze/spaces/:space_id/bots/:bot_id/multi_version/rules/:rule_id/inactivate
    *
    * 下线渠道策略
    */
@@ -277,7 +277,7 @@ export default class DpManageService<T> {
   ): Promise<flow_devops_dp_manage.InactivateMultiVersionResponse> {
     const _req = req;
     const url = this.genBaseURL(
-      `/api/devops/dp/coze/spaces/${_req['space_id']}/bots/${_req['bot_id']}/multi_version/rules/${_req['rule_id']}/inactivate`,
+      `/api/devops/dp/newcoze/spaces/${_req['space_id']}/bots/${_req['bot_id']}/multi_version/rules/${_req['rule_id']}/inactivate`,
     );
     const method = 'POST';
     const data = { Base: _req['Base'] };
@@ -285,23 +285,23 @@ export default class DpManageService<T> {
   }
 
   /**
-   * GET /api/devops/dp/coze/ide/fg
+   * GET /api/devops/dp/newcoze/ide/fg
    *
    * 插件fg开关
    */
-  CozeIDEPluginFg(
-    req?: flow_devops_dp_manage.CozeIDEPluginFgRequest,
+  NewcozeIDEPluginFg(
+    req?: flow_devops_dp_manage.NewcozeIDEPluginFgRequest,
     options?: T,
-  ): Promise<flow_devops_dp_manage.CozeIDEPluginFgResponse> {
+  ): Promise<flow_devops_dp_manage.NewcozeIDEPluginFgResponse> {
     const _req = req || {};
-    const url = this.genBaseURL('/api/devops/dp/coze/ide/fg');
+    const url = this.genBaseURL('/api/devops/dp/newcoze/ide/fg');
     const method = 'GET';
     const params = { Base: _req['Base'] };
     return this.request({ url, method, params }, options);
   }
 
   /**
-   * POST /api/devops/dp/coze/spaces/:space_id/bots/:bot_id/multi_version/rules/:rule_id/update_gray
+   * POST /api/devops/dp/newcoze/spaces/:space_id/bots/:bot_id/multi_version/rules/:rule_id/update_gray
    *
    * 更新灰度配置
    */
@@ -311,7 +311,7 @@ export default class DpManageService<T> {
   ): Promise<flow_devops_dp_manage.UpdateGrayIDListResponse> {
     const _req = req;
     const url = this.genBaseURL(
-      `/api/devops/dp/coze/spaces/${_req['space_id']}/bots/${_req['bot_id']}/multi_version/rules/${_req['rule_id']}/update_gray`,
+      `/api/devops/dp/newcoze/spaces/${_req['space_id']}/bots/${_req['bot_id']}/multi_version/rules/${_req['rule_id']}/update_gray`,
     );
     const method = 'POST';
     const data = {
@@ -464,14 +464,14 @@ export default class DpManageService<T> {
     return this.request({ url, method, data, headers }, options);
   }
 
-  /** POST /api/devops/dp/coze/spaces/:space_id/bots/:bot_id/rollback */
+  /** POST /api/devops/dp/newcoze/spaces/:space_id/bots/:bot_id/rollback */
   RollbackBot(
     req: flow_devops_dp_manage.RollbackBotRequest,
     options?: T,
   ): Promise<flow_devops_dp_manage.RollbackBotResponse> {
     const _req = req;
     const url = this.genBaseURL(
-      `/api/devops/dp/coze/spaces/${_req['space_id']}/bots/${_req['bot_id']}/rollback`,
+      `/api/devops/dp/newcoze/spaces/${_req['space_id']}/bots/${_req['bot_id']}/rollback`,
     );
     const method = 'POST';
     const data = {
@@ -522,14 +522,14 @@ export default class DpManageService<T> {
     return this.request({ url, method, data }, options);
   }
 
-  /** POST /api/devops/dp/coze/spaces/:space_id/bots/:bot_id/check_review */
+  /** POST /api/devops/dp/newcoze/spaces/:space_id/bots/:bot_id/check_review */
   CheckBotInReviewWhiteList(
     req: flow_devops_dp_manage.CheckBotInReviewWhiteListRequest,
     options?: T,
   ): Promise<flow_devops_dp_manage.CheckBotInReviewWhiteListResponse> {
     const _req = req;
     const url = this.genBaseURL(
-      `/api/devops/dp/coze/spaces/${_req['space_id']}/bots/${_req['bot_id']}/check_review`,
+      `/api/devops/dp/newcoze/spaces/${_req['space_id']}/bots/${_req['bot_id']}/check_review`,
     );
     const method = 'POST';
     const data = { Base: _req['Base'] };
@@ -537,9 +537,9 @@ export default class DpManageService<T> {
   }
 
   /**
-   * POST /api/devops/dp/coze/spaces/:space_id/bots/:bot_id/list_publish_versions
+   * POST /api/devops/dp/newcoze/spaces/:space_id/bots/:bot_id/list_publish_versions
    *
-   * coze dev
+   * newcoze dev
    */
   ListCurrentPublishVersions(
     req: flow_devops_dp_manage.ListCurrentPublishVersionsRequest,
@@ -547,21 +547,21 @@ export default class DpManageService<T> {
   ): Promise<flow_devops_dp_manage.ListCurrentPublishVersionsResponse> {
     const _req = req;
     const url = this.genBaseURL(
-      `/api/devops/dp/coze/spaces/${_req['space_id']}/bots/${_req['bot_id']}/list_publish_versions`,
+      `/api/devops/dp/newcoze/spaces/${_req['space_id']}/bots/${_req['bot_id']}/list_publish_versions`,
     );
     const method = 'POST';
     const data = { Base: _req['Base'] };
     return this.request({ url, method, data }, options);
   }
 
-  /** POST /api/devops/dp/coze/spaces/:space_id/bots/:bot_id/list_history_versions */
+  /** POST /api/devops/dp/newcoze/spaces/:space_id/bots/:bot_id/list_history_versions */
   ListHistoryVersions(
     req: flow_devops_dp_manage.ListHistoryVersionsRequest,
     options?: T,
   ): Promise<flow_devops_dp_manage.ListHistoryVersionsResponse> {
     const _req = req;
     const url = this.genBaseURL(
-      `/api/devops/dp/coze/spaces/${_req['space_id']}/bots/${_req['bot_id']}/list_history_versions`,
+      `/api/devops/dp/newcoze/spaces/${_req['space_id']}/bots/${_req['bot_id']}/list_history_versions`,
     );
     const method = 'POST';
     const data = {
@@ -572,14 +572,14 @@ export default class DpManageService<T> {
     return this.request({ url, method, data }, options);
   }
 
-  /** POST /api/devops/dp/coze/spaces/:space_id/bots/:bot_id/list_operation_histories */
+  /** POST /api/devops/dp/newcoze/spaces/:space_id/bots/:bot_id/list_operation_histories */
   ListOperationHistory(
     req: flow_devops_dp_manage.ListOperationHistoryRequest,
     options?: T,
   ): Promise<flow_devops_dp_manage.ListOperationHistoryResponse> {
     const _req = req;
     const url = this.genBaseURL(
-      `/api/devops/dp/coze/spaces/${_req['space_id']}/bots/${_req['bot_id']}/list_operation_histories`,
+      `/api/devops/dp/newcoze/spaces/${_req['space_id']}/bots/${_req['bot_id']}/list_operation_histories`,
     );
     const method = 'POST';
     const data = {
@@ -607,13 +607,13 @@ export default class DpManageService<T> {
     return this.request({ url, method, data, headers }, options);
   }
 
-  /** POST /api/devops/dp/coze/hook/config_check */
+  /** POST /api/devops/dp/newcoze/hook/config_check */
   CheckHookConfig(
     req: flow_devops_dp_manage.CheckHookConfigRequest,
     options?: T,
   ): Promise<flow_devops_dp_manage.CheckHookConfigResponse> {
     const _req = req;
-    const url = this.genBaseURL('/api/devops/dp/coze/hook/config_check');
+    const url = this.genBaseURL('/api/devops/dp/newcoze/hook/config_check');
     const method = 'POST';
     const data = { psm: _req['psm'], Base: _req['Base'] };
     return this.request({ url, method, data }, options);

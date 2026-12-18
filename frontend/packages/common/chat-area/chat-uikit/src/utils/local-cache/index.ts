@@ -15,12 +15,12 @@
  */
 
 import { isObject } from 'lodash-es';
-import { type Reporter } from '@coze-arch/logger';
+import { type Reporter } from '@newcoze-arch/logger';
 
 import { UiKitReportEvents } from '../report-event';
 import { type StoreStruct } from './type';
 
-const PERSIST_CACHE_KEY = 'cache:@coze-common/chat-area';
+const PERSIST_CACHE_KEY = 'cache:@newcoze-common/chat-area';
 
 const cachedReadWholeStore = (() => {
   let cached: Partial<StoreStruct> | null;

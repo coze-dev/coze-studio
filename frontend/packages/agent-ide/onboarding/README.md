@@ -1,4 +1,4 @@
-# @coze-agent-ide/onboarding
+# @newcoze-agent-ide/onboarding
 
 Bot 编辑页面下开场白编辑等功能。
 

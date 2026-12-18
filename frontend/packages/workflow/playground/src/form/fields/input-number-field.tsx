@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { useNodeTestId } from '@coze-workflow/base';
+import { useNodeTestId } from '@newcoze-workflow/base';
 import {
   CozInputNumber,
   type InputNumberProps as BaseInputNumberProps,

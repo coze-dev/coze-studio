@@ -18,7 +18,7 @@
 import { type FC } from 'react';
 
 import { Typography } from '@coze-arch/coze-design';
-import { type Position } from '@coze-arch/bot-semi/Tooltip';
+import { type Position } from '@newcoze-arch/bot-semi/Tooltip';
 
 interface IText {
   text?: string;

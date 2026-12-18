@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type MockRule } from '@coze-arch/bot-api/debugger_api';
+import { type MockRule } from '@newcoze-arch/bot-api/debugger_api';
 
 export enum MockDataValueType {
   STRING = 'string',

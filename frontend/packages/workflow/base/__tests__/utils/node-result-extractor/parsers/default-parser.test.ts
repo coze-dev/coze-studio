@@ -22,8 +22,8 @@ import type { WorkflowJSON } from '../../../../src/types';
 import { TerminatePlanType } from '../../../../src/api';
 import type { NodeResult } from '../../../../src/api';
 
-// Mock @coze-arch/bot-utils
-vi.mock('@coze-arch/bot-utils', () => ({
+// Mock @newcoze-arch/bot-utils
+vi.mock('@newcoze-arch/bot-utils', () => ({
   typeSafeJSONParse: (str: string) => {
     try {
       const result = JSON.parse(str);

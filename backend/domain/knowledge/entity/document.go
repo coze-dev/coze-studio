@@ -17,9 +17,9 @@
 package entity
 
 import (
-	"github.com/coze-dev/coze-studio/backend/crossdomain/knowledge/model"
-	"github.com/coze-dev/coze-studio/backend/infra/document"
-	"github.com/coze-dev/coze-studio/backend/infra/document/parser"
+	"github.com/newcoze/newcoze/backend/crossdomain/knowledge/model"
+	"github.com/newcoze/newcoze/backend/infra/document"
+	"github.com/newcoze/newcoze/backend/infra/document/parser"
 )
 
 type Document struct {

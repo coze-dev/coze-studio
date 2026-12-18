@@ -22,7 +22,7 @@ import type {
   PluginVersionInfo,
   TableInfo,
   WorkflowVersionInfo,
-} from '@coze-arch/bot-api/workflow_api';
+} from '@newcoze-arch/bot-api/workflow_api';
 
 import { DependencyOrigin, NodeType } from '../typings';
 import { NANO_ID_NUM } from '../constants';

@@ -16,7 +16,7 @@
 
 import React from 'react';
 
-import { ImagePreview, Image } from '@coze-arch/bot-semi';
+import { ImagePreview, Image } from '@newcoze-arch/bot-semi';
 
 import { useElementWidth } from './use-element-width';
 

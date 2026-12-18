@@ -63,7 +63,7 @@ func CreateESInstance(vpcID, subnetID, zoneID, ts string) (string, error) {
 	reqVPC := &escloud.VPCForCreateInstanceInOneStepInput{
 		VpcId: volcengine.String(vpcID),
 	}
-	name := "opencoze-es-" + ts
+	name := "newcoze-es-" + ts
 	reqInstanceConfiguration := &escloud.InstanceConfigurationForCreateInstanceInOneStepInput{
 		AdminPassword:      volcengine.String(password),
 		ChargeType:         volcengine.String("PostPaid"),
@@ -81,7 +81,7 @@ func CreateESInstance(vpcID, subnetID, zoneID, ts string) (string, error) {
 		DeletionProtection: volcengine.Bool(false),
 	}
 	reqTags := &escloud.TagForCreateInstanceInOneStepInput{
-		Key:   volcengine.String("opencoze"),
+		Key:   volcengine.String("newcoze"),
 		Value: volcengine.String("1"),
 	}
 	createInstanceInOneStepInput := &escloud.CreateInstanceInOneStepInput{

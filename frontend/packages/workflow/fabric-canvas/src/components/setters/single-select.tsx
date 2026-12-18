@@ -17,7 +17,7 @@
 import { forwardRef } from 'react';
 
 import {
-  SingleSelect as CozeSingleSelect,
+  SingleSelect as NewcozeSingleSelect,
   type SingleSelectProps,
 } from '@coze-arch/coze-design';
 
@@ -26,7 +26,7 @@ export const SingleSelect = forwardRef<SingleSelectProps, SingleSelectProps>(
     // (props, ref) => {
     const { onChange, ...rest } = props;
     return (
-      <CozeSingleSelect
+      <NewcozeSingleSelect
         {...rest}
         // ref={ref}
         onChange={v => {

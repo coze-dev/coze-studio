@@ -14,10 +14,10 @@
  * limitations under the License.
  */
 
-import { KnowledgeE2e } from '@coze-data/e2e';
-import { I18n } from '@coze-arch/i18n';
-import { withField } from '@coze-arch/bot-semi';
-import { FormatType } from '@coze-arch/bot-api/memory';
+import { KnowledgeE2e } from '@newcoze-data/e2e';
+import { I18n } from '@newcoze-arch/i18n';
+import { withField } from '@newcoze-arch/bot-semi';
+import { FormatType } from '@newcoze-arch/bot-api/memory';
 import { IconCozInfoCircle } from '@coze-arch/coze-design/icons';
 import { Radio, RadioGroup, Tooltip } from '@coze-arch/coze-design';
 
@@ -25,11 +25,11 @@ import type {
   SelectFormatTypeModule,
   SelectFormatTypeModuleProps,
 } from '../module';
-// eslint-disable-next-line @coze-arch/no-deep-relative-import
+// eslint-disable-next-line @newcoze-arch/no-deep-relative-import
 import { ReactComponent as TextKnowledgeLogo } from '../../../../assets/text-knowledge.svg';
-// eslint-disable-next-line @coze-arch/no-deep-relative-import
+// eslint-disable-next-line @newcoze-arch/no-deep-relative-import
 import { ReactComponent as TableKnowledgeLogo } from '../../../../assets/table-knowledge.svg';
-// eslint-disable-next-line @coze-arch/no-deep-relative-import
+// eslint-disable-next-line @newcoze-arch/no-deep-relative-import
 import { ReactComponent as ImageKnowledgeLogo } from '../../../../assets/image-knowledge.svg';
 
 import styles from './index.module.less';

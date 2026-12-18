@@ -65,4 +65,4 @@ export {
   TFileTypeConfig,
   FILE_TYPE_CONFIG,
   getFileInfo,
-} from '@coze-studio/file-kit/logic';
+} from '@newcoze/file-kit/logic';

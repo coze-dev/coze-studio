@@ -18,7 +18,7 @@ import {
   type InputValueVO,
   type NodeDataDTO,
   type OutputValueVO,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 export type IntentsType = { name?: string; id?: string }[];
 

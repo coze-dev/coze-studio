@@ -16,7 +16,7 @@
 
 import React from 'react';
 
-import { type ReactWidget } from '@coze-project-ide/framework';
+import { type ReactWidget } from '@newcoze-project-ide/framework';
 
 interface WidgetFallbackProps {
   widget: ReactWidget;

@@ -18,8 +18,8 @@ import { cloneDeep } from 'lodash-es';
 import {
   ModelParamType,
   type ModelParameter,
-} from '@coze-arch/bot-api/developer_api';
-import { convertModelValueType } from '@coze-agent-ide/bot-editor-context-store';
+} from '@newcoze-arch/bot-api/developer_api';
+import { convertModelValueType } from '@newcoze-agent-ide/bot-editor-context-store';
 
 export const getFixedModelFormValues = (
   values: Record<string, unknown>,

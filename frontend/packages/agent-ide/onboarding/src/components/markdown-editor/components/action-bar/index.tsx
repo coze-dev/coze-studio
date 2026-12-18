@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/no-deep-relative-import -- svg */
+/* eslint-disable @newcoze-arch/no-deep-relative-import -- svg */
 import {
   useRef,
   useState,
@@ -24,9 +24,9 @@ import {
 
 import classNames from 'classnames';
 import { useHover } from 'ahooks';
-import { I18n } from '@coze-arch/i18n';
-import { Toast, Tooltip, UIButton, Upload } from '@coze-arch/bot-semi';
-import { IconLinkStroked } from '@coze-arch/bot-icons';
+import { I18n } from '@newcoze-arch/i18n';
+import { Toast, Tooltip, UIButton, Upload } from '@newcoze-arch/bot-semi';
+import { IconLinkStroked } from '@newcoze-arch/bot-icons';
 
 import {
   InsertLinkPopover,

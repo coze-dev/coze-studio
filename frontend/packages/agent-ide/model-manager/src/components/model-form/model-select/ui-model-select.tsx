@@ -18,10 +18,10 @@ import React, { useState, type CSSProperties } from 'react';
 
 import { groupBy } from 'lodash-es';
 import classNames from 'classnames';
-import { ModelOptionItem } from '@coze-studio/components';
+import { ModelOptionItem } from '@newcoze/components';
 import { Select } from '@coze-arch/coze-design';
-import { type OptionProps } from '@coze-arch/bot-semi/Select';
-import { type ModelTag, type Model } from '@coze-arch/bot-api/developer_api';
+import { type OptionProps } from '@newcoze-arch/bot-semi/Select';
+import { type ModelTag, type Model } from '@newcoze-arch/bot-api/developer_api';
 
 import { getModelClassSortList } from '../../../utils/model/get-model-class-sort-list';
 

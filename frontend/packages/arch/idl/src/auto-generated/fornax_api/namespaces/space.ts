@@ -61,7 +61,7 @@ export interface ByteTreeNode {
   type?: string;
 }
 
-export interface CozeBotFeatureConfig {
+export interface NewcozeBotFeatureConfig {
   enabled: boolean;
   botIDAllowList?: Array<Int64>;
 }

@@ -15,7 +15,7 @@
  */
 
 import { get } from 'lodash-es';
-import { type InputValueVO } from '@coze-workflow/base';
+import { type InputValueVO } from '@newcoze-workflow/base';
 
 import { LoopPath } from '../../constants';
 

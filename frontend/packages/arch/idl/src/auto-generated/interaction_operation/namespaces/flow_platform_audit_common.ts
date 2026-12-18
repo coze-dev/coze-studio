@@ -111,36 +111,36 @@ export enum AuditType {
   AppAudio = 105,
   /** 企业创建/修改 */
   EnterpriseModify = 106,
-  CozeLoopPEModify = 107,
-  CozeLoopExptModify = 108,
-  CozeLoopDatasetModify = 109,
-  CozeLoopEvaluatorModify = 110,
-  /** CozeSpace */
-  CozeSpaceQuery = 111,
-  /** CozeSpace 回答 */
-  CozeSpaceAnswer = 112,
-  /** CozeSpace TraeBuilder Query */
-  CozeSpaceTraeBuilderQuery = 113,
-  /** CozeSpace TraeBuilder 回答 */
-  CozeSpaceTraeBuilderAnswer = 114,
-  /** CozeSpace web搜索 Query */
-  CozeSpaceSearchWebQuery = 115,
-  /** CozeSpace web搜索 Answer */
-  CozeSpaceSearchWebAnswer = 116,
-  /** CozeSpace Img搜索 Query */
-  CozeSpaceSearchImgQuery = 117,
-  /** CozeSpace Img搜索 Answer */
-  CozeSpaceSearchImgAnswer = 118,
-  /** CozeSpace 定时任务 Query */
-  CozeSpaceScheduleTaskQuery = 119,
+  NewcozeLoopPEModify = 107,
+  NewcozeLoopExptModify = 108,
+  NewcozeLoopDatasetModify = 109,
+  NewcozeLoopEvaluatorModify = 110,
+  /** NewcozeSpace */
+  NewcozeSpaceQuery = 111,
+  /** NewcozeSpace 回答 */
+  NewcozeSpaceAnswer = 112,
+  /** NewcozeSpace TraeBuilder Query */
+  NewcozeSpaceTraeBuilderQuery = 113,
+  /** NewcozeSpace TraeBuilder 回答 */
+  NewcozeSpaceTraeBuilderAnswer = 114,
+  /** NewcozeSpace web搜索 Query */
+  NewcozeSpaceSearchWebQuery = 115,
+  /** NewcozeSpace web搜索 Answer */
+  NewcozeSpaceSearchWebAnswer = 116,
+  /** NewcozeSpace Img搜索 Query */
+  NewcozeSpaceSearchImgQuery = 117,
+  /** NewcozeSpace Img搜索 Answer */
+  NewcozeSpaceSearchImgAnswer = 118,
+  /** NewcozeSpace 定时任务 Query */
+  NewcozeSpaceScheduleTaskQuery = 119,
   /** 声纹创建/修改 */
   VoicePrintGroup = 120,
   /** 声纹特征创建/修改 */
   VoicePrintGroupFeature = 121,
   /** 视频生成输入 */
   VideoGenerateInput = 122,
-  /** CozeSpace PPT Agent 修改 */
-  CozeSpacePPTAgentModify = 123,
+  /** NewcozeSpace PPT Agent 修改 */
+  NewcozeSpacePPTAgentModify = 123,
 }
 
 export enum QueueType {

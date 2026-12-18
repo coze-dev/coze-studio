@@ -1,4 +1,4 @@
-# @coze-agent-ide/plugin-risk-warning
+# @newcoze-agent-ide/plugin-risk-warning
 
 > Project template for react component with storybook.
 

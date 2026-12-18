@@ -20,8 +20,8 @@ import { produce } from 'immer';
 import {
   Branch,
   type GetDraftBotInfoAgwData,
-} from '@coze-arch/idl/playground_api';
-import { type BotCollaboratorStatus } from '@coze-arch/idl/developer_api';
+} from '@newcoze-arch/idl/playground_api';
+import { type BotCollaboratorStatus } from '@newcoze-arch/idl/developer_api';
 
 import {
   type SetterAction,

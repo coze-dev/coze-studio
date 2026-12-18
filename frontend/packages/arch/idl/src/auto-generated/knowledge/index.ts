@@ -1091,7 +1091,7 @@ export default class KnowledgeService<T> {
     const data = {
       UserID: _req['UserID'],
       SpaceID: _req['SpaceID'],
-      CozeAccountType: _req['CozeAccountType'],
+      NewcozeAccountType: _req['NewcozeAccountType'],
       Base: _req['Base'],
     };
     return this.request({ url, method, data }, options);

@@ -20,7 +20,7 @@ import {
   SchemaExtractorParserName,
   StandardNodeType,
   type WorkflowJSON,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import { mockCanvasSchema } from '../__mock_data__/canvas-schema';
 import { schemaExtractor } from '../../src/utils';
@@ -47,7 +47,7 @@ const config: SchemaExtractorConfig = {
   ],
 };
 
-describe('schema-extractor test in @coze-workflow/sdk', () => {
+describe('schema-extractor test in @newcoze-workflow/sdk', () => {
   it('should extract schema result', async () => {
     const result = schemaExtractor({
       schema: mockCanvasSchema as unknown as WorkflowJSON,

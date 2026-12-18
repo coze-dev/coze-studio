@@ -16,8 +16,8 @@
 
 import { type FC } from 'react';
 
-import { BotE2e } from '@coze-data/e2e';
-import { UIDropdownItem, UIDropdownMenu } from '@coze-arch/bot-semi';
+import { BotE2e } from '@newcoze-data/e2e';
+import { UIDropdownItem, UIDropdownMenu } from '@newcoze-arch/bot-semi';
 
 import {
   type MemoryModule,

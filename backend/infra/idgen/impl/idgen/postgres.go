@@ -23,8 +23,8 @@ import (
 
 	"gorm.io/gorm"
 
-	"github.com/coze-dev/coze-studio/backend/infra/idgen"
-	ormpostgres "github.com/coze-dev/coze-studio/backend/infra/orm/impl/postgres"
+	"github.com/newcoze/newcoze/backend/infra/idgen"
+	ormpostgres "github.com/newcoze/newcoze/backend/infra/orm/impl/postgres"
 )
 
 // NewPostgres creates a segment-based (Leaf style) ID generator backed by the

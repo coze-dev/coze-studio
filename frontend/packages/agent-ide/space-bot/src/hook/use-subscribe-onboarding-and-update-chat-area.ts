@@ -17,13 +17,13 @@
 import { useEffect } from 'react';
 
 import { shuffle } from 'lodash-es';
-import { SuggestedQuestionsShowMode } from '@coze-arch/bot-api/developer_api';
-import { type ExtendOnboardingContent } from '@coze-studio/bot-detail-store/src/types/skill';
-import { useBotSkillStore } from '@coze-studio/bot-detail-store/bot-skill';
-import { useChatArea } from '@coze-common/chat-area';
-import { getShuffledSuggestions } from '@coze-agent-ide/onboarding';
-import { type OnboardingDirtyLogicCompatibilityStore } from '@coze-agent-ide/bot-editor-context-store/src/store/onboarding-dirty-logic-compatibility';
-import { useBotEditor } from '@coze-agent-ide/bot-editor-context-store';
+import { SuggestedQuestionsShowMode } from '@newcoze-arch/bot-api/developer_api';
+import { type ExtendOnboardingContent } from '@newcoze/bot-detail-store/src/types/skill';
+import { useBotSkillStore } from '@newcoze/bot-detail-store/bot-skill';
+import { useChatArea } from '@newcoze-common/chat-area';
+import { getShuffledSuggestions } from '@newcoze-agent-ide/onboarding';
+import { type OnboardingDirtyLogicCompatibilityStore } from '@newcoze-agent-ide/bot-editor-context-store/src/store/onboarding-dirty-logic-compatibility';
+import { useBotEditor } from '@newcoze-agent-ide/bot-editor-context-store';
 const maxLength = 3;
 
 interface UseSubscribeOnboardingAndUpdateChatAreaProps {

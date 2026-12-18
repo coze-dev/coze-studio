@@ -17,9 +17,9 @@
 import { type FC, useRef, useEffect } from 'react';
 
 import classNames from 'classnames';
-import { PublicScopeProvider } from '@coze-workflow/variable';
+import { PublicScopeProvider } from '@newcoze-workflow/variable';
 import { EditorProvider } from '@coze-editor/editor/react';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozBroom,
   IconCozMoon,

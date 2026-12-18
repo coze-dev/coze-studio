@@ -18,12 +18,12 @@ import { merge } from 'lodash-es';
 import {
   REPORT_EVENTS as ReportEventNames,
   createReportEvent,
-} from '@coze-arch/report-events';
+} from '@newcoze-arch/report-events';
 import {
   type VoicesInfo,
   type BotInfoForUpdate,
-} from '@coze-arch/idl/playground_api';
-import { BotMode } from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/idl/playground_api';
+import { BotMode } from '@newcoze-arch/bot-api/developer_api';
 
 import { type RemoveOptional, type UnionUndefined } from '@/types/utils';
 import { useQueryCollectStore } from '@/store/query-collect';

@@ -19,17 +19,17 @@ import { useEffect } from 'react';
 import { useShallow } from 'zustand/react/shallow';
 import { defer } from 'lodash-es';
 import classNames from 'classnames';
-import { isTouchDevice } from '@coze-common/text-grab';
+import { isTouchDevice } from '@newcoze-common/text-grab';
 import {
   CONTENT_ATTRIBUTE_NAME,
   GrabElementType,
   type GrabNode,
-} from '@coze-common/text-grab';
+} from '@newcoze-common/text-grab';
 import {
   PluginName,
   useWriteablePlugin,
   type MessageListFloatSlot,
-} from '@coze-common/chat-area';
+} from '@newcoze-common/chat-area';
 
 import { QuoteButton } from '../quote-button';
 import { MenuList } from '../menu-list';

@@ -21,8 +21,8 @@ import (
 
 	"github.com/cloudwego/hertz/pkg/app"
 
-	"github.com/coze-dev/coze-studio/backend/pkg/ctxcache"
-	"github.com/coze-dev/coze-studio/backend/types/consts"
+	"github.com/newcoze/newcoze/backend/pkg/ctxcache"
+	"github.com/newcoze/newcoze/backend/types/consts"
 )
 
 func SetHostMW() app.HandlerFunc {

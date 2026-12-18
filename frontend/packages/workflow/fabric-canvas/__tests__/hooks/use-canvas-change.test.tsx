@@ -17,7 +17,7 @@
 import { vi, describe, it, expect, beforeEach, type Mock } from 'vitest';
 import { type Canvas, type FabricObject } from 'fabric';
 import { renderHook, act } from '@testing-library/react';
-import { ViewVariableType } from '@coze-workflow/base/types';
+import { ViewVariableType } from '@newcoze-workflow/base/types';
 
 import { createElement } from '../../src/utils';
 import type { FabricSchema } from '../../src/typings';
@@ -51,7 +51,7 @@ vi.mock('../../src/utils', () => ({
 }));
 
 // Mock getUploadCDNAsset
-vi.mock('@coze-workflow/base-adapter', () => ({
+vi.mock('@newcoze-workflow/base-adapter', () => ({
   getUploadCDNAsset: vi.fn(path => `https://cdn.example.com${path}`),
 }));
 

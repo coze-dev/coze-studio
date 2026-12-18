@@ -19,7 +19,7 @@ import { create } from 'zustand';
 import {
   type UnitType,
   type OptType,
-} from '@coze-data/knowledge-resource-processor-core';
+} from '@newcoze-data/knowledge-resource-processor-core';
 
 export enum ActionType {
   ADD = 'add',

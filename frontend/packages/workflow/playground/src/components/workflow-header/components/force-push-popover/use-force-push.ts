@@ -20,7 +20,7 @@ import {
   VCSCanvasType,
   WorkFlowDevStatus,
   WorkFlowStatus,
-} from '@coze-workflow/base/api';
+} from '@newcoze-workflow/base/api';
 
 import { useValidateWorkflow } from '@/hooks/use-validate-workflow';
 import {

@@ -17,7 +17,7 @@
 import { type FC, type MouseEvent } from 'react';
 
 import { get } from 'lodash-es';
-import { type StandardNodeType, concatTestId } from '@coze-workflow/base';
+import { type StandardNodeType, concatTestId } from '@newcoze-workflow/base';
 import { Typography } from '@coze-arch/coze-design';
 
 import { isPluginCategoryNodeTemplate } from '@/utils';

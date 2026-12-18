@@ -14,12 +14,12 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Table, type ColumnProps } from '@coze-arch/coze-design';
 import {
   type AuthStatus,
   type UserAuthInfo,
-} from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-api/developer_api';
 
 import { useNormalPlatformController } from '@/hook/publish-platform-setting/use-normal-platform-controller';
 
@@ -32,7 +32,7 @@ const NormalPlatform = () => {
 
   const columns: ColumnProps<UserAuthInfo>[] = [
     {
-      title: I18n.t('coze_custom_publish_platform_6'),
+      title: I18n.t('newcoze_custom_publish_platform_6'),
       dataIndex: 'name',
       render: (name, record) => <NameWithIcon name={name} icon={record.icon} />,
     },
@@ -45,7 +45,7 @@ const NormalPlatform = () => {
       ),
     },
     {
-      title: I18n.t('coze_custom_publish_platform_11'),
+      title: I18n.t('newcoze_custom_publish_platform_11'),
       align: 'right',
       render: (_, record) => (
         <AuthorizeButton

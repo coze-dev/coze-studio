@@ -19,22 +19,22 @@
 import { type ReactNode } from 'react';
 
 import classnames from 'classnames';
-import { isFeishuOrLarkDocumentSource } from '@coze-data/utils';
-import { useKnowledgeStore } from '@coze-data/knowledge-stores';
-import { KnowledgeE2e } from '@coze-data/e2e';
-import { I18n } from '@coze-arch/i18n';
+import { isFeishuOrLarkDocumentSource } from '@newcoze-data/utils';
+import { useKnowledgeStore } from '@newcoze-data/knowledge-stores';
+import { KnowledgeE2e } from '@newcoze-data/e2e';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozAdjust,
   IconCozHistory,
   IconCozTrashCan,
 } from '@coze-arch/coze-design/icons';
 import { Space, Tooltip, IconButton, Switch } from '@coze-arch/coze-design';
-import { type OptionProps } from '@coze-arch/bot-semi/Select';
+import { type OptionProps } from '@newcoze-arch/bot-semi/Select';
 import {
   DocumentSource,
   FormatType,
   type DocumentInfo,
-} from '@coze-arch/bot-api/knowledge';
+} from '@newcoze-arch/bot-api/knowledge';
 
 import { DocTag } from './doc-tag';
 import { DocSelector } from './doc-selector';

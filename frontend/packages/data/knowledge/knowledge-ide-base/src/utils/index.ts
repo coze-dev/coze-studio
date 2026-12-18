@@ -18,11 +18,11 @@
 import {
   OptType,
   UnitType,
-} from '@coze-data/knowledge-resource-processor-core';
-import { I18n } from '@coze-arch/i18n';
-import { type DropDownMenuItemItem } from '@coze-arch/bot-semi/Dropdown';
-import { FormatType, type DocumentInfo } from '@coze-arch/bot-api/knowledge';
-import { DocumentSource } from '@coze-arch/bot-api/knowledge';
+} from '@newcoze-data/knowledge-resource-processor-core';
+import { I18n } from '@newcoze-arch/i18n';
+import { type DropDownMenuItemItem } from '@newcoze-arch/bot-semi/Dropdown';
+import { FormatType, type DocumentInfo } from '@newcoze-arch/bot-api/knowledge';
+import { DocumentSource } from '@newcoze-arch/bot-api/knowledge';
 
 import { type ActionType } from '@/types';
 

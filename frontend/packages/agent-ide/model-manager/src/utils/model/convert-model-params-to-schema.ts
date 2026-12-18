@@ -21,8 +21,8 @@ import {
   ModelParamType,
   type ModelParameter,
   type ModelParamClass,
-} from '@coze-arch/bot-api/developer_api';
-import { convertModelValueType } from '@coze-agent-ide/bot-editor-context-store';
+} from '@newcoze-arch/bot-api/developer_api';
+import { convertModelValueType } from '@newcoze-agent-ide/bot-editor-context-store';
 
 import {
   primitiveExhaustiveCheck,

@@ -22,23 +22,23 @@ import { sortBy } from 'lodash-es';
 import classNames from 'classnames';
 import { useUpdateEffect } from 'ahooks';
 import { IconChevronDown, IconChevronRight } from '@douyinfe/semi-icons';
-import { useWorkflowStore } from '@coze-workflow/base/store';
-import { InfiniteList, type InfiniteListRef } from '@coze-community/components';
-import { I18n } from '@coze-arch/i18n';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { UICompositionModalMain, Collapse } from '@coze-arch/bot-semi';
+import { useWorkflowStore } from '@newcoze-workflow/base/store';
+import { InfiniteList, type InfiniteListRef } from '@newcoze-community/components';
+import { I18n } from '@newcoze-arch/i18n';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { UICompositionModalMain, Collapse } from '@newcoze-arch/bot-semi';
 import {
   type PluginApi,
   type PluginInfoForPlayground,
-} from '@coze-arch/bot-api/plugin_develop';
+} from '@newcoze-arch/bot-api/plugin_develop';
 import {
   fetchPlugin,
   formatCacheKey,
   type PluginContentListItem,
   type PluginQuery,
   type PluginModalModeProps,
-} from '@coze-agent-ide/plugin-shared';
-import { PluginPanel } from '@coze-agent-ide/plugin-modal-adapter';
+} from '@newcoze-agent-ide/plugin-shared';
+import { PluginPanel } from '@newcoze-agent-ide/plugin-modal-adapter';
 
 import { useInfiniteScrollCacheLoad } from '../use-request-cache';
 
@@ -86,7 +86,7 @@ const getEmptyConf = (spaceId, isMine, isTeam, isProject) => {
   };
 };
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 export const PluginModalContent: FC<PluginModalContentProps> = ({
   query,
   pluginApiList,

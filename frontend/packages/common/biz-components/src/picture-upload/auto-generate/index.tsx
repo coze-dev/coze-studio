@@ -23,15 +23,15 @@ import { useHover } from 'ahooks';
 import {
   REPORT_EVENTS as ReportEventNames,
   createReportEvent,
-} from '@coze-arch/report-events';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-arch/report-events';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozCheckMark,
   IconCozCrossCircle,
 } from '@coze-arch/coze-design/icons';
 import { Tooltip, Toast, Image, AIButton, Space } from '@coze-arch/coze-design';
-import { loadImage } from '@coze-arch/bot-utils';
-import { DeveloperApi } from '@coze-arch/bot-api';
+import { loadImage } from '@newcoze-arch/bot-utils';
+import { DeveloperApi } from '@newcoze-arch/bot-api';
 
 import s from './index.module.less';
 
@@ -69,7 +69,7 @@ enum ErrorCode {
 const MAX_CANDIDATE_COUNT = 5;
 const MAX_TOTAL_COUNT = 25;
 
-// eslint-disable-next-line @coze-arch/max-line-per-function
+// eslint-disable-next-line @newcoze-arch/max-line-per-function
 export const AutoGenerate = (props: AutoGenerateProps) => {
   const {
     onChange,

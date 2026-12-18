@@ -16,9 +16,9 @@
 
 import { useEffect, type FC } from 'react';
 
-import { type DatabaseInfo } from '@coze-studio/bot-detail-store';
-import { I18n } from '@coze-arch/i18n';
-import { Steps } from '@coze-arch/bot-semi';
+import { type DatabaseInfo } from '@newcoze/bot-detail-store';
+import { I18n } from '@newcoze-arch/i18n';
+import { Steps } from '@newcoze-arch/bot-semi';
 
 import { Step } from './types';
 import { useStepStore } from './store/step';

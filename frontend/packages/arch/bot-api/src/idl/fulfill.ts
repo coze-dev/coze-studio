@@ -14,5 +14,5 @@
  * limitations under the License.
  */
 
-export * from '@coze-arch/idl/fulfill';
-export { default as default } from '@coze-arch/idl/fulfill';
+export * from '@newcoze-arch/idl/fulfill';
+export { default as default } from '@newcoze-arch/idl/fulfill';

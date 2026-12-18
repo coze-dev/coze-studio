@@ -14,12 +14,12 @@
  * limitations under the License.
  */
 
-import { type MixMessageContent } from '@coze-common/chat-core/message/types';
+import { type MixMessageContent } from '@newcoze-common/chat-core/message/types';
 import {
   useMessageBoxContext,
   getIsTextMessage,
   ContentType,
-} from '@coze-common/chat-area';
+} from '@newcoze-common/chat-area';
 
 import { catchParse } from '@/util';
 

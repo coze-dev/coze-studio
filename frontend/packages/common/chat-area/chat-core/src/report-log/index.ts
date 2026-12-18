@@ -19,7 +19,7 @@ import {
   reporter,
   type Logger,
   type Reporter,
-} from '@coze-arch/logger';
+} from '@newcoze-arch/logger';
 
 import { getSlardarEnv } from '../shared/utils/env';
 import { type DeployVersion, type ENV } from '../shared/const';

@@ -16,7 +16,7 @@
 
 import { useState, type ReactNode } from 'react';
 
-import { KnowledgeE2e } from '@coze-data/e2e';
+import { KnowledgeE2e } from '@newcoze-data/e2e';
 import {
   IconCozSetting,
   IconCozArrowUp,

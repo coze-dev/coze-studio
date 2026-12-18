@@ -20,8 +20,8 @@ import classNames from 'classnames';
 import {
   type ViewVariableType,
   type ValueExpression,
-} from '@coze-workflow/base';
-import { type RenderFullLabelProps } from '@coze-arch/bot-semi/Tree';
+} from '@newcoze-workflow/base';
+import { type RenderFullLabelProps } from '@newcoze-arch/bot-semi/Tree';
 
 import { LevelLine } from '@/form-extensions/components/level-line';
 

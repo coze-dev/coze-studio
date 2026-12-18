@@ -15,7 +15,7 @@
  */
 
 import { keyBy } from 'lodash-es';
-import { WorkflowNode } from '@coze-workflow/base';
+import { WorkflowNode } from '@newcoze-workflow/base';
 import { type WorkflowNodeEntity } from '@flowgram-adapter/free-layout-editor';
 
 import { generateArrayInputParameters } from '../utils/generate-test-form-fields';

@@ -1,10 +1,10 @@
-# @coze-studio/open-chat
+# @newcoze/open-chat
 
-Coze Web ChatApp SDK
+Newcoze Web ChatApp SDK
 
 ## Overview
 
-This package is part of the Coze Studio monorepo and provides chat & communication functionality. It includes component.
+This package is part of the Newcoze monorepo and provides chat & communication functionality. It includes component.
 
 ## Getting Started
 
@@ -15,7 +15,7 @@ Add this package to your `package.json`:
 ```json
 {
   "dependencies": {
-    "@coze-studio/open-chat": "workspace:*"
+    "@newcoze/open-chat": "workspace:*"
   }
 }
 ```
@@ -29,7 +29,7 @@ rush update
 ### Usage
 
 ```typescript
-import { /* exported functions/components */ } from '@coze-studio/open-chat';
+import { /* exported functions/components */ } from '@newcoze/open-chat';
 
 // Example usage
 // TODO: Add specific usage examples
@@ -62,7 +62,7 @@ This package is built with:
 
 ## Contributing
 
-This package is part of the Coze Studio monorepo. Please follow the monorepo contribution guidelines.
+This package is part of the Newcoze monorepo. Please follow the monorepo contribution guidelines.
 
 ## License
 

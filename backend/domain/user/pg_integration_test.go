@@ -26,11 +26,11 @@ import (
 
 	"gorm.io/gorm"
 
-	"github.com/coze-dev/coze-studio/backend/domain/user/internal/dal/model"
-	"github.com/coze-dev/coze-studio/backend/domain/user/internal/dal/query"
-	"github.com/coze-dev/coze-studio/backend/infra/orm/impl/postgres"
-	"github.com/coze-dev/coze-studio/backend/pkg/dbutil"
-	"github.com/coze-dev/coze-studio/backend/pkg/kvstore"
+	"github.com/newcoze/newcoze/backend/domain/user/internal/dal/model"
+	"github.com/newcoze/newcoze/backend/domain/user/internal/dal/query"
+	"github.com/newcoze/newcoze/backend/infra/orm/impl/postgres"
+	"github.com/newcoze/newcoze/backend/pkg/dbutil"
+	"github.com/newcoze/newcoze/backend/pkg/kvstore"
 )
 
 func openTestPG(t *testing.T) *gorm.DB {
@@ -173,7 +173,7 @@ func TestKVStoreAndAdvisoryLockWithPostgres(t *testing.T) {
 		wg.Add(1)
 		go func() {
 			defer wg.Done()
-			if err := postgres.WithAdvisoryLock(ctx, db, "coze_it_lock", func() error {
+			if err := postgres.WithAdvisoryLock(ctx, db, "newcoze_it_lock", func() error {
 				mu.Lock()
 				inCritical++
 				if inCritical > maxConcurrent {

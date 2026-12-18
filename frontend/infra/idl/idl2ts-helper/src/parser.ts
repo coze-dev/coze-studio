@@ -16,7 +16,7 @@
 
 import * as path from 'path';
 
-import { parse, type UnifyDocument } from '@coze-arch/idl-parser';
+import { parse, type UnifyDocument } from '@newcoze-arch/idl-parser';
 
 import { isPbFile, lookupFile } from './utils';
 import type * as t from './types';

@@ -33,7 +33,7 @@ export {
   useKeyboardSelect,
   useRenderEffect,
   useSuggestionReducer,
-} from '@coze-workflow/components';
+} from '@newcoze-workflow/components';
 
 export type {
   ExpressionEditorEventParams,
@@ -47,4 +47,4 @@ export type {
   ExpressionEditorRange,
   PlaygroundConfigEntity,
   SelectorBoxConfigEntity,
-} from '@coze-workflow/components';
+} from '@newcoze-workflow/components';

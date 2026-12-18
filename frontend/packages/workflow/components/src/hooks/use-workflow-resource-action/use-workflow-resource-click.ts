@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import type { ResourceInfo } from '@coze-arch/bot-api/plugin_develop';
+import type { ResourceInfo } from '@newcoze-arch/bot-api/plugin_develop';
 import { useNavigate } from 'react-router-dom';
 
 import { reporter } from '@/utils';

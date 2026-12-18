@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { DebounceTime, type HostedObserverConfig } from '@coze-studio/autosave';
+import { DebounceTime, type HostedObserverConfig } from '@newcoze/autosave';
 
 import type { BotSuggestionConfig } from '@/types/skill';
 import { type BotSkillStore, useBotSkillStore } from '@/store/bot-skill';

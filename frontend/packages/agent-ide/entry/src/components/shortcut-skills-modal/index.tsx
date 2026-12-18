@@ -14,19 +14,19 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import classNames from 'classnames';
 import { type ModalProps } from '@douyinfe/semi-foundation/lib/es/modal/modalFoundation';
-import { useWorkflowModalParts } from '@coze-workflow/components';
-import { type WorkFlowItemType } from '@coze-studio/bot-detail-store';
-import { KnowledgeListModalContent } from '@coze-data/knowledge-modal-adapter';
-import { I18n } from '@coze-arch/i18n';
-import { UITabsModal } from '@coze-arch/bot-semi';
-import { PageType, SceneType, usePageJumpResponse } from '@coze-arch/bot-hooks';
-import { type Dataset } from '@coze-arch/bot-api/knowledge';
-import { type PluginApi, WorkflowMode } from '@coze-arch/bot-api/developer_api';
-import { type PluginModalModeProps } from '@coze-agent-ide/plugin-shared';
-import { usePluginModalParts } from '@coze-agent-ide/bot-plugin-export/agentSkillPluginModal/hooks';
+import { useWorkflowModalParts } from '@newcoze-workflow/components';
+import { type WorkFlowItemType } from '@newcoze/bot-detail-store';
+import { KnowledgeListModalContent } from '@newcoze-data/knowledge-modal-adapter';
+import { I18n } from '@newcoze-arch/i18n';
+import { UITabsModal } from '@newcoze-arch/bot-semi';
+import { PageType, SceneType, usePageJumpResponse } from '@newcoze-arch/bot-hooks';
+import { type Dataset } from '@newcoze-arch/bot-api/knowledge';
+import { type PluginApi, WorkflowMode } from '@newcoze-arch/bot-api/developer_api';
+import { type PluginModalModeProps } from '@newcoze-agent-ide/plugin-shared';
+import { usePluginModalParts } from '@newcoze-agent-ide/bot-plugin-export/agentSkillPluginModal/hooks';
 
 import { isNonNull } from './utils';
 

@@ -1,4 +1,4 @@
-import { type InputValueVO } from '@coze-workflow/base';
+import { type InputValueVO } from '@newcoze-workflow/base';
 
 export interface FormData {
   inputs: { inputParameters: InputValueVO[] };

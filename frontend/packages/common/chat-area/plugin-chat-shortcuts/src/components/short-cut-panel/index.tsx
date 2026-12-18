@@ -16,7 +16,7 @@
 
 import { type FC } from 'react';
 
-import { useIsSendMessageLock } from '@coze-common/chat-area';
+import { useIsSendMessageLock } from '@newcoze-common/chat-area';
 
 import { type DSL } from '../../types';
 import { ChatAreaStateContext } from '../../context/chat-area-state/context';

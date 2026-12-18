@@ -17,8 +17,8 @@
 import { useEffect, useState } from 'react';
 
 import { useRequest } from 'ahooks';
-import { type IntelligenceType } from '@coze-arch/bot-api/intelligence_api';
-import { intelligenceApi } from '@coze-arch/bot-api';
+import { type IntelligenceType } from '@newcoze-arch/bot-api/intelligence_api';
+import { intelligenceApi } from '@newcoze-arch/bot-api';
 
 export interface UseIsPublishRecordReadyProps {
   type: IntelligenceType;

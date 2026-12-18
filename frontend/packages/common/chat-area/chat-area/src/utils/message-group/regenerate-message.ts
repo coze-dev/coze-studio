@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type Reporter } from '@coze-arch/logger';
+import { type Reporter } from '@newcoze-arch/logger';
 
 import { findMessageById, getMessageUniqueKey } from '../message';
 import { getRegenerateMessage } from '../get-regenerate-message';

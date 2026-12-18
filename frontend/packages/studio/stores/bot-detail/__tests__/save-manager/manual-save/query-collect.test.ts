@@ -15,7 +15,7 @@
  */
 
 import { describe, it, expect, vi, beforeEach } from 'vitest';
-import { type UserQueryCollectConf } from '@coze-arch/bot-api/developer_api';
+import { type UserQueryCollectConf } from '@newcoze-arch/bot-api/developer_api';
 
 import { useQueryCollectStore } from '../../../src/store/query-collect';
 import {

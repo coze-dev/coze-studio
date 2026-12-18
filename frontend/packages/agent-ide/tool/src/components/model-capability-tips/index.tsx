@@ -17,17 +17,17 @@
 import { type FC } from 'react';
 
 import classNames from 'classnames';
-import { ToolGroupKey } from '@coze-agent-ide/tool-config';
-import { I18n } from '@coze-arch/i18n';
+import { ToolGroupKey } from '@newcoze-agent-ide/tool-config';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   ModelFuncConfigStatus,
   ModelFuncConfigType,
-} from '@coze-arch/bot-api/developer_api';
-import { useBotSkillStore } from '@coze-studio/bot-detail-store/bot-skill';
+} from '@newcoze-arch/bot-api/developer_api';
+import { useBotSkillStore } from '@newcoze/bot-detail-store/bot-skill';
 import {
   mergeModelFuncConfigStatus,
   useModelCapabilityConfig,
-} from '@coze-agent-ide/bot-editor-context-store';
+} from '@newcoze-agent-ide/bot-editor-context-store';
 import { IconCozWarningCircleFillPalette } from '@coze-arch/coze-design/icons';
 import { Tag, Tooltip } from '@coze-arch/coze-design';
 

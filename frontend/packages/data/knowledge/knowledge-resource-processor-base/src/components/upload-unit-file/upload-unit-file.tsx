@@ -18,15 +18,15 @@ import { useState, useEffect, useCallback, useMemo, type FC } from 'react';
 
 import classNames from 'classnames';
 import { IllustrationSuccess } from '@douyinfe/semi-illustrations';
-import { abortable, useUnmountSignal } from '@coze-data/utils';
-import { type UnitItem } from '@coze-data/knowledge-resource-processor-core';
-import { KnowledgeE2e } from '@coze-data/e2e';
-import { I18n } from '@coze-arch/i18n';
+import { abortable, useUnmountSignal } from '@newcoze-data/utils';
+import { type UnitItem } from '@newcoze-data/knowledge-resource-processor-core';
+import { KnowledgeE2e } from '@newcoze-data/e2e';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   type FileItem,
   type UploadProps,
   type OnChangeProps,
-} from '@coze-arch/bot-semi/Upload';
+} from '@newcoze-arch/bot-semi/Upload';
 import { IconCozUpload } from '@coze-arch/coze-design/icons';
 import { Toast, Upload } from '@coze-arch/coze-design';
 

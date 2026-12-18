@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/no-batch-import-or-export */
+/* eslint-disable @newcoze-arch/no-batch-import-or-export */
 import type * as FormilyReact from '@formily/react';
 import type * as FomilyCore from '@formily/core';
 

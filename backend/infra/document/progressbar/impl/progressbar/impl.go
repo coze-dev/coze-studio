@@ -22,10 +22,10 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/coze-dev/coze-studio/backend/infra/cache"
-	"github.com/coze-dev/coze-studio/backend/infra/document/progressbar"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/conv"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/infra/cache"
+	"github.com/newcoze/newcoze/backend/infra/document/progressbar"
+	"github.com/newcoze/newcoze/backend/pkg/lang/conv"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
 )
 
 type ProgressBarImpl struct {

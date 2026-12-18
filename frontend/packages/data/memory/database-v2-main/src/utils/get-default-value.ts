@@ -15,7 +15,7 @@
  */
 
 import { format } from 'date-fns';
-import { FieldItemType } from '@coze-arch/bot-api/memory';
+import { FieldItemType } from '@newcoze-arch/bot-api/memory';
 
 export const getDefaultValue = (type: FieldItemType) => {
   if (type === FieldItemType.Boolean) {

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 /* eslint-disable react-hooks/exhaustive-deps */
 /* eslint-disable max-lines-per-function */
 import { useSearchParams } from 'react-router-dom';
@@ -22,13 +22,13 @@ import { useEffect, useState, type FC, useRef } from 'react';
 
 import dayjs from 'dayjs';
 import classNames from 'classnames';
-import { DataNamespace, dataReporter } from '@coze-data/reporter';
+import { DataNamespace, dataReporter } from '@newcoze-data/reporter';
 import {
   useKnowledgeParams,
   useKnowledgeStore,
-} from '@coze-data/knowledge-stores';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-data/knowledge-stores';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   Card,
   CardGroup,
@@ -40,7 +40,7 @@ import {
   UIIconButton,
   UIModal,
   UIEmpty,
-} from '@coze-arch/bot-semi';
+} from '@newcoze-arch/bot-semi';
 import {
   IconCloseKnowledge,
   IconDeleteOutline,
@@ -48,9 +48,9 @@ import {
   IconWaringRed,
   IconSegmentEmpty,
   IconImageFailOutlined,
-} from '@coze-arch/bot-icons';
-import { DocumentStatus, type PhotoInfo } from '@coze-arch/bot-api/knowledge';
-import { KnowledgeApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-icons';
+import { DocumentStatus, type PhotoInfo } from '@newcoze-arch/bot-api/knowledge';
+import { KnowledgeApi } from '@newcoze-arch/bot-api';
 
 import { type ProgressItem, type ProgressMap } from '@/types';
 import { usePhotoDetailModal } from '@/components/photo-detail-modal';

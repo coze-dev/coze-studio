@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type StandardNodeType } from '@coze-workflow/base';
+import { type StandardNodeType } from '@newcoze-workflow/base';
 import { Toast } from '@coze-arch/coze-design';
 import { WorkflowNodePanelService } from '@flowgram-adapter/free-layout-editor';
 import { type LineRenderProps } from '@flowgram-adapter/free-layout-editor';

@@ -30,10 +30,10 @@ import (
 	"github.com/cloudwego/eino/schema"
 	"gorm.io/gorm"
 
-	"github.com/coze-dev/coze-studio/backend/infra/document"
-	"github.com/coze-dev/coze-studio/backend/infra/document/searchstore"
-	embeddinginfra "github.com/coze-dev/coze-studio/backend/infra/embedding"
-	ormpostgres "github.com/coze-dev/coze-studio/backend/infra/orm/impl/postgres"
+	"github.com/newcoze/newcoze/backend/infra/document"
+	"github.com/newcoze/newcoze/backend/infra/document/searchstore"
+	embeddinginfra "github.com/newcoze/newcoze/backend/infra/embedding"
+	ormpostgres "github.com/newcoze/newcoze/backend/infra/orm/impl/postgres"
 )
 
 type fakeEmbedder struct {
@@ -119,7 +119,7 @@ func TestPGVectorStoreRetrieveVectorAndKeyword(t *testing.T) {
 	db := openSearchTestDB(t)
 	ctx := context.Background()
 	suffix := time.Now().UnixNano()
-	collection := fmt.Sprintf("opencoze_%d", suffix)
+	collection := fmt.Sprintf("newcoze_%d", suffix)
 	defer db.Exec("DELETE FROM sys_knowledge_chunks WHERE collection_name = ?", collection)
 
 	emb := &fakeEmbedder{dim: defaultPGDim}
@@ -277,7 +277,7 @@ func TestPGVectorHybridRRF(t *testing.T) {
 	db := openSearchTestDB(t)
 	ctx := context.Background()
 	suffix := time.Now().UnixNano()
-	collection := fmt.Sprintf("opencoze_%d", suffix)
+	collection := fmt.Sprintf("newcoze_%d", suffix)
 	defer db.Exec("DELETE FROM sys_knowledge_chunks WHERE collection_name = ?", collection)
 
 	emb := &fakeEmbedder{dim: defaultPGDim}

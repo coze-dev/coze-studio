@@ -17,7 +17,7 @@
 import {
   SettingOnErrorProcessType,
   type SettingOnErrorValue,
-} from '@coze-workflow/nodes';
+} from '@newcoze-workflow/nodes';
 
 export const isException = (settingOnError?: SettingOnErrorValue) =>
   !!(

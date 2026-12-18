@@ -1,5 +1,5 @@
 {
-  "name": "@coze-foundation/account-adapter",
+  "name": "@newcoze-foundation/account-adapter",
   "version": "0.0.1",
   "description": " &quot;account &amp; login related utils &amp; hooks &amp; stores for open-source version&quot;",
   "license": "Apache-2.0",
@@ -14,16 +14,16 @@
     "test:cov": "npm run test -- --coverage"
   },
   "dependencies": {
-    "@coze-foundation/account-base": "workspace:*",
-    "@coze-studio/api-schema": "workspace:*",
+    "@newcoze-foundation/account-base": "workspace:*",
+    "@newcoze/api-schema": "workspace:*",
     "react-router-dom": "^6.30.6"
   },
   "devDependencies": {
-    "@coze-arch/bot-typings": "workspace:*",
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/stylelint-config": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
-    "@coze-arch/vitest-config": "workspace:*",
+    "@newcoze-arch/bot-typings": "workspace:*",
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/stylelint-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/vitest-config": "workspace:*",
     "@testing-library/jest-dom": "^6.10.0",
     "@testing-library/react": "^14.3.1",
     "@testing-library/react-hooks": "^8.0.1",

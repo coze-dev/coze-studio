@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { BizWorkflowKnowledgeIDENavBar } from '@coze-data/knowledge-ide-base/features/nav-bar/biz-workflow';
+import { BizWorkflowKnowledgeIDENavBar } from '@newcoze-data/knowledge-ide-base/features/nav-bar/biz-workflow';
 
 import { BaseKnowledgeIDE, type BaseKnowledgeIDEProps } from '../base';
 

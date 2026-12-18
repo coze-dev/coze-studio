@@ -29,8 +29,8 @@ import {
 } from 'react';
 
 import classNames from 'classnames';
-import { SortableList } from '@coze-studio/components/sortable-list';
-import { type ITemRenderProps, type ConnectDnd } from '@coze-studio/components';
+import { SortableList } from '@newcoze/components/sortable-list';
+import { type ITemRenderProps, type ConnectDnd } from '@newcoze/components';
 import { IconCozHandle, IconCozTrashCan } from '@coze-arch/coze-design/icons';
 import { Button } from '@coze-arch/coze-design';
 

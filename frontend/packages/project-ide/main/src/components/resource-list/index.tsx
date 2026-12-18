@@ -20,23 +20,23 @@ import {
   useProjectId,
   useSpaceId,
   useCommitVersion,
-} from '@coze-project-ide/framework';
-import { useWorkflowResource } from '@coze-project-ide/biz-workflow';
-import { usePluginResource } from '@coze-project-ide/biz-plugin';
-import { useDataResource } from '@coze-project-ide/biz-data';
+} from '@newcoze-project-ide/framework';
+import { useWorkflowResource } from '@newcoze-project-ide/biz-workflow';
+import { usePluginResource } from '@newcoze-project-ide/biz-plugin';
+import { useDataResource } from '@newcoze-project-ide/biz-data';
 import {
   BizResourceTypeEnum,
   ProjectResourceGroupType,
-  ResourceFolderCoze,
+  ResourceFolderNewcoze,
   useResourceList,
   VARIABLE_RESOURCE_ID,
-} from '@coze-project-ide/biz-components';
+} from '@newcoze-project-ide/biz-components';
 import {
   EProjectPermission,
   useProjectAuth,
   useProjectRole,
-} from '@coze-common/auth';
-import { FormatType } from '@coze-arch/bot-api/knowledge';
+} from '@newcoze-common/auth';
+import { FormatType } from '@newcoze-arch/bot-api/knowledge';
 import {
   IconCozDatabase,
   IconCozDocument,
@@ -113,7 +113,7 @@ export const ResourceList = ({
 
   return (
     <div>
-      <ResourceFolderCoze
+      <ResourceFolderNewcoze
         id={`${idPrefix}_${ProjectResourceGroupType.Workflow}`}
         groupType={ProjectResourceGroupType.Workflow}
         defaultResourceType={BizResourceTypeEnum.Workflow}
@@ -128,7 +128,7 @@ export const ResourceList = ({
         iconRender={workflowIconRender}
         hideMoreBtn={hideMoreBtn}
       />
-      <ResourceFolderCoze
+      <ResourceFolderNewcoze
         id={`${idPrefix}_${ProjectResourceGroupType.Plugin}`}
         groupType={ProjectResourceGroupType.Plugin}
         defaultResourceType={BizResourceTypeEnum.Plugin}
@@ -144,7 +144,7 @@ export const ResourceList = ({
         hideMoreBtn={hideMoreBtn}
         validateConfig={validatePluginConfig}
       />
-      <ResourceFolderCoze
+      <ResourceFolderNewcoze
         id={`${idPrefix}_${ProjectResourceGroupType.Data}`}
         groupType={ProjectResourceGroupType.Data}
         resourceTree={dataResource}

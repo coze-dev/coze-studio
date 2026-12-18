@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Avatar, Tag } from '@coze-arch/coze-design';
-import { type Model } from '@coze-arch/bot-api/developer_api';
+import { type Model } from '@newcoze-arch/bot-api/developer_api';
 
 /** Minimalist ModelOption for Button Display or Select Selected Bar */
 export function ModelOptionThumb({ model }: { model: Model }) {

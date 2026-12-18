@@ -71,7 +71,7 @@ export enum BenefitHistoryType {
   WorkflowConsume = 6,
   /** 智能语音 */
   IntelligentVoice = 11,
-  /** 扣子罗盘消耗 */
+  /** 纽扣罗盘消耗 */
   Fornax = 12,
   EvaluateConsume = 41,
   EvaluateModelConsume = 42,
@@ -89,7 +89,7 @@ export enum BenefitRootHistoryType {
   ProjectConsume = 3,
   /** 智能语音 */
   IntelligentVoiceConsume = 4,
-  /** 扣子罗盘消耗 */
+  /** 纽扣罗盘消耗 */
   FornaxConsume = 5,
   /** 模型评测消耗 */
   EvaluateModelConsume = 6,
@@ -302,7 +302,7 @@ export enum CostUserType {
   User = 2,
 }
 
-export enum CozeAccountType {
+export enum NewcozeAccountType {
   /** 未知 */
   Unknown = 0,
   /** 组织账号 */
@@ -312,7 +312,7 @@ export enum CozeAccountType {
 }
 
 /** 用户权益套餐状态 */
-export enum CozeInstanceStaus {
+export enum NewcozeInstanceStaus {
   /** 运行中 */
   Running = 1,
   /** 退订 */
@@ -547,9 +547,9 @@ export interface BenefitRecord {
   CheckType: Int64;
   RecordRootID: Int64;
   AccountID: Int64;
-  CozeUserID: Int64;
+  NewcozeUserID: Int64;
   EnterpriseID: string;
-  CozeAccountType: Int64;
+  NewcozeAccountType: Int64;
   ConnectorID: Int64;
   ConnectorUID: string;
   DeviceID: string;
@@ -654,13 +654,13 @@ export interface PublicUserBasicInfo {
 export interface ResBelongsToEntity {
   /** 最外层的根bot id */
   root_bot_id?: Int64;
-  /** 根bot的创建者Coze UserID */
+  /** 根bot的创建者Newcoze UserID */
   bot_creator_id?: Int64;
   /** 根bot的创建者AccountID */
   bot_creator_account_id?: Int64;
   /** 所属应用（原Project）ID */
   application_id?: Int64;
-  /** 所属应用（原Project）创建者Coze UserID */
+  /** 所属应用（原Project）创建者Newcoze UserID */
   application_creator_id?: Int64;
   /** 所属应用（原Project）创建者AccountID */
   application_account_id?: Int64;
@@ -696,18 +696,18 @@ export interface ResPluginContent {
 export interface ResRelationBaiscInfo {
   /** 所属空间ID */
   space_id?: Int64;
-  /** 所属空间创建者Coze UserID */
+  /** 所属空间创建者Newcoze UserID */
   space_owner_id?: Int64;
   /** 所属空间创建者AccountID */
   space_owner_account_id?: Int64;
-  /** API来源必填。对应APIKey Owner的Coze UserID */
+  /** API来源必填。对应APIKey Owner的Newcoze UserID */
   api_key_owner_id?: Int64;
   /** API来源的APIKey Owner的AccountID */
   api_key_owner_account_id?: Int64;
-  /** 调用的bot的创建者Coze UserID */
-  bind_coze_uid?: Int64;
+  /** 调用的bot的创建者Newcoze UserID */
+  bind_newcoze_uid?: Int64;
   /** 调用的bot的创建者AccountID */
-  bind_coze_account_id?: Int64;
+  bind_newcoze_account_id?: Int64;
   /** 调用的bot的创建者ByteTreeID */
   byte_tree_id?: string;
 }
@@ -743,8 +743,8 @@ export interface VoiceResInfo {
   begin_time?: Int64;
   /** 语音通话结束时间戳 */
   end_time?: Int64;
-  /** 对应的coze_id */
-  coze_id?: string;
+  /** 对应的newcoze_id */
+  newcoze_id?: string;
   /** 计数，适合按调用次数计费 */
   count?: number;
 }
@@ -756,8 +756,8 @@ export interface VolcAccountInfo {
   is_volcano_pro_account?: boolean;
   /** 实例ID */
   instance_id?: string;
-  /** 扣子专业版是否可用（含套餐及存量专业版）。存量专业版仅返回此字段 */
-  coze_instance_status?: AccountStatus;
+  /** 纽扣专业版是否可用（含套餐及存量专业版）。存量专业版仅返回此字段 */
+  newcoze_instance_status?: AccountStatus;
   /** 套餐（实例）状态。仅订阅套餐返回此字段 */
   instance_status?: InstanceStatus;
   /** 套餐（实例）是否受限（欠费）。仅订阅套餐返回此字段 */

@@ -1,5 +1,5 @@
 {
-  "name": "@coze-arch/stylelint-config",
+  "name": "@newcoze-arch/stylelint-config",
   "version": "1.0.0",
   "description": "",
   "keywords": [],
@@ -13,8 +13,8 @@
   },
   "dependencies": {},
   "devDependencies": {
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
     "@types/node": "^18.19.130",
     "stylelint": "^15.11.0",
     "stylelint-config-clean-order": "^5.4.2",

@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/no-deep-relative-import */
-import { VariableE2e } from '@coze-data/e2e';
-import { I18n } from '@coze-arch/i18n';
+/* eslint-disable @newcoze-arch/no-deep-relative-import */
+import { VariableE2e } from '@newcoze-data/e2e';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozTrashCan } from '@coze-arch/coze-design/icons';
 import { Tooltip, IconButton, Switch } from '@coze-arch/coze-design';
 

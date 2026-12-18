@@ -19,14 +19,14 @@ import { type ReactNode, useEffect, useMemo } from 'react';
 import { omit } from 'lodash-es';
 import cls from 'classnames';
 import { useCreation } from 'ahooks';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozArrowLeft,
   IconCozWarningCircleFill,
 } from '@coze-arch/coze-design/icons';
 import { IconButton, Loading } from '@coze-arch/coze-design';
-import { CustomError } from '@coze-arch/bot-error';
-import { type Model, type ModelInfo } from '@coze-arch/bot-api/developer_api';
+import { CustomError } from '@newcoze-arch/bot-error';
+import { type Model, type ModelInfo } from '@newcoze-arch/bot-api/developer_api';
 
 import { modelFormComponentMap } from '../../model-form/type';
 import { primitiveExhaustiveCheck } from '../../../utils/exhaustive-check';
@@ -218,7 +218,7 @@ function useInitFormily():
             <span>{I18n.t('model_form_fail_text')}</span>
             <span
               // The value is migrated from src/components/model-form/index.tsx
-              className="cursor-pointer text-[#4D53E8]"
+              className="cursor-pointer text-[#2B5CFF]"
               onClick={retryImportFormily}
             >
               {I18n.t('model_form_fail_retry')}

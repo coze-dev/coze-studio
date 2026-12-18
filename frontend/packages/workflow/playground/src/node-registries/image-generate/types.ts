@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type ViewVariableType, type InputValueVO } from '@coze-workflow/base';
+import { type ViewVariableType, type InputValueVO } from '@newcoze-workflow/base';
 
 export interface FormData {
   inputs: {

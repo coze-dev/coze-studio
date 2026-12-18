@@ -36,7 +36,7 @@ export function validateChunk(decodedChunk: string): void {
   let json: unknown;
   try {
     json = JSON.parse(decodedChunk);
-    // eslint-disable-next-line @coze-arch/no-empty-catch, @coze-arch/use-error-in-catch -- designed like this
+    // eslint-disable-next-line @newcoze-arch/no-empty-catch, @newcoze-arch/use-error-in-catch -- designed like this
   } catch {
     /**
      * Catch JSON.parse errors here without any processing

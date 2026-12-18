@@ -14,11 +14,11 @@
  * limitations under the License.
  */
 
-import { type ProductShowFrontParams } from '@coze-arch/bot-tea';
+import { type ProductShowFrontParams } from '@newcoze-arch/bot-tea';
 import {
   ProductEntityType,
   type ProductMetaInfo,
-} from '@coze-arch/bot-api/product_api';
+} from '@newcoze-arch/bot-api/product_api';
 
 const entityIdKeyMap = {
   [ProductEntityType.Bot]: 'bot_id',

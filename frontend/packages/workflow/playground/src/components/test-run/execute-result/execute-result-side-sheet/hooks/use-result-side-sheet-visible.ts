@@ -15,7 +15,7 @@
  */
 
 /* eslint-disable max-lines-per-function */
-/* eslint-disable @coze-arch/no-deep-relative-import */
+/* eslint-disable @newcoze-arch/no-deep-relative-import */
 import { useEffect, useMemo } from 'react';
 
 import { useUpdateEffect } from 'ahooks';
@@ -23,8 +23,8 @@ import {
   WorkflowExeStatus,
   WorkflowExeHistoryStatus,
   type GetWorkFlowProcessData,
-} from '@coze-workflow/base/api';
-import { WorkflowExecStatus } from '@coze-workflow/base';
+} from '@newcoze-workflow/base/api';
+import { WorkflowExecStatus } from '@newcoze-workflow/base';
 import { useService } from '@flowgram-adapter/free-layout-editor';
 
 import { useSingletonInnerSideSheet } from '../../../../workflow-inner-side-sheet';

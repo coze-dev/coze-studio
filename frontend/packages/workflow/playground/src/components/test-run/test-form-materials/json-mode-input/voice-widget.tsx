@@ -18,9 +18,9 @@ import { useState } from 'react';
 
 import { type Root } from 'react-dom/client';
 import { useRequest } from 'ahooks';
-import { type VoiceDetail } from '@coze-arch/bot-api/multimedia_api';
-import { MultimediaApi } from '@coze-arch/bot-api';
-import { useAudioPlayer } from '@coze-workflow/resources-adapter';
+import { type VoiceDetail } from '@newcoze-arch/bot-api/multimedia_api';
+import { MultimediaApi } from '@newcoze-arch/bot-api';
+import { useAudioPlayer } from '@newcoze-workflow/resources-adapter';
 import { IconCozVolume, IconCozPauseFill } from '@coze-arch/coze-design/icons';
 import { Avatar, Spin } from '@coze-arch/coze-design';
 import { type EditorView, WidgetType } from '@codemirror/view';

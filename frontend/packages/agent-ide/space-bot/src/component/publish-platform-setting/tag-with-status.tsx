@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-import { AuthStatus } from '@coze-arch/idl/developer_api';
-import { I18n } from '@coze-arch/i18n';
-import { ConnectorPublicType } from '@coze-arch/bot-api/connector_api';
+import { AuthStatus } from '@newcoze-arch/idl/developer_api';
+import { I18n } from '@newcoze-arch/i18n';
+import { ConnectorPublicType } from '@newcoze-arch/bot-api/connector_api';
 
 export enum EStatus {
   'NOT_CONF' = '3',
@@ -25,22 +25,22 @@ export enum EStatus {
 
 const statusRenderMap = {
   [`publicType_${ConnectorPublicType.Private}`]: {
-    label: I18n.t('coze_custom_publish_platform_12'),
+    label: I18n.t('newcoze_custom_publish_platform_12'),
     bg: 'bg-[var(--coz-mg-color-magenta)]',
     color: 'text-[var(--coz-fg-color-magenta)]',
   },
   [`publicType_${ConnectorPublicType.Public}`]: {
-    label: I18n.t('coze_custom_publish_platform_13'),
+    label: I18n.t('newcoze_custom_publish_platform_13'),
     bg: 'bg-[var(--coz-mg-color-cyan)]',
     color: 'text-[var(--coz-fg-color-cyan)]',
   },
   [`config_${EStatus.NOT_CONF}`]: {
-    label: I18n.t('coze_custom_publish_platform_14'),
+    label: I18n.t('newcoze_custom_publish_platform_14'),
     bg: 'bg-[var(--coz-mg-primary)]',
     color: 'text-[var(--coz-fg-primary)]',
   },
   [`config_${EStatus.CONF}`]: {
-    label: I18n.t('coze_custom_publish_platform_15'),
+    label: I18n.t('newcoze_custom_publish_platform_15'),
     bg: 'bg-[var(--coz-mg-hglt-green)]',
     color: 'text-[var(--coz-fg-hglt-green)]',
   },

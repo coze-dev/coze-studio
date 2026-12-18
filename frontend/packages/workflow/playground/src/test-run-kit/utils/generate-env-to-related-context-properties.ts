@@ -18,9 +18,9 @@
 import {
   type IFormSchema,
   TestFormFieldName,
-} from '@coze-workflow/test-run-next';
-import { I18n } from '@coze-arch/i18n';
-import { IntelligenceType } from '@coze-arch/bot-api/intelligence_api';
+} from '@newcoze-workflow/test-run-next';
+import { I18n } from '@newcoze-arch/i18n';
+import { IntelligenceType } from '@newcoze-arch/bot-api/intelligence_api';
 interface GenerateEnvToRelatedContextPropertiesOptions {
   isNeedBot: boolean;
   isNeedConversation?: boolean;

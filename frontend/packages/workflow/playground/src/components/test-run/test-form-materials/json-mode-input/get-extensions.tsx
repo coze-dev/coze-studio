@@ -20,13 +20,13 @@ import { isNumber } from 'lodash-es';
 import {
   type IFormSchema,
   TestFormFieldName,
-} from '@coze-workflow/test-run-next';
-import { ViewVariableType } from '@coze-workflow/base';
+} from '@newcoze-workflow/test-run-next';
+import { ViewVariableType } from '@newcoze-workflow/base';
 import regexpDecorator from '@coze-editor/extension-regexp-decorator';
 import jsonUnnecessaryProperties from '@coze-editor/extension-json-unnecessary-properties';
 import jsonHover from '@coze-editor/extension-json-hover';
 import jsonEmptyStringValueCompletion from '@coze-editor/extension-json-empty-string-value-completion';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Typography, Tag } from '@coze-arch/coze-design';
 import { Decoration } from '@codemirror/view';
 

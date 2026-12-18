@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-import { REPORT_EVENTS as ReportEventNames } from '@coze-arch/report-events';
-import { DebounceTime, type HostedObserverConfig } from '@coze-studio/autosave';
-import { CustomError } from '@coze-arch/bot-error';
+import { REPORT_EVENTS as ReportEventNames } from '@newcoze-arch/report-events';
+import { DebounceTime, type HostedObserverConfig } from '@newcoze/autosave';
+import { CustomError } from '@newcoze-arch/bot-error';
 
 import { uniqMemoryList } from '@/utils/uniq-memory-list';
 import { type VariableItem, VariableKeyErrType } from '@/types/skill';

@@ -16,14 +16,14 @@
 
 import { useEffect, useRef, useState } from 'react';
 
-import { EnterpriseRoleType } from '@coze-arch/idl/pat_permission_api';
-import { I18n } from '@coze-arch/i18n';
+import { EnterpriseRoleType } from '@newcoze-arch/idl/pat_permission_api';
+import { I18n } from '@newcoze-arch/i18n';
 import { Space } from '@coze-arch/coze-design';
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
 import {
   useCurrentEnterpriseRoles,
   useIsCurrentPersonalEnterprise,
-} from '@coze-foundation/enterprise-store-adapter';
+} from '@newcoze-foundation/enterprise-store-adapter';
 
 import { NormalPlatform } from './normal';
 import { CustomPlatform } from './custom';
@@ -79,7 +79,7 @@ const PublishPlatformSetting = () => {
           >
             {I18n.t(
               isCurrentPersonalEnterprise
-                ? 'coze_custom_publish_platform_2'
+                ? 'newcoze_custom_publish_platform_2'
                 : 'publish_channel_control_page_channel_set_management',
             )}
           </span>

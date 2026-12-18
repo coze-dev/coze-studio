@@ -15,7 +15,7 @@
  */
 
 import { renderHook, act } from '@testing-library/react-hooks';
-import { type ShortCutCommand } from '@coze-agent-ide/tool-config';
+import { type ShortCutCommand } from '@newcoze-agent-ide/tool-config';
 
 import {
   useLoadMore,

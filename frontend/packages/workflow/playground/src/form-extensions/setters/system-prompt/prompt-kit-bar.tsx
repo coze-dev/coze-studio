@@ -14,11 +14,11 @@
  * limitations under the License.
  */
 
-import { PublicScopeProvider } from '@coze-workflow/variable';
-import { NLPromptButton } from '@coze-workflow/resources-adapter';
-import { PromptEditorProvider } from '@coze-common/prompt-kit-base/editor';
-import { I18n } from '@coze-arch/i18n';
-import { UIIconButton, Tooltip } from '@coze-arch/bot-semi';
+import { PublicScopeProvider } from '@newcoze-workflow/variable';
+import { NLPromptButton } from '@newcoze-workflow/resources-adapter';
+import { PromptEditorProvider } from '@newcoze-common/prompt-kit-base/editor';
+import { I18n } from '@newcoze-arch/i18n';
+import { UIIconButton, Tooltip } from '@newcoze-arch/bot-semi';
 import {
   IconCozExpand,
   IconCozKnowledge,

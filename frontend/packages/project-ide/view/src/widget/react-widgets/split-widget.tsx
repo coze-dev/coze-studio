@@ -16,7 +16,7 @@
 
 import { inject, injectable } from 'inversify';
 import { type AsClass } from '@flowgram-adapter/common';
-import { type URI } from '@coze-project-ide/core';
+import { type URI } from '@newcoze-project-ide/core';
 
 import { ReactWidget } from '../react-widget';
 import { WidgetManager } from '../../widget-manager';

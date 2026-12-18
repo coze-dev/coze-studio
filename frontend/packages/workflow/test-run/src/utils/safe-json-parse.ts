@@ -15,8 +15,8 @@
  */
 
 import JSONBig from 'json-bigint';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { reporter } from '@coze-arch/logger';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { reporter } from '@newcoze-arch/logger';
 
 interface TypeSafeJSONParseOptions {
   // eslint-disable-next-line @typescript-eslint/no-explicit-any

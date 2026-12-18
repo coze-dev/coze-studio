@@ -17,7 +17,7 @@
 import { createContext, useContext } from 'react';
 
 import { type FabricObject } from 'fabric';
-import { type InputVariable } from '@coze-workflow/base';
+import { type InputVariable } from '@newcoze-workflow/base';
 
 import { type IRefPosition, type VariableRef } from '../typings';
 

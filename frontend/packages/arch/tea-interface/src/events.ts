@@ -15,9 +15,9 @@
  */
 
 /* eslint-disable max-lines */
-import { type OperateType } from '@coze-arch/bot-api/workflow_api';
-import { type ChannelType } from '@coze-arch/bot-api/ui-builder';
-import { type Int64 } from '@coze-arch/bot-api/developer_api';
+import { type OperateType } from '@newcoze-arch/bot-api/workflow_api';
+import { type ChannelType } from '@newcoze-arch/bot-api/ui-builder';
+import { type Int64 } from '@newcoze-arch/bot-api/developer_api';
 
 import {
   type ProductRunFrontParams,
@@ -28,7 +28,7 @@ import {
   type PlaygroundAuthorizeParams,
   type PlaygroundSettingParams,
 } from './playground';
-import { type TeamInviteParams } from './coze-pro';
+import { type TeamInviteParams } from './newcoze-pro';
 // TODO view_bot & view_database for further consideration
 
 export {
@@ -56,8 +56,8 @@ export enum EVENT_NAMES {
   bot_click = 'bot_click', //  Click on the bot card
   click_bot_duplicate = 'click_bot_duplicate', //TODO explore bot Click to copy the old event tracking Keep it first, switch to bot_duplicate_click_front and then go offline.
   bot_duplicate_click_front = 'bot_duplicate_click_front', // Bot click copy and switch to event tracking uniformly.
-  coze_space_sidenavi_ck = 'coze_space_sidenavi_ck', // Menu bar Click on public event tracking
-  coze_enterprise_sidenavi_ck = 'coze_enterprise_sidenavi_ck', // Menu bar Click on public event tracking
+  newcoze_space_sidenavi_ck = 'newcoze_space_sidenavi_ck', // Menu bar Click on public event tracking
+  newcoze_enterprise_sidenavi_ck = 'newcoze_enterprise_sidenavi_ck', // Menu bar Click on public event tracking
   // Binding variable related event tracking
   binding_card_list = 'binding_card_list',
   binding_card_add = 'binding_card_add',
@@ -111,7 +111,7 @@ export enum EVENT_NAMES {
   tutorial_item_ck = 'tutorial_item_ck',
   tutorial_tips_pv = 'tutorial_tips_pv',
 
-  // coze home
+  // newcoze home
   home_page_view = 'home_page_view',
   // Global sidebar navigation event tracking
   tab_click = 'tab_click', // Click on a first-level menu item
@@ -223,11 +223,11 @@ export enum EVENT_NAMES {
   // Token incentive
   task_click = 'task_click', // Task button click
   task_show = 'task_show', // mission presentation
-  buy_token_click = 'coze_token_buy_click', // Click the Buy token button
-  choose_amount_click = 'coze_token_buy_amount_click', // Select token purchase quota
-  confirm_checkout_click = 'coze_token_buy_confirm_click', // Confirm the initiation of payment
+  buy_token_click = 'newcoze_token_buy_click', // Click the Buy token button
+  choose_amount_click = 'newcoze_token_buy_amount_click', // Select token purchase quota
+  confirm_checkout_click = 'newcoze_token_buy_confirm_click', // Confirm the initiation of payment
 
-  token_insufficiency_pop_up = 'token_insufficiency_pop_up', // Insufficient coze tokens
+  token_insufficiency_pop_up = 'token_insufficiency_pop_up', // Insufficient newcoze tokens
   // Publish event tracking
   click_auto_gen_changelog_button = 'click_auto_gen_changelog_button',
   click_stop_auto_gen_changelog_button = 'click_stop_auto_gen_changelog_button',
@@ -389,7 +389,7 @@ export enum EVENT_NAMES {
 
   get_start = 'get_start',
 
-  // Coze-dev bot multi-version online
+  // Newcoze-dev bot multi-version online
   bot_deployment_details = 'bot_deployment_details',
   bot_pre_release_ppe = 'bot_pre_release_ppe',
   bot_ppe_version_select = 'bot_ppe_version_select',
@@ -439,7 +439,7 @@ export enum EVENT_NAMES {
   flow_creation_click = 'flow_creation_click',
   flow_duplicate_click = 'flow_duplicate_click',
   // review
-  eval_panel_show = 'coze_panel_show',
+  eval_panel_show = 'newcoze_panel_show',
   eval_task_operation = 'eval_task_operation',
   eval_panel_tab_show = 'eval_panel_tab_show',
   eval_result_show = 'eval_result_show',
@@ -454,15 +454,15 @@ export enum EVENT_NAMES {
   // home 2.0
   home_action_front = 'home_action_front',
   template_action_front = 'template_action_front',
-  // coze assistant
-  coze_agent_front = 'coze_agent_front',
+  // newcoze assistant
+  newcoze_agent_front = 'newcoze_agent_front',
   // Home Notifications Related event tracking
   notification_front = 'notification_front',
   notification_center_show_front = 'notification_center_show_front',
   notification_center_click_front = 'notification_center_click_front',
   // Pro related event tracking
-  coze_pro_popup_front = 'coze_pro_popup_front', // Professional version rights pop-up window
-  coze_landing_front = 'coze_landing_front', // Coze homepage Click the login button
+  newcoze_pro_popup_front = 'newcoze_pro_popup_front', // Professional version rights pop-up window
+  newcoze_landing_front = 'newcoze_landing_front', // Newcoze homepage Click the login button
 
   add_member_pop_up_show = 'add_member_pop_up_show_front',
   oauth_page_stay_time_front = 'oauth_page_stay_time_front', //	OAuth authorization page dwell time
@@ -471,13 +471,13 @@ export enum EVENT_NAMES {
   account_upgrade_page_show_front = 'account_upgrade_page_show_front', //	The upgrade was successful pop-up display
   account_upgrade_page_click_front = 'account_upgrade_page_click_front', // Click on the pop-up window of successful upgrade.
 
-  coze_pro_popup_plan_buy_token = 'coze_pro_popup_plan_buy_token', // Purchase resource points
+  newcoze_pro_popup_plan_buy_token = 'newcoze_pro_popup_plan_buy_token', // Purchase resource points
 
   // Playground event tracking
   playground_click_front = 'playground_click_front', // click event
   playground_set_front = 'playground_set_front', // configuration behavior reporting
   playground_authorize_front = 'playground_authorize_front', // Authorization behavior report
-  // coze-doc event tracking
+  // newcoze-doc event tracking
   doc_click_front = 'doc_click_front', // click event
   docs_page_view_front = 'docs_page_view_front', // Document page view
 
@@ -552,7 +552,7 @@ export interface PluginMockSetCommonParams {
   error?: string;
 }
 
-export interface CozeDevPublishCommonParams {
+export interface NewcozeDevPublishCommonParams {
   environment: string;
   workspace_id: string;
   bot_id: string;
@@ -677,7 +677,7 @@ export interface ParamsTypeDefine {
       | 'oversea-inhouse'
       | 'oversea-release'
       | 'cn-boe';
-    second_environment?: 'cn-coze-pro' | 'cn-coze-basic';
+    second_environment?: 'cn-newcoze-pro' | 'cn-newcoze-basic';
   };
   // see
   [EVENT_NAMES.view_bot]: { tab: 'my_bots' | 'starred_bots' };
@@ -745,7 +745,7 @@ export interface ParamsTypeDefine {
     category_name?: string;
     category_id?: string;
   };
-  [EVENT_NAMES.coze_space_sidenavi_ck]: SideNavClickCommonParams & {
+  [EVENT_NAMES.newcoze_space_sidenavi_ck]: SideNavClickCommonParams & {
     item: string;
     navi_type: 'prime' | 'second';
     category?: 'home_favourite' | 'space_favourite' | 'recent';
@@ -1385,7 +1385,7 @@ export interface ParamsTypeDefine {
     utm_id?: string;
     userid: string;
     new_user?: number;
-    second_environment?: 'cn-coze-pro' | 'cn-coze-basic';
+    second_environment?: 'cn-newcoze-pro' | 'cn-newcoze-basic';
     method?: 'volcengine' | 'douyin' | 'google' | 'phone';
     result?: 'success' | 'failed';
     redirect_domain?: string;
@@ -1590,19 +1590,19 @@ export interface ParamsTypeDefine {
     /** previous page */
     from?: string;
   };
-  [EVENT_NAMES.bot_deployment_details]: CozeDevPublishCommonParams;
-  [EVENT_NAMES.bot_pre_release_ppe]: CozeDevPublishCommonParams;
-  [EVENT_NAMES.bot_ppe_version_select]: CozeDevPublishCommonParams;
-  [EVENT_NAMES.bot_ppe_release_event]: CozeDevPublishCommonParams & {
+  [EVENT_NAMES.bot_deployment_details]: NewcozeDevPublishCommonParams;
+  [EVENT_NAMES.bot_pre_release_ppe]: NewcozeDevPublishCommonParams;
+  [EVENT_NAMES.bot_ppe_version_select]: NewcozeDevPublishCommonParams;
+  [EVENT_NAMES.bot_ppe_release_event]: NewcozeDevPublishCommonParams & {
     ppe_lane: string;
     error_message?: string;
     is_incompatible: boolean;
   };
-  [EVENT_NAMES.bot_history_show]: CozeDevPublishCommonParams & {
+  [EVENT_NAMES.bot_history_show]: NewcozeDevPublishCommonParams & {
     from: 0 | 1;
     channel: 0 | 1 | 2;
   };
-  [EVENT_NAMES.bot_ppe_offline]: CozeDevPublishCommonParams & {
+  [EVENT_NAMES.bot_ppe_offline]: NewcozeDevPublishCommonParams & {
     ppe_lane: string;
     error_message?: string;
   };
@@ -2046,7 +2046,7 @@ export interface ParamsTypeDefine {
     source: 'develop' | 'library';
     search_word?: string;
   };
-  [EVENT_NAMES.coze_agent_front]: {
+  [EVENT_NAMES.newcoze_agent_front]: {
     action: 'view' | 'click' | 'chat' | 'hide';
   };
   [EVENT_NAMES.notification_front]: {
@@ -2058,12 +2058,12 @@ export interface ParamsTypeDefine {
   [EVENT_NAMES.notification_center_click_front]: {
     action: 'all' | 'unread' | 'clear';
   };
-  [EVENT_NAMES.coze_pro_popup_front]: {
+  [EVENT_NAMES.newcoze_pro_popup_front]: {
     action: 'view' | 'click';
     button_name?: 'pro_login' | 'basic_copy' | 'volcano';
-    second_environment?: 'cn-coze-pro' | 'cn-coze-basic';
+    second_environment?: 'cn-newcoze-pro' | 'cn-newcoze-basic';
   };
-  [EVENT_NAMES.coze_landing_front]: {
+  [EVENT_NAMES.newcoze_landing_front]: {
     button_name?: 'pro_login' | 'basic_login';
   };
   [EVENT_NAMES.oauth_page_stay_time_front]: {
@@ -2182,7 +2182,7 @@ export interface ParamsTypeDefine {
     action: string;
     channel_name: string;
   };
-  [EVENT_NAMES.coze_pro_popup_plan_buy_token]: {
+  [EVENT_NAMES.newcoze_pro_popup_plan_buy_token]: {
     action: string;
   };
   [EVENT_NAMES.prompt_library_front]: {

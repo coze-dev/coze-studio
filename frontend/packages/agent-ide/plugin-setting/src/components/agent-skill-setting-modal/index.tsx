@@ -20,16 +20,16 @@ import { useRequest } from 'ahooks';
 import {
   type BindSubjectInfo,
   type BizCtxInfo,
-} from '@coze-studio/mockset-shared';
-import { I18n } from '@coze-arch/i18n';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { useFlags } from '@coze-arch/bot-flags';
+} from '@newcoze/mockset-shared';
+import { I18n } from '@newcoze-arch/i18n';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { useFlags } from '@newcoze-arch/bot-flags';
 import {
   type PluginInfoForPlayground,
   type PluginApi,
-} from '@coze-arch/bot-api/plugin_develop';
-import { PluginDevelopApi } from '@coze-arch/bot-api';
-import { ToolItemActionSetting } from '@coze-agent-ide/tool';
+} from '@newcoze-arch/bot-api/plugin_develop';
+import { PluginDevelopApi } from '@newcoze-arch/bot-api';
+import { ToolItemActionSetting } from '@newcoze-agent-ide/tool';
 
 import { PartMain, type SettingSlot } from './part-main';
 

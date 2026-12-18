@@ -16,12 +16,12 @@
 
 import copy from 'copy-to-clipboard';
 import classNames from 'classnames';
-import { logger } from '@coze-arch/logger';
-import { I18n, type I18nKeysNoOptionsType } from '@coze-arch/i18n';
+import { logger } from '@newcoze-arch/logger';
+import { I18n, type I18nKeysNoOptionsType } from '@newcoze-arch/i18n';
 import { Button } from '@coze-arch/coze-design';
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
-import { UIToast } from '@coze-arch/bot-semi';
-import { SpanStatus } from '@coze-arch/bot-api/debugger_api';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
+import { UIToast } from '@newcoze-arch/bot-semi';
+import { SpanStatus } from '@newcoze-arch/bot-api/debugger_api';
 
 import { NodeDescriptionWithFullLine } from '../common';
 import { fieldHandlers } from '../../../utils/field-item';

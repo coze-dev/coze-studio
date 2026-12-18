@@ -17,9 +17,9 @@
 import { type FC } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
-import { I18n } from '@coze-arch/i18n';
-import { ImagePreview, UIToast } from '@coze-arch/bot-semi';
-import { Layout } from '@coze-common/chat-uikit-shared';
+import { I18n } from '@newcoze-arch/i18n';
+import { ImagePreview, UIToast } from '@newcoze-arch/bot-semi';
+import { Layout } from '@newcoze-common/chat-uikit-shared';
 
 import { useChatAreaStoreSet } from '../../hooks/context/use-chat-area-context';
 

@@ -17,11 +17,11 @@
 import { type PropsWithChildren } from 'react';
 
 import classNames from 'classnames';
-import { ToolContentBlock } from '@coze-agent-ide/tool';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
-import { useBotDetailIsReadonly } from '@coze-studio/bot-detail-store';
-import { I18n } from '@coze-arch/i18n';
-import { BotMode } from '@coze-arch/bot-api/developer_api';
+import { ToolContentBlock } from '@newcoze-agent-ide/tool';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
+import { useBotDetailIsReadonly } from '@newcoze/bot-detail-store';
+import { I18n } from '@newcoze-arch/i18n';
+import { BotMode } from '@newcoze-arch/bot-api/developer_api';
 
 import { PromptEditorEntry } from '../prompt-editor';
 

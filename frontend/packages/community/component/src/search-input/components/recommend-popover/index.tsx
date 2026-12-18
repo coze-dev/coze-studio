@@ -19,10 +19,10 @@ import React, { useEffect, useRef, useState } from 'react';
 
 import cls from 'classnames';
 import { useUpdateEffect } from 'ahooks';
-import { I18n } from '@coze-arch/i18n';
-import { sendTeaEvent, EVENT_NAMES } from '@coze-arch/bot-tea';
-import { Typography } from '@coze-arch/bot-semi';
-import { useLoggedIn } from '@coze-arch/bot-hooks';
+import { I18n } from '@newcoze-arch/i18n';
+import { sendTeaEvent, EVENT_NAMES } from '@newcoze-arch/bot-tea';
+import { Typography } from '@newcoze-arch/bot-semi';
+import { useLoggedIn } from '@newcoze-arch/bot-hooks';
 
 import { RecommendMore } from '../recommend-more';
 import { RecommendArea } from '../recommend-area';
@@ -63,7 +63,7 @@ interface AreaRef {
   [key: string]: RecommendAreaRef | null;
 }
 
-// eslint-disable-next-line @coze-arch/max-line-per-function
+// eslint-disable-next-line @newcoze-arch/max-line-per-function
 export const RecommendPopover = (props: RecommendPopoverProps) => {
   const {
     focus,

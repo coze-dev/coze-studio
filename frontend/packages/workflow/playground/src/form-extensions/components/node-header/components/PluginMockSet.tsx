@@ -14,21 +14,21 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/no-deep-relative-import */
+/* eslint-disable @newcoze-arch/no-deep-relative-import */
 import { useEffect, useRef, useMemo } from 'react';
 
 import { type FlowNodeEntity } from '@flowgram-adapter/free-layout-editor';
-import { WorkflowNodeData } from '@coze-workflow/nodes';
+import { WorkflowNodeData } from '@newcoze-workflow/nodes';
 import {
   BlockInput,
   StandardNodeType,
   WorkflowNode,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 import {
   MockSetSelect,
   type MockSetSelectActions,
-} from '@coze-devops/mockset-manage';
-import { ComponentType, TrafficScene } from '@coze-arch/bot-api/debugger_api';
+} from '@newcoze-devops/mockset-manage';
+import { ComponentType, TrafficScene } from '@newcoze-arch/bot-api/debugger_api';
 
 import { useGlobalState } from '../../../../hooks';
 
@@ -89,20 +89,20 @@ const PluginMockSet = ({
       style={{ maxWidth: 90 }}
       bindSubjectInfo={{
         componentID: nodeId,
-        componentType: ComponentType.CozeToolNode,
+        componentType: ComponentType.NewcozeToolNode,
         parentComponentID: workflowId,
-        parentComponentType: ComponentType.CozeWorkflow,
+        parentComponentType: ComponentType.NewcozeWorkflow,
         detail: { name: apiName },
       }}
       bizCtx={{
-        trafficScene: TrafficScene.CozeWorkflowDebug,
+        trafficScene: TrafficScene.NewcozeWorkflowDebug,
         trafficCallerID: workflowId,
         bizSpaceID: spaceId,
         ext: {
           mockSubjectInfo: JSON.stringify({
-            componentType: ComponentType.CozeTool,
+            componentType: ComponentType.NewcozeTool,
             componentID: apiId,
-            parentComponentType: ComponentType.CozePlugin,
+            parentComponentType: ComponentType.NewcozePlugin,
             parentComponentID: pluginId,
           }),
         },

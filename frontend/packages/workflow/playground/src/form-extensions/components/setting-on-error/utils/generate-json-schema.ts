@@ -18,7 +18,7 @@
 import {
   ViewVariableType,
   type ViewVariableTreeNode,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 // Type mapping to be converted
 const ViewVariableType2JsonSchema = {

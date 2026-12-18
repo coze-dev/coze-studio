@@ -24,20 +24,20 @@ import (
 
 	"github.com/cloudwego/eino/schema"
 
-	messageModel "github.com/coze-dev/coze-studio/backend/api/model/conversation/message"
-	crossagent "github.com/coze-dev/coze-studio/backend/crossdomain/agent"
-	singleagent "github.com/coze-dev/coze-studio/backend/crossdomain/agent/model"
-	message "github.com/coze-dev/coze-studio/backend/crossdomain/message/model"
-	"github.com/coze-dev/coze-studio/backend/infra/imagex"
+	messageModel "github.com/newcoze/newcoze/backend/api/model/conversation/message"
+	crossagent "github.com/newcoze/newcoze/backend/crossdomain/agent"
+	singleagent "github.com/newcoze/newcoze/backend/crossdomain/agent/model"
+	message "github.com/newcoze/newcoze/backend/crossdomain/message/model"
+	"github.com/newcoze/newcoze/backend/infra/imagex"
 
-	crossmessage "github.com/coze-dev/coze-studio/backend/crossdomain/message"
-	crossworkflow "github.com/coze-dev/coze-studio/backend/crossdomain/workflow"
-	"github.com/coze-dev/coze-studio/backend/domain/conversation/agentrun/entity"
-	msgEntity "github.com/coze-dev/coze-studio/backend/domain/conversation/message/entity"
+	crossmessage "github.com/newcoze/newcoze/backend/crossdomain/message"
+	crossworkflow "github.com/newcoze/newcoze/backend/crossdomain/workflow"
+	"github.com/newcoze/newcoze/backend/domain/conversation/agentrun/entity"
+	msgEntity "github.com/newcoze/newcoze/backend/domain/conversation/message/entity"
 
-	"github.com/coze-dev/coze-studio/backend/pkg/errorx"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
-	"github.com/coze-dev/coze-studio/backend/types/errno"
+	"github.com/newcoze/newcoze/backend/pkg/errorx"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/types/errno"
 )
 
 func buildSendMsg(_ context.Context, msg *msgEntity.Message, isFinish bool, rtDependence *AgentRuntime) *entity.ChunkMessageItem {

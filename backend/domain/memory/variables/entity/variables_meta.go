@@ -19,8 +19,8 @@ package entity
 import (
 	"fmt"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/app/bot_common"
-	"github.com/coze-dev/coze-studio/backend/api/model/data/variable/project_memory"
+	"github.com/newcoze/newcoze/backend/api/model/app/bot_common"
+	"github.com/newcoze/newcoze/backend/api/model/data/variable/project_memory"
 )
 
 type VariablesMeta struct {

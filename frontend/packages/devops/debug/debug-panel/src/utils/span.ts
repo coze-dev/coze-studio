@@ -14,17 +14,17 @@
  * limitations under the License.
  */
 
-import { span2CSpan } from '@coze-devops/common-modules/query-trace';
+import { span2CSpan } from '@newcoze-devops/common-modules/query-trace';
 import {
   checkIsBatchBasicCSpan,
   type CSPanBatch,
   type CSpan,
   type CSpanSingle,
-} from '@coze-devops/common-modules/query-trace';
+} from '@newcoze-devops/common-modules/query-trace';
 import {
   type Span,
   type TraceAdvanceInfo,
-} from '@coze-arch/bot-api/ob_query_api';
+} from '@newcoze-arch/bot-api/ob_query_api';
 
 export const getSpanProp = (span: CSpan, key: string) => {
   if (checkIsBatchBasicCSpan(span)) {

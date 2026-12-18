@@ -19,11 +19,11 @@ package agentflow
 import (
 	"context"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/app/bot_common"
-	crossworkflow "github.com/coze-dev/coze-studio/backend/crossdomain/workflow"
-	workflowModel "github.com/coze-dev/coze-studio/backend/crossdomain/workflow/model"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/entity/vo"
+	"github.com/newcoze/newcoze/backend/api/model/app/bot_common"
+	crossworkflow "github.com/newcoze/newcoze/backend/crossdomain/workflow"
+	workflowModel "github.com/newcoze/newcoze/backend/crossdomain/workflow/model"
+	"github.com/newcoze/newcoze/backend/domain/workflow"
+	"github.com/newcoze/newcoze/backend/domain/workflow/entity/vo"
 )
 
 type workflowConfig struct {

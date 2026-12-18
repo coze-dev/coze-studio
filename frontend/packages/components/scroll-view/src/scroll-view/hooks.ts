@@ -44,7 +44,7 @@ export interface UseScrollViewControllerAndStateReturnValue {
   controller: ScrollViewController;
 }
 
-// eslint-disable-next-line max-lines-per-function, @coze-arch/max-line-per-function
+// eslint-disable-next-line max-lines-per-function, @newcoze-arch/max-line-per-function
 export const useScrollViewControllerAndState = ({
   reverse,
   scrollStatusRef,

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-// @coze-arch/responsive-kit
+// @newcoze-arch/responsive-kit
 import { useEffect, useState } from 'react';
 
 import {

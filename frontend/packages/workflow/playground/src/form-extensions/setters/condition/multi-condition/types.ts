@@ -17,8 +17,8 @@
 import {
   type RefExpression,
   type ValueExpression,
-} from '@coze-workflow/base/types';
-import { type ConditionType } from '@coze-workflow/base/api';
+} from '@newcoze-workflow/base/types';
+import { type ConditionType } from '@newcoze-workflow/base/api';
 
 import { Logic } from './constants';
 

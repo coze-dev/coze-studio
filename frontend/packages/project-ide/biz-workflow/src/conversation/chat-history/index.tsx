@@ -16,19 +16,19 @@
 
 import React, { Suspense, lazy, useMemo } from 'react';
 
-import { userStoreService } from '@coze-studio/user-store';
-import type { IProject } from '@coze-studio/open-chat';
-import { useIDEGlobalStore } from '@coze-project-ide/framework';
-import { I18n } from '@coze-arch/i18n';
+import { userStoreService } from '@newcoze/user-store';
+import type { IProject } from '@newcoze/open-chat';
+import { useIDEGlobalStore } from '@newcoze-project-ide/framework';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozIllusAdd } from '@coze-arch/coze-design/illustrations';
 import { EmptyState } from '@coze-arch/coze-design';
-import { CreateEnv } from '@coze-arch/bot-api/workflow_api';
+import { CreateEnv } from '@newcoze-arch/bot-api/workflow_api';
 
 import { DISABLED_CONVERSATION } from '../constants';
 import { useSkeleton } from './use-skeleton';
 
 const LazyBuilderChat = lazy(async () => {
-  const { BuilderChat } = await import('@coze-studio/open-chat');
+  const { BuilderChat } = await import('@newcoze/open-chat');
   return { default: BuilderChat };
 });
 

@@ -14,12 +14,12 @@
  * limitations under the License.
  */
 
-import { type UiKitChatInputButtonConfig } from '@coze-common/chat-uikit';
-import { type SuggestedQuestionsShowMode } from '@coze-arch/bot-api/developer_api';
+import { type UiKitChatInputButtonConfig } from '@newcoze-common/chat-uikit';
+import { type SuggestedQuestionsShowMode } from '@newcoze-arch/bot-api/developer_api';
 import {
   type Layout,
   type UiKitChatInputButtonStatus,
-} from '@coze-common/chat-uikit-shared';
+} from '@newcoze-common/chat-uikit-shared';
 
 export type NewMessageInterruptScenario = 'replying' | 'suggesting' | 'never';
 
@@ -128,7 +128,7 @@ export interface PreferenceContextInterface {
    * Documents and text cannot be sent at the same time
    */
   enableLegacyUpload: boolean;
-  /** Start the mentioned function, currently used by coze home\ @bot */
+  /** Start the mentioned function, currently used by newcoze home\ @bot */
   enableMention: boolean;
   /** Maximum number of files that can be uploaded */
   fileLimit: number;

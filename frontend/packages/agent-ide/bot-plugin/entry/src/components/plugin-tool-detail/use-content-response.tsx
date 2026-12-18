@@ -18,18 +18,18 @@
 
 import { useEffect, useState } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
-import { IconEdit } from '@coze-arch/bot-icons';
+import { I18n } from '@newcoze-arch/i18n';
+import { IconEdit } from '@newcoze-arch/bot-icons';
 import {
   PluginType,
   type GetPluginInfoResponse,
   type PluginAPIInfo,
   DebugExampleStatus,
   type UpdateAPIResponse,
-} from '@coze-arch/bot-api/plugin_develop';
-import { useResponseParams } from '@coze-agent-ide/bot-plugin-tools/useResponseParams';
-import { type RenderEnhancedComponentProps } from '@coze-agent-ide/bot-plugin-tools/pluginModal/types';
-import { RESPONSENODE } from '@coze-agent-ide/bot-plugin-tools/pluginModal/config';
+} from '@newcoze-arch/bot-api/plugin_develop';
+import { useResponseParams } from '@newcoze-agent-ide/bot-plugin-tools/useResponseParams';
+import { type RenderEnhancedComponentProps } from '@newcoze-agent-ide/bot-plugin-tools/pluginModal/types';
+import { RESPONSENODE } from '@newcoze-agent-ide/bot-plugin-tools/pluginModal/config';
 import { Button } from '@coze-arch/coze-design';
 
 import { OauthButtonAction } from '@/components/oauth-action';

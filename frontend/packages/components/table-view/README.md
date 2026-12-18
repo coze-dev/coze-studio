@@ -1,4 +1,4 @@
-# @coze-common/table-view
+# @newcoze-common/table-view
 
 > Project template for react component with storybook.
 

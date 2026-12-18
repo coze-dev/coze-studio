@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type AbilityKey } from '@coze-agent-ide/tool-config';
-import { ModelFuncConfigType } from '@coze-arch/bot-api/developer_api';
+import { type AbilityKey } from '@newcoze-agent-ide/tool-config';
+import { ModelFuncConfigType } from '@newcoze-arch/bot-api/developer_api';
 
 // Mapping of AbilityKey to ModelFuncConfigType
 const abilityKeyFuncConfigTypeMap: {

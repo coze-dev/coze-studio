@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { PromptType } from '@coze-arch/bot-api/developer_api';
+import { PromptType } from '@newcoze-arch/bot-api/developer_api';
 
 export function replacedBotPrompt(data) {
   return [

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { StandardNodeType } from '@coze-workflow/base';
+import { StandardNodeType } from '@newcoze-workflow/base';
 
 // All nodes are available by default and can be customized.
 export const getEnabledNodeTypes = (_params: {

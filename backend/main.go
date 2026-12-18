@@ -31,13 +31,13 @@ import (
 	"github.com/hertz-contrib/cors"
 	"github.com/joho/godotenv"
 
-	"github.com/coze-dev/coze-studio/backend/api/middleware"
-	"github.com/coze-dev/coze-studio/backend/api/router"
-	"github.com/coze-dev/coze-studio/backend/application"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/conv"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ternary"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
-	"github.com/coze-dev/coze-studio/backend/types/consts"
+	"github.com/newcoze/newcoze/backend/api/middleware"
+	"github.com/newcoze/newcoze/backend/api/router"
+	"github.com/newcoze/newcoze/backend/application"
+	"github.com/newcoze/newcoze/backend/pkg/lang/conv"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ternary"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/types/consts"
 )
 
 func main() {

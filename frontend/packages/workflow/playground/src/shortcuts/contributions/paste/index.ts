@@ -42,9 +42,9 @@ import {
 import {
   type WorkflowShortcutsContribution,
   type WorkflowShortcutsRegistry,
-} from '@coze-workflow/render';
-import { type WorkflowNodeJSON } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/render';
+import { type WorkflowNodeJSON } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 import { Toast } from '@coze-arch/coze-design';
 
 import { WorkflowGlobalStateEntity } from '@/typing';
@@ -182,7 +182,7 @@ export class WorkflowPasteShortcutsContribution
       const text: string = (await navigator.clipboard.readText()) || '';
       const clipboardData: WorkflowClipboardData = JSON.parse(text);
       return clipboardData;
-      // eslint-disable-next-line @coze-arch/use-error-in-catch -- no need report error
+      // eslint-disable-next-line @newcoze-arch/use-error-in-catch -- no need report error
     } catch (e) {
       // The data in the clipboard itself is not fixed, so there is no need to report an error.
       return;

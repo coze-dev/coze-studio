@@ -16,8 +16,8 @@
 
 import React, { useMemo } from 'react';
 
-import { useNodeTestId, ViewVariableType } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+import { useNodeTestId, ViewVariableType } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { type ParsedResult } from '@/utils';
 import { useReadonly } from '@/nodes-v2/hooks/use-readonly';

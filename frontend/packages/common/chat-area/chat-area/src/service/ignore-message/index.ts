@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { VerboseMsgType } from '@coze-common/chat-core';
+import { VerboseMsgType } from '@newcoze-common/chat-core';
 
 import {
   isBackwardsVerboseContent,

@@ -16,7 +16,7 @@
 
 import mime from 'mime-types';
 import { isNil } from 'lodash-es';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { getFileExtension } from '../file-icon';
 import { type FileItem } from './types';

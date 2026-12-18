@@ -14,23 +14,23 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function -- difficult to remove*/
+/* eslint-disable @newcoze-arch/max-line-per-function -- difficult to remove*/
 import React, { useCallback, useState } from 'react';
 
 import classNames from 'classnames';
 import { useBoolean, useRequest } from 'ahooks';
-import { I18n } from '@coze-arch/i18n';
-import { useSpaceList } from '@coze-arch/bot-studio-store';
-import { MoveAction } from '@coze-arch/bot-api/playground_api';
+import { I18n } from '@newcoze-arch/i18n';
+import { useSpaceList } from '@newcoze-arch/bot-studio-store';
+import { MoveAction } from '@newcoze-arch/bot-api/playground_api';
 import {
   DraftBotStatus,
   type DraftBot,
   SpaceType,
-} from '@coze-arch/bot-api/developer_api';
-import { PlaygroundApi } from '@coze-arch/bot-api';
-import { withSlardarIdButton } from '@coze-studio/bot-utils';
-import { cozeMitt } from '@coze-common/coze-mitt';
-import { IconInfo } from '@coze-arch/bot-icons';
+} from '@newcoze-arch/bot-api/developer_api';
+import { PlaygroundApi } from '@newcoze-arch/bot-api';
+import { withSlardarIdButton } from '@newcoze/bot-utils';
+import { newcozeMitt } from '@newcoze-common/newcoze-mitt';
+import { IconInfo } from '@newcoze-arch/bot-icons';
 import { IconCozCross } from '@coze-arch/coze-design/icons';
 import {
   Button,
@@ -147,7 +147,7 @@ export function useBotMoveModal(): UseBotMoveModalValue {
           Toast.success(I18n.t('resource_move_bot_success_toast'));
           options.onMoveSuccess?.();
           close();
-          cozeMitt.emit('refreshFavList', {
+          newcozeMitt.emit('refreshFavList', {
             numDelta: -1,
           });
         } else if (data.bot_status === DraftBotStatus.MoveFail) {

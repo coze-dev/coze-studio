@@ -16,9 +16,9 @@
 
 import React, { type FC, type PropsWithChildren } from 'react';
 
-import { ErrorBoundary as FlowErrorBoundary } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
-import { Typography } from '@coze-arch/bot-semi';
+import { ErrorBoundary as FlowErrorBoundary } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
+import { Typography } from '@newcoze-arch/bot-semi';
 
 import { studioOpenClientReporter } from '@/helper';
 

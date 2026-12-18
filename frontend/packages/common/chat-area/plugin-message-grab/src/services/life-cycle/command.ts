@@ -18,7 +18,7 @@ import {
   type OnImageElementContext,
   WriteableCommandLifeCycleService,
   type OnLinkElementContext,
-} from '@coze-common/chat-area';
+} from '@newcoze-common/chat-area';
 
 import {
   EventNames,

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { setUserInfoContext } from '@coze-arch/logger';
+import { setUserInfoContext } from '@newcoze-arch/logger';
 
 import { type UserInfo } from '../types';
 import { useUserStore } from '../store/user';

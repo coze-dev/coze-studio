@@ -16,7 +16,7 @@
 
 import React, { useState, useEffect, useMemo } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozExpand, IconCozMinimize } from '@coze-arch/coze-design/icons';
 import { IconButton, Tooltip } from '@coze-arch/coze-design';
 import {
@@ -26,7 +26,7 @@ import {
   useSplitScreenArea,
   Command,
   useShortcuts,
-} from '@coze-project-ide/framework';
+} from '@newcoze-project-ide/framework';
 
 import s from './styles.module.less';
 

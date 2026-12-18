@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-import { type TableViewRecord } from '@coze-common/table-view';
-import { type DocTableColumn } from '@coze-arch/bot-api/memory';
-import { type SliceInfo } from '@coze-arch/bot-api/knowledge';
+import { type TableViewRecord } from '@newcoze-common/table-view';
+import { type DocTableColumn } from '@newcoze-arch/bot-api/memory';
+import { type SliceInfo } from '@newcoze-arch/bot-api/knowledge';
 
 export type ISliceInfo = SliceInfo & { addId?: string; id?: string };
 

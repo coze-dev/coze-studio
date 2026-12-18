@@ -16,8 +16,8 @@
 
 import React from 'react';
 
-import { LogImages } from '@coze-workflow/test-run';
-import { type NodeResult } from '@coze-workflow/base';
+import { LogImages } from '@newcoze-workflow/test-run';
+import { type NodeResult } from '@newcoze-workflow/base';
 
 import { useImages } from './use-images';
 

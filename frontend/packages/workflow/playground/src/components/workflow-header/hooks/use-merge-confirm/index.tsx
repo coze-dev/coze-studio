@@ -14,12 +14,12 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/no-deep-relative-import */
+/* eslint-disable @newcoze-arch/no-deep-relative-import */
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Toast, Typography } from '@coze-arch/coze-design';
-import { sendTeaEvent, EVENT_NAMES } from '@coze-arch/bot-tea';
-import { RadioGroup, Radio, UIModal } from '@coze-arch/bot-semi';
+import { sendTeaEvent, EVENT_NAMES } from '@newcoze-arch/bot-tea';
+import { RadioGroup, Radio, UIModal } from '@newcoze-arch/bot-semi';
 import { useService } from '@flowgram-adapter/free-layout-editor';
 
 import { DiffItems } from '../../constants';

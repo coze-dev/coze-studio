@@ -21,7 +21,7 @@ import {
   type PluginFCItem,
   workflowApi,
   type WorkflowFCItem,
-} from '@coze-workflow/base/api';
+} from '@newcoze-workflow/base/api';
 
 import { PromiseLimiter } from '@/utils/promise-limiter';
 

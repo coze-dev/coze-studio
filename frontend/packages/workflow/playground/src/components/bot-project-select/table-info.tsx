@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
-import { Table } from '@coze-arch/bot-semi';
-import { type BotTable } from '@coze-arch/bot-api/memory';
+import { I18n } from '@newcoze-arch/i18n';
+import { Table } from '@newcoze-arch/bot-semi';
+import { type BotTable } from '@newcoze-arch/bot-api/memory';
 
 import { TagList } from '../tag-list';
 

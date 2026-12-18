@@ -17,13 +17,13 @@
 import { useEffect, type FC, useMemo } from 'react';
 
 import { isNil, set } from 'lodash-es';
-import { useWorkflowNode, useNodeTestId } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+import { useWorkflowNode, useNodeTestId } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 import type {
   OptionItem,
   RadioChangeEvent,
   RadioType,
-} from '@coze-arch/bot-semi/Radio';
+} from '@newcoze-arch/bot-semi/Radio';
 import type { SetterOrDecoratorContext } from '@flowgram-adapter/free-layout-editor';
 
 import { Radio } from '../radio';

@@ -17,11 +17,11 @@
 import React, { useCallback, useRef, useState } from 'react';
 
 import cls from 'classnames';
-import { IntelligenceType } from '@coze-arch/idl/intelligence_api';
-import { I18n } from '@coze-arch/i18n';
+import { IntelligenceType } from '@newcoze-arch/idl/intelligence_api';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozMagnifier } from '@coze-arch/coze-design/icons';
 import { Avatar, Select } from '@coze-arch/coze-design';
-import { type Select as SemiSelect } from '@coze-arch/bot-semi';
+import { type Select as SemiSelect } from '@newcoze-arch/bot-semi';
 
 import { useRelatedBotService } from '@/hooks';
 

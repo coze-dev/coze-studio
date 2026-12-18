@@ -17,9 +17,9 @@
 import {
   SettingOnErrorProcessType,
   useIsSettingOnErrorV2,
-} from '@coze-workflow/nodes';
-import { useWorkflowNode } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/nodes';
+import { useWorkflowNode } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { Field } from '../field';
 import { ExceptionPort } from './exception-port';

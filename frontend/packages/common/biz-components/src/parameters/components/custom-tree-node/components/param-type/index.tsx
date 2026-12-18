@@ -16,9 +16,9 @@
 
 import React from 'react';
 
-import { I18n } from '@coze-arch/i18n';
-import { type SelectProps } from '@coze-arch/bot-semi/Select';
-import { Select } from '@coze-arch/bot-semi';
+import { I18n } from '@newcoze-arch/i18n';
+import { type SelectProps } from '@newcoze-arch/bot-semi/Select';
+import { Select } from '@newcoze-arch/bot-semi';
 
 import convertMapToOptions from '@/parameters/utils/convert-map-to-options';
 import { PARAM_TYPE_ALIAS_MAP, ParamTypeAlias } from '@/parameters/types';

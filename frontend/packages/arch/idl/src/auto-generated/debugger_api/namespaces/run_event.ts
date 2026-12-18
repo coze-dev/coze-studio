@@ -52,7 +52,7 @@ export interface LLMMessageItem {
   content?: string;
 }
 
-/** Coze Run Event 实体信息 */
+/** Newcoze Run Event 实体信息 */
 export interface RunEvent {
   /** 唯一标识 */
   id?: string;

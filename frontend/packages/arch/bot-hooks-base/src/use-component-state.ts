@@ -16,7 +16,7 @@
 
 import { useState } from 'react';
 
-import { type Obj } from '@coze-arch/bot-typings/common';
+import { type Obj } from '@newcoze-arch/bot-typings/common';
 
 export interface ComponentStateUpdateFunc<State extends Obj> {
   (freshState: State, replace: true): void;

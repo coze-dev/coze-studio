@@ -23,7 +23,7 @@ import {
 import {
   type WorkflowShortcutsContribution,
   type WorkflowShortcutsRegistry,
-} from '@coze-workflow/render';
+} from '@newcoze-workflow/render';
 
 import { EncapsulateService } from '../encapsulate';
 import { EncapsulateCommands } from './types';

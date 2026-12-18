@@ -17,8 +17,8 @@
 import { RouterProvider } from 'react-router-dom';
 import { type FC, useEffect, useState } from 'react';
 
-import { initI18nInstance, I18n } from '@coze-arch/i18n/raw';
-import { I18nProvider } from '@coze-arch/i18n/i18n-provider';
+import { initI18nInstance, I18n } from '@newcoze-arch/i18n/raw';
+import { I18nProvider } from '@newcoze-arch/i18n/i18n-provider';
 
 import { devRouter } from './routes';
 

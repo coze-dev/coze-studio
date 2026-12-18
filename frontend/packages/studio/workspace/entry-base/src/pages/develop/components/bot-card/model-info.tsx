@@ -16,7 +16,7 @@
 
 import { type FC } from 'react';
 
-import { I18n, type I18nKeysNoOptionsType } from '@coze-arch/i18n';
+import { I18n, type I18nKeysNoOptionsType } from '@newcoze-arch/i18n';
 import { IconCozWorkflow } from '@coze-arch/coze-design/icons';
 import { Typography } from '@coze-arch/coze-design';
 

@@ -1,10 +1,10 @@
-# @coze-studio/bot-audit-adapter
+# @newcoze/bot-audit-adapter
 
 bot audit pkg
 
 ## Overview
 
-This package is part of the Coze Studio monorepo and provides ide features functionality. It includes hook.
+This package is part of the Newcoze monorepo and provides ide features functionality. It includes hook.
 
 ## Getting Started
 
@@ -15,7 +15,7 @@ Add this package to your `package.json`:
 ```json
 {
   "dependencies": {
-    "@coze-studio/bot-audit-adapter": "workspace:*"
+    "@newcoze/bot-audit-adapter": "workspace:*"
   }
 }
 ```
@@ -29,7 +29,7 @@ rush update
 ### Usage
 
 ```typescript
-import { /* exported functions/components */ } from '@coze-studio/bot-audit-adapter';
+import { /* exported functions/components */ } from '@newcoze/bot-audit-adapter';
 
 // Example usage
 // TODO: Add specific usage examples
@@ -60,7 +60,7 @@ This package is built with:
 
 ## Contributing
 
-This package is part of the Coze Studio monorepo. Please follow the monorepo contribution guidelines.
+This package is part of the Newcoze monorepo. Please follow the monorepo contribution guidelines.
 
 ## License
 

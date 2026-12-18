@@ -16,7 +16,7 @@
 
 import type { GetFollowNode } from '@flowgram-adapter/free-layout-editor';
 import { FlowNodeBaseType } from '@flowgram-adapter/free-layout-editor';
-import { StandardNodeType } from '@coze-workflow/base';
+import { StandardNodeType } from '@newcoze-workflow/base';
 
 import { subCanvasHandler } from './sub-canvas-handler';
 import {

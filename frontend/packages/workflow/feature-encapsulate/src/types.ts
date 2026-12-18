@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type StandardNodeType } from '@coze-workflow/base/types';
-import { type WorkflowMode } from '@coze-workflow/base/api';
+import { type StandardNodeType } from '@newcoze-workflow/base/types';
+import { type WorkflowMode } from '@newcoze-workflow/base/api';
 import { type PluginContext } from '@flowgram-adapter/free-layout-editor';
 
 import { type EncapsulateResult } from './encapsulate';

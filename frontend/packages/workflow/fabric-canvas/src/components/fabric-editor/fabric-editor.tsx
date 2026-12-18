@@ -16,7 +16,7 @@
 
 /* eslint-disable complexity */
 /* eslint-disable max-lines */
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 /* eslint-disable max-lines-per-function */
 import {
   useEffect,
@@ -33,7 +33,7 @@ import { type IText, type Point, type TMat2D } from 'fabric';
 import classNames from 'classnames';
 import { useDebounce, useLatest, useSize } from 'ahooks';
 import { createUseGesture, pinchAction, wheelAction } from '@use-gesture/react';
-import { type InputVariable } from '@coze-workflow/base/types';
+import { type InputVariable } from '@newcoze-workflow/base/types';
 import { IconCozCross } from '@coze-arch/coze-design/icons';
 import { ConfigProvider } from '@coze-arch/coze-design';
 

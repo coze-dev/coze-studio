@@ -1,10 +1,10 @@
-# @coze-arch/bot-api
+# @newcoze-arch/bot-api
 
 > RPC wrapper for bot studio application
 
 ## Project Overview
 
-This package provides a comprehensive API client library for the Coze Bot Studio platform. It offers TypeScript-first RPC wrappers for all bot studio services, including developer APIs, playground functionality, knowledge management, workflow orchestration, and more. The package centralizes API interactions and provides type-safe interfaces for seamless integration across the platform.
+This package provides a comprehensive API client library for the Newcoze Bot Studio platform. It offers TypeScript-first RPC wrappers for all bot studio services, including developer APIs, playground functionality, knowledge management, workflow orchestration, and more. The package centralizes API interactions and provides type-safe interfaces for seamless integration across the platform.
 
 ## Features
 
@@ -33,7 +33,7 @@ Add this package to your `package.json` dependencies and set it to `workspace:*`
 ```json
 {
   "dependencies": {
-    "@coze-arch/bot-api": "workspace:*"
+    "@newcoze-arch/bot-api": "workspace:*"
   }
 }
 ```
@@ -53,7 +53,7 @@ import {
   PlaygroundApi,
   KnowledgeApi,
   workflowApi
-} from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api';
 
 // Use developer API
 const bots = await DeveloperApi.getBotList({
@@ -72,13 +72,13 @@ const result = await PlaygroundApi.chat({
 
 ```typescript
 // Import specific IDL definitions
-import { BotInfo } from '@coze-arch/bot-api/developer_api';
-import { ChatMessage } from '@coze-arch/bot-api/playground_api';
-import { KnowledgeBase } from '@coze-arch/bot-api/knowledge';
+import { BotInfo } from '@newcoze-arch/bot-api/developer_api';
+import { ChatMessage } from '@newcoze-arch/bot-api/playground_api';
+import { KnowledgeBase } from '@newcoze-arch/bot-api/knowledge';
 
 // Import specific service implementations
-import DeveloperApiService from '@coze-arch/bot-api/developer_api';
-import PlaygroundApiService from '@coze-arch/bot-api/playground_api';
+import DeveloperApiService from '@newcoze-arch/bot-api/developer_api';
+import PlaygroundApiService from '@newcoze-arch/bot-api/playground_api';
 ```
 
 #### Error Handling
@@ -88,7 +88,7 @@ import {
   APIErrorEvent,
   handleAPIErrorEvent,
   addGlobalRequestInterceptor
-} from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api';
 
 // Add global error handler
 handleAPIErrorEvent((error) => {
@@ -105,7 +105,7 @@ addGlobalRequestInterceptor((config) => {
 #### Custom Request Configuration
 
 ```typescript
-import type { BotAPIRequestConfig } from '@coze-arch/bot-api';
+import type { BotAPIRequestConfig } from '@newcoze-arch/bot-api';
 
 // Disable error toast for specific request
 const result = await DeveloperApi.getBotInfo(
@@ -183,10 +183,10 @@ incentiveApi, fulfillApi, hubApi, SocialApi
 ### IDL Types & Services
 ```typescript
 // Access via subpath imports
-'@coze-arch/bot-api/developer_api'
-'@coze-arch/bot-api/playground_api'
-'@coze-arch/bot-api/knowledge'
-'@coze-arch/bot-api/workflow_api'
+'@newcoze-arch/bot-api/developer_api'
+'@newcoze-arch/bot-api/playground_api'
+'@newcoze-arch/bot-api/knowledge'
+'@newcoze-arch/bot-api/workflow_api'
 // ... and many more
 ```
 
@@ -216,9 +216,9 @@ src/
 ## Dependencies
 
 This package depends on:
-- `@coze-arch/bot-http` - HTTP client utilities and interceptors
-- `@coze-arch/bot-semi` - UI components for error handling
-- `@coze-arch/idl` - Interface definition language utilities
+- `@newcoze-arch/bot-http` - HTTP client utilities and interceptors
+- `@newcoze-arch/bot-semi` - UI components for error handling
+- `@newcoze-arch/idl` - Interface definition language utilities
 - `axios` - HTTP client library
 - `query-string` - URL query string utilities
 

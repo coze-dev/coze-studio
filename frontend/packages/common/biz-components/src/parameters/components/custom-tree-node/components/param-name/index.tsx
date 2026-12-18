@@ -18,7 +18,7 @@ import React, { useState } from 'react';
 import type { CSSProperties } from 'react';
 
 import cx from 'classnames';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 
 import useErrorMessage from '@/parameters/hooks/use-error-message';
 import useConfig from '@/parameters/hooks/use-config';

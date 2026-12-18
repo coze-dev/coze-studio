@@ -17,7 +17,7 @@
 import React, { useLayoutEffect, useMemo, useState } from 'react';
 
 import { type FlowNodeEntity } from '@flowgram-adapter/free-layout-editor';
-import { type NodeResult } from '@coze-workflow/base/api';
+import { type NodeResult } from '@newcoze-workflow/base/api';
 
 import { type WorkflowLinkLogData } from '../../types';
 import { useMarkdownModal } from '../../features/log';

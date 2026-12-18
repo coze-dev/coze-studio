@@ -23,7 +23,7 @@ import (
 
 	"github.com/redis/go-redis/v9"
 
-	"github.com/coze-dev/coze-studio/backend/infra/cache"
+	"github.com/newcoze/newcoze/backend/infra/cache"
 )
 
 type Cmdable = cache.Cmdable

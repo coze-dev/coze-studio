@@ -1,5 +1,5 @@
 {
-  "name": "@coze-arch/bot-api",
+  "name": "@newcoze-arch/bot-api",
   "version": "0.0.1",
   "description": "RPC wrapper for bot studio application",
   "author": "fanwenjie.fe@bytedance.com",
@@ -154,18 +154,18 @@
     "test:cov": "npm run test -- --coverage"
   },
   "dependencies": {
-    "@coze-arch/bot-http": "workspace:*",
-    "@coze-arch/bot-semi": "workspace:*",
-    "@coze-arch/idl": "workspace:*",
+    "@newcoze-arch/bot-http": "workspace:*",
+    "@newcoze-arch/bot-semi": "workspace:*",
+    "@newcoze-arch/idl": "workspace:*",
     "axios": "^1.22.0",
     "query-string": "^8.2.0"
   },
   "devDependencies": {
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/fs-enhance": "workspace:*",
-    "@coze-arch/logger": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
-    "@coze-arch/vitest-config": "workspace:*",
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/fs-enhance": "workspace:*",
+    "@newcoze-arch/logger": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/vitest-config": "workspace:*",
     "@types/node": "^18.19.130",
     "@vitest/coverage-v8": "~3.2.7",
     "debug": "^4.4.3",

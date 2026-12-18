@@ -17,8 +17,8 @@
 import { useLocation } from 'react-router-dom';
 import { useEffect } from 'react';
 
-import { AuthStatus } from '@coze-arch/idl/developer_api';
-import { useResetLocationState } from '@coze-arch/bot-hooks';
+import { AuthStatus } from '@newcoze-arch/idl/developer_api';
+import { useResetLocationState } from '@newcoze-arch/bot-hooks';
 
 // The three-party authorization is successful, and the callback is successful.
 export const useAuthSuccess = (bindSuccess: (id: string) => void) => {

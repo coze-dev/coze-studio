@@ -14,13 +14,13 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
-import { type OptionProps } from '@coze-arch/bot-semi/Select';
-import { UIInput, UISelect, InputGroup, Typography } from '@coze-arch/bot-semi';
+import { I18n } from '@newcoze-arch/i18n';
+import { type OptionProps } from '@newcoze-arch/bot-semi/Select';
+import { UIInput, UISelect, InputGroup, Typography } from '@newcoze-arch/bot-semi';
 import {
   DefaultParamSource,
   type APIParameter,
-} from '@coze-arch/bot-api/plugin_develop';
+} from '@newcoze-arch/bot-api/plugin_develop';
 
 import styles from './index.module.less';
 

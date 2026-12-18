@@ -20,7 +20,7 @@ import {
   type CommandRegistry,
   type CustomTitleType,
   Command,
-} from '@coze-project-ide/client';
+} from '@newcoze-project-ide/client';
 
 import { ModalService, ModalType } from '@/services';
 

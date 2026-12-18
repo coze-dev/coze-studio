@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/no-deep-relative-import */
+/* eslint-disable @newcoze-arch/no-deep-relative-import */
 import React, { useState, useEffect } from 'react';
 
 import { FlowNodeFormData } from '@flowgram-adapter/free-layout-editor';

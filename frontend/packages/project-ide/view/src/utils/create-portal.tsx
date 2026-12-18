@@ -19,7 +19,7 @@ import ReactDOM from 'react-dom';
 import React, { useEffect } from 'react';
 
 import { nanoid } from 'nanoid';
-import { useRefresh } from '@coze-project-ide/core';
+import { useRefresh } from '@newcoze-project-ide/core';
 
 import { type ReactWidget, ReactWidgetContext } from '../widget/react-widget';
 

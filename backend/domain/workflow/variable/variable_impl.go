@@ -25,14 +25,14 @@ import (
 	"github.com/bytedance/sonic"
 	"github.com/cloudwego/eino/compose"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/data/variable/kvmemory"
-	"github.com/coze-dev/coze-studio/backend/api/model/data/variable/project_memory"
-	crossvariables "github.com/coze-dev/coze-studio/backend/crossdomain/variables"
-	variablesModel "github.com/coze-dev/coze-studio/backend/crossdomain/variables/model"
-	"github.com/coze-dev/coze-studio/backend/domain/memory/variables/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/entity/vo"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ternary"
-	"github.com/coze-dev/coze-studio/backend/types/errno"
+	"github.com/newcoze/newcoze/backend/api/model/data/variable/kvmemory"
+	"github.com/newcoze/newcoze/backend/api/model/data/variable/project_memory"
+	crossvariables "github.com/newcoze/newcoze/backend/crossdomain/variables"
+	variablesModel "github.com/newcoze/newcoze/backend/crossdomain/variables/model"
+	"github.com/newcoze/newcoze/backend/domain/memory/variables/entity"
+	"github.com/newcoze/newcoze/backend/domain/workflow/entity/vo"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ternary"
+	"github.com/newcoze/newcoze/backend/types/errno"
 )
 
 type varStore struct {

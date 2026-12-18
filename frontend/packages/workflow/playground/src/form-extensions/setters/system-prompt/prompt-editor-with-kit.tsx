@@ -17,20 +17,20 @@
 import { type FC, useState, useRef } from 'react';
 
 import classNames from 'classnames';
-import { NLPromptModal } from '@coze-workflow/resources-adapter';
-import { type ExpressionEditorTreeNode } from '@coze-workflow/components';
-import { useNodeTestId } from '@coze-workflow/base';
+import { NLPromptModal } from '@newcoze-workflow/resources-adapter';
+import { type ExpressionEditorTreeNode } from '@newcoze-workflow/components';
+import { useNodeTestId } from '@newcoze-workflow/base';
 import { useEditor } from '@coze-editor/editor/react';
 import { type EditorAPI } from '@coze-editor/editor/preset-prompt';
-import { usePromptLibraryModal } from '@coze-common/prompt-kit';
-import { LibraryBlockWidget } from '@coze-common/editor-plugins/library-insert';
-import { InputSlotWidget } from '@coze-common/editor-plugins/input-slot';
+import { usePromptLibraryModal } from '@newcoze-common/prompt-kit';
+import { LibraryBlockWidget } from '@newcoze-common/editor-plugins/library-insert';
+import { InputSlotWidget } from '@newcoze-common/editor-plugins/input-slot';
 import {
   Completion,
   Validation,
   HighlightExpressionOnActive,
-} from '@coze-common/editor-plugins/expression';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-common/editor-plugins/expression';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { useGlobalState } from '@/hooks';
 import { FormCard } from '@/form-extensions/components/form-card';

@@ -1,4 +1,4 @@
-# @coze-common/loading-button
+# @newcoze-common/loading-button
 
 > Project template for react component with storybook.
 

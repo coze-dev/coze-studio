@@ -17,8 +17,8 @@
 import React, { type PropsWithChildren, useRef } from 'react';
 
 import classNames from 'classnames';
-import { type TooltipProps } from '@coze-arch/bot-semi/Tooltip';
-import { Tooltip } from '@coze-arch/bot-semi';
+import { type TooltipProps } from '@newcoze-arch/bot-semi/Tooltip';
+import { Tooltip } from '@newcoze-arch/bot-semi';
 
 import styles from './index.module.less';
 

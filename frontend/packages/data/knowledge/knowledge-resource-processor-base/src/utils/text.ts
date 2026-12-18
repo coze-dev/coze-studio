@@ -18,7 +18,7 @@ import {
   ChunkType,
   type ChunkStrategy,
   type DocumentInfo,
-} from '@coze-arch/bot-api/knowledge';
+} from '@newcoze-arch/bot-api/knowledge';
 
 import { defaultCustomSegmentRule } from '@/constants/text';
 

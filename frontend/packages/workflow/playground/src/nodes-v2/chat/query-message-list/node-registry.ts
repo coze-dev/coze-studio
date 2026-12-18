@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { StandardNodeType } from '@coze-workflow/base';
+import { StandardNodeType } from '@newcoze-workflow/base';
 
 import { createNodeRegistry } from '../create-node-registry';
 import { test } from './node-test';

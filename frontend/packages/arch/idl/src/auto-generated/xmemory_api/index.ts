@@ -221,7 +221,7 @@ export default class XmemoryApiService<T> {
   /**
    * POST /api/xmemory/time-capsule-list-items
    *
-   * 入口：coze平台上，右上角“长期记忆”
+   * 入口：newcoze平台上，右上角“长期记忆”
    *
    * 搜索具体时间范围内的历史聊天记录
    */

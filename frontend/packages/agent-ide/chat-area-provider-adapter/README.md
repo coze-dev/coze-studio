@@ -1,4 +1,4 @@
-# @coze-agent-ide/chat-area-provider-adapter
+# @newcoze-agent-ide/chat-area-provider-adapter
 
 > Project template for react component with storybook.
 

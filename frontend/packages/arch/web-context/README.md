@@ -1,8 +1,8 @@
-# @coze-arch/web-context
+# @newcoze-arch/web-context
 
 > Global Context for whole hot studio web app. You should keep using this package instead of call `window.xxx` directly
 
-A centralized context management package that provides global state, event handling, and navigation utilities for Coze Studio web applications. This package helps you avoid direct window object manipulation and provides a structured way to handle global application state.
+A centralized context management package that provides global state, event handling, and navigation utilities for Newcoze web applications. This package helps you avoid direct window object manipulation and provides a structured way to handle global application state.
 
 ## Features
 
@@ -18,7 +18,7 @@ A centralized context management package that provides global state, event handl
 
 ```bash
 # Add to package.json
-"@coze-arch/web-context": "workspace:*"
+"@newcoze-arch/web-context": "workspace:*"
 
 # Then run
 rush update
@@ -33,8 +33,8 @@ import {
   redirect,
   BaseEnum,
   SpaceAppEnum,
-  COZE_TOKEN_INSUFFICIENT_ERROR_CODE
-} from '@coze-arch/web-context';
+  NEWCOZE_TOKEN_INSUFFICIENT_ERROR_CODE
+} from '@newcoze-arch/web-context';
 
 // Use global variables
 globalVars.LAST_EXECUTE_ID = 'some-execution-id';
@@ -60,7 +60,7 @@ redirect('/new-page');
 A proxy-based storage for global variables that provides type-safe access to shared state.
 
 ```typescript
-import { globalVars } from '@coze-arch/web-context';
+import { globalVars } from '@newcoze-arch/web-context';
 
 // Set a global variable
 globalVars.LAST_EXECUTE_ID = 'abc123';
@@ -87,7 +87,7 @@ const unsetVar = globalVars.NONEXISTENT; // undefined
 Creates or retrieves a singleton event bus instance for the given key.
 
 ```typescript
-import { GlobalEventBus } from '@coze-arch/web-context';
+import { GlobalEventBus } from '@newcoze-arch/web-context';
 
 // Define event types
 interface MyEvents {
@@ -142,7 +142,7 @@ eventBus.clear();
 Safely redirects to a new URL with potential for future validation logic.
 
 ```typescript
-import { redirect } from '@coze-arch/web-context';
+import { redirect } from '@newcoze-arch/web-context';
 
 // Redirect to external URL
 redirect('https://example.com');
@@ -159,7 +159,7 @@ redirect('/search?q=test');
 #### Application Enums
 
 ```typescript
-import { BaseEnum, SpaceAppEnum } from '@coze-arch/web-context';
+import { BaseEnum, SpaceAppEnum } from '@newcoze-arch/web-context';
 
 // Base application sections
 console.log(BaseEnum.Home);        // 'home'
@@ -175,10 +175,10 @@ console.log(SpaceAppEnum.PLUGIN);   // 'plugin'
 #### Error Codes
 
 ```typescript
-import { COZE_TOKEN_INSUFFICIENT_ERROR_CODE } from '@coze-arch/web-context';
+import { NEWCOZE_TOKEN_INSUFFICIENT_ERROR_CODE } from '@newcoze-arch/web-context';
 
 // Check for token insufficient errors
-const isTokenError = COZE_TOKEN_INSUFFICIENT_ERROR_CODE.includes(errorCode);
+const isTokenError = NEWCOZE_TOKEN_INSUFFICIENT_ERROR_CODE.includes(errorCode);
 if (isTokenError) {
   // Handle token insufficient error - stop streaming
 }
@@ -190,7 +190,7 @@ if (isTokenError) {
 import {
   defaultConversationKey,
   defaultConversationUniqId
-} from '@coze-arch/web-context';
+} from '@newcoze-arch/web-context';
 
 // Use in community bot store scenarios
 const conversationId = defaultConversationKey;     // -1
@@ -217,17 +217,17 @@ src/
 
 ```bash
 # Run tests
-rush test --to @coze-arch/web-context
+rush test --to @newcoze-arch/web-context
 
 # Run tests with coverage
-rush test:cov --to @coze-arch/web-context
+rush test:cov --to @newcoze-arch/web-context
 ```
 
 ### Linting
 
 ```bash
 # Lint the package
-rush lint --to @coze-arch/web-context
+rush lint --to @newcoze-arch/web-context
 ```
 
 ## Dependencies
@@ -239,8 +239,8 @@ rush lint --to @coze-arch/web-context
 
 ### Development Dependencies
 
-- **@coze-arch/eslint-config**: Shared ESLint configuration
-- **@coze-arch/ts-config**: Shared TypeScript configuration
+- **@newcoze-arch/eslint-config**: Shared ESLint configuration
+- **@newcoze-arch/ts-config**: Shared TypeScript configuration
 - **vitest**: Testing framework with coverage support
 
 ## Best Practices

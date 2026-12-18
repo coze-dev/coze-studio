@@ -17,7 +17,7 @@
 import {
   type IEventCallbacks,
   type IMessage,
-} from '@coze-common/chat-uikit-shared';
+} from '@newcoze-common/chat-uikit-shared';
 import { Button, Space, Typography } from '@coze-arch/coze-design';
 
 import { type ChatflowNodeData } from './type';

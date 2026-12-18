@@ -15,12 +15,12 @@
  */
 
 import { useShallow } from 'zustand/react/shallow';
-import { WithRuleImgBackground } from '@coze-common/chat-uikit';
+import { WithRuleImgBackground } from '@newcoze-common/chat-uikit';
 import {
   type CustomComponent,
   useReadonlyPlugin,
   PluginName,
-} from '@coze-common/chat-area';
+} from '@newcoze-common/chat-area';
 
 import { type BackgroundPluginBizContext } from '../../types/biz-context';
 

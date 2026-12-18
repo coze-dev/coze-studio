@@ -17,7 +17,7 @@
 import React from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
 import {
   autosaveManager,
   getBotDetailDtoInfo,
@@ -26,8 +26,8 @@ import {
   updateBotRequest,
   updateHeaderStatus,
   useBotDetailIsReadonly,
-} from '@coze-studio/bot-detail-store';
-import { AgentVersionCompat, BotMode } from '@coze-arch/bot-api/playground_api';
+} from '@newcoze/bot-detail-store';
+import { AgentVersionCompat, BotMode } from '@newcoze-arch/bot-api/playground_api';
 
 import { useBotPageStore } from '../../store/bot-page/store';
 import { ModeChangeView, type ModeChangeViewProps } from './mode-change-view';

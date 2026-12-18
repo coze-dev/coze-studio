@@ -20,7 +20,7 @@ import {
   type ToolKey,
   type AgentSkillKey,
   type AbilityKey,
-} from '@coze-agent-ide/tool-config';
+} from '@newcoze-agent-ide/tool-config';
 
 import { useEvent } from '../../event/use-event';
 import { useAbilityConfig } from '../../builtin/use-ability-config';

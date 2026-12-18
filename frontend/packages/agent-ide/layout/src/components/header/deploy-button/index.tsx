@@ -16,12 +16,12 @@
 
 import { Fragment } from 'react';
 
-import { usePageRuntimeStore } from '@coze-studio/bot-detail-store/page-runtime';
-import { I18n } from '@coze-arch/i18n';
+import { usePageRuntimeStore } from '@newcoze/bot-detail-store/page-runtime';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozCheckMarkCircleFillPalette } from '@coze-arch/coze-design/icons';
 import { Tooltip } from '@coze-arch/coze-design';
-import { type Type } from '@coze-arch/bot-semi/Button';
-import { BotDebugButton } from '@coze-agent-ide/space-bot/component';
+import { type Type } from '@newcoze-arch/bot-semi/Button';
+import { BotDebugButton } from '@newcoze-agent-ide/space-bot/component';
 
 import { useDeployService } from './hooks/service';
 

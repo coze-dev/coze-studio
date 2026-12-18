@@ -18,7 +18,7 @@ import { useCallback, useRef, useState, type FC } from 'react';
 
 import { debounce } from 'lodash-es';
 import classNames from 'classnames';
-import { useNodeTestId } from '@coze-workflow/base';
+import { useNodeTestId } from '@newcoze-workflow/base';
 
 import styles from './index.module.less';
 

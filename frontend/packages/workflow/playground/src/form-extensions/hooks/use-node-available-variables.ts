@@ -23,9 +23,9 @@ import {
   type WorkflowVariable,
   useAvailableWorkflowVariables,
   getGlobalVariableAlias,
-} from '@coze-workflow/variable';
-import { WorkflowNodesService } from '@coze-workflow/nodes';
-import { type StandardNodeType } from '@coze-workflow/base';
+} from '@newcoze-workflow/variable';
+import { WorkflowNodesService } from '@newcoze-workflow/nodes';
+import { type StandardNodeType } from '@newcoze-workflow/base';
 
 import { type VariableMetaWithNode } from '../typings';
 

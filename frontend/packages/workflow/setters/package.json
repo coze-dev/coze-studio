@@ -1,5 +1,5 @@
 {
-  "name": "@coze-workflow/setters",
+  "name": "@newcoze-workflow/setters",
   "version": "0.0.1",
   "description": "workflow setters",
   "license": "Apache-2.0",
@@ -16,7 +16,7 @@
   },
   "dependencies": {
     "@coze-arch/coze-design": "0.0.7",
-    "@coze-arch/i18n": "workspace:*",
+    "@newcoze-arch/i18n": "workspace:*",
     "@douyinfe/semi-ui": "~2.105.2",
     "@flowgram-adapter/free-layout-editor": "workspace:*",
     "@tanstack/react-query": "~5.108.7",
@@ -24,12 +24,12 @@
     "nanoid": "^4.0.2"
   },
   "devDependencies": {
-    "@coze-arch/bot-typings": "workspace:*",
-    "@coze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/bot-typings": "workspace:*",
+    "@newcoze-arch/eslint-config": "workspace:*",
     "@coze-arch/semi-theme-hand01": "0.0.6-alpha.346d77",
-    "@coze-arch/stylelint-config": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
-    "@coze-arch/vitest-config": "workspace:*",
+    "@newcoze-arch/stylelint-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/vitest-config": "workspace:*",
     "@douyinfe/semi-webpack-plugin": "2.105.2",
     "@rsbuild/core": "~1.7.6",
     "@storybook/addon-essentials": "^7.6.24",

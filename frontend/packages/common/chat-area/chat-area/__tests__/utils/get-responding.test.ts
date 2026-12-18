@@ -14,15 +14,15 @@
  * limitations under the License.
  */
 
-import { ContentType, type Message } from '@coze-common/chat-core';
+import { ContentType, type Message } from '@newcoze-common/chat-core';
 
 import { getResponse } from '../../src/store/waiting';
 
-vi.mock('@coze-common/chat-core', () => ({
+vi.mock('@newcoze-common/chat-core', () => ({
   ContentType: vi.fn(),
   VerboseMsgType: vi.fn(),
   Scene: {
-    CozeHome: 3,
+    NewcozeHome: 3,
   },
   messageSource: vi.fn(),
 }));

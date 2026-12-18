@@ -16,17 +16,17 @@
 
 import { useMemo } from 'react';
 
-import { getFormatTypeFromUnitType } from '@coze-data/utils';
-import { useKnowledgeParams } from '@coze-data/knowledge-stores';
+import { getFormatTypeFromUnitType } from '@newcoze-data/utils';
+import { useKnowledgeParams } from '@newcoze-data/knowledge-stores';
 import {
   type ProgressItem,
   CreateUnitStatus,
   UnitType,
-} from '@coze-data/knowledge-resource-processor-core';
-import { KnowledgeE2e } from '@coze-data/e2e';
-import { DocumentStatus } from '@coze-arch/idl/knowledge';
-import { I18n } from '@coze-arch/i18n';
-import { formatBytes } from '@coze-arch/bot-utils';
+} from '@newcoze-data/knowledge-resource-processor-core';
+import { KnowledgeE2e } from '@newcoze-data/e2e';
+import { DocumentStatus } from '@newcoze-arch/idl/knowledge';
+import { I18n } from '@newcoze-arch/i18n';
+import { formatBytes } from '@newcoze-arch/bot-utils';
 
 import { getTypeIcon } from '../upload-unit-table/utils';
 import { ProcessProgressItem } from '../process-progress-item';

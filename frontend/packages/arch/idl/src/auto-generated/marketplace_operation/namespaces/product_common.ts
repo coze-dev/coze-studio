@@ -125,8 +125,8 @@ export enum ProductEntityType {
   ImageflowTemplateV2 = 25,
   /** 项目模板 */
   ProjectTemplate = 26,
-  /** coze token 类商品，理论上只会有一个 */
-  CozeToken = 50,
+  /** newcoze token 类商品，理论上只会有一个 */
+  NewcozeToken = 50,
   /** 订阅 credit 的流量包，理论上只会有一个 */
   MsgCredit = 55,
   /** 消息订阅类商品，理论上只有一个 */

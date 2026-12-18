@@ -26,8 +26,8 @@ import (
 
 	"gorm.io/gorm"
 
-	"github.com/coze-dev/coze-studio/backend/infra/cache"
-	ormpostgres "github.com/coze-dev/coze-studio/backend/infra/orm/impl/postgres"
+	"github.com/newcoze/newcoze/backend/infra/cache"
+	ormpostgres "github.com/newcoze/newcoze/backend/infra/orm/impl/postgres"
 )
 
 func openCacheTestDB(t *testing.T) *gorm.DB {

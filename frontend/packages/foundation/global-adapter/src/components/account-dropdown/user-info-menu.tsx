@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { useUserInfo, useUserLabel } from '@coze-arch/foundation-sdk';
+import { useUserInfo, useUserLabel } from '@newcoze-arch/foundation-sdk';
 import {
   CozAvatar,
   Badge,

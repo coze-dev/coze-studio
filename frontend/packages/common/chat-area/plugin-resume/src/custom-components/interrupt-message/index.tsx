@@ -17,8 +17,8 @@
 import { useState } from 'react';
 
 import classNames from 'classnames';
-import { MessageBox as UIKitMessageBox } from '@coze-common/chat-uikit';
-import { type CustomComponent } from '@coze-common/chat-area';
+import { MessageBox as UIKitMessageBox } from '@newcoze-common/chat-uikit';
+import { type CustomComponent } from '@newcoze-common/chat-area';
 
 import { InterruptMessageContent } from './interrupt-message-content';
 

@@ -62,7 +62,7 @@ export const features = {
    */
   FEATURE_ENABLE_QUERY_ENTRY: !IS_RELEASE_VERSION,
   /**
-   * Coze access audit has been added, which is used for the advance of the publishing machine audit pop-up window and the display of the version history Publishing audit results. Currently only CN is effective.
+   * Newcoze access audit has been added, which is used for the advance of the publishing machine audit pop-up window and the display of the version history Publishing audit results. Currently only CN is effective.
    */
   FEATURE_ENABLE_TCS: !IS_OVERSEA,
 

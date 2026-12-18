@@ -17,9 +17,9 @@
 import { useState } from 'react';
 
 import cls from 'classnames';
-import { ActionKey } from '@coze-arch/idl/resource';
-import { type ResourceAction } from '@coze-arch/idl/plugin_develop';
-import { I18n } from '@coze-arch/i18n';
+import { ActionKey } from '@newcoze-arch/idl/resource';
+import { type ResourceAction } from '@newcoze-arch/idl/plugin_develop';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozMore } from '@coze-arch/coze-design/icons';
 import { Tooltip, Typography } from '@coze-arch/coze-design';
 const { Text } = Typography;

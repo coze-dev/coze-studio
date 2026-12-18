@@ -17,7 +17,7 @@
 import React from 'react';
 
 import { type SliderProps } from 'rc-slider';
-import { Tooltip } from '@coze-arch/bot-semi';
+import { Tooltip } from '@newcoze-arch/bot-semi';
 
 interface HandleTooltipProps {
   value: number;

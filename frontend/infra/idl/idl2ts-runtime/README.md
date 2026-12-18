@@ -1,10 +1,10 @@
-# @coze-arch/idl2ts-runtime
+# @newcoze-arch/idl2ts-runtime
 
-A architecture package for the Coze Studio monorepo
+A architecture package for the Newcoze monorepo
 
 ## Overview
 
-This package is part of the Coze Studio monorepo and provides architecture functionality. It includes api.
+This package is part of the Newcoze monorepo and provides architecture functionality. It includes api.
 
 ## Getting Started
 
@@ -15,7 +15,7 @@ Add this package to your `package.json`:
 ```json
 {
   "dependencies": {
-    "@coze-arch/idl2ts-runtime": "workspace:*"
+    "@newcoze-arch/idl2ts-runtime": "workspace:*"
   }
 }
 ```
@@ -29,7 +29,7 @@ rush update
 ### Usage
 
 ```typescript
-import { /* exported functions/components */ } from '@coze-arch/idl2ts-runtime';
+import { /* exported functions/components */ } from '@newcoze-arch/idl2ts-runtime';
 
 // Example usage
 // TODO: Add specific usage examples
@@ -61,7 +61,7 @@ This package is built with:
 
 ## Contributing
 
-This package is part of the Coze Studio monorepo. Please follow the monorepo contribution guidelines.
+This package is part of the Newcoze monorepo. Please follow the monorepo contribution guidelines.
 
 ## License
 

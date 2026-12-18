@@ -14,31 +14,31 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 
 import { type FC, useEffect, useState } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
 import { cloneDeep } from 'lodash-es';
 import { useUpdateEffect } from 'ahooks';
-import { usePluginStore } from '@coze-studio/bot-plugin-store';
+import { usePluginStore } from '@newcoze/bot-plugin-store';
 import {
   REPORT_EVENTS,
   REPORT_EVENTS as ReportEventNames,
-} from '@coze-arch/report-events';
-import { useErrorHandler } from '@coze-arch/logger';
+} from '@newcoze-arch/report-events';
+import { useErrorHandler } from '@newcoze-arch/logger';
 import { Spin, Collapse } from '@coze-arch/coze-design';
-import { CustomError } from '@coze-arch/bot-error';
+import { CustomError } from '@newcoze-arch/bot-error';
 import {
   type APIParameter,
   type PluginAPIInfo,
   DebugExampleStatus,
   type UpdateAPIResponse,
-} from '@coze-arch/bot-api/plugin_develop';
-import { PluginDevelopApi } from '@coze-arch/bot-api';
-import { addDepthAndValue } from '@coze-agent-ide/bot-plugin-tools/pluginModal/utils';
-import { type RenderEnhancedComponentProps } from '@coze-agent-ide/bot-plugin-tools/pluginModal/types';
-import { setEditToolExampleValue } from '@coze-agent-ide/bot-plugin-tools/example/utils';
+} from '@newcoze-arch/bot-api/plugin_develop';
+import { PluginDevelopApi } from '@newcoze-arch/bot-api';
+import { addDepthAndValue } from '@newcoze-agent-ide/bot-plugin-tools/pluginModal/utils';
+import { type RenderEnhancedComponentProps } from '@newcoze-agent-ide/bot-plugin-tools/pluginModal/types';
+import { setEditToolExampleValue } from '@newcoze-agent-ide/bot-plugin-tools/example/utils';
 
 import { useContentResponse } from './use-content-response';
 import { useContentRequest } from './use-content-request';

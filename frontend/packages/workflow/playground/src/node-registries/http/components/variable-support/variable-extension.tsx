@@ -16,13 +16,13 @@
 
 import { useState, useRef, useCallback, useEffect } from 'react';
 
-import type { WorkflowVariableFacade } from '@coze-workflow/variable/src/core/workflow-variable-facade';
+import type { WorkflowVariableFacade } from '@newcoze-workflow/variable/src/core/workflow-variable-facade';
 import {
   WORKFLOW_VARIABLE_SOURCE,
   TRANS_WORKFLOW_VARIABLE_SOURCE,
   allGlobalVariableKeys,
-} from '@coze-workflow/variable';
-import { type ExpressionEditorTreeNode } from '@coze-workflow/components';
+} from '@newcoze-workflow/variable';
+import { type ExpressionEditorTreeNode } from '@newcoze-workflow/components';
 import {
   getCurrentMentionReplaceRange,
   Mention,
@@ -30,9 +30,9 @@ import {
   useEditor,
 } from '@coze-editor/editor/react';
 import { type EditorAPI } from '@coze-editor/editor/preset-universal';
-import { Completion } from '@coze-common/editor-plugins/expression';
-import { I18n } from '@coze-arch/i18n';
-import type { TreeNodeData } from '@coze-arch/bot-semi/Tree';
+import { Completion } from '@newcoze-common/editor-plugins/expression';
+import { I18n } from '@newcoze-arch/i18n';
+import type { TreeNodeData } from '@newcoze-arch/bot-semi/Tree';
 import { Dropdown, Toast, type Tree } from '@coze-arch/coze-design';
 import type { EditorState } from '@codemirror/state';
 

@@ -304,7 +304,7 @@ export default class FileboxService<T> {
   /**
    * GET /api/filebox/display_apis
    *
-   * Coze 编辑页获取要展示的 Filebox API 信息
+   * Newcoze 编辑页获取要展示的 Filebox API 信息
    */
   GetDisplayAPIs(
     req?: file.GetDisplayAPIsRequest,

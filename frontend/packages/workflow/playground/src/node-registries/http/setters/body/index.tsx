@@ -20,8 +20,8 @@ import {
   useNodeTestId,
   ValueExpressionType,
   ViewVariableType,
-} from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { useReadonly } from '@/nodes-v2/hooks/use-readonly';
 import { ValueExpressionInputField } from '@/node-registries/common/fields';

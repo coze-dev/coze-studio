@@ -17,8 +17,8 @@
 import { type FC } from 'react';
 
 import cls from 'classnames';
-import { ViewVariableType } from '@coze-workflow/base/types';
-import { I18n } from '@coze-arch/i18n';
+import { ViewVariableType } from '@newcoze-workflow/base/types';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozImage, IconCozString } from '@coze-arch/coze-design/icons';
 import {
   type RenderSelectedItemFn,

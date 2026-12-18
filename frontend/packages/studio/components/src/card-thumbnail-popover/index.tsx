@@ -18,10 +18,10 @@ import { type PropsWithChildren, useRef, useCallback } from 'react';
 
 import { get } from 'lodash-es';
 import cls from 'classnames';
-import { type PopoverProps } from '@coze-arch/bot-semi/Popover';
-import { type ImageProps } from '@coze-arch/bot-semi/Image';
-import { Popover, Image } from '@coze-arch/bot-semi';
-import { IconGroupCardOutlined } from '@coze-arch/bot-icons';
+import { type PopoverProps } from '@newcoze-arch/bot-semi/Popover';
+import { type ImageProps } from '@newcoze-arch/bot-semi/Image';
+import { Popover, Image } from '@newcoze-arch/bot-semi';
+import { IconGroupCardOutlined } from '@newcoze-arch/bot-icons';
 
 import s from './index.module.less';
 

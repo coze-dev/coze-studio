@@ -19,7 +19,7 @@ import React, { forwardRef } from 'react';
 import classNames from 'classnames';
 import { type FieldError } from '@flowgram-adapter/free-layout-editor';
 import { IconHandle } from '@douyinfe/semi-icons';
-import { useNodeTestId } from '@coze-workflow/base';
+import { useNodeTestId } from '@newcoze-workflow/base';
 import { IconCozMinusCircle } from '@coze-arch/coze-design/icons';
 import { IconButton } from '@coze-arch/coze-design';
 

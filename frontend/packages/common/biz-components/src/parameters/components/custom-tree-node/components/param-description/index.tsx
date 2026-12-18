@@ -17,7 +17,7 @@
 import React, { useState } from 'react';
 
 import cs from 'classnames';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 
 import WorkflowSLTextArea from '../workflow-sl-textarea';
 import { type TreeNodeCustomData } from '../../type';

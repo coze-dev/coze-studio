@@ -17,11 +17,11 @@
 import type { FC, ReactNode } from 'react';
 
 import classNames from 'classnames';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
-import { type FilterKnowledgeType } from '@coze-data/utils';
-import { type UnitType } from '@coze-data/knowledge-resource-processor-core';
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
-import { type Dataset } from '@coze-arch/bot-api/knowledge';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
+import { type FilterKnowledgeType } from '@newcoze-data/utils';
+import { type UnitType } from '@newcoze-data/knowledge-resource-processor-core';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
+import { type Dataset } from '@newcoze-arch/bot-api/knowledge';
 
 import { DATA_REFACTOR_CLASS_NAME } from '@/constant';
 

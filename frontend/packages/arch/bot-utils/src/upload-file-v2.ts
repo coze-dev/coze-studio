@@ -17,17 +17,17 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import {
   getUploader as initUploader,
-  type CozeUploader,
+  type NewcozeUploader,
   type EventPayloadMaps,
-} from '@coze-studio/uploader-adapter';
-import { type GetUploadAuthTokenData } from '@coze-arch/bot-api/developer_api';
-import { DeveloperApi } from '@coze-arch/bot-api';
+} from '@newcoze/uploader-adapter';
+import { type GetUploadAuthTokenData } from '@newcoze-arch/bot-api/developer_api';
+import { DeveloperApi } from '@newcoze-arch/bot-api';
 
 import { getReportError } from './get-report-error';
 
 export { type EventPayloadMaps };
 
-export type UploaderInstance = CozeUploader;
+export type UploaderInstance = NewcozeUploader;
 
 const removeAllListeners = (instance: UploaderInstance) => {
   instance.removeAllListeners('stream-progress');

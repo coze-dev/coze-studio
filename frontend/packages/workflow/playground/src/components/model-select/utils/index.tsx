@@ -14,11 +14,11 @@
  * limitations under the License.
  */
 
-import { GenerationDiversity } from '@coze-workflow/base';
+import { GenerationDiversity } from '@newcoze-workflow/base';
 import {
   type ModelParameter,
   ModelParamType,
-} from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-api/developer_api';
 
 export const getCamelNameName = name =>
   name

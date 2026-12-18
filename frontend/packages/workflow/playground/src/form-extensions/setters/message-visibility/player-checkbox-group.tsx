@@ -17,9 +17,9 @@
 import { type FC, useEffect } from 'react';
 
 import { intersectionWith } from 'lodash-es';
-import { concatTestId } from '@coze-workflow/base';
-import { RoleType } from '@coze-arch/idl/social_api';
-import { I18n } from '@coze-arch/i18n';
+import { concatTestId } from '@newcoze-workflow/base';
+import { RoleType } from '@newcoze-arch/idl/social_api';
+import { I18n } from '@newcoze-arch/i18n';
 import { CheckboxGroup, Checkbox } from '@coze-arch/coze-design';
 
 import { VariableTypeTag } from '../../components/variable-type-tag';

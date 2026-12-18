@@ -16,7 +16,7 @@
 
 import { FC, useContext } from 'react';
 
-import { i18nContext, type I18nContext } from '@coze-arch/i18n/i18n-provider';
+import { i18nContext, type I18nContext } from '@newcoze-arch/i18n/i18n-provider';
 import { PaginationProps } from '@douyinfe/semi-ui/lib/es/pagination';
 import { Pagination, Space } from '@douyinfe/semi-ui';
 import { IconChevronRight, IconChevronLeft } from '@douyinfe/semi-icons';

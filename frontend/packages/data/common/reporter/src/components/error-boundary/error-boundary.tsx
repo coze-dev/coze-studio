@@ -16,8 +16,8 @@
 
 import React, { type FC, type PropsWithChildren } from 'react';
 
-import { logger, ErrorBoundary } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
+import { logger, ErrorBoundary } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
 import { IllustrationNoAccess } from '@douyinfe/semi-illustrations';
 
 import { type DataNamespace } from '../../constants';

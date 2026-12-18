@@ -17,7 +17,7 @@
 import JSONBig from 'json-bigint';
 import utc from 'dayjs/plugin/utc';
 import dayjs from 'dayjs';
-import { type ob_query_trace } from '@coze-arch/bot-api/ob_query_api';
+import { type ob_query_trace } from '@newcoze-arch/bot-api/ob_query_api';
 
 import { type QueryFilterItemId, type UTCTimeInfo } from '../typings';
 import {

@@ -18,8 +18,8 @@ import { useEffect } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
 import { useRequest } from 'ahooks';
-import ChatCore, { type PresetBot, Scene } from '@coze-common/chat-core';
-import { type Reporter } from '@coze-arch/logger';
+import ChatCore, { type PresetBot, Scene } from '@newcoze-common/chat-core';
+import { type Reporter } from '@newcoze-arch/logger';
 
 import { splitMessageAndSuggestions } from '../../utils/suggestions';
 import { SecurityStrategyContext } from '../../utils/message-security-strategy';
@@ -41,7 +41,7 @@ import {
 } from '../../context/chat-area-context/type';
 import { generateChatCoreBiz } from '../../context/chat-area-context/helpers/generate-chat-core-props';
 
-// eslint-disable-next-line max-lines-per-function, @coze-arch/max-line-per-function
+// eslint-disable-next-line max-lines-per-function, @newcoze-arch/max-line-per-function
 export const useInitChatArea = ({
   requestToInit,
   botId,

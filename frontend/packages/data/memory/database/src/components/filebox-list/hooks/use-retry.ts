@@ -14,16 +14,16 @@
  * limitations under the License.
  */
 
-import { DataNamespace, dataReporter } from '@coze-data/reporter';
-import { type UnitItem } from '@coze-data/knowledge-resource-processor-core';
+import { DataNamespace, dataReporter } from '@newcoze-data/reporter';
+import { type UnitItem } from '@newcoze-data/knowledge-resource-processor-core';
 import {
   transformUnitList,
   getFileExtension,
   getBase64,
-} from '@coze-data/knowledge-resource-processor-base';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { FileBizType } from '@coze-arch/bot-api/developer_api';
-import { DeveloperApi } from '@coze-arch/bot-api';
+} from '@newcoze-data/knowledge-resource-processor-base';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { FileBizType } from '@newcoze-arch/bot-api/developer_api';
+import { DeveloperApi } from '@newcoze-arch/bot-api';
 
 export const useRetry = (params: {
   unitList: UnitItem[];

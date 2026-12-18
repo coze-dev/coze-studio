@@ -17,8 +17,8 @@
 import { type FC } from 'react';
 
 import { useCurrentEntity } from '@flowgram-adapter/free-layout-editor';
-import { getGlobalVariableAlias } from '@coze-workflow/variable';
-import { type NodeData, WorkflowNodeData } from '@coze-workflow/nodes';
+import { getGlobalVariableAlias } from '@newcoze-workflow/variable';
+import { type NodeData, WorkflowNodeData } from '@newcoze-workflow/nodes';
 
 import { useAvailableNodeVariables } from '../../hooks/use-available-node-variables';
 import { useValidVariable } from '../../fields/use-valid-variable';

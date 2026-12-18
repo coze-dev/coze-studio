@@ -17,14 +17,14 @@
 import { devtools } from 'zustand/middleware';
 import { create } from 'zustand';
 import {
-  type CozeBanner,
+  type NewcozeBanner,
   type HomeBannerDisplay,
   type QuickStartConfig,
-} from '@coze-arch/bot-api/playground_api';
+} from '@newcoze-arch/bot-api/playground_api';
 
 interface ICommonConfig {
   botIdeGuideVideoUrl: string;
-  bannerConfig?: CozeBanner;
+  bannerConfig?: NewcozeBanner;
   homeBannerTask?: Array<HomeBannerDisplay>;
   quickStart?: Array<QuickStartConfig>;
   oceanProjectSpaces?: Array<string>;

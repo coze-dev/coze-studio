@@ -16,7 +16,7 @@
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import { cloneDeep } from 'lodash-es';
-import { type FormModel, type IFormSchema } from '@coze-workflow/test-run-next';
+import { type FormModel, type IFormSchema } from '@newcoze-workflow/test-run-next';
 
 import { formatValues } from './mode-form-kit';
 interface SubmitResult {

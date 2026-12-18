@@ -18,7 +18,7 @@ import {
   type UnitItem,
   FooterBtnStatus,
   UploadStatus,
-} from '@coze-data/knowledge-resource-processor-core';
+} from '@newcoze-data/knowledge-resource-processor-core';
 
 export function getNextBtnStatus(unitList: UnitItem[]) {
   if (

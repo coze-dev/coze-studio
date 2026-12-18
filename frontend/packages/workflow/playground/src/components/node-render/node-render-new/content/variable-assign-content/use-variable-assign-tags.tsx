@@ -19,8 +19,8 @@ import { useCurrentEntity } from '@flowgram-adapter/free-layout-editor';
 import {
   type ValueExpression,
   ValueExpressionType,
-} from '@coze-workflow/variable';
-import { type InputValueVO, type RefExpression } from '@coze-workflow/base';
+} from '@newcoze-workflow/variable';
+import { type InputValueVO, type RefExpression } from '@newcoze-workflow/base';
 
 import { useAvailableNodeVariables } from '../../hooks/use-available-node-variables';
 import { type VariableTagProps } from '../../fields/variable-tag-list';

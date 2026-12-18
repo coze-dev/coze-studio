@@ -15,11 +15,11 @@
  */
 
 /* eslint-disable complexity */
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   DocumentStatus,
   type DocumentInfo,
-} from '@coze-arch/bot-api/knowledge';
+} from '@newcoze-arch/bot-api/knowledge';
 import { IconCozInfoCircle } from '@coze-arch/coze-design/icons';
 import { Tag, Tooltip, Typography } from '@coze-arch/coze-design';
 

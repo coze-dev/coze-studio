@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { ExpressionEditorModel } from '@coze-workflow/sdk';
+import { ExpressionEditorModel } from '@newcoze-workflow/sdk';
 
 export class VarExpressionEditorModel extends ExpressionEditorModel {
   public insertText = (text: string) => {

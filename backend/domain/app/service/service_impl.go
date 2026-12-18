@@ -22,21 +22,21 @@ import (
 
 	"gorm.io/gorm"
 
-	connectorModel "github.com/coze-dev/coze-studio/backend/crossdomain/connector/model"
-	databaseModel "github.com/coze-dev/coze-studio/backend/crossdomain/database/model"
-	knowledgeModel "github.com/coze-dev/coze-studio/backend/crossdomain/knowledge/model"
+	connectorModel "github.com/newcoze/newcoze/backend/crossdomain/connector/model"
+	databaseModel "github.com/newcoze/newcoze/backend/crossdomain/database/model"
+	knowledgeModel "github.com/newcoze/newcoze/backend/crossdomain/knowledge/model"
 
-	crossconnector "github.com/coze-dev/coze-studio/backend/crossdomain/connector"
-	crossdatabase "github.com/coze-dev/coze-studio/backend/crossdomain/database"
-	crossknowledge "github.com/coze-dev/coze-studio/backend/crossdomain/knowledge"
-	crossplugin "github.com/coze-dev/coze-studio/backend/crossdomain/plugin"
-	crossworkflow "github.com/coze-dev/coze-studio/backend/crossdomain/workflow"
+	crossconnector "github.com/newcoze/newcoze/backend/crossdomain/connector"
+	crossdatabase "github.com/newcoze/newcoze/backend/crossdomain/database"
+	crossknowledge "github.com/newcoze/newcoze/backend/crossdomain/knowledge"
+	crossplugin "github.com/newcoze/newcoze/backend/crossdomain/plugin"
+	crossworkflow "github.com/newcoze/newcoze/backend/crossdomain/workflow"
 
-	"github.com/coze-dev/coze-studio/backend/domain/app/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/app/repository"
-	"github.com/coze-dev/coze-studio/backend/infra/idgen"
-	"github.com/coze-dev/coze-studio/backend/pkg/errorx"
-	"github.com/coze-dev/coze-studio/backend/types/errno"
+	"github.com/newcoze/newcoze/backend/domain/app/entity"
+	"github.com/newcoze/newcoze/backend/domain/app/repository"
+	"github.com/newcoze/newcoze/backend/infra/idgen"
+	"github.com/newcoze/newcoze/backend/pkg/errorx"
+	"github.com/newcoze/newcoze/backend/types/errno"
 )
 
 type Components struct {

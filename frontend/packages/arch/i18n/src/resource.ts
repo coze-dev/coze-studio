@@ -14,6 +14,6 @@
  * limitations under the License.
  */
 
-import { defaultConfig } from '@coze-studio/studio-i18n-resource-adapter';
+import { defaultConfig } from '@newcoze/studio-i18n-resource-adapter';
 
 export default defaultConfig;

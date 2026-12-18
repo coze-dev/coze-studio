@@ -16,9 +16,9 @@
 
 import { useCallback, useEffect, useRef } from 'react';
 
-import { StandardNodeType } from '@coze-workflow/base';
-import { ComponentType } from '@coze-arch/bot-api/debugger_api';
-import { debuggerApi } from '@coze-arch/bot-api';
+import { StandardNodeType } from '@newcoze-workflow/base';
+import { ComponentType } from '@newcoze-arch/bot-api/debugger_api';
+import { debuggerApi } from '@newcoze-arch/bot-api';
 import { useService } from '@flowgram-adapter/free-layout-editor';
 import { type WorkflowNodeEntity } from '@flowgram-adapter/free-layout-editor';
 
@@ -29,21 +29,21 @@ import { useTestsetBizCtx } from './use-testset-biz-ctx';
 const nodeType2ComponentType = (nodeType: StandardNodeType) => {
   switch (nodeType) {
     case StandardNodeType.SubWorkflow:
-      return ComponentType.CozeSubWorkflow;
+      return ComponentType.NewcozeSubWorkflow;
     case StandardNodeType.LLM:
-      return ComponentType.CozeLLMNode;
+      return ComponentType.NewcozeLLMNode;
     case StandardNodeType.Code:
-      return ComponentType.CozeCodeNode;
+      return ComponentType.NewcozeCodeNode;
     case StandardNodeType.Dataset:
-      return ComponentType.CozeKnowledgeNode;
+      return ComponentType.NewcozeKnowledgeNode;
     case StandardNodeType.DatasetWrite:
-      return ComponentType.CozeKnowledgeNode;
+      return ComponentType.NewcozeKnowledgeNode;
     case StandardNodeType.Api:
-      return ComponentType.CozeToolNode;
+      return ComponentType.NewcozeToolNode;
     case StandardNodeType.Variable:
-      return ComponentType.CozeVariableNode;
+      return ComponentType.NewcozeVariableNode;
     case StandardNodeType.Start:
-      return ComponentType.CozeStartNode;
+      return ComponentType.NewcozeStartNode;
     default:
       return ComponentType.Undefined;
   }
@@ -67,7 +67,7 @@ const useAutoGen = () => {
             ),
             componentID: node.id,
             parentComponentID: workflowId,
-            parentComponentType: ComponentType.CozeWorkflow,
+            parentComponentType: ComponentType.NewcozeWorkflow,
           },
           bizCtx,
           count: 1,

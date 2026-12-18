@@ -1,4 +1,4 @@
-# @coze-agent-ide/onboarding-message-adapter
+# @newcoze-agent-ide/onboarding-message-adapter
 
 > Project template for react component with storybook.
 

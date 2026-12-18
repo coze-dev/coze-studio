@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { AutosaveManager } from '@coze-studio/autosave';
+import { AutosaveManager } from '@newcoze/autosave';
 
 import {
   usePersonaStore,

@@ -27,7 +27,7 @@ import (
 	"github.com/cockroachdb/cockroachdb-parser/pkg/sql/parser"
 	"github.com/cockroachdb/cockroachdb-parser/pkg/sql/sem/tree"
 
-	sqlparsercontract "github.com/coze-dev/coze-studio/backend/infra/sqlparser"
+	sqlparsercontract "github.com/newcoze/newcoze/backend/infra/sqlparser"
 )
 
 const pgTreePkgPath = "github.com/cockroachdb/cockroachdb-parser/pkg/sql/sem/tree"

@@ -14,11 +14,11 @@
  * limitations under the License.
  */
 
-import { type DatabaseInfo } from '@coze-studio/bot-detail-store';
+import { type DatabaseInfo } from '@newcoze/bot-detail-store';
 import {
   type AlterBotTableResponse,
   type InsertBotTableResponse,
-} from '@coze-arch/bot-api/memory';
+} from '@newcoze-arch/bot-api/memory';
 
 export type OnSave = (params: {
   response: InsertBotTableResponse | AlterBotTableResponse;

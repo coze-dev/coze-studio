@@ -17,19 +17,19 @@
 import { type MouseEvent } from 'react';
 
 import { useSize } from 'ahooks';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   type ColumnProps,
   Space,
   Avatar,
   Typography,
 } from '@coze-arch/coze-design';
-import { responsiveTableColumn, formatDate } from '@coze-arch/bot-utils';
+import { responsiveTableColumn, formatDate } from '@newcoze-arch/bot-utils';
 import {
   ResType,
   WorkflowMode,
   type ResourceInfo,
-} from '@coze-arch/bot-api/plugin_develop';
+} from '@newcoze-arch/bot-api/plugin_develop';
 
 import { type LibraryEntityConfig } from '../types';
 import { BaseLibraryItem } from '../components/base-library-item';

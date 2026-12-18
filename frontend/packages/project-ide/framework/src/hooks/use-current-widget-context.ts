@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { useCurrentWidget } from '@coze-project-ide/client';
+import { useCurrentWidget } from '@newcoze-project-ide/client';
 
 import { type ProjectIDEWidget } from '@/widgets/project-ide-widget';
 

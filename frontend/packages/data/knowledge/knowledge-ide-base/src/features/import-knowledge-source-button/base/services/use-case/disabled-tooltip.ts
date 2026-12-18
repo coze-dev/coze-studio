@@ -17,10 +17,10 @@
 import {
   KNOWLEDGE_MAX_DOC_SIZE,
   KNOWLEDGE_MAX_SLICE_COUNT,
-} from '@coze-data/knowledge-modal-base';
-import { I18n } from '@coze-arch/i18n';
-import { type Dataset, type DocumentInfo } from '@coze-arch/bot-api/knowledge';
-import { DocumentStatus, FormatType } from '@coze-arch/bot-api/knowledge';
+} from '@newcoze-data/knowledge-modal-base';
+import { I18n } from '@newcoze-arch/i18n';
+import { type Dataset, type DocumentInfo } from '@newcoze-arch/bot-api/knowledge';
+import { DocumentStatus, FormatType } from '@newcoze-arch/bot-api/knowledge';
 
 /**
  * Disable hints for working with table-type datasets

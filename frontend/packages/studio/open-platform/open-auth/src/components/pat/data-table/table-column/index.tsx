@@ -15,7 +15,7 @@
  */
 
 import { type ColumnProps } from '@coze-arch/coze-design';
-import { type PersonalAccessToken } from '@coze-arch/bot-api/pat_permission_api';
+import { type PersonalAccessToken } from '@newcoze-arch/bot-api/pat_permission_api';
 
 import { columnStatusConf } from './column-status';
 import { ColumnOpBody, columnOpConf } from './column-op';

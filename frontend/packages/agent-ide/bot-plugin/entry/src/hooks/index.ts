@@ -19,4 +19,4 @@ export {
   useBotFormEditInPlugin,
   useImportToolInPlugin,
   useBotCodeEditOutPlugin,
-} from '@coze-agent-ide/bot-plugin-export/botEdit';
+} from '@newcoze-agent-ide/bot-plugin-export/botEdit';

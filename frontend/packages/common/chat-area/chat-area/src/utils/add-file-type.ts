@@ -15,8 +15,8 @@
  */
 
 import { cloneDeep } from 'lodash-es';
-import { FILE_TYPE_CONFIG, FileTypeEnum } from '@coze-common/chat-core';
-import { type ContentType, type Message } from '@coze-common/chat-core';
+import { FILE_TYPE_CONFIG, FileTypeEnum } from '@newcoze-common/chat-core';
+import { type ContentType, type Message } from '@newcoze-common/chat-core';
 
 export const addFileType = (fileMessage: Message<ContentType.File>) => {
   const copiedFileMessage = cloneDeep(fileMessage);

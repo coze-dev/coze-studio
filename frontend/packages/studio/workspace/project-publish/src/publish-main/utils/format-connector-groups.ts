@@ -18,8 +18,8 @@ import {
   type ConnectorUnionInfo,
   ConnectorClassification,
   type PublishConnectorInfo,
-} from '@coze-arch/idl/intelligence_api';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-arch/idl/intelligence_api';
+import { I18n } from '@newcoze-arch/i18n';
 
 export interface ConnectorGroup {
   type: ConnectorClassification;
@@ -53,13 +53,13 @@ export function formatConnectorGroups(
       connectors: [],
     },
     {
-      type: ConnectorClassification.Coze,
-      label: I18n.t('project_release_coze1'),
+      type: ConnectorClassification.Newcoze,
+      label: I18n.t('project_release_newcoze1'),
       desc: I18n.t('project_release_ts_desc'),
       connectors: [],
     },
     {
-      type: ConnectorClassification.CozeSpaceExtensionLibrary,
+      type: ConnectorClassification.NewcozeSpaceExtensionLibrary,
       label: I18n.t('app_publish_connector_mcp'),
       desc: I18n.t('app_publish_connector_mcp'),
       connectors: [],

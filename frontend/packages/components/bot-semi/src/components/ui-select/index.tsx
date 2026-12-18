@@ -24,7 +24,7 @@ import React, {
 
 import { isString } from 'lodash-es';
 import classNames from 'classnames';
-import { IconListCheck } from '@coze-arch/bot-icons';
+import { IconListCheck } from '@newcoze-arch/bot-icons';
 import {
   SelectProps,
   optionRenderProps,

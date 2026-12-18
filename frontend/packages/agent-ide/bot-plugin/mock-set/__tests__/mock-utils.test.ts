@@ -21,7 +21,7 @@ import {
   getArrayItemKey,
   transDataWithStatus2Object,
   transSchema2DataWithStatus,
-} from '@coze-studio/mockset-shared';
+} from '@newcoze/mockset-shared';
 
 import {
   getMergedDataWithStatus,

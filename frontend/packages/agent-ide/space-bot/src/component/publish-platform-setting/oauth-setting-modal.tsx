@@ -14,11 +14,11 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { useRef } from 'react';
 
 import { useMemoizedFn } from 'ahooks';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   Input,
   InputNumber,
@@ -27,8 +27,8 @@ import {
   Spin,
   Modal,
 } from '@coze-arch/coze-design';
-import { CheckboxGroup, withField } from '@coze-arch/bot-semi';
-import { type FormSchemaItem } from '@coze-arch/bot-api/connector_api';
+import { CheckboxGroup, withField } from '@newcoze-arch/bot-semi';
+import { type FormSchemaItem } from '@newcoze-arch/bot-api/connector_api';
 import {
   IllustrationNoContent,
   IllustrationNoContentDark,
@@ -160,8 +160,8 @@ const OauthSettingModal = ({
       bodyStyle={{ maxHeight: '652px', overflowY: 'auto' }}
       width={480}
       title={oauthModalTitle}
-      okText={I18n.t('coze_custom_publish_platform_28')}
-      cancelText={I18n.t('coze_custom_publish_platform_27')}
+      okText={I18n.t('newcoze_custom_publish_platform_28')}
+      cancelText={I18n.t('newcoze_custom_publish_platform_27')}
       visible
       onCancel={onCancel}
       onOk={doSubmit}

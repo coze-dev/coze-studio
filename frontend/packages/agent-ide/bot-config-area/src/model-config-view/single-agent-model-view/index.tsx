@@ -17,21 +17,21 @@
 import { useEffect, useState } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
-import { useModelStore } from '@coze-studio/bot-detail-store/model';
-import { useBotDetailIsReadonly } from '@coze-studio/bot-detail-store';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { type Model } from '@coze-arch/bot-api/developer_api';
-import { ModelSelect } from '@coze-agent-ide/model-manager/model-select-v2';
+import { useModelStore } from '@newcoze/bot-detail-store/model';
+import { useBotDetailIsReadonly } from '@newcoze/bot-detail-store';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { type Model } from '@newcoze-arch/bot-api/developer_api';
+import { ModelSelect } from '@newcoze-agent-ide/model-manager/model-select-v2';
 import {
   useModelCapabilityCheckModal,
   useGetSingleAgentCurrentModel,
   getModelOptionList,
-} from '@coze-agent-ide/model-manager';
-import { useBotEditor } from '@coze-agent-ide/bot-editor-context-store';
+} from '@newcoze-agent-ide/model-manager';
+import { useBotEditor } from '@newcoze-agent-ide/bot-editor-context-store';
 import {
   useBotCreatorContext,
   BotCreatorScene,
-} from '@coze-agent-ide/bot-creator-context';
+} from '@newcoze-agent-ide/bot-creator-context';
 
 export interface SingleAgentModelViewProps {
   modelListExtraHeaderSlot?: React.ReactNode;

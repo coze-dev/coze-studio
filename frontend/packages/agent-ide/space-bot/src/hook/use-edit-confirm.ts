@@ -17,8 +17,8 @@
 import { useNavigate, useLocation } from 'react-router-dom';
 import { useEffect, useRef } from 'react';
 
-import { usePageRuntimeStore } from '@coze-studio/bot-detail-store/page-runtime';
-import { I18n } from '@coze-arch/i18n';
+import { usePageRuntimeStore } from '@newcoze/bot-detail-store/page-runtime';
+import { I18n } from '@newcoze-arch/i18n';
 
 const useEditConfirm = () => {
   const navigate = useNavigate();

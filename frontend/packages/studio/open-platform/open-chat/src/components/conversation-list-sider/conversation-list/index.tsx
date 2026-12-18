@@ -24,7 +24,7 @@ import {
 } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozPlus, IconCozSideNav } from '@coze-arch/coze-design/icons';
 import { Button, IconButton, Spin, Toast } from '@coze-arch/coze-design';
 import { type Conversation } from '@coze/api';
@@ -83,13 +83,13 @@ export const ConversationList = forwardRef<
     const {
       currentConversationInfo,
       updateCurrentConversationInfo,
-      cozeApi,
+      newcozeApi,
       updateConversations,
     } = useChatAppStore(
       useShallow(state => ({
         currentConversationInfo: state.currentConversationInfo,
         updateCurrentConversationInfo: state.updateCurrentConversationInfo,
-        cozeApi: state.cozeApi,
+        newcozeApi: state.newcozeApi,
         updateConversations: state.updateConversations,
       })),
     );
@@ -113,7 +113,7 @@ export const ConversationList = forwardRef<
         return;
       }
       try {
-        const res = await cozeApi?.conversations.create({
+        const res = await newcozeApi?.conversations.create({
           bot_id: botId,
           // @ts-expect-error: 有这个属性，但是 openapi 没有暴露
           connector_id: connectorId,
@@ -160,7 +160,7 @@ export const ConversationList = forwardRef<
 
     const handleDeleteConversation = async (conversation: Conversation) => {
       try {
-        const res = (await cozeApi?.delete(
+        const res = (await newcozeApi?.delete(
           `/v1/conversations/${conversation.id}`,
         )) as {
           code: number;

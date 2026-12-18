@@ -18,12 +18,12 @@ import { type CSSProperties, type ForwardedRef, forwardRef } from 'react';
 
 import classNames from 'classnames';
 import { useRafState } from 'ahooks';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { uploadAvatar } from '@coze-arch/foundation-sdk';
-import { type UploadProps } from '@coze-arch/bot-semi/Upload';
-import { Upload } from '@coze-arch/bot-semi';
-import { IconEditOutlined } from '@coze-arch/bot-icons';
-import { CustomError } from '@coze-arch/bot-error';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { uploadAvatar } from '@newcoze-arch/foundation-sdk';
+import { type UploadProps } from '@newcoze-arch/bot-semi/Upload';
+import { Upload } from '@newcoze-arch/bot-semi';
+import { IconEditOutlined } from '@newcoze-arch/bot-icons';
+import { CustomError } from '@newcoze-arch/bot-error';
 import { CozAvatar } from '@coze-arch/coze-design';
 
 import s from './index.module.less';

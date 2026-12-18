@@ -16,19 +16,19 @@
 
 import { type SetStateAction } from 'react';
 
-import { type PluginPricingRule } from '@coze-arch/bot-api/plugin_develop';
+import { type PluginPricingRule } from '@newcoze-arch/bot-api/plugin_develop';
 import {
   type BotMode,
   type Branch,
   type BusinessType,
-} from '@coze-arch/bot-api/playground_api';
+} from '@newcoze-arch/bot-api/playground_api';
 import {
   type ConnectorBrandInfo,
   type PublishConnectorInfo,
   type PublishResultStatus,
   type SubmitBotMarketResult,
-} from '@coze-arch/bot-api/developer_api';
-import { type BotMonetizationConfigData } from '@coze-arch/bot-api/benefit';
+} from '@newcoze-arch/bot-api/developer_api';
+import { type BotMonetizationConfigData } from '@newcoze-arch/bot-api/benefit';
 
 export type ConnectResultInfo = PublishConnectorInfo & {
   publish_status: PublishResultStatus;

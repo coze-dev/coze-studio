@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { getUploadCDNAsset } from '@coze-workflow/base-adapter';
+import { getUploadCDNAsset } from '@newcoze-workflow/base-adapter';
 
 import { fonts, fontSvg, fontFamilyFilter } from '../share';
 

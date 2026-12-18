@@ -1,10 +1,10 @@
-# @coze-foundation/enterprise-store-adapter
+# @newcoze-foundation/enterprise-store-adapter
 
 store for enterprise
 
 ## Overview
 
-This package is part of the Coze Studio monorepo and provides state management functionality. It includes hook, store.
+This package is part of the Newcoze monorepo and provides state management functionality. It includes hook, store.
 
 ## Getting Started
 
@@ -15,7 +15,7 @@ Add this package to your `package.json`:
 ```json
 {
   "dependencies": {
-    "@coze-foundation/enterprise-store-adapter": "workspace:*"
+    "@newcoze-foundation/enterprise-store-adapter": "workspace:*"
   }
 }
 ```
@@ -29,7 +29,7 @@ rush update
 ### Usage
 
 ```typescript
-import { /* exported functions/components */ } from '@coze-foundation/enterprise-store-adapter';
+import { /* exported functions/components */ } from '@newcoze-foundation/enterprise-store-adapter';
 
 // Example usage
 // TODO: Add specific usage examples
@@ -73,7 +73,7 @@ This package is built with:
 
 ## Contributing
 
-This package is part of the Coze Studio monorepo. Please follow the monorepo contribution guidelines.
+This package is part of the Newcoze monorepo. Please follow the monorepo contribution guidelines.
 
 ## License
 

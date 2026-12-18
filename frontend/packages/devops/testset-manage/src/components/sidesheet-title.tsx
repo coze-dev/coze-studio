@@ -16,7 +16,7 @@
 
 import type { ReactNode } from 'react';
 
-import { IconCloseNoCycle } from '@coze-arch/bot-icons';
+import { IconCloseNoCycle } from '@newcoze-arch/bot-icons';
 
 import s from './sidesheet-title.module.less';
 

@@ -17,8 +17,8 @@
 /* eslint-disable @typescript-eslint/no-magic-numbers */
 import { useEffect, useState, type FC } from 'react';
 
-import { useTimeoutConfig } from '@coze-workflow/nodes';
-import { logger } from '@coze-arch/logger';
+import { useTimeoutConfig } from '@newcoze-workflow/nodes';
+import { logger } from '@newcoze-arch/logger';
 import { Input } from '@coze-arch/coze-design';
 
 import { type SettingOnErrorItemProps } from '../../types';

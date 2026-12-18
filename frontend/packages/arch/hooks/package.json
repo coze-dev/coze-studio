@@ -1,7 +1,7 @@
 {
-  "name": "@coze-arch/hooks",
+  "name": "@newcoze-arch/hooks",
   "version": "0.0.1",
-  "description": "coze arch hooks",
+  "description": "newcoze arch hooks",
   "license": "Apache-2.0",
   "author": "fanwenjie.fe@bytedance.com",
   "maintainers": [],
@@ -18,9 +18,9 @@
     "query-string": "^8.2.0"
   },
   "devDependencies": {
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
-    "@coze-arch/vitest-config": "workspace:*",
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/vitest-config": "workspace:*",
     "@testing-library/react-hooks": "^8.0.1",
     "@types/lodash-es": "^4.17.12",
     "@types/node": "^18.19.130",

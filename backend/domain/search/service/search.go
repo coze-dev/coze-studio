@@ -19,17 +19,17 @@ package service
 import (
 	"context"
 
-	model "github.com/coze-dev/coze-studio/backend/crossdomain/search/model"
-	searchEntity "github.com/coze-dev/coze-studio/backend/domain/search/entity"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/conv"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
+	model "github.com/newcoze/newcoze/backend/crossdomain/search/model"
+	searchEntity "github.com/newcoze/newcoze/backend/domain/search/entity"
+	"github.com/newcoze/newcoze/backend/pkg/lang/conv"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
 )
 
 type searchImpl struct{}
 
 // NewDomainService creates the search domain service. Project and resource
 // search are served directly by PostgreSQL wide tables (project_draft /
-// coze_resource) with pg_trgm indexes.
+// newcoze_resource) with pg_trgm indexes.
 func NewDomainService(ctx context.Context) Search {
 	return &searchImpl{}
 }

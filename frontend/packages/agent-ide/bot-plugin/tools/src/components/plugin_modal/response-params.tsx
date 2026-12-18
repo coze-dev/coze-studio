@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import {
   type Dispatch,
   type ReactNode,
@@ -26,20 +26,20 @@ import {
 import { cloneDeep } from 'lodash-es';
 import classNames from 'classnames';
 import { useMemoizedFn } from 'ahooks';
-import { withSlardarIdButton } from '@coze-studio/bot-utils';
-import { logger } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
+import { withSlardarIdButton } from '@newcoze/bot-utils';
+import { logger } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
 import { Button } from '@coze-arch/coze-design';
-import { UIButton, Toast, UIModal, Table } from '@coze-arch/bot-semi';
-import { IconAdd } from '@coze-arch/bot-icons';
+import { UIButton, Toast, UIModal, Table } from '@newcoze-arch/bot-semi';
+import { IconAdd } from '@newcoze-arch/bot-icons';
 import {
   PluginType,
   type APIParameter,
   type UpdateAPIRequest,
   type PluginAPIInfo,
   type UpdateAPIResponse,
-} from '@coze-arch/bot-api/plugin_develop';
-import { PluginDevelopApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/plugin_develop';
+import { PluginDevelopApi } from '@newcoze-arch/bot-api';
 
 import {
   addDepthAndValue,

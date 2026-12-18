@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { ParsingType } from '@coze-arch/idl/knowledge';
-import { I18n } from '@coze-arch/i18n';
+import { ParsingType } from '@newcoze-arch/idl/knowledge';
+import { I18n } from '@newcoze-arch/i18n';
 import { Radio } from '@coze-arch/coze-design';
 
 export const QuickParsing = () => (

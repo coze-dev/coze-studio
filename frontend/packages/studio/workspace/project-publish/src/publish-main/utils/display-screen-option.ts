@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-import { UIPreviewType } from '@coze-arch/idl/product_api';
-import { type UIOption } from '@coze-arch/idl/intelligence_api';
-import { I18n } from '@coze-arch/i18n';
+import { UIPreviewType } from '@newcoze-arch/idl/product_api';
+import { type UIOption } from '@newcoze-arch/idl/intelligence_api';
+import { I18n } from '@newcoze-arch/i18n';
 
 export enum DisplayScreen {
   Web = 'web',

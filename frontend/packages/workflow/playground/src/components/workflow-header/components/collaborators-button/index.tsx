@@ -14,12 +14,12 @@
  * limitations under the License.
  */
 
-import { workflowApi } from '@coze-workflow/base/api';
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
-import { ResourceType } from '@coze-arch/bot-api/permission_authz';
-import { CollaboratorsBtn } from '@coze-workflow/resources-adapter';
+import { workflowApi } from '@newcoze-workflow/base/api';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
+import { ResourceType } from '@newcoze-arch/bot-api/permission_authz';
+import { CollaboratorsBtn } from '@newcoze-workflow/resources-adapter';
 
-// eslint-disable-next-line @coze-arch/no-deep-relative-import
+// eslint-disable-next-line @newcoze-arch/no-deep-relative-import
 import { useGlobalState } from '../../../../hooks';
 import { useCollaboratorsPay } from './use-collaborators-pay';
 

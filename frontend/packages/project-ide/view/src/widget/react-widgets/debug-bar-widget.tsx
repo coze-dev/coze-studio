@@ -17,7 +17,7 @@
 import React from 'react';
 
 import { inject, injectable, postConstruct } from 'inversify';
-import { URI, EventService, StorageService } from '@coze-project-ide/core';
+import { URI, EventService, StorageService } from '@newcoze-project-ide/core';
 
 import { ReactWidget } from '../react-widget';
 import { type ReactElementType } from '../../types/view';

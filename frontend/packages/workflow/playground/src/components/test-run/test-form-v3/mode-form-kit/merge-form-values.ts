@@ -19,8 +19,8 @@ import { isUndefined, isString, get, isObject, set } from 'lodash-es';
 import {
   type IFormSchema,
   TestFormFieldName,
-} from '@coze-workflow/test-run-next';
-import { ViewVariableType } from '@coze-workflow/base';
+} from '@newcoze-workflow/test-run-next';
+import { ViewVariableType } from '@newcoze-workflow/base';
 
 import { visitNodeLeaf } from './visit-node-leaf';
 import { formatValues } from './format-values';

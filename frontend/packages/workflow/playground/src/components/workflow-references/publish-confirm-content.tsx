@@ -19,9 +19,9 @@
  */
 import { type FC } from 'react';
 
-import { type Workflow } from '@coze-workflow/base/api';
-import { Table } from '@coze-arch/bot-semi';
-import { I18n } from '@coze-arch/i18n';
+import { type Workflow } from '@newcoze-workflow/base/api';
+import { Table } from '@newcoze-arch/bot-semi';
+import { I18n } from '@newcoze-arch/i18n';
 
 import styles from './publish-confirm-content.module.less';
 

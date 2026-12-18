@@ -17,7 +17,7 @@
 import { inject, injectable } from 'inversify';
 import { EntityManager } from '@flowgram-adapter/free-layout-editor';
 import { nanoid } from '@flowgram-adapter/free-layout-editor';
-import { BatchMode } from '@coze-workflow/base';
+import { BatchMode } from '@newcoze-workflow/base';
 
 import { type ViewVariableTreeNode, ViewVariableType } from '../typings';
 import { WorkflowVariableService } from './workflow-variable-service';

@@ -18,14 +18,14 @@ import { scroller } from 'react-scroll';
 import React, { useState } from 'react';
 
 import classNames from 'classnames';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozEdit,
   IconCozPlus,
   IconCozTrashCan,
 } from '@coze-arch/coze-design/icons';
 import { IconButton, Typography } from '@coze-arch/coze-design';
-import { type ProjectConversation } from '@coze-arch/bot-api/workflow_api';
+import { type ProjectConversation } from '@newcoze-arch/bot-api/workflow_api';
 
 import { TitleWithTooltip } from '../title-with-tooltip';
 import commonStyles from '../conversation-content/index.module.less';

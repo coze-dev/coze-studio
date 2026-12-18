@@ -21,10 +21,10 @@ import { useMemo } from 'react';
 
 import { type StoreApi, type UseBoundStore } from 'zustand';
 import { get } from 'lodash-es';
-import { type UnitItem } from '@coze-data/knowledge-resource-processor-core';
-import { DocumentSource } from '@coze-arch/bot-api/knowledge';
-import { FileBizType } from '@coze-arch/bot-api/developer_api';
-import { DeveloperApi } from '@coze-arch/bot-api';
+import { type UnitItem } from '@newcoze-data/knowledge-resource-processor-core';
+import { DocumentSource } from '@newcoze-arch/bot-api/knowledge';
+import { FileBizType } from '@newcoze-arch/bot-api/developer_api';
+import { DeveloperApi } from '@newcoze-arch/bot-api';
 
 import { transformUnitList, getFileExtension, getBase64 } from '@/utils';
 import {

@@ -16,7 +16,7 @@
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import { isUndefined } from 'lodash-es';
-import { type IFormSchema } from '@coze-workflow/test-run-next';
+import { type IFormSchema } from '@newcoze-workflow/test-run-next';
 
 interface SetCacheValuesOptions {
   properties: IFormSchema['properties'];

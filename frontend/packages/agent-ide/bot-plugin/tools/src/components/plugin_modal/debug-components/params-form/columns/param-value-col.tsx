@@ -16,11 +16,11 @@
 
 import React, { type FC, useEffect, useState } from 'react';
 
-import { Typography, UIInput } from '@coze-arch/bot-semi';
+import { Typography, UIInput } from '@newcoze-arch/bot-semi';
 import {
   type APIParameter,
   ParameterType,
-} from '@coze-arch/bot-api/plugin_develop';
+} from '@newcoze-arch/bot-api/plugin_develop';
 
 import { updateNodeById } from '../../../utils';
 import { type APIParameterRecord } from '../../../types/params';

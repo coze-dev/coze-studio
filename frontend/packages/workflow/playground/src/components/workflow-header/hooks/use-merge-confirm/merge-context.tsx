@@ -21,8 +21,8 @@ import {
   workflowApi,
   type DiffContent,
   type DiffContentMeta,
-} from '@coze-workflow/base/api';
-import { withQueryClient } from '@coze-workflow/base';
+} from '@newcoze-workflow/base/api';
+import { withQueryClient } from '@newcoze-workflow/base';
 
 import {
   DiffItems,

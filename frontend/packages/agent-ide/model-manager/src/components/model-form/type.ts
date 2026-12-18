@@ -15,13 +15,13 @@
  */
 
 import { type JSXComponent } from '@formily/react';
-import { InputSlider, type InputSliderProps } from '@coze-studio/components';
+import { InputSlider, type InputSliderProps } from '@newcoze/components';
 import {
   Switch,
   RadioGroup,
   type RadioGroupProps,
 } from '@coze-arch/coze-design';
-import { UIInput } from '@coze-arch/bot-semi';
+import { UIInput } from '@newcoze-arch/bot-semi';
 
 import {
   ModelFormComponent,

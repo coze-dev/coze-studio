@@ -24,8 +24,8 @@ import {
   ValueExpression,
   ValueExpressionType,
   ViewVariableType,
-} from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozStopCircle, IconCozApply } from '@coze-arch/coze-design/icons';
 import {
   AIButton,

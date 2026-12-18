@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import type { TreeNodeData } from '@coze-arch/bot-semi/Tree';
+import type { TreeNodeData } from '@newcoze-arch/bot-semi/Tree';
 
 import { type VariableMetaWithNode } from '../../typings';
 

@@ -20,7 +20,7 @@ import {
   LayoutPanelType,
   withLazyLoad,
   type WidgetRegistry,
-} from '@coze-project-ide/framework';
+} from '@newcoze-project-ide/framework';
 
 import { WorkflowWidgetIcon } from './components';
 

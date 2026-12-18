@@ -16,10 +16,10 @@
 
 import { useState } from 'react';
 
-import { PatBody } from '@coze-studio/open-auth';
-import { I18n } from '@coze-arch/i18n';
+import { PatBody } from '@newcoze/open-auth';
+import { I18n } from '@newcoze-arch/i18n';
 import { Modal } from '@coze-arch/coze-design';
-import { UIButton } from '@coze-arch/bot-semi';
+import { UIButton } from '@newcoze-arch/bot-semi';
 
 export const ApiBindButton: React.FC = () => {
   const [visible, setVisible] = useState(false);

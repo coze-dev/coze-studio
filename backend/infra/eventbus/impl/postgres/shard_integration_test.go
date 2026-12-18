@@ -29,7 +29,7 @@ import (
 	"gorm.io/gorm"
 	"gorm.io/gorm/logger"
 
-	"github.com/coze-dev/coze-studio/backend/infra/eventbus"
+	"github.com/newcoze/newcoze/backend/infra/eventbus"
 )
 
 type recordingHandler struct {

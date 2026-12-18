@@ -21,7 +21,7 @@ import qs from 'qs';
 import {
   BotPluginStoreProvider,
   usePluginStoreInstance,
-} from '@coze-studio/bot-plugin-store';
+} from '@newcoze/bot-plugin-store';
 import {
   useSpaceId,
   useCurrentWidgetContext,
@@ -30,14 +30,14 @@ import {
   useProjectId,
   useIDENavigate,
   useCommitVersion,
-} from '@coze-project-ide/framework';
-import { usePrimarySidebarStore } from '@coze-project-ide/biz-components';
+} from '@newcoze-project-ide/framework';
+import { usePrimarySidebarStore } from '@newcoze-project-ide/biz-components';
 import {
   PluginDetailPage,
   ToolDetailPage,
   MockSetDetail,
   MockSetList,
-} from '@coze-agent-ide/bot-plugin/page';
+} from '@newcoze-agent-ide/bot-plugin/page';
 
 import { ModuleType } from './types';
 

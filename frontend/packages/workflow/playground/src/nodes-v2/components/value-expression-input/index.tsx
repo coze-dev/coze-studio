@@ -21,13 +21,13 @@ import { useService } from '@flowgram-adapter/free-layout-editor';
 import {
   useVariableTypeChange,
   WorkflowVariableService,
-} from '@coze-workflow/variable';
+} from '@newcoze-workflow/variable';
 import {
   type ViewVariableType,
   ValueExpressionType,
   useNodeTestId,
   type ValueExpression,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import { useReadonly } from '@/nodes-v2/hooks/use-readonly';
 import { type ComponentProps } from '@/nodes-v2/components/types';

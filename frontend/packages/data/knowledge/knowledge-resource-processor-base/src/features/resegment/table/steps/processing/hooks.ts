@@ -16,13 +16,13 @@
 
 import { type StoreApi, type UseBoundStore } from 'zustand';
 import { useRequest } from 'ahooks';
-import { DataNamespace, dataReporter } from '@coze-data/reporter';
+import { DataNamespace, dataReporter } from '@newcoze-data/reporter';
 import {
   CreateUnitStatus,
   type ProgressItem,
-} from '@coze-data/knowledge-resource-processor-core';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { KnowledgeApi } from '@coze-arch/bot-api';
+} from '@newcoze-data/knowledge-resource-processor-core';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { KnowledgeApi } from '@newcoze-arch/bot-api';
 
 import { useDocIdFromQuery } from '@/utils';
 import { type TableItem } from '@/types/table';

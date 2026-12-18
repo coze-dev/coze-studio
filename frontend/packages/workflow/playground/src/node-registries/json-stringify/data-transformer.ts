@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type NodeDataDTO } from '@coze-workflow/base';
+import { type NodeDataDTO } from '@newcoze-workflow/base';
 
 import { type FormData } from './types';
 import { OUTPUTS } from './constants';

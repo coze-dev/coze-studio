@@ -25,13 +25,13 @@ import React, {
 
 import classNames from 'classnames';
 import { useUpdateEffect } from 'ahooks';
-import { userStoreService } from '@coze-studio/user-store';
-import { usePageRuntimeStore } from '@coze-studio/bot-detail-store/page-runtime';
-import { type DynamicParams } from '@coze-arch/bot-typings/teamspace';
-import { Spin } from '@coze-arch/bot-semi';
-import { CustomError } from '@coze-arch/bot-error';
-import { useBotPageStore } from '@coze-agent-ide/space-bot/store';
-import { BotDebugChatAreaProviderAdapter } from '@coze-agent-ide/chat-area-provider-adapter';
+import { userStoreService } from '@newcoze/user-store';
+import { usePageRuntimeStore } from '@newcoze/bot-detail-store/page-runtime';
+import { type DynamicParams } from '@newcoze-arch/bot-typings/teamspace';
+import { Spin } from '@newcoze-arch/bot-semi';
+import { CustomError } from '@newcoze-arch/bot-error';
+import { useBotPageStore } from '@newcoze-agent-ide/space-bot/store';
+import { BotDebugChatAreaProviderAdapter } from '@newcoze-agent-ide/chat-area-provider-adapter';
 
 import s from './index.module.less';
 

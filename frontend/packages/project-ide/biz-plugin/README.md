@@ -1,10 +1,10 @@
-# @coze-project-ide/biz-plugin
+# @newcoze-project-ide/biz-plugin
 
-A plugin system package for the Coze Studio monorepo
+A plugin system package for the Newcoze monorepo
 
 ## Overview
 
-This package is part of the Coze Studio monorepo and provides plugin system functionality. It serves as a core component in the Coze ecosystem.
+This package is part of the Newcoze monorepo and provides plugin system functionality. It serves as a core component in the Newcoze ecosystem.
 
 ## Getting Started
 
@@ -15,7 +15,7 @@ Add this package to your `package.json`:
 ```json
 {
   "dependencies": {
-    "@coze-project-ide/biz-plugin": "workspace:*"
+    "@newcoze-project-ide/biz-plugin": "workspace:*"
   }
 }
 ```
@@ -29,7 +29,7 @@ rush update
 ### Usage
 
 ```typescript
-import { /* exported functions/components */ } from '@coze-project-ide/biz-plugin';
+import { /* exported functions/components */ } from '@newcoze-project-ide/biz-plugin';
 
 // Example usage
 // TODO: Add specific usage examples
@@ -37,7 +37,7 @@ import { /* exported functions/components */ } from '@coze-project-ide/biz-plugi
 
 ## Features
 
-- Core functionality for Coze Studio
+- Core functionality for Newcoze
 - TypeScript support
 - Modern ES modules
 
@@ -56,7 +56,7 @@ This package is built with:
 
 ## Contributing
 
-This package is part of the Coze Studio monorepo. Please follow the monorepo contribution guidelines.
+This package is part of the Newcoze monorepo. Please follow the monorepo contribution guidelines.
 
 ## License
 

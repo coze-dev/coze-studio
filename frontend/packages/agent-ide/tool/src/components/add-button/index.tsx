@@ -16,7 +16,7 @@
 
 import { type FC } from 'react';
 
-import { useBotDetailIsReadonly } from '@coze-studio/bot-detail-store';
+import { useBotDetailIsReadonly } from '@newcoze/bot-detail-store';
 import { IconCozEdit, IconCozPlus } from '@coze-arch/coze-design/icons';
 import { IconButton } from '@coze-arch/coze-design';
 

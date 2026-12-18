@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { ConditionType } from '@coze-arch/idl/workflow_api';
-import { I18n } from '@coze-arch/i18n';
+import { ConditionType } from '@newcoze-arch/idl/workflow_api';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozEqual,
   IconCozEqualSlash,

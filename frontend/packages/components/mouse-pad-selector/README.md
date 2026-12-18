@@ -1,4 +1,4 @@
-# @coze-common/mouse-pad-selector
+# @newcoze-common/mouse-pad-selector
 
 通用的画布模式切换组件，支持画布模式切换成鼠标或者触摸板模式
 

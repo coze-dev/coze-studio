@@ -1,10 +1,10 @@
-# @coze-foundation/local-storage
+# @newcoze-foundation/local-storage
 
 global local storage service
 
 ## Overview
 
-This package is part of the Coze Studio monorepo and provides architecture functionality. It includes hook, service.
+This package is part of the Newcoze monorepo and provides architecture functionality. It includes hook, service.
 
 ## Getting Started
 
@@ -15,7 +15,7 @@ Add this package to your `package.json`:
 ```json
 {
   "dependencies": {
-    "@coze-foundation/local-storage": "workspace:*"
+    "@newcoze-foundation/local-storage": "workspace:*"
   }
 }
 ```
@@ -29,7 +29,7 @@ rush update
 ### Usage
 
 ```typescript
-import { /* exported functions/components */ } from '@coze-foundation/local-storage';
+import { /* exported functions/components */ } from '@newcoze-foundation/local-storage';
 
 // Example usage
 // TODO: Add specific usage examples
@@ -61,7 +61,7 @@ This package is built with:
 
 ## Contributing
 
-This package is part of the Coze Studio monorepo. Please follow the monorepo contribution guidelines.
+This package is part of the Newcoze monorepo. Please follow the monorepo contribution guidelines.
 
 ## License
 

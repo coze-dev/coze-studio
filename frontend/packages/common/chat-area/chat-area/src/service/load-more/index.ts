@@ -14,11 +14,11 @@
  * limitations under the License.
  */
 
-import type ChatCore from '@coze-common/chat-core';
+import type ChatCore from '@newcoze-common/chat-core';
 import {
   compareInt64,
   getIsDiffWithinRange,
-} from '@coze-common/chat-area-utils';
+} from '@newcoze-common/chat-area-utils';
 
 import { getFakeChatCore } from '../../utils/fake-chat-core';
 import { ReportEventNames } from '../../report-events';

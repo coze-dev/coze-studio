@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { Typography } from '@coze-arch/bot-semi';
+import { Typography } from '@newcoze-arch/bot-semi';
 
 import { ImportFileTaskStatus } from '../../../datamodel';
 
@@ -53,7 +53,7 @@ export const UploadProgress: React.FC<DatasetProgressProps> = ({
                 opts: { content: text },
               },
             }}
-            style={{ color: '#4D53E8' }}
+            style={{ color: '#2B5CFF' }}
           >
             {text}
           </Typography.Text>

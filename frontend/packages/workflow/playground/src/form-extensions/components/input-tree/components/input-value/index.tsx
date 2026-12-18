@@ -20,7 +20,7 @@ import {
   useNodeTestId,
   ValueExpression,
   ViewVariableType,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import {
   ValueExpressionInput,

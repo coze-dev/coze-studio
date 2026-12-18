@@ -17,11 +17,11 @@
 import React, { useState, useRef, useEffect, useImperativeHandle } from 'react';
 
 import cls from 'classnames';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozCross } from '@coze-arch/coze-design/icons';
 import { Input } from '@coze-arch/coze-design';
-import { IconSearchInput } from '@coze-arch/bot-icons';
-import { ProductEntityType } from '@coze-arch/bot-api/product_api';
+import { IconSearchInput } from '@newcoze-arch/bot-icons';
+import { ProductEntityType } from '@newcoze-arch/bot-api/product_api';
 
 import { useSearchInputStore } from './search-input-store';
 import { RecommendPopover } from './components';

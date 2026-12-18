@@ -17,12 +17,12 @@
 import { type ReactCropperElement } from 'react-cropper';
 import { type RefObject } from 'react';
 
-import { logger } from '@coze-arch/logger';
-import { type FileItem } from '@coze-arch/bot-semi/Upload';
+import { logger } from '@newcoze-arch/logger';
+import { type FileItem } from '@newcoze-arch/bot-semi/Upload';
 import {
   type BackgroundImageDetail,
   type BackgroundImageInfo,
-} from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-api/developer_api';
 
 import { canvasPosition, computePosition, computeThemeColor } from './utils';
 import { useUploadImage } from './use-upload-image';

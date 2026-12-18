@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { useRouteConfig } from '@coze-arch/bot-hooks';
-import { type TRouteConfigGlobal } from '@coze-arch/bot-hooks';
+import { useRouteConfig } from '@newcoze-arch/bot-hooks';
+import { type TRouteConfigGlobal } from '@newcoze-arch/bot-hooks';
 
 export interface ExploreRouteType extends TRouteConfigGlobal {
   type?: 'template' | 'plugin';

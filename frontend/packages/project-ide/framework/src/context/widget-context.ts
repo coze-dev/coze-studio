@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type URI } from '@coze-project-ide/client';
+import { type URI } from '@newcoze-project-ide/client';
 
 import { type ProjectIDEServices } from '../types';
 import { type WidgetService } from '../plugins/create-preset-plugin/widget-service';

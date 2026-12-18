@@ -22,15 +22,15 @@ import type {
   FeedbackStatus,
   SetterOrDecoratorContext,
 } from '@flowgram-adapter/free-layout-editor';
-import { useNodeTestId } from '@coze-workflow/base';
-import { SeperatorType } from '@coze-data/knowledge-resource-processor-base/types';
-import { getSeperatorOptionList } from '@coze-data/knowledge-resource-processor-base/constants';
-import { I18n } from '@coze-arch/i18n';
+import { useNodeTestId } from '@newcoze-workflow/base';
+import { SeperatorType } from '@newcoze-data/knowledge-resource-processor-base/types';
+import { getSeperatorOptionList } from '@newcoze-data/knowledge-resource-processor-base/constants';
+import { I18n } from '@newcoze-arch/i18n';
 import type {
   OptionItem,
   RadioChangeEvent,
   RadioType,
-} from '@coze-arch/bot-semi/Radio';
+} from '@newcoze-arch/bot-semi/Radio';
 import { Select, Input } from '@coze-arch/coze-design';
 
 import { Radio } from '../radio';

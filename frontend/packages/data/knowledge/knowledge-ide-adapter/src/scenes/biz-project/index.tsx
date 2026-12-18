@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { BizProjectKnowledgeIDENavBar } from '@coze-data/knowledge-ide-base/features/nav-bar/biz-project';
+import { BizProjectKnowledgeIDENavBar } from '@newcoze-data/knowledge-ide-base/features/nav-bar/biz-project';
 
 import { BaseKnowledgeIDE, type BaseKnowledgeIDEProps } from '../base';
 

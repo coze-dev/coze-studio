@@ -20,13 +20,13 @@ import cs from 'classnames';
 import {
   ChatFlowRender,
   WorkflowRender,
-} from '@coze-common/chat-workflow-render';
+} from '@newcoze-common/chat-workflow-render';
 import {
   ChatArea,
   useInitStatus,
   type ComponentTypesMap,
-} from '@coze-common/chat-area';
-import { I18n } from '@coze-arch/i18n/intl';
+} from '@newcoze-common/chat-area';
+import { I18n } from '@newcoze-arch/i18n/intl';
 
 import { type StudioChatAreaProps } from '@/types/props';
 import { OpenApiSource } from '@/types/open';

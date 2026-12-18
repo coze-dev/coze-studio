@@ -20,8 +20,8 @@ import { cloneDeep } from 'lodash-es';
 import {
   type PluginAPIInfo,
   DebugExampleStatus,
-} from '@coze-arch/bot-api/plugin_develop';
-import { usePluginStore } from '@coze-studio/bot-plugin-store';
+} from '@newcoze-arch/bot-api/plugin_develop';
+import { usePluginStore } from '@newcoze/bot-plugin-store';
 
 import { addDepthAndValue } from '../../components/plugin_modal/utils';
 import { ExampleModal } from '../../components/example-modal';

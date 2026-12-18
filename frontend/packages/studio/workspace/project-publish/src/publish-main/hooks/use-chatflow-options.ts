@@ -15,9 +15,9 @@
  */
 
 import { useRequest } from 'ahooks';
-import { type CheckType, WorkflowMode } from '@coze-arch/idl/workflow_api';
-import { type DynamicParams } from '@coze-arch/bot-typings/teamspace';
-import { workflowApi } from '@coze-arch/bot-api';
+import { type CheckType, WorkflowMode } from '@newcoze-arch/idl/workflow_api';
+import { type DynamicParams } from '@newcoze-arch/bot-typings/teamspace';
+import { workflowApi } from '@newcoze-arch/bot-api';
 import { useParams } from 'react-router-dom';
 
 export interface ChatflowOptionProps {

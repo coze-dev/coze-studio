@@ -14,34 +14,34 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { useEffect, useRef, useState } from 'react';
 
 import { type AxiosResponse } from 'axios';
-import { userStoreService } from '@coze-studio/user-store';
-import { withSlardarIdButton } from '@coze-studio/bot-utils';
-import { logger } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
+import { userStoreService } from '@newcoze/user-store';
+import { withSlardarIdButton } from '@newcoze/bot-utils';
+import { logger } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   EVENT_NAMES,
   sendTeaEvent,
   type ParamsTypeDefine,
-} from '@coze-arch/bot-tea';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { UIToast, UIModal } from '@coze-arch/bot-semi';
-import { IconWarningInfo } from '@coze-arch/bot-icons';
-import { type ApiError } from '@coze-arch/bot-http';
+} from '@newcoze-arch/bot-tea';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { UIToast, UIModal } from '@newcoze-arch/bot-semi';
+import { IconWarningInfo } from '@newcoze-arch/bot-icons';
+import { type ApiError } from '@newcoze-arch/bot-http';
 import {
   type Convert2OpenAPIRequest,
   type BatchCreateAPIRequest,
   type BatchCreateAPIResponse,
   type Convert2OpenAPIResponse,
-} from '@coze-arch/bot-api/plugin_develop';
+} from '@newcoze-arch/bot-api/plugin_develop';
 import {
   SpaceType,
   type PluginMetaInfo,
-} from '@coze-arch/bot-api/developer_api';
-import { PluginDevelopApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/developer_api';
+import { PluginDevelopApi } from '@newcoze-arch/bot-api';
 
 import {
   getImportFormatType,

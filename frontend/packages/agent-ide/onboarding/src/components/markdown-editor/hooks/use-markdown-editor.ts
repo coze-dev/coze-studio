@@ -17,8 +17,8 @@
 import { useLayoutEffect, useRef, useState } from 'react';
 
 import useEventCallback from 'use-event-callback';
-import { I18n } from '@coze-arch/i18n';
-import { useDragAndPasteUpload } from '@coze-arch/bot-hooks';
+import { I18n } from '@newcoze-arch/i18n';
+import { useDragAndPasteUpload } from '@newcoze-arch/bot-hooks';
 
 import { type AsyncAction, type SyncAction } from '../type';
 import { getMarkdownImageLink } from '../helpers/get-markdown-image-link';

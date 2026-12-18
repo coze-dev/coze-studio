@@ -17,9 +17,9 @@
 import { useEffect, useState } from 'react';
 
 import { debounce } from 'lodash-es';
-import { transPricingRules } from '@coze-studio/components';
-import { logger } from '@coze-arch/logger';
-import { PluginDevelopApi } from '@coze-arch/bot-api';
+import { transPricingRules } from '@newcoze/components';
+import { logger } from '@newcoze-arch/logger';
+import { PluginDevelopApi } from '@newcoze-arch/bot-api';
 import { useService } from '@flowgram-adapter/free-layout-editor';
 import {
   WorkflowContentChangeType,

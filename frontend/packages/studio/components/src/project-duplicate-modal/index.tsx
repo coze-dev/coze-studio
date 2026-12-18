@@ -17,19 +17,19 @@
 import { useRef, useState } from 'react';
 
 import { useRequest } from 'ahooks';
-import { I18n } from '@coze-arch/i18n';
-import { extractTemplateActionCommonParams } from '@coze-arch/bot-tea/utils';
+import { I18n } from '@newcoze-arch/i18n';
+import { extractTemplateActionCommonParams } from '@newcoze-arch/bot-tea/utils';
 import {
   EVENT_NAMES,
   type ParamsTypeDefine,
   sendTeaEvent,
-} from '@coze-arch/bot-tea';
+} from '@newcoze-arch/bot-tea';
 import {
   ProductEntityType,
   type ProductInfo,
-} from '@coze-arch/bot-api/product_api';
-import { ProductApi } from '@coze-arch/bot-api';
-import { botInputLengthService } from '@coze-agent-ide/bot-input-length-limit';
+} from '@newcoze-arch/bot-api/product_api';
+import { ProductApi } from '@newcoze-arch/bot-api';
+import { botInputLengthService } from '@newcoze-agent-ide/bot-input-length-limit';
 import {
   type BaseFormProps,
   Form,

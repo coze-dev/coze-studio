@@ -23,14 +23,14 @@ import (
 
 	"gorm.io/gorm"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/conversation/common"
-	conversation "github.com/coze-dev/coze-studio/backend/crossdomain/conversation/model"
-	"github.com/coze-dev/coze-studio/backend/domain/conversation/conversation/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/conversation/conversation/internal/dal/model"
-	"github.com/coze-dev/coze-studio/backend/domain/conversation/conversation/internal/dal/query"
-	"github.com/coze-dev/coze-studio/backend/infra/idgen"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/slices"
+	"github.com/newcoze/newcoze/backend/api/model/conversation/common"
+	conversation "github.com/newcoze/newcoze/backend/crossdomain/conversation/model"
+	"github.com/newcoze/newcoze/backend/domain/conversation/conversation/entity"
+	"github.com/newcoze/newcoze/backend/domain/conversation/conversation/internal/dal/model"
+	"github.com/newcoze/newcoze/backend/domain/conversation/conversation/internal/dal/query"
+	"github.com/newcoze/newcoze/backend/infra/idgen"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/pkg/lang/slices"
 )
 
 type ConversationDAO struct {

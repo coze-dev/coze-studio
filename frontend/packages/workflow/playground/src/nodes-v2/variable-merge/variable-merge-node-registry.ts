@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type WorkflowNodeRegistry } from '@coze-workflow/nodes';
-import { StandardNodeType } from '@coze-workflow/base';
+import { type WorkflowNodeRegistry } from '@newcoze-workflow/nodes';
+import { StandardNodeType } from '@newcoze-workflow/base';
 
 import { VARIABLE_MERGE_FORM_META } from './variable-merge-form-meta';
 

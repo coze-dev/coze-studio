@@ -21,7 +21,7 @@ import {
   type RefExpressionContent,
   type InputValueVO,
   type WorkflowNodeRegistry,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import { type WorkflowVariable, WorkflowVariableFacadeService } from '../core';
 

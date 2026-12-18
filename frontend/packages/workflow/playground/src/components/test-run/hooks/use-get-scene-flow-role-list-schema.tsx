@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-import { ViewVariableType } from '@coze-workflow/base/types';
-import { reporter } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
+import { ViewVariableType } from '@newcoze-workflow/base/types';
+import { reporter } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { useGetSceneFlowRoleList } from '../../../hooks/use-get-scene-flow-params';
 

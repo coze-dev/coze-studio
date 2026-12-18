@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type BatchVO, type InputValueVO } from '@coze-workflow/base';
+import { type BatchVO, type InputValueVO } from '@newcoze-workflow/base';
 
 import type { IModelValue } from '@/typing';
 

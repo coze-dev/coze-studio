@@ -15,7 +15,7 @@
  */
 
 import { type Emitter } from 'mitt';
-import { type BackgroundImageInfo } from '@coze-arch/bot-api/developer_api';
+import { type BackgroundImageInfo } from '@newcoze-arch/bot-api/developer_api';
 
 import { type BackgroundImageStore } from '../store';
 

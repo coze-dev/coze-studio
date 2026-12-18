@@ -26,8 +26,8 @@ import (
 	"gorm.io/driver/postgres"
 	"gorm.io/gorm"
 
-	"github.com/coze-dev/coze-studio/backend/pkg/envkey"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/pkg/envkey"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
 )
 
 // BuildDSN builds a PostgreSQL DSN from POSTGRES_* environment variables.
@@ -40,7 +40,7 @@ func BuildDSN() string {
 	port := envkey.GetStringD("POSTGRES_PORT", "5432")
 	user := envkey.GetStringD("POSTGRES_USER", "postgres")
 	password := os.Getenv("POSTGRES_PASSWORD")
-	database := envkey.GetStringD("POSTGRES_DB", "opencoze")
+	database := envkey.GetStringD("POSTGRES_DB", "newcoze")
 	sslmode := envkey.GetStringD("POSTGRES_SSLMODE", "disable")
 	return fmt.Sprintf("postgres://%s:%s@%s:%s/%s?sslmode=%s",
 		url.QueryEscape(user), url.QueryEscape(password),

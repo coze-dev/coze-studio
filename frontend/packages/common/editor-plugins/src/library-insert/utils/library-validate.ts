@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { PlaygroundApi } from '@coze-arch/bot-api';
+import { PlaygroundApi } from '@newcoze-arch/bot-api';
 
 import {
   type ILibraryItem,

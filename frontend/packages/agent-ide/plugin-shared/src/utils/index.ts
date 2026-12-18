@@ -14,12 +14,12 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
-import { type PluginApi } from '@coze-arch/bot-api/developer_api';
-import IconAllActive from '@coze-common/assets/svg/icon_all_active.svg';
-import IconAll from '@coze-common/assets/svg/icon_all.svg';
-import IconAIActive from '@coze-common/assets/svg/icon_ai_active.svg';
-import IconAI from '@coze-common/assets/svg/icon_ai.svg';
+import { I18n } from '@newcoze-arch/i18n';
+import { type PluginApi } from '@newcoze-arch/bot-api/developer_api';
+import IconAllActive from '@newcoze-common/assets/svg/icon_all_active.svg';
+import IconAll from '@newcoze-common/assets/svg/icon_all.svg';
+import IconAIActive from '@newcoze-common/assets/svg/icon_ai_active.svg';
+import IconAI from '@newcoze-common/assets/svg/icon_ai.svg';
 
 export const getDefaultPluginCategory = () => ({
   active_icon_url: IconAllActive,

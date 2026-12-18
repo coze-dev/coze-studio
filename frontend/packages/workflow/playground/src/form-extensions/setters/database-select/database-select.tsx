@@ -14,10 +14,10 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Modal } from '@coze-arch/coze-design';
-import { JsonViewer } from '@coze-common/json-viewer';
-import { SelectDatabaseModal } from '@coze-data/database-v2';
+import { JsonViewer } from '@newcoze-common/json-viewer';
+import { SelectDatabaseModal } from '@newcoze-data/database-v2';
 
 import { useGlobalState } from '@/hooks';
 import { LibrarySelect } from '@/form-extensions/components/library-select';

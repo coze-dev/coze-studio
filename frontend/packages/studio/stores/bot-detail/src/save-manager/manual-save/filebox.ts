@@ -17,7 +17,7 @@
 import {
   type FileboxInfoMode,
   ItemType,
-} from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-api/developer_api';
 
 import { useBotSkillStore } from '@/store/bot-skill';
 

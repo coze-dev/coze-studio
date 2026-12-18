@@ -19,7 +19,7 @@ import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { botSkillSaveManager } from '../../../../src/save-manager/auto-save/bot-skill';
 
 // simulated dependency
-vi.mock('@coze-studio/autosave', () => {
+vi.mock('@newcoze/autosave', () => {
   const mockStartFn = vi.fn();
   const mockCloseFn = vi.fn();
 

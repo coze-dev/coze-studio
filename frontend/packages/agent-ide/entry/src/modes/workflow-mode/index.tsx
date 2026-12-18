@@ -18,27 +18,27 @@ import { type ReactNode } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
 import classNames from 'classnames';
-import { ResizableLayout } from '@coze-studio/components';
-import { usePageRuntimeStore } from '@coze-studio/bot-detail-store/page-runtime';
-import { useBotSkillStore } from '@coze-studio/bot-detail-store/bot-skill';
-import { useBotDetailIsReadonly } from '@coze-studio/bot-detail-store';
-import { I18n } from '@coze-arch/i18n';
-import { BotPageFromEnum } from '@coze-arch/bot-typings/common';
+import { ResizableLayout } from '@newcoze/components';
+import { usePageRuntimeStore } from '@newcoze/bot-detail-store/page-runtime';
+import { useBotSkillStore } from '@newcoze/bot-detail-store/bot-skill';
+import { useBotDetailIsReadonly } from '@newcoze/bot-detail-store';
+import { I18n } from '@newcoze-arch/i18n';
+import { BotPageFromEnum } from '@newcoze-arch/bot-typings/common';
 import {
   IconBotMultiLeftBtnIcon,
   IconBotMultiRightBtnIcon,
-} from '@coze-arch/bot-icons';
-import { LayoutContext, PlacementEnum } from '@coze-arch/bot-hooks';
-import { BotMode, TabStatus } from '@coze-arch/bot-api/developer_api';
-import { WorkflowConfigArea } from '@coze-agent-ide/workflow';
-import { ToolGroupKey } from '@coze-agent-ide/tool-config';
+} from '@newcoze-arch/bot-icons';
+import { LayoutContext, PlacementEnum } from '@newcoze-arch/bot-hooks';
+import { BotMode, TabStatus } from '@newcoze-arch/bot-api/developer_api';
+import { WorkflowConfigArea } from '@newcoze-agent-ide/workflow';
+import { ToolGroupKey } from '@newcoze-agent-ide/tool-config';
 import {
   GroupingContainer,
   AbilityAreaContainer,
   ToolKey,
   ToolView,
-} from '@coze-agent-ide/tool';
-import { useBotPageStore } from '@coze-agent-ide/space-bot/store';
+} from '@newcoze-agent-ide/tool';
+import { useBotPageStore } from '@newcoze-agent-ide/space-bot/store';
 import {
   DataMemory,
   settingAreaScrollId,
@@ -46,10 +46,10 @@ import {
   SheetView,
   ContentView,
   BotDebugPanel,
-} from '@coze-agent-ide/space-bot/component';
-import { OnboardingMessage } from '@coze-agent-ide/onboarding-message-adapter';
-import { BotDebugChatArea } from '@coze-agent-ide/chat-debug-area';
-import { BotConfigArea } from '@coze-agent-ide/bot-config-area-adapter';
+} from '@newcoze-agent-ide/space-bot/component';
+import { OnboardingMessage } from '@newcoze-agent-ide/onboarding-message-adapter';
+import { BotDebugChatArea } from '@newcoze-agent-ide/chat-debug-area';
+import { BotConfigArea } from '@newcoze-agent-ide/bot-config-area-adapter';
 
 import s from '../../index.module.less';
 export interface WorkflowModeProps {
@@ -65,7 +65,7 @@ export interface WorkflowModeProps {
   chatAreaReadOnly?: boolean;
 }
 
-// eslint-disable-next-line @coze-arch/max-line-per-function
+// eslint-disable-next-line @newcoze-arch/max-line-per-function
 export const WorkflowMode: React.FC<WorkflowModeProps> = ({
   rightSheetSlot,
   memoryToolSlot,

@@ -15,18 +15,18 @@
  */
 
 import { nanoid } from 'nanoid';
-import { type ILevelSegment } from '@coze-data/knowledge-stores';
-import { type DocumentChunk } from '@coze-data/knowledge-common-components/text-knowledge-editor/scenes/base';
-import { type LevelDocumentChunk } from '@coze-data/knowledge-common-components/text-knowledge-editor';
-import { I18n } from '@coze-arch/i18n';
+import { type ILevelSegment } from '@newcoze-data/knowledge-stores';
+import { type DocumentChunk } from '@newcoze-data/knowledge-common-components/text-knowledge-editor/scenes/base';
+import { type LevelDocumentChunk } from '@newcoze-data/knowledge-common-components/text-knowledge-editor';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozInfoCircle } from '@coze-arch/coze-design/icons';
 import { Tag, Tooltip, Typography } from '@coze-arch/coze-design';
-import { type OptionProps } from '@coze-arch/bot-semi/Select';
+import { type OptionProps } from '@newcoze-arch/bot-semi/Select';
 import {
   DocumentStatus,
   type DocumentInfo,
   type SliceInfo,
-} from '@coze-arch/bot-api/knowledge';
+} from '@newcoze-arch/bot-api/knowledge';
 
 import { getBasicConfig } from '@/utils/preview';
 import { getUnitType } from '@/utils';

@@ -20,8 +20,8 @@ import classnames from 'classnames';
 import {
   type ViewVariableType,
   VARIABLE_TYPE_ALIAS_MAP,
-} from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozWarningCircle } from '@coze-arch/coze-design/icons';
 
 import { OverflowTagList, type TagProps } from './overflow-tag-list';

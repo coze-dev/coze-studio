@@ -182,7 +182,7 @@ export enum ResourceBlockType {
 }
 
 export enum ResourceType {
-  CozeToken = 1,
+  NewcozeToken = 1,
   UserMessage = 2,
 }
 
@@ -191,8 +191,8 @@ export enum ResultType {
   ModelBlock = 2,
   UserBlock = 3,
   Downgrade = 4,
-  CozeAPIKeyOwnerBlock = 5,
-  /** coze token额度不足 */
+  NewcozeAPIKeyOwnerBlock = 5,
+  /** newcoze token额度不足 */
   OutOfResource = 6,
   /** 空间维度限速 */
   SpaceBlock = 7,
@@ -250,7 +250,7 @@ export enum TrafficParamValueConditionType {
 }
 
 export enum TrafficResourceType {
-  /** 火山智能体调用（coze专业版） */
+  /** 火山智能体调用（newcoze专业版） */
   VolcAgentReq = 101,
 }
 
@@ -273,8 +273,8 @@ export enum UserMessageResourceID {
 
 export enum WhitelistType {
   UnknownWhitelistType = 0,
-  /** coze白名单，如果请求渠道是coze，且用户在白名单内，跳过所有限速 */
-  Coze = 1,
+  /** newcoze白名单，如果请求渠道是newcoze，且用户在白名单内，跳过所有限速 */
+  Newcoze = 1,
 }
 
 export interface Action {
@@ -426,7 +426,7 @@ export interface CheckResourceResult {
   block_info?: ResourceBlockInfo;
 }
 
-export interface CozeBalanceDetail {
+export interface NewcozeBalanceDetail {
   /** 资源类型 */
   resource_type?: ResourceType;
   /** 余额数量 */
@@ -439,7 +439,7 @@ export interface CozeBalanceDetail {
   resource_id?: string;
 }
 
-export interface CozeBillDetail {
+export interface NewcozeBillDetail {
   /** 账单的时间戳 */
   timestamp?: Int64;
   /** 聚合账单结束时间戳 */
@@ -512,11 +512,11 @@ export interface ModelAK {
   sts?: string;
 }
 
-export interface ModelTokenToCozeToken {
-  /** 每1k输入token需要多少coze token */
-  input_token_to_coze_token?: Int64;
-  /** 每1k输出token需要多少coze token */
-  output_token_to_coze_token?: Int64;
+export interface ModelTokenToNewcozeToken {
+  /** 每1k输入token需要多少newcoze token */
+  input_token_to_newcoze_token?: Int64;
+  /** 每1k输出token需要多少newcoze token */
+  output_token_to_newcoze_token?: Int64;
 }
 
 export interface NumRange {

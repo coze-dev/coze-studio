@@ -23,11 +23,11 @@ import * as app from './app';
 
 export type Int64 = string | number;
 
-export interface CheckCozeBotPermissionReq {
+export interface CheckNewcozeBotPermissionReq {
   botID: string;
 }
 
-export interface CheckCozeBotPermissionResp {
+export interface CheckNewcozeBotPermissionResp {
   hasPermission?: boolean;
 }
 
@@ -73,15 +73,15 @@ export interface CreateAppV2Resp {
   appID?: string;
 }
 
-export interface CreateCozeBotAppReq {
+export interface CreateNewcozeBotAppReq {
   spaceID: string;
-  /** cozeBot ID */
+  /** newcozeBot ID */
   botID: string;
-  /** cozeBot 描述 */
+  /** newcozeBot 描述 */
   desc?: string;
 }
 
-export interface CreateCozeBotAppResp {
+export interface CreateNewcozeBotAppResp {
   appID?: string;
 }
 
@@ -140,7 +140,7 @@ export interface ListAppsBySpaceReq {
 export interface ListAppsBySpaceResp {
   apps?: Array<app.App>;
   total?: string;
-  cozeBotAppVisible?: boolean;
+  newcozeBotAppVisible?: boolean;
 }
 
 export interface ListAppsBySpaceV2Req {

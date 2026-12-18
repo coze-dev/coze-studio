@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { useCallback, useEffect, useRef, useState } from 'react';
 
 import { cloneDeep } from 'lodash-es';
@@ -23,9 +23,9 @@ import { useLatest } from 'ahooks';
 import {
   ViewVariableType,
   type InputVariable,
-} from '@coze-workflow/base/types';
-import { I18n } from '@coze-arch/i18n';
-import { getUploadCDNAsset } from '@coze-workflow/base-adapter';
+} from '@newcoze-workflow/base/types';
+import { I18n } from '@newcoze-arch/i18n';
+import { getUploadCDNAsset } from '@newcoze-workflow/base-adapter';
 
 import { createElement, defaultProps } from '../utils';
 import {

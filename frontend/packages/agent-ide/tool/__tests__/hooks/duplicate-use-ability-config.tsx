@@ -20,7 +20,7 @@ import {
   renderHook,
   type WrapperComponent,
 } from '@testing-library/react-hooks';
-import { ToolGroupKey } from '@coze-agent-ide/tool-config';
+import { ToolGroupKey } from '@newcoze-agent-ide/tool-config';
 
 import { useAbilityConfig } from '../../src/hooks/builtin/use-ability-config';
 import {

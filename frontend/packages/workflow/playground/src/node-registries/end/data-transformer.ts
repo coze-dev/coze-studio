@@ -16,7 +16,7 @@
 
 import { get, set } from 'lodash-es';
 import { type NodeFormContext } from '@flowgram-adapter/free-layout-editor';
-import { VariableTypeDTO } from '@coze-workflow/base';
+import { VariableTypeDTO } from '@newcoze-workflow/base';
 
 import { type FormData, type NodeDataDTO, TerminatePlan } from './types';
 

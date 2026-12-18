@@ -16,7 +16,7 @@
 
 import { cloneDeep, isObject } from 'lodash-es';
 import { type ISchema } from '@formily/react';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { ModelFormComponent } from '../../constant/model-form-component';
 import { type ModelFormComponentPropsMap } from '../../components/model-form/type';

@@ -17,7 +17,7 @@
 import { forwardRef, type Ref } from 'react';
 
 import classnames from 'classnames';
-import { type WithCustomStyle } from '@coze-workflow/base/types';
+import { type WithCustomStyle } from '@newcoze-workflow/base/types';
 import { IconHandle } from '@douyinfe/semi-icons';
 
 export const DragHandle = forwardRef<

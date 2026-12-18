@@ -41,7 +41,7 @@ export enum AppClientType {
 export enum AppType {
   Undefined = 0,
   TCE = 1,
-  CozeBot = 2,
+  NewcozeBot = 2,
 }
 
 export enum AppV2Type {
@@ -55,13 +55,13 @@ export interface App {
   spaceID?: string;
   /** 应用类型, 如 TCE */
   type?: AppType;
-  /** 空间内唯一.对于 TCE 类型的app，其 uid 为 psm；对于 coze_bot 类型的 app，其 uid 为 BotID */
+  /** 空间内唯一.对于 TCE 类型的app，其 uid 为 psm；对于 newcoze_bot 类型的 app，其 uid 为 BotID */
   uid?: string;
-  /** TCE 类型的应用默认为 PSM, 可修改；CozeBot 类型的不可修改 */
+  /** TCE 类型的应用默认为 PSM, 可修改；NewcozeBot 类型的不可修改 */
   name?: string;
   description?: string;
   ownerIDs?: Array<string>;
-  /** 头像，当前仅 cozeBot 展示使用 */
+  /** 头像，当前仅 newcozeBot 展示使用 */
   iconURL?: string;
   /** 创建人 */
   createdBy?: string;

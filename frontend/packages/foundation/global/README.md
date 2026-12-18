@@ -1,4 +1,4 @@
-# @coze-foundation/global
+# @newcoze-foundation/global
 
 > Project template for react component with storybook.
 

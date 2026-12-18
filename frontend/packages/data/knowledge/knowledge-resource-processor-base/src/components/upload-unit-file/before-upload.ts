@@ -14,11 +14,11 @@
  * limitations under the License.
  */
 
-import { DataNamespace, dataReporter } from '@coze-data/reporter';
-import { UploadStatus } from '@coze-data/knowledge-resource-processor-core';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { I18n } from '@coze-arch/i18n';
-import { type UploadProps } from '@coze-arch/bot-semi/Upload';
+import { DataNamespace, dataReporter } from '@newcoze-data/reporter';
+import { UploadStatus } from '@newcoze-data/knowledge-resource-processor-core';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { I18n } from '@newcoze-arch/i18n';
+import { type UploadProps } from '@newcoze-arch/bot-semi/Upload';
 import { Toast } from '@coze-arch/coze-design';
 
 import { getFileExtension, getUint8Array } from '../../utils';
@@ -74,7 +74,7 @@ export const getBeforeUpload: (params: {
     if (getFileExtension(fileInstance.name).toLowerCase() === 'pdf') {
       try {
         // TODO: Subsequent pdfjs calls from other locations should also be changed to asynchronous loading
-        const pdfjs = await import('@coze-arch/pdfjs-shadow');
+        const pdfjs = await import('@newcoze-arch/pdfjs-shadow');
         const { getDocument, initPdfJsWorker } = pdfjs;
 
         initPdfJsWorker();

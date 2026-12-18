@@ -15,17 +15,17 @@
  */
 
 import { useRequest } from 'ahooks';
-import { explore } from '@coze-studio/api-schema';
+import { explore } from '@newcoze/api-schema';
 import {
   PluginCard,
   type PluginCardProps,
   PluginCardSkeleton,
-} from '@coze-community/components';
-import { SearchInput, useUsageModal } from '@coze-community/components';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-community/components';
+import { SearchInput, useUsageModal } from '@newcoze-community/components';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozDocument } from '@coze-arch/coze-design/icons';
 import { TabBar, Button } from '@coze-arch/coze-design';
-import { ProductEntityType } from '@coze-arch/bot-api/product_api';
+import { ProductEntityType } from '@newcoze-arch/bot-api/product_api';
 import useUrlState from '@ahooksjs/use-url-state';
 
 import {
@@ -38,7 +38,7 @@ const { TabPanel } = TabBar;
 
 const entityTypeMap = {
   [PluginCateTab.Local]: ProductEntityType.Plugin,
-  [PluginCateTab.Coze]: ProductEntityType.SaasPlugin,
+  [PluginCateTab.Newcoze]: ProductEntityType.SaasPlugin,
 };
 
 export const PluginPage = () => {
@@ -72,10 +72,10 @@ export const PluginPage = () => {
       >
         <TabPanel tab="本地插件" itemKey={PluginCateTab.Local} />
         {enableSaaSPlugin ? (
-          <TabPanel tab="Coze插件" itemKey={PluginCateTab.Coze} />
+          <TabPanel tab="Newcoze插件" itemKey={PluginCateTab.Newcoze} />
         ) : null}
       </TabBar>
-      {tab === PluginCateTab.Coze ? (
+      {tab === PluginCateTab.Newcoze ? (
         <Button
           className="mx-[24px]"
           onClick={() => {
@@ -91,12 +91,12 @@ export const PluginPage = () => {
           icon={<IconCozDocument />}
           onClick={() => {
             window.open(
-              'https://github.com/coze-dev/coze-studio/wiki/4.-%E6%8F%92%E4%BB%B6%E9%85%8D%E7%BD%AE',
+              'https://github.com/newcoze/newcoze/wiki/4.-%E6%8F%92%E4%BB%B6%E9%85%8D%E7%BD%AE',
               '_blank',
             );
           }}
         >
-          配置 coze.cn 插件
+          配置 newcoze.com 插件
         </Button>
       )}
     </div>
@@ -110,7 +110,7 @@ export const PluginPage = () => {
             <h2 className="leading-[72px] text-[20px] m-[0] pl-[24px] pr-[24px]">
               {I18n.t('Plugins')}
             </h2>
-            {tab === PluginCateTab.Coze && (
+            {tab === PluginCateTab.Newcoze && (
               <>
                 <SearchInput border entityType={ProductEntityType.Plugin} />
                 <div className="w-[88px]" />

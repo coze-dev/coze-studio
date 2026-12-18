@@ -1307,27 +1307,27 @@ export interface GetVolcanoMaskedMobileResponse2 {
   mobile?: string;
 }
 
-export interface ImpersonateCozeUserRequest {
+export interface ImpersonateNewcozeUserRequest {
   duration_seconds?: Int64;
   scope?: Scope;
 }
 
-export interface ImpersonateCozeUserRequest2 {
+export interface ImpersonateNewcozeUserRequest2 {
   duration_seconds?: Int64;
   scope?: Scope;
 }
 
-export interface ImpersonateCozeUserResponse {
-  data?: ImpersonateCozeUserResponseData;
+export interface ImpersonateNewcozeUserResponse {
+  data?: ImpersonateNewcozeUserResponseData;
 }
 
-export interface ImpersonateCozeUserResponse2 {
+export interface ImpersonateNewcozeUserResponse2 {
   code: number;
   msg: string;
-  data?: ImpersonateCozeUserResponseData;
+  data?: ImpersonateNewcozeUserResponseData;
 }
 
-export interface ImpersonateCozeUserResponseData {
+export interface ImpersonateNewcozeUserResponseData {
   access_token: string;
   expires_in: Int64;
   token_type: string;
@@ -1383,7 +1383,7 @@ export interface InlineResponse20015 {
 export interface InlineResponse20016 {
   code: number;
   msg: string;
-  data?: ImpersonateCozeUserResponseData;
+  data?: ImpersonateNewcozeUserResponseData;
 }
 
 export interface InlineResponse20017 {

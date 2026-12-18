@@ -21,12 +21,12 @@ import {
   type ComponentTypesMap,
   useMessageBoxContext,
   useChatAreaStoreSet,
-} from '@coze-common/chat-area';
+} from '@newcoze-common/chat-area';
 import {
   ActionBarContainer,
   CopyTextMessage,
   QuoteMessage,
-} from '@coze-common/chat-answer-action';
+} from '@newcoze-common/chat-answer-action';
 
 import { useChatAppProps } from '@/components/studio-open-chat/store';
 import { useIsShowBackground } from '@/components/studio-open-chat/hooks/use-is-show-background';

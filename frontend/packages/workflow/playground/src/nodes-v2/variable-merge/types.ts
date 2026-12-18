@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type ValueExpression } from '@coze-workflow/base';
+import { type ValueExpression } from '@newcoze-workflow/base';
 
 export interface MergeGroup {
   name: string;

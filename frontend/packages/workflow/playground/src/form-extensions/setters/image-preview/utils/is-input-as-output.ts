@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { StandardNodeType } from '@coze-workflow/base';
+import { StandardNodeType } from '@newcoze-workflow/base';
 const inputAsOutputNodes = [StandardNodeType.End, StandardNodeType.Output];
 
 export const isInputAsOutput = (flowNodeType: StandardNodeType) =>

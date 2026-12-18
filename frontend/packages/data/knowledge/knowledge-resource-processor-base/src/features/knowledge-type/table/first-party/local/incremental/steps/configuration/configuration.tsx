@@ -18,16 +18,16 @@ import { useEffect, useRef, useState } from 'react';
 
 import { isEmpty } from 'lodash-es';
 import { IllustrationNoResult } from '@douyinfe/semi-illustrations';
-import { useKnowledgeParams } from '@coze-data/knowledge-stores';
+import { useKnowledgeParams } from '@newcoze-data/knowledge-stores';
 import {
   type ContentProps,
   FooterBtnStatus,
-} from '@coze-data/knowledge-resource-processor-core';
-import { KnowledgeE2e } from '@coze-data/e2e';
-import { I18n } from '@coze-arch/i18n';
-import { UIEmpty } from '@coze-arch/bot-semi';
-import { isApiError } from '@coze-arch/bot-http';
-import { DocumentSource, TableDataType } from '@coze-arch/bot-api/knowledge';
+} from '@newcoze-data/knowledge-resource-processor-core';
+import { KnowledgeE2e } from '@newcoze-data/e2e';
+import { I18n } from '@newcoze-arch/i18n';
+import { UIEmpty } from '@newcoze-arch/bot-semi';
+import { isApiError } from '@newcoze-arch/bot-http';
+import { DocumentSource, TableDataType } from '@newcoze-arch/bot-api/knowledge';
 
 import { tableSettingsToString } from '@/utils';
 import {
@@ -86,7 +86,7 @@ const TableHeader = ({ isTableStructureError }: TableHeaderProps) => (
   </>
 );
 
-// eslint-disable-next-line @coze-arch/max-line-per-function
+// eslint-disable-next-line @newcoze-arch/max-line-per-function
 export const TableConfiguration = <
   T extends UploadTableState<number> & UploadTableAction<number>,
 >(

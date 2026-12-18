@@ -54,7 +54,7 @@ export namespace CommentEditorJSONParser {
     try {
       const blocks = JSON.parse(value);
       return blocks;
-      // eslint-disable-next-line @coze-arch/use-error-in-catch -- no need to handle error
+      // eslint-disable-next-line @newcoze-arch/use-error-in-catch -- no need to handle error
     } catch (error) {
       return;
     }
@@ -65,7 +65,7 @@ export namespace CommentEditorJSONParser {
     try {
       const value = JSON.stringify(addLeafType(schema));
       return value;
-      // eslint-disable-next-line @coze-arch/use-error-in-catch -- no need to handle error
+      // eslint-disable-next-line @newcoze-arch/use-error-in-catch -- no need to handle error
     } catch (error) {
       return;
     }

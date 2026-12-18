@@ -1,4 +1,4 @@
-# @coze-studio/autosave
+# @newcoze/autosave
 
 > Project template for react component with storybook and supports publish independently.
 

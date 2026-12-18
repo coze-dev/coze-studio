@@ -77,7 +77,7 @@ export const LoadMore = ({
     return null;
   }
 
-  return <IconSpin ref={spinRef} style={{ color: '#4D53E8' }} spin />;
+  return <IconSpin ref={spinRef} style={{ color: '#2B5CFF' }} spin />;
 };
 
 LoadMore.displayName = 'LoadMore';

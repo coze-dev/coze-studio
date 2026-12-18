@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { BotMarketStatus, BotMode } from '@coze-arch/idl/developer_api';
+import { BotMarketStatus, BotMode } from '@newcoze-arch/idl/developer_api';
 
 import { useBotDetailStoreSet } from '../../src/store/index';
 import {

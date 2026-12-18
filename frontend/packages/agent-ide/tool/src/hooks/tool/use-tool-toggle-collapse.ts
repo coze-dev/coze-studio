@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type AbilityKey } from '@coze-agent-ide/tool-config';
+import { type AbilityKey } from '@newcoze-agent-ide/tool-config';
 
 import { useEvent } from '../event/use-event';
 import { EventCenterEventName } from '../../typings/scoped-events';

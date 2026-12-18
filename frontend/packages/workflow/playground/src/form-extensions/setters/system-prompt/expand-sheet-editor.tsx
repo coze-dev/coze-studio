@@ -16,27 +16,27 @@
 
 import { type FC, useMemo } from 'react';
 
-import { type ExpressionEditorTreeNode } from '@coze-workflow/components';
-import { LibraryBlockWidget } from '@coze-common/editor-plugins/library-insert';
-import { InputSlotWidget } from '@coze-common/editor-plugins/input-slot';
+import { type ExpressionEditorTreeNode } from '@newcoze-workflow/components';
+import { LibraryBlockWidget } from '@newcoze-common/editor-plugins/library-insert';
+import { InputSlotWidget } from '@newcoze-common/editor-plugins/input-slot';
 import {
   Completion,
   Validation,
   HighlightExpressionOnActive,
-} from '@coze-common/editor-plugins/expression';
-import { InsertInputSlotAction } from '@coze-common/editor-plugins/actions';
-import { ActionBar } from '@coze-common/editor-plugins/action-bar';
+} from '@newcoze-common/editor-plugins/expression';
+import { InsertInputSlotAction } from '@newcoze-common/editor-plugins/actions';
+import { ActionBar } from '@newcoze-common/editor-plugins/action-bar';
 import {
   NLPromptButton,
   NLPromptModal,
   NlPromptAction,
   NlPromptShortcut,
-} from '@coze-workflow/resources-adapter';
-import { useNodeTestId } from '@coze-workflow/base';
-import { type EditorAPI, useEditor } from '@coze-common/prompt-kit-base/editor';
-import { RecommendPannel } from '@coze-common/prompt-kit/prompt-recommend';
-import { I18n } from '@coze-arch/i18n';
-import { UIIconButton } from '@coze-arch/bot-semi';
+} from '@newcoze-workflow/resources-adapter';
+import { useNodeTestId } from '@newcoze-workflow/base';
+import { type EditorAPI, useEditor } from '@newcoze-common/prompt-kit-base/editor';
+import { RecommendPannel } from '@newcoze-common/prompt-kit/prompt-recommend';
+import { I18n } from '@newcoze-arch/i18n';
+import { UIIconButton } from '@newcoze-arch/bot-semi';
 import { IconCozCrossFill } from '@coze-arch/coze-design/icons';
 
 import { useNodeFormPanelState } from '@/hooks/use-node-side-sheet-store';

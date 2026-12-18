@@ -19,12 +19,12 @@ package impl
 import (
 	"context"
 
-	crossplugin "github.com/coze-dev/coze-studio/backend/crossdomain/plugin"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/plugin/model"
-	"github.com/coze-dev/coze-studio/backend/domain/plugin/entity"
-	plugin "github.com/coze-dev/coze-studio/backend/domain/plugin/service"
-	"github.com/coze-dev/coze-studio/backend/infra/storage"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/slices"
+	crossplugin "github.com/newcoze/newcoze/backend/crossdomain/plugin"
+	"github.com/newcoze/newcoze/backend/crossdomain/plugin/model"
+	"github.com/newcoze/newcoze/backend/domain/plugin/entity"
+	plugin "github.com/newcoze/newcoze/backend/domain/plugin/service"
+	"github.com/newcoze/newcoze/backend/infra/storage"
+	"github.com/newcoze/newcoze/backend/pkg/lang/slices"
 )
 
 var defaultSVC crossplugin.PluginService

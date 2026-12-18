@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type MessageType } from '@coze-common/chat-core';
+import { type MessageType } from '@newcoze-common/chat-core';
 
 export const MESSAGE_TYPE_VALID_IN_TEXT_LIST: Omit<MessageType[], ''> = [
   'answer',

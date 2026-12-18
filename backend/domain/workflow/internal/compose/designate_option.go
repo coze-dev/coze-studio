@@ -24,17 +24,17 @@ import (
 
 	einoCompose "github.com/cloudwego/eino/compose"
 
-	model "github.com/coze-dev/coze-studio/backend/crossdomain/workflow/model"
-	workflow2 "github.com/coze-dev/coze-studio/backend/domain/workflow"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/entity/vo"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/internal/execute"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/internal/nodes"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/internal/nodes/exit"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/internal/nodes/llm"
-	schema2 "github.com/coze-dev/coze-studio/backend/domain/workflow/internal/schema"
-	wrapPlugin "github.com/coze-dev/coze-studio/backend/domain/workflow/plugin"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
+	model "github.com/newcoze/newcoze/backend/crossdomain/workflow/model"
+	workflow2 "github.com/newcoze/newcoze/backend/domain/workflow"
+	"github.com/newcoze/newcoze/backend/domain/workflow/entity"
+	"github.com/newcoze/newcoze/backend/domain/workflow/entity/vo"
+	"github.com/newcoze/newcoze/backend/domain/workflow/internal/execute"
+	"github.com/newcoze/newcoze/backend/domain/workflow/internal/nodes"
+	"github.com/newcoze/newcoze/backend/domain/workflow/internal/nodes/exit"
+	"github.com/newcoze/newcoze/backend/domain/workflow/internal/nodes/llm"
+	schema2 "github.com/newcoze/newcoze/backend/domain/workflow/internal/schema"
+	wrapPlugin "github.com/newcoze/newcoze/backend/domain/workflow/plugin"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
 )
 
 func (r *WorkflowRunner) designateOptions(ctx context.Context) ([]einoCompose.Option, error) {

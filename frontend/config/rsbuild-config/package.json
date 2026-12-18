@@ -1,5 +1,5 @@
 {
-  "name": "@coze-arch/rsbuild-config",
+  "name": "@newcoze-arch/rsbuild-config",
   "version": "0.0.1",
   "description": "rsbuild config ",
   "license": "Apache-2.0",
@@ -13,10 +13,10 @@
     "test:cov": "npm run test -- --coverage"
   },
   "dependencies": {
-    "@coze-arch/bot-env": "workspace:*",
-    "@coze-arch/pkg-root-webpack-plugin": "workspace:*",
+    "@newcoze-arch/bot-env": "workspace:*",
+    "@newcoze-arch/pkg-root-webpack-plugin": "workspace:*",
     "@coze-arch/semi-theme-hand01": "0.0.6-alpha.346d77",
-    "@coze-common/assets": "workspace:*",
+    "@newcoze-common/assets": "workspace:*",
     "@douyinfe/semi-rspack-plugin": "2.105.2",
     "@rsbuild/core": "~1.7.6",
     "@rsbuild/plugin-less": "~1.6.4",
@@ -28,9 +28,9 @@
     "tailwindcss": "~3.4.19"
   },
   "devDependencies": {
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
-    "@coze-arch/vitest-config": "workspace:*",
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/vitest-config": "workspace:*",
     "@types/node": "^18.19.130",
     "@vitest/coverage-v8": "~3.2.7",
     "sucrase": "^3.35.1",

@@ -16,8 +16,8 @@
 
 import ReactMarkdown from 'react-markdown';
 
-import { Typography } from '@coze-arch/bot-semi';
-import { type QuerySchemaConfig } from '@coze-arch/bot-api/developer_api';
+import { Typography } from '@newcoze-arch/bot-semi';
+import { type QuerySchemaConfig } from '@newcoze-arch/bot-api/developer_api';
 
 import styles from './index.module.less';
 

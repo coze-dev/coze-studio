@@ -22,14 +22,14 @@ import {
   AbilityScope,
   TOOL_KEY_STORE_MAP,
   AGENT_SKILL_KEY_MAP,
-} from '@coze-agent-ide/tool-config';
-import { useMultiAgentStore } from '@coze-studio/bot-detail-store/multi-agent';
+} from '@newcoze-agent-ide/tool-config';
+import { useMultiAgentStore } from '@newcoze/bot-detail-store/multi-agent';
 import {
   type BotSkillAction,
   type BotSkillStore,
   useBotSkillStore,
-} from '@coze-studio/bot-detail-store/bot-skill';
-import { findTargetAgent } from '@coze-studio/bot-detail-store';
+} from '@newcoze/bot-detail-store/bot-skill';
+import { findTargetAgent } from '@newcoze/bot-detail-store';
 
 import { useAbilityStoreContext } from '../../store/use-ability-store-context';
 import { useAbilityConfig } from '../../builtin/use-ability-config';

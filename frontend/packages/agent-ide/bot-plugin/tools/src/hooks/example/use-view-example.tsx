@@ -17,14 +17,14 @@
 import { useEffect, useState, Suspense, lazy } from 'react';
 
 import { cloneDeep } from 'lodash-es';
-import { I18n } from '@coze-arch/i18n';
-import { UIModal } from '@coze-arch/bot-semi';
+import { I18n } from '@newcoze-arch/i18n';
+import { UIModal } from '@newcoze-arch/bot-semi';
 import {
   type PluginParameter,
   type DebugExample,
   type PluginAPIInfo,
   DebugExampleStatus,
-} from '@coze-arch/bot-api/plugin_develop';
+} from '@newcoze-arch/bot-api/plugin_develop';
 
 import { addDepthAndValue } from '../../components/plugin_modal/utils';
 import { setStoreExampleValue, setWorkflowExampleValue } from './utils';

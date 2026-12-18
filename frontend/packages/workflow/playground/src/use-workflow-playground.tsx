@@ -17,16 +17,16 @@
 import { useRef, useState, useMemo, useEffect } from 'react';
 
 import { isBoolean } from 'lodash-es';
-import { PUBLIC_SPACE_ID } from '@coze-workflow/base/constants';
+import { PUBLIC_SPACE_ID } from '@newcoze-workflow/base/constants';
 import {
   type GetWorkFlowProcessData,
   type GetWorkflowProcessRequest,
   OperateType,
   workflowApi,
-} from '@coze-workflow/base/api';
-import { reporter } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
-import { typeSafeJSONParse } from '@coze-arch/bot-utils';
+} from '@newcoze-workflow/base/api';
+import { reporter } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
+import { typeSafeJSONParse } from '@newcoze-arch/bot-utils';
 import { Button, Space } from '@coze-arch/coze-design';
 
 import { WorkflowPlayground } from './workflow-playground';

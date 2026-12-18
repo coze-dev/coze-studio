@@ -16,7 +16,7 @@
 
 import { useMemo } from 'react';
 
-import { type CSpan } from '@coze-devops/common-modules/query-trace';
+import { type CSpan } from '@newcoze-devops/common-modules/query-trace';
 
 import { fieldHandlers } from '../utils/field-item';
 import { type FieldCol, type FieldColConfig } from '../typings';

@@ -15,9 +15,9 @@
  */
 
 import { cloneDeep } from 'lodash-es';
-import { InputWithCountField } from '@coze-studio/components';
-import { I18n } from '@coze-arch/i18n';
-import { safeJSONParse } from '@coze-arch/bot-utils';
+import { InputWithCountField } from '@newcoze/components';
+import { I18n } from '@newcoze-arch/i18n';
+import { safeJSONParse } from '@newcoze-arch/bot-utils';
 import {
   Col,
   Form,
@@ -29,16 +29,16 @@ import {
   UIInput,
   useFormApi,
   withField,
-} from '@coze-arch/bot-semi';
-import { type commonParamSchema } from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-semi';
+import { type commonParamSchema } from '@newcoze-arch/bot-api/developer_api';
 import {
   type OauthTccOpt,
   authOptionsPlaceholder,
   extInfoText,
   locationOption,
-} from '@coze-studio/plugin-shared';
-import { IconAdd, IconDeleteOutline } from '@coze-arch/bot-icons';
-import { InfoPopover } from '@coze-agent-ide/bot-plugin-tools/infoPopover';
+} from '@newcoze/plugin-shared';
+import { IconAdd, IconDeleteOutline } from '@newcoze-arch/bot-icons';
+import { InfoPopover } from '@newcoze-agent-ide/bot-plugin-tools/infoPopover';
 
 import { type AuthOption, findAuthTypeItem, formRuleList } from './utils';
 import { type ConfirmFormProps } from './interface';

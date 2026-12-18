@@ -1,4 +1,4 @@
-# @coze-agent-ide/memory-tool-pane
+# @newcoze-agent-ide/memory-tool-pane
 
 > Project template for react component with storybook.
 

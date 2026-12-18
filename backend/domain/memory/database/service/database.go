@@ -19,11 +19,11 @@ package service
 import (
 	"context"
 
-	database "github.com/coze-dev/coze-studio/backend/crossdomain/database/model"
+	database "github.com/newcoze/newcoze/backend/crossdomain/database/model"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/data/database/table"
-	"github.com/coze-dev/coze-studio/backend/api/model/data/knowledge"
-	"github.com/coze-dev/coze-studio/backend/domain/memory/database/entity"
+	"github.com/newcoze/newcoze/backend/api/model/data/database/table"
+	"github.com/newcoze/newcoze/backend/api/model/data/knowledge"
+	"github.com/newcoze/newcoze/backend/domain/memory/database/entity"
 )
 
 //go:generate mockgen -destination  ../../../../internal/mock/domain/memory/database/database_mock.go  --package database  -source database.go

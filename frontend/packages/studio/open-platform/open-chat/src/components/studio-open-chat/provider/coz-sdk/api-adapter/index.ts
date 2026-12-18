@@ -25,7 +25,7 @@ export {
 } from './use-common-hooks';
 
 export {
-  messageConverterToCoze,
+  messageConverterToNewcoze,
   MessageParser,
   messageConverterToSdk,
 } from './message';

@@ -21,14 +21,14 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/coze-dev/coze-studio/backend/infra/imagex"
-	"github.com/coze-dev/coze-studio/backend/infra/storage"
-	"github.com/coze-dev/coze-studio/backend/infra/storage/impl/localfs"
-	"github.com/coze-dev/coze-studio/backend/infra/storage/impl/minio"
-	"github.com/coze-dev/coze-studio/backend/infra/storage/impl/s3"
-	"github.com/coze-dev/coze-studio/backend/infra/storage/impl/tos"
-	"github.com/coze-dev/coze-studio/backend/pkg/envkey"
-	"github.com/coze-dev/coze-studio/backend/types/consts"
+	"github.com/newcoze/newcoze/backend/infra/imagex"
+	"github.com/newcoze/newcoze/backend/infra/storage"
+	"github.com/newcoze/newcoze/backend/infra/storage/impl/localfs"
+	"github.com/newcoze/newcoze/backend/infra/storage/impl/minio"
+	"github.com/newcoze/newcoze/backend/infra/storage/impl/s3"
+	"github.com/newcoze/newcoze/backend/infra/storage/impl/tos"
+	"github.com/newcoze/newcoze/backend/pkg/envkey"
+	"github.com/newcoze/newcoze/backend/types/consts"
 )
 
 type Storage = storage.Storage

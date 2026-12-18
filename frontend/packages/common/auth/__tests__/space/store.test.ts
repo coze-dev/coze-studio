@@ -16,7 +16,7 @@
 
 import { describe, it, expect, beforeEach, vi } from 'vitest';
 import { renderHook, act } from '@testing-library/react-hooks';
-import { SpaceRoleType } from '@coze-arch/idl/developer_api';
+import { SpaceRoleType } from '@newcoze-arch/idl/developer_api';
 
 // simulated global variable
 vi.stubGlobal('IS_DEV_MODE', true);

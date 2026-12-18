@@ -15,8 +15,8 @@
  */
 
 import { IconCozPlayCircle } from '@coze-arch/coze-design/icons';
-import { Typography } from '@coze-arch/bot-semi';
-import { I18n } from '@coze-arch/i18n';
+import { Typography } from '@newcoze-arch/bot-semi';
+import { I18n } from '@newcoze-arch/i18n';
 
 const { Title, Text } = Typography;
 

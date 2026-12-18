@@ -21,17 +21,17 @@ import { useShallow } from 'zustand/react/shallow';
 import {
   DotStatus,
   useGenerateImageStore,
-} from '@coze-studio/bot-detail-store';
-import { type FileItem } from '@coze-arch/bot-semi/Upload';
-import { type Upload } from '@coze-arch/bot-semi';
-import { type BackgroundImageInfo } from '@coze-arch/bot-api/developer_api';
-import { AuditErrorMessage } from '@coze-studio/bot-audit-adapter';
+} from '@newcoze/bot-detail-store';
+import { type FileItem } from '@newcoze-arch/bot-semi/Upload';
+import { type Upload } from '@newcoze-arch/bot-semi';
+import { type BackgroundImageInfo } from '@newcoze-arch/bot-api/developer_api';
+import { AuditErrorMessage } from '@newcoze/bot-audit-adapter';
 import {
   getInitBackground,
   UploadMode,
   useBackgroundContent,
   useSubmitCroppedImage,
-} from '@coze-agent-ide/chat-background-shared';
+} from '@newcoze-agent-ide/chat-background-shared';
 
 import CropperUpload, { type CropperUploadProps } from './cropper-upload';
 import { CropperFooter } from './cropper-footer';

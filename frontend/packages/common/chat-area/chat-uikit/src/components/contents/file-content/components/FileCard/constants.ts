@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { FileTypeEnum } from '@coze-common/chat-core/shared/const';
+import { FileTypeEnum } from '@newcoze-common/chat-core/shared/const';
 
 import EXCELSuccess from '../../../../../assets/file/xlsx-success.svg';
 import EXCELFail from '../../../../../assets/file/xlsx-fail.svg';

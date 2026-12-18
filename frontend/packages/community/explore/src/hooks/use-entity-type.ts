@@ -17,8 +17,8 @@
 import { useState } from 'react';
 
 import queryString from 'query-string';
-import { useLoggedIn } from '@coze-arch/bot-hooks';
-import { ProductEntityType } from '@coze-arch/bot-api/product_api';
+import { useLoggedIn } from '@newcoze-arch/bot-hooks';
+import { ProductEntityType } from '@newcoze-arch/bot-api/product_api';
 
 import { type ValidEntityType } from '../pages/search/type';
 import { getAllowEntitySortList } from '../pages/search/config';

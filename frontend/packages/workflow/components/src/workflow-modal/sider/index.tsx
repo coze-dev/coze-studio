@@ -16,7 +16,7 @@
 
 import React, { forwardRef, useContext } from 'react';
 
-import { UICompositionModalSider } from '@coze-arch/bot-semi';
+import { UICompositionModalSider } from '@newcoze-arch/bot-semi';
 
 import WorkflowModalContext from '../workflow-modal-context';
 import { type WorkFlowModalModeProps } from '../type';

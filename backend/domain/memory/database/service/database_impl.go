@@ -33,31 +33,31 @@ import (
 	"github.com/tealeg/xlsx/v3"
 	"gorm.io/gorm"
 
-	"github.com/coze-dev/coze-studio/backend/infra/cache"
+	"github.com/newcoze/newcoze/backend/infra/cache"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/app/bot_common"
-	"github.com/coze-dev/coze-studio/backend/api/model/data/database/table"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/database/model"
-	database "github.com/coze-dev/coze-studio/backend/crossdomain/database/model"
-	crossvariables "github.com/coze-dev/coze-studio/backend/crossdomain/variables"
-	entity2 "github.com/coze-dev/coze-studio/backend/domain/memory/database/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/memory/database/internal/convertor"
-	"github.com/coze-dev/coze-studio/backend/domain/memory/database/internal/dal/query"
-	"github.com/coze-dev/coze-studio/backend/domain/memory/database/internal/physicaltable"
-	"github.com/coze-dev/coze-studio/backend/domain/memory/database/internal/sheet"
-	"github.com/coze-dev/coze-studio/backend/domain/memory/database/repository"
-	"github.com/coze-dev/coze-studio/backend/infra/idgen"
-	"github.com/coze-dev/coze-studio/backend/infra/rdb"
-	entity3 "github.com/coze-dev/coze-studio/backend/infra/rdb/entity"
-	"github.com/coze-dev/coze-studio/backend/infra/sqlparser"
-	sqlparsercontract "github.com/coze-dev/coze-studio/backend/infra/sqlparser"
-	"github.com/coze-dev/coze-studio/backend/infra/storage"
-	"github.com/coze-dev/coze-studio/backend/pkg/errorx"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/slices"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
-	"github.com/coze-dev/coze-studio/backend/types/consts"
-	"github.com/coze-dev/coze-studio/backend/types/errno"
+	"github.com/newcoze/newcoze/backend/api/model/app/bot_common"
+	"github.com/newcoze/newcoze/backend/api/model/data/database/table"
+	"github.com/newcoze/newcoze/backend/crossdomain/database/model"
+	database "github.com/newcoze/newcoze/backend/crossdomain/database/model"
+	crossvariables "github.com/newcoze/newcoze/backend/crossdomain/variables"
+	entity2 "github.com/newcoze/newcoze/backend/domain/memory/database/entity"
+	"github.com/newcoze/newcoze/backend/domain/memory/database/internal/convertor"
+	"github.com/newcoze/newcoze/backend/domain/memory/database/internal/dal/query"
+	"github.com/newcoze/newcoze/backend/domain/memory/database/internal/physicaltable"
+	"github.com/newcoze/newcoze/backend/domain/memory/database/internal/sheet"
+	"github.com/newcoze/newcoze/backend/domain/memory/database/repository"
+	"github.com/newcoze/newcoze/backend/infra/idgen"
+	"github.com/newcoze/newcoze/backend/infra/rdb"
+	entity3 "github.com/newcoze/newcoze/backend/infra/rdb/entity"
+	"github.com/newcoze/newcoze/backend/infra/sqlparser"
+	sqlparsercontract "github.com/newcoze/newcoze/backend/infra/sqlparser"
+	"github.com/newcoze/newcoze/backend/infra/storage"
+	"github.com/newcoze/newcoze/backend/pkg/errorx"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/pkg/lang/slices"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/types/consts"
+	"github.com/newcoze/newcoze/backend/types/errno"
 )
 
 type databaseService struct {
@@ -517,7 +517,7 @@ func (d databaseService) AddDatabaseRecord(ctx context.Context, req *AddDatabase
 	for index, recordMap := range req.Records {
 		convertedRecord := make(map[string]interface{})
 
-		cid := consts.CozeConnectorID
+		cid := consts.NewcozeConnectorID
 		if req.ConnectorID != nil {
 			cid = *req.ConnectorID
 		}
@@ -1098,7 +1098,7 @@ func (d databaseService) executeCustomSQL(ctx context.Context, req *ExecuteSQLRe
 	}
 	insertResult := make([]map[string]interface{}, 0)
 	if operation == sqlparsercontract.OperationTypeInsert {
-		cid := consts.CozeConnectorID
+		cid := consts.NewcozeConnectorID
 		if req.ConnectorID != nil {
 			cid = *req.ConnectorID
 		}
@@ -1276,7 +1276,7 @@ func (d databaseService) executeInsertSQL(ctx context.Context, req *ExecuteSQLRe
 	for index, upsertRow := range req.UpsertRows {
 		rowData := make(map[string]interface{})
 
-		cid := consts.CozeConnectorID
+		cid := consts.NewcozeConnectorID
 		if req.ConnectorID != nil {
 			cid = *req.ConnectorID
 		}

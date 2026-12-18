@@ -16,8 +16,8 @@
 
 import { useMemo, useState } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
-import { Typography } from '@coze-arch/bot-semi';
+import { I18n } from '@newcoze-arch/i18n';
+import { Typography } from '@newcoze-arch/bot-semi';
 
 import { generateStrAvoidEscape } from '../utils/generate-str-avoid-escape';
 

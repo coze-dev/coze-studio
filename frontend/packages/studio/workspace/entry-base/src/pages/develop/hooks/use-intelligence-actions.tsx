@@ -17,14 +17,14 @@
 import { useNavigate } from 'react-router-dom';
 import { type SetStateAction, type Dispatch, type ReactNode } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   type DeleteIntelligenceParam,
   useCreateProjectModal,
   useDeleteIntelligence,
   type CreateProjectHookProps,
-} from '@coze-studio/project-entity-adapter';
-import { cozeMitt } from '@coze-common/coze-mitt';
+} from '@newcoze/project-entity-adapter';
+import { newcozeMitt } from '@newcoze-common/newcoze-mitt';
 import { Toast } from '@coze-arch/coze-design';
 
 import { type DraftIntelligenceList } from '../type';
@@ -85,7 +85,7 @@ export const useIntelligenceActions = ({
       content: I18n.t('project_ide_toast_delete_success'),
       showClose: false,
     });
-    cozeMitt.emit('refreshFavList', { id: mutateDeleteId, numDelta: -1 });
+    newcozeMitt.emit('refreshFavList', { id: mutateDeleteId, numDelta: -1 });
     mutateList(prev =>
       prev
         ? {

@@ -30,7 +30,7 @@ import (
 	"github.com/cloudwego/hertz/pkg/app/server"
 	"github.com/cloudwego/hertz/pkg/common/ut"
 
-	"github.com/coze-dev/coze-studio/backend/infra/storage"
+	"github.com/newcoze/newcoze/backend/infra/storage"
 )
 
 func TestLocalFSStorageLifecycle(t *testing.T) {

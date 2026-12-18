@@ -26,10 +26,10 @@ import React, {
 import isNumber from 'lodash-es/isNumber';
 import cs from 'classnames';
 import { useReactive } from 'ahooks';
-import { type TooltipProps } from '@coze-arch/bot-semi/Tooltip';
-import { type PopoverProps } from '@coze-arch/bot-semi/Popover';
-import { type InputProps } from '@coze-arch/bot-semi/Input';
-import { Input, Popover, Tooltip } from '@coze-arch/bot-semi';
+import { type TooltipProps } from '@newcoze-arch/bot-semi/Tooltip';
+import { type PopoverProps } from '@newcoze-arch/bot-semi/Popover';
+import { type InputProps } from '@newcoze-arch/bot-semi/Input';
+import { Input, Popover, Tooltip } from '@newcoze-arch/bot-semi';
 
 import s from './index.module.less';
 

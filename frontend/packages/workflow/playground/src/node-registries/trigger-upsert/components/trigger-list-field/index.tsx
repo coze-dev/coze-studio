@@ -19,9 +19,9 @@ import { useCallback, useState } from 'react';
 import dayjs from 'dayjs';
 import classnames from 'classnames';
 import { useLatest } from 'ahooks';
-import { cronJobTranslator } from '@coze-workflow/components';
-import { workflowApi, TriggerSetType } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+import { cronJobTranslator } from '@newcoze-workflow/components';
+import { workflowApi, TriggerSetType } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozIllusEmpty,
   IconCozIllusEmptyDark,

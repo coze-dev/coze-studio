@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type ConditionLogic, useNodeTestId } from '@coze-workflow/base';
+import { type ConditionLogic, useNodeTestId } from '@newcoze-workflow/base';
 
 import { withField, useField, type FieldProps } from '@/form';
 import {

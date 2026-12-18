@@ -1,5 +1,5 @@
 {
-  "name": "@coze-arch/eslint-config",
+  "name": "@newcoze-arch/eslint-config",
   "version": "0.0.1",
   "author": "fanwenjie.fe@bytedance.com",
   "maintainers": [],
@@ -35,8 +35,8 @@
     "@babel/plugin-syntax-jsx": "~7.29.17",
     "@babel/preset-env": "~7.29.20",
     "@babel/preset-react": "~7.29.17",
-    "@coze-arch/eslint-plugin": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/eslint-plugin": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
     "@eslint/compat": "~1.4.1",
     "@eslint/eslintrc": "~3.3.7",
     "@rushstack/eslint-config": "~3.7.1",

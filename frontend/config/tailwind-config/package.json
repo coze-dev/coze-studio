@@ -1,11 +1,11 @@
 {
-  "name": "@coze-arch/tailwind-config",
+  "name": "@newcoze-arch/tailwind-config",
   "version": "0.0.1",
   "author": "huangjian@bytedance.com",
   "maintainers": [],
   "exports": {
     ".": "./src/index.js",
-    "./coze": "./src/coze.js",
+    "./newcoze": "./src/newcoze.js",
     "./util": "./src/util.js",
     "./design-token": "./src/design-token.ts"
   },
@@ -18,7 +18,7 @@
     "test:cov": "exit"
   },
   "dependencies": {
-    "@coze-arch/monorepo-kits": "workspace:*",
+    "@newcoze-arch/monorepo-kits": "workspace:*",
     "@tailwindcss/forms": "^0.5.11",
     "@tailwindcss/nesting": "latest",
     "autoprefixer": "^10.7.1",
@@ -28,8 +28,8 @@
     "tailwindcss": "~3.4.19"
   },
   "devDependencies": {
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
     "@types/node": "^18.19.130"
   }
 }

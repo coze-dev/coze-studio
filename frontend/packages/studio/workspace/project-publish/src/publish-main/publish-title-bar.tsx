@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { useNavigate, useParams } from 'react-router-dom';
 import { Helmet } from 'react-helmet';
 import { useState } from 'react';
@@ -25,8 +25,8 @@ import {
   ConnectorClassification,
   type ConnectorPublishConfig,
   type GetPublishRecordDetailRequest,
-} from '@coze-arch/idl/intelligence_api';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-arch/idl/intelligence_api';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozArrowLeft } from '@coze-arch/coze-design/icons';
 import {
   Banner,
@@ -35,8 +35,8 @@ import {
   Toast,
   useFormApi,
 } from '@coze-arch/coze-design';
-import { type DynamicParams } from '@coze-arch/bot-typings/teamspace';
-import { intelligenceApi } from '@coze-arch/bot-api';
+import { type DynamicParams } from '@newcoze-arch/bot-typings/teamspace';
+import { intelligenceApi } from '@newcoze-arch/bot-api';
 
 import { isPublishFinish } from '../utils/is-publish-finish';
 import { MIN_PUBLISH_HEADER_HEIGHT } from '../utils/constants';

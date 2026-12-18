@@ -14,16 +14,16 @@
  * limitations under the License.
  */
 
-import { type CustomComponent } from '@coze-common/chat-area';
+import { type CustomComponent } from '@newcoze-common/chat-area';
 
 import { useMessageGroupFooterInfo } from './use-message-group-footer-info';
 export const UIKitMessageGroupFooterPlugin: CustomComponent['MessageGroupFooter'] =
   ({ messageGroup }) => {
     const { isLatest } = messageGroup;
-    const { isShowFeedbackInLastGroup, cozeApiMessageId } =
+    const { isShowFeedbackInLastGroup, newcozeApiMessageId } =
       useMessageGroupFooterInfo(messageGroup);
 
-    if (!isLatest || !isShowFeedbackInLastGroup || !cozeApiMessageId) {
+    if (!isLatest || !isShowFeedbackInLastGroup || !newcozeApiMessageId) {
       return null;
     }
     return <div className="ml-[24px] mr-[24px]"></div>;

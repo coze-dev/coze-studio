@@ -22,7 +22,7 @@ import {
   FlowNodeFormData,
   type FormModelV2,
 } from '@flowgram-adapter/free-layout-editor';
-import { ValueExpression, WorkflowMode } from '@coze-workflow/base';
+import { ValueExpression, WorkflowMode } from '@newcoze-workflow/base';
 
 import { CONVERSATION_NAME } from './constants';
 

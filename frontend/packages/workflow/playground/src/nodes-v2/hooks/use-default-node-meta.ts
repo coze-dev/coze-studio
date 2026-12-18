@@ -20,7 +20,7 @@ import {
   useEntityFromContext,
   type FlowNodeEntity,
 } from '@flowgram-adapter/free-layout-editor';
-import { type StandardNodeType } from '@coze-workflow/base';
+import { type StandardNodeType } from '@newcoze-workflow/base';
 
 import { WorkflowPlaygroundContext } from '@/workflow-playground-context';
 export function useDefaultNodeMeta() {

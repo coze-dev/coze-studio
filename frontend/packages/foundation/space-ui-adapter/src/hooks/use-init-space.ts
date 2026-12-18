@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { useInitSpace as useBaseInitSpace } from '@coze-foundation/space-ui-base';
-import { useSpaceStore } from '@coze-foundation/space-store';
+import { useInitSpace as useBaseInitSpace } from '@newcoze-foundation/space-ui-base';
+import { useSpaceStore } from '@newcoze-foundation/space-store';
 
 export const useInitSpace = (spaceId?: string) =>
   useBaseInitSpace({

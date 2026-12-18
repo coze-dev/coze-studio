@@ -23,8 +23,8 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	sqlparsercontract "github.com/coze-dev/coze-studio/backend/infra/sqlparser"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
+	sqlparsercontract "github.com/newcoze/newcoze/backend/infra/sqlparser"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
 )
 
 func TestPostgresSQLParser_GetSQLOperation(t *testing.T) {

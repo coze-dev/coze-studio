@@ -1,4 +1,4 @@
-# @coze-studio/premium-store-adapter
+# @newcoze/premium-store-adapter
 
 > Project template for react component with storybook.
 

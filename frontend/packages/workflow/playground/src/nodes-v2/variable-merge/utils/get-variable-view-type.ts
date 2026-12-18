@@ -19,7 +19,7 @@ import {
   type WorkflowVariableService,
   variableUtils,
   type ValueExpression,
-} from '@coze-workflow/variable';
+} from '@newcoze-workflow/variable';
 
 /**
  * Get variable type

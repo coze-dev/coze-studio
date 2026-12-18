@@ -15,7 +15,7 @@
  */
 
 import { useDeepCompareEffect } from 'ahooks';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { useScrollToError } from '../execute-result/execute-result-side-sheet/hooks/use-scroll-to-error';
 import { useNodeErrorList } from '../execute-result/execute-result-side-sheet/hooks/use-node-error-list';

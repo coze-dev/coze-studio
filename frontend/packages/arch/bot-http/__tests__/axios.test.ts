@@ -16,7 +16,7 @@
 
 import MockAdapter from 'axios-mock-adapter';
 import { AxiosError, isAxiosError } from 'axios';
-import { redirect } from '@coze-arch/web-context';
+import { redirect } from '@newcoze-arch/web-context';
 
 import { emitAPIErrorEvent } from '../src/eventbus';
 import { axiosInstance } from '../src/axios'; // your import path
@@ -25,7 +25,7 @@ import { ApiError, reportHttpError, ReportEventNames } from '../src/api-error';
 // This sets the mock adapter on the default instance
 const mock = new MockAdapter(axiosInstance);
 
-vi.mock('@coze-arch/logger', () => ({
+vi.mock('@newcoze-arch/logger', () => ({
   logger: {
     info: vi.fn(),
     persist: {
@@ -39,7 +39,7 @@ vi.mock('../src/eventbus', () => ({
   APIErrorEvent: {
     UNAUTHORIZED: 'unauthorized',
     COUNTRY_RESTRICTED: 'countryRestricted',
-    COZE_TOKEN_INSUFFICIENT: 'cozeTokenInsufficient',
+    NEWCOZE_TOKEN_INSUFFICIENT: 'newcozeTokenInsufficient',
   },
 }));
 vi.mock('../src/api-error', async () => {
@@ -51,7 +51,7 @@ vi.mock('../src/api-error', async () => {
   };
 });
 
-vi.mock('@coze-arch/web-context', () => ({
+vi.mock('@newcoze-arch/web-context', () => ({
   redirect: vi.fn(),
 }));
 
@@ -125,14 +125,14 @@ describe('axiosInstance', () => {
     );
 
     mock.onGet('/users4').reply(200, {
-      // 702082020 => COZE_TOKEN_INSUFFICIENT
+      // 702082020 => NEWCOZE_TOKEN_INSUFFICIENT
       code: 702082020,
       msg: 'fake error',
     });
 
     await expect(axiosInstance.get('/users4')).rejects.toThrow(ApiError);
     expect(emitAPIErrorEvent).toBeCalledWith(
-      'cozeTokenInsufficient',
+      'newcozeTokenInsufficient',
       expect.any(ApiError),
     );
     expect(reportHttpError).toBeCalledWith(
@@ -141,14 +141,14 @@ describe('axiosInstance', () => {
     );
 
     mock.onGet('/users5').reply(200, {
-      // 702095072 => COZE_TOKEN_INSUFFICIENT
+      // 702095072 => NEWCOZE_TOKEN_INSUFFICIENT
       code: 702095072,
       msg: 'fake error',
     });
 
     await expect(axiosInstance.get('/users5')).rejects.toThrow(ApiError);
     expect(emitAPIErrorEvent).toBeCalledWith(
-      'cozeTokenInsufficient',
+      'newcozeTokenInsufficient',
       expect.any(ApiError),
     );
     expect(reportHttpError).toBeCalledWith(

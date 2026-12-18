@@ -1,4 +1,4 @@
-# @coze-common/chat-area-plugins-chat-shortcuts
+# @newcoze-common/chat-area-plugins-chat-shortcuts
 
 chat-area插件，用于配置bot相关的快捷指令
 

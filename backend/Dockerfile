@@ -18,7 +18,7 @@ RUN go mod download
 COPY backend/ ./
 
 # Build the Go application
-RUN go build -ldflags="-s -w" -o /app/opencoze main.go
+RUN go build -ldflags="-s -w" -o /app/newcoze main.go
 
 
 # Stage 2: Final image
@@ -53,7 +53,7 @@ RUN apk add --no-cache --virtual .python-build-deps build-base py3-pip git && \
 
 
 # Copy the built Go binary from the builder stage
-COPY --from=builder /app/opencoze /app/opencoze
+COPY --from=builder /app/newcoze /app/newcoze
 
 # Copy Python application scripts
 COPY backend/infra/document/parser/impl/builtin/parse_pdf.py /app/parse_pdf.py
@@ -82,4 +82,4 @@ EXPOSE 8888
 
 ENV SSL_CERT_FILE=/etc/ssl/certs/ca-certificates.crt
 
-CMD ["/app/opencoze"]
+CMD ["/app/newcoze"]

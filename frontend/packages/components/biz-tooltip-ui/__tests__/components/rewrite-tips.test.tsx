@@ -22,7 +22,7 @@ import '@testing-library/jest-dom';
 import { RewriteTips } from '../../src/components/setting-tips/rewrite-tips';
 
 // Mock I18n.t function
-vi.mock('@coze-arch/i18n', () => ({
+vi.mock('@newcoze-arch/i18n', () => ({
   I18n: {
     t: (key: string) => key,
   },

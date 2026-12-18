@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { type ColumnProps } from '@coze-arch/coze-design';
-import { type PersonalAccessToken } from '@coze-arch/bot-api/pat_permission_api';
+import { type PersonalAccessToken } from '@newcoze-arch/bot-api/pat_permission_api';
 
 import { getExpirationTime } from '@/utils/time';
 

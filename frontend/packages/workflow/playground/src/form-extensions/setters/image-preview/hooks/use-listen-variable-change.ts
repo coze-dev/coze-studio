@@ -18,7 +18,7 @@ import { useEffect } from 'react';
 
 import { useService } from '@flowgram-adapter/free-layout-editor';
 import { DisposableCollection } from '@flowgram-adapter/common';
-import { WorkflowVariableFacadeService } from '@coze-workflow/variable';
+import { WorkflowVariableFacadeService } from '@newcoze-workflow/variable';
 
 export const useListenVariableChange = ({ variablePathList, callback }) => {
   const facadeService: WorkflowVariableFacadeService = useService(

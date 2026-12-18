@@ -18,7 +18,7 @@
 import type React from 'react';
 import { useRef, useEffect } from 'react';
 
-import { MenuService, useIDEService } from '@coze-project-ide/client';
+import { MenuService, useIDEService } from '@newcoze-project-ide/client';
 
 import { createUniqId } from '../../utils';
 import { type ResourceType, type RightPanelConfigType } from '../../type';

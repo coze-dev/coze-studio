@@ -17,8 +17,8 @@
 import { useState, type FC } from 'react';
 
 import { isNumber } from 'lodash-es';
-import { I18n } from '@coze-arch/i18n';
-import { Button } from '@coze-arch/bot-semi';
+import { I18n } from '@newcoze-arch/i18n';
+import { Button } from '@newcoze-arch/bot-semi';
 
 import { Step } from '../../types';
 import { useStepStore } from '../../store/step';

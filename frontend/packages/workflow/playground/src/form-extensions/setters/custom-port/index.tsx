@@ -16,7 +16,7 @@
 
 import { type CSSProperties } from 'react';
 
-import { useNodeTestId } from '@coze-workflow/base';
+import { useNodeTestId } from '@newcoze-workflow/base';
 import type {
   SetterComponentProps,
   SetterExtension,

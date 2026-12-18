@@ -21,7 +21,7 @@ import { Space, Typography, CozAvatar } from '@coze-arch/coze-design';
 import {
   PublishStatus,
   type ResourceInfo,
-} from '@coze-arch/bot-api/plugin_develop';
+} from '@newcoze-arch/bot-api/plugin_develop';
 
 export const BaseLibraryItem: React.FC<{
   resourceInfo: ResourceInfo;

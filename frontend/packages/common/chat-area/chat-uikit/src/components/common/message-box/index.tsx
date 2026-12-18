@@ -16,7 +16,7 @@
 
 import { type FC } from 'react';
 
-import { Layout } from '@coze-common/chat-uikit-shared';
+import { Layout } from '@newcoze-common/chat-uikit-shared';
 
 import { ContentBox } from '../content-box';
 import {

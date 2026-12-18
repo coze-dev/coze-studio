@@ -17,10 +17,10 @@
 import { useEffect } from 'react';
 
 import { useRequest } from 'ahooks';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { I18n } from '@coze-arch/i18n';
-import { KnowledgeApi } from '@coze-arch/bot-api';
-import { DataNamespace, dataReporter } from '@coze-data/reporter';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { I18n } from '@newcoze-arch/i18n';
+import { KnowledgeApi } from '@newcoze-arch/bot-api';
+import { DataNamespace, dataReporter } from '@newcoze-data/reporter';
 import { Loading } from '@coze-arch/coze-design';
 
 import styles from './index.module.less';

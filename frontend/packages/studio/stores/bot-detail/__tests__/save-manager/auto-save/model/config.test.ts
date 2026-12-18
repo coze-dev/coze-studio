@@ -15,7 +15,7 @@
  */
 
 import { describe, it, expect, vi, type Mock } from 'vitest';
-import { DebounceTime } from '@coze-studio/autosave';
+import { DebounceTime } from '@newcoze/autosave';
 
 import { useModelStore } from '../../../../src/store/model';
 import { ItemType } from '../../../../src/save-manager/types';

@@ -15,8 +15,8 @@
  */
 
 import classNames from 'classnames';
-import { useKnowledgeParams } from '@coze-data/knowledge-stores';
-import { I18n } from '@coze-arch/i18n';
+import { useKnowledgeParams } from '@newcoze-data/knowledge-stores';
+import { I18n } from '@newcoze-arch/i18n';
 import { TabBar, TabPane } from '@coze-arch/coze-design';
 
 import { VariablesValue } from './variables-value';

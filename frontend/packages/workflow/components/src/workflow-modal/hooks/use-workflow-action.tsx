@@ -14,28 +14,28 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { useNavigate, useParams } from 'react-router-dom';
 import { useContext, useEffect } from 'react';
 
 import { isBoolean } from 'lodash-es';
 import { type WorkflowNodeJSON } from '@flowgram-adapter/free-layout-editor';
 import {
-  useCozeProRightsStore,
-  getIsCozePro,
-} from '@coze-workflow/resources-adapter';
+  useNewcozeProRightsStore,
+  getIsNewcozePro,
+} from '@newcoze-workflow/resources-adapter';
 import {
   type DeleteType,
   type Workflow,
   workflowApi,
   WorkflowMode,
-} from '@coze-workflow/base/api';
-import { I18n } from '@coze-arch/i18n';
-import { type DynamicParams } from '@coze-arch/bot-typings/teamspace';
-import { CustomError } from '@coze-arch/bot-error';
-import { ProductEntityType } from '@coze-arch/bot-api/product_api';
-import { PluginType } from '@coze-arch/bot-api/developer_api';
-import { PluginDevelopApi } from '@coze-arch/bot-api';
+} from '@newcoze-workflow/base/api';
+import { I18n } from '@newcoze-arch/i18n';
+import { type DynamicParams } from '@newcoze-arch/bot-typings/teamspace';
+import { CustomError } from '@newcoze-arch/bot-error';
+import { ProductEntityType } from '@newcoze-arch/bot-api/product_api';
+import { PluginType } from '@newcoze-arch/bot-api/developer_api';
+import { PluginDevelopApi } from '@newcoze-arch/bot-api';
 import { Button, Space, Toast, Typography } from '@coze-arch/coze-design';
 
 import WorkflowModalContext from '../workflow-modal-context';
@@ -122,11 +122,11 @@ export function useWorkflowAction({
 
   const navigate = useNavigate();
 
-  const isCozePro = useCozeProRightsStore(state =>
-    getIsCozePro(state?.rightsInfo),
+  const isNewcozePro = useNewcozeProRightsStore(state =>
+    getIsNewcozePro(state?.rightsInfo),
   );
   useEffect(() => {
-    useCozeProRightsStore.getState().getRights();
+    useNewcozeProRightsStore.getState().getRights();
   }, []);
 
   async function getWorkflowItem(config: {
@@ -257,12 +257,12 @@ export function useWorkflowAction({
       return;
     }
 
-    if (isProfessionalTemplate && !isCozePro) {
+    if (isProfessionalTemplate && !isNewcozePro) {
       // Jump to professional version login
       navigate(
         `/sign/oauth?redirect=${encodeURIComponent(
           '/store/bot',
-        )}&platform=volcano&page_from=coze_pro_sign_in`,
+        )}&platform=volcano&page_from=newcoze_pro_sign_in`,
       );
       return;
     }

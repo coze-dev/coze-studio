@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Modal } from '@coze-arch/coze-design';
 
 import { MarkdownBoxViewer } from './markdown-viewer';

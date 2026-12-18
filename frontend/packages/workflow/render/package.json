@@ -1,5 +1,5 @@
 {
-  "name": "@coze-workflow/render",
+  "name": "@newcoze-workflow/render",
   "version": "0.1.0",
   "author": "wencheng.lwc@bytedance.com",
   "sideEffects": [
@@ -19,9 +19,9 @@
     "upgrade": "edenx upgrade"
   },
   "dependencies": {
-    "@coze-arch/bot-flags": "workspace:*",
+    "@newcoze-arch/bot-flags": "workspace:*",
     "@coze-arch/coze-design": "0.0.7",
-    "@coze-arch/report-tti": "workspace:*",
+    "@newcoze-arch/report-tti": "workspace:*",
     "@flowgram-adapter/common": "workspace:*",
     "@flowgram-adapter/free-layout-editor": "workspace:*",
     "@use-gesture/vanilla": "^10.3.1",
@@ -33,10 +33,10 @@
   },
   "devDependencies": {
     "@babel/core": "^7.29.20",
-    "@coze-arch/bot-typings": "workspace:*",
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/stylelint-config": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/bot-typings": "workspace:*",
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/stylelint-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
     "@modern-js/plugin-router-v5": "^2.71.1",
     "@modern-js/runtime": "^2.71.1",
     "@types/lodash-es": "^4.17.12",

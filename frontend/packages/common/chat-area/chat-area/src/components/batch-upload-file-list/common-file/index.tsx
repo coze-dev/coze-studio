@@ -18,10 +18,10 @@ import { useRef } from 'react';
 
 import classNames from 'classnames';
 import { useHover } from 'ahooks';
-import { convertBytes, getFileExtensionAndName } from '@coze-common/chat-uikit';
-import { I18n } from '@coze-arch/i18n';
-import { Typography, UIButton } from '@coze-arch/bot-semi';
-import { IconRefresh } from '@coze-arch/bot-icons';
+import { convertBytes, getFileExtensionAndName } from '@newcoze-common/chat-uikit';
+import { I18n } from '@newcoze-arch/i18n';
+import { Typography, UIButton } from '@newcoze-arch/bot-semi';
+import { IconRefresh } from '@newcoze-arch/bot-icons';
 
 import { DeleteFileButton } from '../delete-file-button';
 import { getCommonFileIcon, getFileTypConfig } from '../../../utils/upload';

@@ -1,5 +1,5 @@
 {
-  "name": "@coze-workflow/test-run-next",
+  "name": "@newcoze-workflow/test-run-next",
   "version": "0.0.1",
   "description": "Workflow TestRun 入口包",
   "author": "jiangxujin@bytedance.com",
@@ -14,14 +14,14 @@
     "test:cov": "exit 0"
   },
   "dependencies": {
-    "@coze-workflow/test-run-form": "workspace:*",
-    "@coze-workflow/test-run-shared": "workspace:*",
-    "@coze-workflow/test-run-trace": "workspace:*"
+    "@newcoze-workflow/test-run-form": "workspace:*",
+    "@newcoze-workflow/test-run-shared": "workspace:*",
+    "@newcoze-workflow/test-run-trace": "workspace:*"
   },
   "devDependencies": {
-    "@coze-arch/bot-typings": "workspace:*",
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/bot-typings": "workspace:*",
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
     "typescript": "~5.9.3"
   }
 }

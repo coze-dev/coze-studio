@@ -18,12 +18,12 @@ import { useParams } from 'react-router-dom';
 
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { renderHook } from '@testing-library/react';
-import { messageReportEvent } from '@coze-arch/bot-utils';
+import { messageReportEvent } from '@newcoze-arch/bot-utils';
 
 import { useMessageReportEvent } from '../../src/bot/use-message-report-event';
 
 // Mock dependencies
-vi.mock('@coze-arch/bot-utils', () => ({
+vi.mock('@newcoze-arch/bot-utils', () => ({
   messageReportEvent: {
     start: vi.fn(),
     interrupt: vi.fn(),

@@ -15,7 +15,7 @@
  */
 
 import { mergeConfig } from 'vitest/config';
-import { defineConfig } from '@coze-arch/vitest-config';
+import { defineConfig } from '@newcoze-arch/vitest-config';
 
 export default mergeConfig(
   defineConfig({

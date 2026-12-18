@@ -19,7 +19,7 @@ import type { Config } from 'tailwindcss';
 export default {
   darkMode: 'class',
   // eslint-disable-next-line @typescript-eslint/no-require-imports
-  presets: [require('@coze-arch/tailwind-config')],
+  presets: [require('@newcoze-arch/tailwind-config')],
   content: [
     './src/**/*.{html,tsx}',
     './node_modules/@coze-arch/coze-design/dist/**/*.{js,jsx,css}',
@@ -28,5 +28,5 @@ export default {
     preflight: false, // Turn off @tailwind base default styles to avoid affecting existing styles
   },
   // eslint-disable-next-line @typescript-eslint/no-require-imports
-  plugins: [require('@coze-arch/tailwind-config/coze')],
+  plugins: [require('@newcoze-arch/tailwind-config/newcoze')],
 } satisfies Config;

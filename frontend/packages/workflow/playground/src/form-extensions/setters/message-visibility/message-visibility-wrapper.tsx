@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type Setter } from '@coze-workflow/setters';
-import { typeSafeJSONParse } from '@coze-arch/bot-utils';
+import { type Setter } from '@newcoze-workflow/setters';
+import { typeSafeJSONParse } from '@newcoze-arch/bot-utils';
 
 import {
   type MessageVisibilityValue,

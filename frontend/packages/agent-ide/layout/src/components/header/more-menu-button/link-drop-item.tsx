@@ -19,13 +19,13 @@ import { type ReactNode } from 'react';
 import { useShallow } from 'zustand/react/shallow';
 import copy from 'copy-to-clipboard';
 import { useBoolean, useRequest } from 'ahooks';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
 import {
   getBotDetailDtoInfo,
   updateHeaderStatus,
   updateBotRequest,
-} from '@coze-studio/bot-detail-store';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze/bot-detail-store';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   Item,
   UIIconButton,
@@ -33,11 +33,11 @@ import {
   Tooltip,
   Space,
   Image,
-} from '@coze-arch/bot-semi';
+} from '@newcoze-arch/bot-semi';
 import {
   ConnectorDynamicStatus,
   type ConnectorInfo,
-} from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-api/developer_api';
 import { IconLink } from '@douyinfe/semi-icons';
 
 import s from './index.module.less';

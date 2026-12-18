@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type RecallStrategy } from '@coze-arch/bot-api/playground_api';
+import { type RecallStrategy } from '@newcoze-arch/bot-api/playground_api';
 
 import { type IDataSetInfo } from './type';
 

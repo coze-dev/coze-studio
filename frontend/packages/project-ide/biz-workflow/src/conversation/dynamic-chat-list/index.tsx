@@ -14,13 +14,13 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { scroller } from 'react-scroll';
 import React, { useMemo, useRef, useState } from 'react';
 
 import classNames from 'classnames';
 import { useInViewport } from 'ahooks';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozEmpty,
   IconCozTrashCan,
@@ -36,8 +36,8 @@ import {
   Checkbox,
   Popconfirm,
 } from '@coze-arch/coze-design';
-import { useFlags } from '@coze-arch/bot-flags';
-import { type ProjectConversation } from '@coze-arch/bot-api/workflow_api';
+import { useFlags } from '@newcoze-arch/bot-flags';
+import { type ProjectConversation } from '@newcoze-arch/bot-api/workflow_api';
 
 import { TitleWithTooltip } from '../title-with-tooltip';
 import commonStyle from '../conversation-content/index.module.less';

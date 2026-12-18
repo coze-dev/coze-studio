@@ -23,9 +23,9 @@ import {
   ValueExpressionType,
   ViewVariableType,
   useVariableType,
-} from '@coze-workflow/variable';
-import { VARIABLE_TYPE_ALIAS_MAP } from '@coze-workflow/base/types';
-import { concatTestId } from '@coze-workflow/base';
+} from '@newcoze-workflow/variable';
+import { VARIABLE_TYPE_ALIAS_MAP } from '@newcoze-workflow/base/types';
+import { concatTestId } from '@newcoze-workflow/base';
 import { Tooltip, Checkbox, CheckboxGroup } from '@coze-arch/coze-design';
 
 import { VariableTypeTag } from '../../components/variable-type-tag';

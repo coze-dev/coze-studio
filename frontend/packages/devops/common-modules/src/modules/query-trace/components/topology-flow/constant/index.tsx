@@ -36,9 +36,9 @@ import {
   IconSpanWorkflow,
   IconSpanWorkflowEnd,
   IconSpanWorkflowStart,
-} from '@coze-arch/bot-icons';
-import { SpanCategory, SpanType } from '@coze-arch/bot-api/ob_query_api';
-import { ResourceType } from '@coze-arch/bot-api/dp_manage_api';
+} from '@newcoze-arch/bot-icons';
+import { SpanCategory, SpanType } from '@newcoze-arch/bot-api/ob_query_api';
+import { ResourceType } from '@newcoze-arch/bot-api/dp_manage_api';
 
 import {
   type TopologicalStatusData,

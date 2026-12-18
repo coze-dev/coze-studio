@@ -20,7 +20,7 @@ import {
   useCurrentEntity,
   useService,
 } from '@flowgram-adapter/free-layout-editor';
-import { type ViewVariableMeta } from '@coze-workflow/base';
+import { type ViewVariableMeta } from '@newcoze-workflow/base';
 
 import { WorkflowVariableService } from '../legacy';
 

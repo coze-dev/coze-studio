@@ -17,8 +17,8 @@
 import { type ReactNode } from 'react';
 
 import copy from 'copy-to-clipboard';
-import { getSlardarInstance } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
+import { getSlardarInstance } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
 import { Button, Toast } from '@coze-arch/coze-design';
 
 export const withSlardarIdButton = (node: ReactNode) => {

@@ -16,7 +16,7 @@
 
 import { getShowFeedback } from '../src/utils/get-show-feedback';
 
-vi.mock('@coze-common/chat-area', () => ({
+vi.mock('@newcoze-common/chat-area', () => ({
   getIsTriggerMessage: (param: any) =>
     param.type === 'task_manual_trigger' || param.source === 1,
   getIsNotificationMessage: (param: any) => param.source === 2,

@@ -1,10 +1,10 @@
-# @coze-foundation/foundation-sdk
+# @newcoze-foundation/foundation-sdk
 
 基座提供sdk的具体实现package
 
 ## Overview
 
-This package is part of the Coze Studio monorepo and provides architecture functionality. It includes sdk.
+This package is part of the Newcoze monorepo and provides architecture functionality. It includes sdk.
 
 ## Getting Started
 
@@ -15,7 +15,7 @@ Add this package to your `package.json`:
 ```json
 {
   "dependencies": {
-    "@coze-foundation/foundation-sdk": "workspace:*"
+    "@newcoze-foundation/foundation-sdk": "workspace:*"
   }
 }
 ```
@@ -29,7 +29,7 @@ rush update
 ### Usage
 
 ```typescript
-import { /* exported functions/components */ } from '@coze-foundation/foundation-sdk';
+import { /* exported functions/components */ } from '@newcoze-foundation/foundation-sdk';
 
 // Example usage
 // TODO: Add specific usage examples
@@ -74,7 +74,7 @@ This package is built with:
 
 ## Contributing
 
-This package is part of the Coze Studio monorepo. Please follow the monorepo contribution guidelines.
+This package is part of the Newcoze monorepo. Please follow the monorepo contribution guidelines.
 
 ## License
 

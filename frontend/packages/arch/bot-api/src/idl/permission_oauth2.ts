@@ -14,5 +14,5 @@
  * limitations under the License.
  */
 
-export * from '@coze-arch/idl/permission_oauth2';
-export { default as default } from '@coze-arch/idl/permission_oauth2';
+export * from '@newcoze-arch/idl/permission_oauth2';
+export { default as default } from '@newcoze-arch/idl/permission_oauth2';

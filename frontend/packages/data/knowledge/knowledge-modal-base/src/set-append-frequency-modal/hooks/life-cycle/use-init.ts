@@ -15,9 +15,9 @@
  */
 
 import { useRequest } from 'ahooks';
-import { DataNamespace, dataReporter } from '@coze-data/reporter';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { KnowledgeApi } from '@coze-arch/bot-api';
+import { DataNamespace, dataReporter } from '@newcoze-data/reporter';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { KnowledgeApi } from '@newcoze-arch/bot-api';
 
 export const useInit = (datasetId: string) => {
   const { data: initAccountList, loading: initLoading } = useRequest(

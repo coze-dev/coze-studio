@@ -20,7 +20,7 @@ import {
   type ViewVariableMeta,
   type BlockInput,
   type VariableMetaDTO,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import { type StringMethod } from './constants';
 

@@ -25,12 +25,12 @@ import (
 
 	"gorm.io/gorm"
 
-	appcommon "github.com/coze-dev/coze-studio/backend/api/model/app/intelligence/common"
-	resourcecommon "github.com/coze-dev/coze-studio/backend/api/model/resource/common"
-	model "github.com/coze-dev/coze-studio/backend/crossdomain/search/model"
-	"github.com/coze-dev/coze-studio/backend/domain/search/entity"
-	searchstorepgvector "github.com/coze-dev/coze-studio/backend/infra/document/searchstore/impl/pgvector"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
+	appcommon "github.com/newcoze/newcoze/backend/api/model/app/intelligence/common"
+	resourcecommon "github.com/newcoze/newcoze/backend/api/model/resource/common"
+	model "github.com/newcoze/newcoze/backend/crossdomain/search/model"
+	"github.com/newcoze/newcoze/backend/domain/search/entity"
+	searchstorepgvector "github.com/newcoze/newcoze/backend/infra/document/searchstore/impl/pgvector"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
 )
 
 func pgDefaultDB() (*gorm.DB, error) {
@@ -307,7 +307,7 @@ func (s *searchImpl) searchResourcesPG(ctx context.Context, req *entity.SearchRe
 
 	// total hits are computed on the base filters (cursor / page are ignored),
 	// mirroring Elasticsearch total hits semantics.
-	totalSQL := fmt.Sprintf("SELECT COUNT(*) FROM coze_resource WHERE %s", strings.Join(filters, " AND "))
+	totalSQL := fmt.Sprintf("SELECT COUNT(*) FROM newcoze_resource WHERE %s", strings.Join(filters, " AND "))
 	var total int64
 	if err := db.WithContext(ctx).Raw(totalSQL, args...).Scan(&total).Error; err != nil {
 		return nil, err
@@ -355,7 +355,7 @@ func (s *searchImpl) searchResourcesPG(ctx context.Context, req *entity.SearchRe
 		limitClause = fmt.Sprintf(" LIMIT %d", reqLimit+1)
 	}
 
-	query := fmt.Sprintf("SELECT %s FROM coze_resource WHERE %s ORDER BY %s %s, res_id %s%s",
+	query := fmt.Sprintf("SELECT %s FROM newcoze_resource WHERE %s ORDER BY %s %s, res_id %s%s",
 		resourceSelectColumns, strings.Join(filters, " AND "), orderColumn, orderDir, orderDir, limitClause)
 
 	rows := make([]resourceRow, 0, reqLimit+1)
@@ -403,7 +403,7 @@ func resourceOrderColumn(field string) string {
 }
 
 // ---------------------------------------------------------------------------
-// PostgreSQL index handlers (project_draft / coze_resource wide tables)
+// PostgreSQL index handlers (project_draft / newcoze_resource wide tables)
 // ---------------------------------------------------------------------------
 
 func indexProjectPG(ctx context.Context, ev *entity.ProjectDomainEvent) error {
@@ -504,7 +504,7 @@ func indexResourcePG(ctx context.Context, opType entity.OpType, r *entity.Resour
 	switch opType {
 	case entity.Created, entity.Updated:
 		// Resource events can also be partial updates; preserve columns not carried by the event.
-		const q = `INSERT INTO coze_resource
+		const q = `INSERT INTO newcoze_resource
 			(res_id, res_type, res_sub_type, name, owner_id, space_id, app_id, biz_status, publish_status,
 			 create_time_ms, update_time_ms, publish_time_ms, updated_at)
 			VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, NOW())
@@ -572,7 +572,7 @@ func indexResourcePG(ctx context.Context, opType entity.OpType, r *entity.Resour
 		}
 		return nil
 	case entity.Deleted:
-		return db.WithContext(ctx).Exec("DELETE FROM coze_resource WHERE res_id = ?", r.ResID).Error
+		return db.WithContext(ctx).Exec("DELETE FROM newcoze_resource WHERE res_id = ?", r.ResID).Error
 	default:
 		return fmt.Errorf("unexpected op type: %v", opType)
 	}

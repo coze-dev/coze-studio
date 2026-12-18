@@ -16,10 +16,10 @@
 
 import { type FC, useContext, useMemo } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
-import { UISelect } from '@coze-arch/bot-semi';
-import { WorkflowMode } from '@coze-arch/bot-api/workflow_api';
-import { SpaceType } from '@coze-arch/bot-api/playground_api';
+import { I18n } from '@newcoze-arch/i18n';
+import { UISelect } from '@newcoze-arch/bot-semi';
+import { WorkflowMode } from '@newcoze-arch/bot-api/workflow_api';
+import { SpaceType } from '@newcoze-arch/bot-api/playground_api';
 
 import WorkflowModalContext from '../workflow-modal-context';
 import { isSelectProjectCategory } from '../utils';

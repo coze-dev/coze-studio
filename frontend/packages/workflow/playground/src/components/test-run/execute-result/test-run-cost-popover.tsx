@@ -17,7 +17,7 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import { type PropsWithChildren } from 'react';
 
-import { type TokenAndCost } from '@coze-workflow/base/api';
+import { type TokenAndCost } from '@newcoze-workflow/base/api';
 
 import { CostPopover } from '../../cost-popover';
 

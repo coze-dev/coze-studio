@@ -16,10 +16,10 @@
 
 import { useState, useEffect } from 'react';
 
-import { KNOWLEDGE_UNIT_NAME_MAX_LEN } from '@coze-data/knowledge-modal-base';
-import { KnowledgeE2e } from '@coze-data/e2e';
-import { I18n } from '@coze-arch/i18n';
-import { UIInput } from '@coze-arch/bot-semi';
+import { KNOWLEDGE_UNIT_NAME_MAX_LEN } from '@newcoze-data/knowledge-modal-base';
+import { KnowledgeE2e } from '@newcoze-data/e2e';
+import { I18n } from '@newcoze-arch/i18n';
+import { UIInput } from '@newcoze-arch/bot-semi';
 
 import { getTypeIcon } from '../../utils';
 import { type UnitNameProps } from '../../types';

@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { VCSCanvasType } from '@coze-workflow/base/api';
-import { I18n } from '@coze-arch/i18n';
+import { VCSCanvasType } from '@newcoze-workflow/base/api';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozCheckMarkCircleFillPalette } from '@coze-arch/coze-design/icons';
 import { Tag } from '@coze-arch/coze-design';
 

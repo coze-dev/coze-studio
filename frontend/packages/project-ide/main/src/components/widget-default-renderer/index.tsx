@@ -21,8 +21,8 @@ import {
   ShortcutsService,
   CommandRegistry,
   Command,
-} from '@coze-project-ide/framework';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-project-ide/framework';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozDocument } from '@coze-arch/coze-design/icons';
 import { Image, Button } from '@coze-arch/coze-design';
 
@@ -39,7 +39,7 @@ import { ShortcutItem } from './shortcut-item';
 
 import styles from './styles.module.less';
 
-// Coze shortcut needs to bind starling copy. If there is no bound copy, it will not be displayed for the time being.
+// Newcoze shortcut needs to bind starling copy. If there is no bound copy, it will not be displayed for the time being.
 // Avoid adding shortcuts to cause new wrong display
 const SHOW_SHORTCUTS: string[] = [
   Command.Default.VIEW_CLOSE_ALL_WIDGET,

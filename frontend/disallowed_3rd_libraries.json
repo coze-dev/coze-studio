@@ -8,9 +8,9 @@
   // TODO: Open @tanjizhen after waiting for full repair
   // "@oceanos/logger",
   ["inquirer", null, "请使用 @inquirer/prompts 代替"],
-  ["pdfjs-dist", null, "请使用 @coze-arch/pdfjs-shadow 代替"],
+  ["pdfjs-dist", null, "请使用 @newcoze-arch/pdfjs-shadow 代替"],
   // todo: should turn on this
   // ["Valtio", null, "Please use zustand"],
   // ["Jotai", null, "Please use zustand"]
-  ["@flow-web/md-box", null, "请使用 @coze-arch/bot-md-box-adapter 代替"]
+  ["@flow-web/md-box", null, "请使用 @newcoze-arch/bot-md-box-adapter 代替"]
 ]

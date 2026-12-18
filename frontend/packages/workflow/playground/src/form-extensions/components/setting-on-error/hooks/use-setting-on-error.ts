@@ -28,9 +28,9 @@ import {
   getExcludeErrorBody,
   getOutputsWithErrorBody,
   useIsSettingOnErrorV2,
-} from '@coze-workflow/nodes';
-import { BatchMode, ResponseFormat } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/nodes';
+import { BatchMode, ResponseFormat } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { outputsVerify } from '../utils/';
 import { type SettingOnErrorValue, type SettingOnErrorProps } from '../types';

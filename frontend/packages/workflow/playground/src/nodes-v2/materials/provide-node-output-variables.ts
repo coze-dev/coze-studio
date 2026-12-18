@@ -20,7 +20,7 @@ import {
   type Effect,
   DataEvent,
 } from '@flowgram-adapter/free-layout-editor';
-import { parseNodeOutputByViewVariableMeta } from '@coze-workflow/variable';
+import { parseNodeOutputByViewVariableMeta } from '@newcoze-workflow/variable';
 function createEffect(): Effect {
   return ({ value, context }) => {
     if (!context) {

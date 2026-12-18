@@ -1,4 +1,4 @@
-# @coze-studio/project-entity-base
+# @newcoze/project-entity-base
 
 > Project template for react component with storybook.
 

@@ -60,8 +60,8 @@ export enum EvaluatorProcessType {
   BuiltinSpecTest = 9,
   /** fornax平台Prompt开发中的prompt */
   FornaxPrompt = 10,
-  /** coze2.0 裁判模型评估器 */
-  CozePrompt = 11,
+  /** newcoze2.0 裁判模型评估器 */
+  NewcozePrompt = 11,
 }
 
 export enum LLMResponseFormat {
@@ -158,7 +158,7 @@ export interface CopyRuleGroupResponse {
   BaseResp?: base.BaseResp;
 }
 
-export interface CozePromptRule {
+export interface NewcozePromptRule {
   model_info: ModelInfo;
   prompt: string;
 }
@@ -608,7 +608,7 @@ export interface Rule {
   custom_metrics?: CustomMetricsRule;
   spec_test_rule?: SpecTestRule;
   fornax_prompt_rule?: FornaxPromptRule;
-  coze_prompt_rule?: CozePromptRule;
+  newcoze_prompt_rule?: NewcozePromptRule;
 }
 
 export interface RuleGroup {
@@ -684,7 +684,7 @@ export interface RunRuleResult {
   extra?: string;
   input_tokens?: Int64;
   output_tokens?: Int64;
-  /** 打分范围，如 Coze 场景下由用户 LLM Prompt 决定评估器输出打分范围 */
+  /** 打分范围，如 Newcoze 场景下由用户 LLM Prompt 决定评估器输出打分范围 */
   scoring_scope?: flow_devops_evaluation_entity.ScoringScope;
 }
 

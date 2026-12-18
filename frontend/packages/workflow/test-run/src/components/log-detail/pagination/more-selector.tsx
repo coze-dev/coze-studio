@@ -24,7 +24,7 @@ import React, {
 
 import { isUndefined } from 'lodash-es';
 import cls from 'classnames';
-import { type NodeResult } from '@coze-workflow/base/api';
+import { type NodeResult } from '@newcoze-workflow/base/api';
 import {
   IconCozWarningCircleFill,
   IconCozArrowDownFill,

@@ -14,16 +14,16 @@
  * limitations under the License.
  */
 
-import { withSlardarIdButton } from '@coze-studio/bot-utils';
-import { logger } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
-import { arrayBufferToObject } from '@coze-arch/bot-utils';
-import { type GenPicMessage, PicType } from '@coze-arch/bot-api/playground_api';
-import { PlaygroundApi } from '@coze-arch/bot-api';
+import { withSlardarIdButton } from '@newcoze/bot-utils';
+import { logger } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
+import { arrayBufferToObject } from '@newcoze-arch/bot-utils';
+import { type GenPicMessage, PicType } from '@newcoze-arch/bot-api/playground_api';
+import { PlaygroundApi } from '@newcoze-arch/bot-api';
 import webSocketManager, {
   type Connection,
   type FrontierEventMap,
-} from '@coze-common/websocket-manager-adapter';
+} from '@newcoze-common/websocket-manager-adapter';
 import { Toast } from '@coze-arch/coze-design';
 
 import { getBotDetailIsReadonly } from '../get-read-only';

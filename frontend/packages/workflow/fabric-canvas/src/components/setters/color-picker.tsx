@@ -17,7 +17,7 @@
 import { useCallback, type FC, useMemo } from 'react';
 
 import classnames from 'classnames';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozCheckMarkFill } from '@coze-arch/coze-design/icons';
 import { Input, Slider } from '@coze-arch/coze-design';
 
@@ -37,7 +37,7 @@ const colors = [
   '#C6C6CD',
   '#FF441E',
   '#3EC254',
-  '#4D53E8',
+  '#2B5CFF',
   '#00B2B2',
   '#FF9600',
 ];

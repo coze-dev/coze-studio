@@ -15,7 +15,7 @@
  */
 
 import { get } from 'lodash-es';
-import { BlockInput, type InputValueDTO } from '@coze-workflow/base';
+import { BlockInput, type InputValueDTO } from '@newcoze-workflow/base';
 
 import { getDefaultOutput, isSplitMethod } from './utils';
 import { type BackendData, type FormData } from './types';

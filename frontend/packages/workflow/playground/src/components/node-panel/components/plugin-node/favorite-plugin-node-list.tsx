@@ -16,7 +16,7 @@
 
 import { useEffect, forwardRef, useImperativeHandle } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { useFavoritePluginNodeList } from '../../hooks';
 import { PluginNodeList } from './plugin-node-list';

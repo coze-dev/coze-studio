@@ -86,7 +86,7 @@ export interface PublicGetUserBenefitRequest {
   with_extra_only?: boolean;
   resource_id?: string;
   enterprise_id?: string;
-  account_type?: common.CozeAccountType;
+  account_type?: common.NewcozeAccountType;
 }
 
 export interface PublicGetUserBenefitResponse {

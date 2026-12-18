@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { PlaygroundApi } from '@coze-arch/bot-api';
-import { type SaveRequest } from '@coze-studio/autosave';
+import { PlaygroundApi } from '@newcoze-arch/bot-api';
+import { type SaveRequest } from '@newcoze/autosave';
 
 import { storage } from '@/utils/storage';
 import { useBotInfoStore } from '@/store/bot-info';

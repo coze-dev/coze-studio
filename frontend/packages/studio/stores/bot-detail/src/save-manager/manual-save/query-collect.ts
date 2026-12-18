@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type UpdateDraftBotInfoAgwResponse } from '@coze-arch/idl/playground_api';
-import { type UserQueryCollectConf } from '@coze-arch/bot-api/developer_api';
+import { type UpdateDraftBotInfoAgwResponse } from '@newcoze-arch/idl/playground_api';
+import { type UserQueryCollectConf } from '@newcoze-arch/bot-api/developer_api';
 
 import { saveFetcher, updateBotRequest } from '../utils/save-fetcher';
 import { ItemTypeExtra } from '../types';

@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { parseMarkdownHelper } from '@coze-common/chat-area-utils';
-import { parseMarkdown } from '@coze-arch/bot-md-box-adapter/lazy';
+import { parseMarkdownHelper } from '@newcoze-common/chat-area-utils';
+import { parseMarkdown } from '@newcoze-arch/bot-md-box-adapter/lazy';
 
 import { GrabElementType, type GrabNode } from '../types/node';
 

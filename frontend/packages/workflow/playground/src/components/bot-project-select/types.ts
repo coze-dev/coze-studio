@@ -15,7 +15,7 @@
  */
 
 //Backend undefined, derived from workflow_info profile_memory in bot_info
-import { type IntelligenceType } from '@coze-arch/idl/intelligence_api';
+import { type IntelligenceType } from '@newcoze-arch/idl/intelligence_api';
 
 export interface Variable {
   key: string;

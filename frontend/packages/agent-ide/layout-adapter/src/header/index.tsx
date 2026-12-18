@@ -15,17 +15,17 @@
  */
 
 import { useShallow } from 'zustand/react/shallow';
-import { Divider } from '@coze-arch/bot-semi';
-import { DuplicateBot } from '@coze-studio/components';
-import { usePageRuntimeStore } from '@coze-studio/bot-detail-store/page-runtime';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
-import { useBotDetailIsReadonly } from '@coze-studio/bot-detail-store';
+import { Divider } from '@newcoze-arch/bot-semi';
+import { DuplicateBot } from '@newcoze/components';
+import { usePageRuntimeStore } from '@newcoze/bot-detail-store/page-runtime';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
+import { useBotDetailIsReadonly } from '@newcoze/bot-detail-store';
 import {
   type BotHeaderProps,
   DeployButton,
   MoreMenuButton,
   OriginStatus,
-} from '@coze-agent-ide/layout';
+} from '@newcoze-agent-ide/layout';
 
 export type HeaderAddonAfterProps = Omit<
   BotHeaderProps,

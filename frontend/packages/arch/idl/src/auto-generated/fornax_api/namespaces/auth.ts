@@ -34,14 +34,14 @@ export enum AuthPrincipalType {
   User = 1,
   /** 部门 */
   Department = 2,
-  /** Coze标识 */
-  CozeIdentifier = 3,
+  /** Newcoze标识 */
+  NewcozeIdentifier = 3,
 }
 
 export enum Connector {
   undefined = 0,
   feishu = 1,
-  coze = 2,
+  newcoze = 2,
   gitlab = 3,
 }
 
@@ -73,8 +73,8 @@ export interface AuthAction {
   entity_type?: string;
 }
 
-/** Coze标识 */
-export interface AuthCozeIdentifier {
+/** Newcoze标识 */
+export interface AuthNewcozeIdentifier {
   /** 身份票据 */
   identity_ticket?: string;
 }
@@ -113,8 +113,8 @@ export interface AuthPrincipal {
   auth_user?: AuthUser;
   /** 鉴权部门 */
   auth_department?: AuthDepartment;
-  /** Coze标识 */
-  auth_coze_identifier?: AuthCozeIdentifier;
+  /** Newcoze标识 */
+  auth_newcoze_identifier?: AuthNewcozeIdentifier;
 }
 
 /** 角色信息 */

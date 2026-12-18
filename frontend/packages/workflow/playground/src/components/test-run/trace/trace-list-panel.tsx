@@ -16,7 +16,7 @@
 
 import { useEffect } from 'react';
 
-import { TraceListPanel as TraceListPanelNext } from '@coze-workflow/test-run-next';
+import { TraceListPanel as TraceListPanelNext } from '@newcoze-workflow/test-run-next';
 
 import { useTemplateService } from '@/hooks/use-template-service';
 import { useFloatLayoutService } from '@/hooks/use-float-layout-service';

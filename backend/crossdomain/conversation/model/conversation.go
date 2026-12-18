@@ -16,7 +16,7 @@
 
 package model
 
-import "github.com/coze-dev/coze-studio/backend/api/model/conversation/common"
+import "github.com/newcoze/newcoze/backend/api/model/conversation/common"
 
 type GetCurrent struct {
 	UserID      int64        `json:"user_id"`
@@ -31,7 +31,7 @@ const (
 	SceneDefault           Scene = 0
 	SceneExplore           Scene = 1
 	SceneBotStore          Scene = 2
-	SceneCozeHome          Scene = 3
+	SceneNewcozeHome          Scene = 3
 	ScenePlayground        Scene = 4
 	SceneEvaluation        Scene = 5
 	SceneAgentAPP          Scene = 6

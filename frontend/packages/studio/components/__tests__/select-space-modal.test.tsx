@@ -36,7 +36,7 @@ const spaces = [
   },
 ];
 
-vi.mock('@coze-arch/bot-studio-store', () => ({
+vi.mock('@newcoze-arch/bot-studio-store', () => ({
   useSpaceStore: () => ({
     space: { ...spaces[0], id: spaces[0].id },
     spaces: {
@@ -49,13 +49,13 @@ vi.mock('@coze-arch/bot-studio-store', () => ({
   useSpaceList: () => ({ spaces, loading: false }),
 }));
 
-vi.mock('@coze-studio/bot-detail-store/page-runtime', () => ({
+vi.mock('@newcoze/bot-detail-store/page-runtime', () => ({
   usePageRuntimeStore: () => ({
     pageFrom: 'test',
   }),
 }));
 
-vi.mock('@coze-studio/bot-detail-store/bot-skill', () => ({
+vi.mock('@newcoze/bot-detail-store/bot-skill', () => ({
   useBotSkillStore: () => ({
     hasWorkflow: false,
   }),

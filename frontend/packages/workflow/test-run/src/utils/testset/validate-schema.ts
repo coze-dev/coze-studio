@@ -14,13 +14,13 @@
  * limitations under the License.
  */
 
-import { logger } from '@coze-arch/logger';
+import { logger } from '@newcoze-arch/logger';
 import {
   ComponentType,
   type BizCtx,
   type ComponentSubject,
-} from '@coze-arch/bot-api/debugger_api';
-import { debuggerApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/debugger_api';
+import { debuggerApi } from '@newcoze-arch/bot-api';
 
 import type {
   ArrayFieldSchema,
@@ -140,7 +140,7 @@ function validate(json?: string): ValidateSchemaResult {
     // Schema is empty or start node inputs are empty
     if (
       schemas.length === 0 ||
-      (schemas[0].component_type === ComponentType.CozeStartNode &&
+      (schemas[0].component_type === ComponentType.NewcozeStartNode &&
         schemas[0].inputs.length === 0)
     ) {
       return 'empty';

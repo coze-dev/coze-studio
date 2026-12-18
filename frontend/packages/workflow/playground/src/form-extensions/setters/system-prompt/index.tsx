@@ -16,8 +16,8 @@
 
 import { useMemo, type FC } from 'react';
 
-import { NLPromptProvider } from '@coze-workflow/resources-adapter';
-import { PromptEditorProvider } from '@coze-common/prompt-kit-base/editor';
+import { NLPromptProvider } from '@newcoze-workflow/resources-adapter';
+import { PromptEditorProvider } from '@newcoze-common/prompt-kit-base/editor';
 
 import { useNodeFormPanelState } from '@/hooks/use-node-side-sheet-store';
 import { useGlobalState } from '@/hooks';

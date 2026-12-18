@@ -25,7 +25,7 @@ type File struct {
 	Comment       string     `json:"comment"`
 	Source        FileSource `json:"source"`
 	CreatorID     string     `json:"creator_id"`
-	CozeAccountID int64      `json:"coze_account_id"`
+	NewcozeAccountID int64      `json:"newcoze_account_id"`
 	ContentType   string     `json:"content_type"`
 	CreatedAt     int64      `json:"created_at"`
 	UpdatedAt     int64      `json:"updated_at"`

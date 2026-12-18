@@ -20,8 +20,8 @@ import { useLatest, useKeyPress } from 'ahooks';
 import {
   type AudioRecordEvents,
   type AudioRecordOptions,
-} from '@coze-common/chat-uikit-shared';
-import { useEventCallback } from '@coze-common/chat-hooks';
+} from '@newcoze-common/chat-uikit-shared';
+import { useEventCallback } from '@newcoze-common/chat-hooks';
 
 type EventType = MouseEvent | TouchEvent | KeyboardEvent;
 
@@ -46,7 +46,7 @@ const getClientPosition = (event: TouchEvent | MouseEvent) => {
   return event;
 };
 
-// eslint-disable-next-line max-lines-per-function, @coze-arch/max-line-per-function
+// eslint-disable-next-line max-lines-per-function, @newcoze-arch/max-line-per-function
 export const useAudioRecordInteraction = ({
   target,
   events,

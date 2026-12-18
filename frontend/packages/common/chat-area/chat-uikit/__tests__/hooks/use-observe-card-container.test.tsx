@@ -23,7 +23,7 @@ import {
   UIKitEvents,
   UIKitEventContext,
   type UIKitEventMap,
-} from '@coze-common/chat-uikit-shared';
+} from '@newcoze-common/chat-uikit-shared';
 
 import { useObserveCardContainer } from '../../src/hooks/use-observe-card-container';
 

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { useBotEditor } from '@coze-agent-ide/bot-editor-context-store';
+import { useBotEditor } from '@newcoze-agent-ide/bot-editor-context-store';
 
 import { getFixedSingleAgentSchema } from '../../utils/model/get-fixed-single-agent-schema';
 import { convertModelParamsToSchema } from '../../utils/model/convert-model-params-to-schema';

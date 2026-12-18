@@ -17,24 +17,24 @@
 import { useCallback, useEffect } from 'react';
 
 import { debounce } from 'lodash-es';
-import { withSlardarIdButton } from '@coze-studio/bot-utils';
-import { type WorkFlowItemType } from '@coze-studio/bot-detail-store';
-import { reporter } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
-import { OpenBlockEvent, emitEvent } from '@coze-arch/bot-utils';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { UIModal, UIToast } from '@coze-arch/bot-semi';
-import { type SceneResponseType } from '@coze-arch/bot-hooks/src/page-jump';
+import { withSlardarIdButton } from '@newcoze/bot-utils';
+import { type WorkFlowItemType } from '@newcoze/bot-detail-store';
+import { reporter } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
+import { OpenBlockEvent, emitEvent } from '@newcoze-arch/bot-utils';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { UIModal, UIToast } from '@newcoze-arch/bot-semi';
+import { type SceneResponseType } from '@newcoze-arch/bot-hooks/src/page-jump';
 import {
   usePageJumpResponse,
   PageType,
   SceneType,
   OpenModeType,
-} from '@coze-arch/bot-hooks';
-import { CustomError } from '@coze-arch/bot-error';
-import { WorkflowMode } from '@coze-arch/bot-api/workflow_api';
-import { PluginType } from '@coze-arch/bot-api/developer_api';
-import { PluginDevelopApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-hooks';
+import { CustomError } from '@newcoze-arch/bot-error';
+import { WorkflowMode } from '@newcoze-arch/bot-api/workflow_api';
+import { PluginType } from '@newcoze-arch/bot-api/developer_api';
+import { PluginDevelopApi } from '@newcoze-arch/bot-api';
 
 /**
  * After the workflow is successfully published, jump back to the bot editing page, and the pop-up window prompts whether to add it to the bot.

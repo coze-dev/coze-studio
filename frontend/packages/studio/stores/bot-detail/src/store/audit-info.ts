@@ -17,8 +17,8 @@
 import { devtools, subscribeWithSelector } from 'zustand/middleware';
 import { create } from 'zustand';
 import { produce } from 'immer';
-import { type AuditInfo } from '@coze-arch/idl/playground_api';
-import { type GetDraftBotInfoAgwData } from '@coze-arch/bot-api/playground_api';
+import { type AuditInfo } from '@newcoze-arch/idl/playground_api';
+import { type GetDraftBotInfoAgwData } from '@newcoze-arch/bot-api/playground_api';
 
 import {
   type SetterAction,

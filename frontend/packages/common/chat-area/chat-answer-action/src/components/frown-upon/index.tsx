@@ -26,20 +26,20 @@ import { useHover } from 'ahooks';
 import {
   MessageFeedbackDetailType,
   MessageFeedbackType,
-} from '@coze-common/chat-core';
+} from '@newcoze-common/chat-core';
 import {
   useChatAreaLayout,
   useLatestSectionId,
   useMessageBoxContext,
-} from '@coze-common/chat-area';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-common/chat-area';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozThumbdown,
   IconCozThumbdownFill,
   IconCozCross,
 } from '@coze-arch/coze-design/icons';
 import { TextArea, Tooltip, Button, IconButton } from '@coze-arch/coze-design';
-import { Layout } from '@coze-common/chat-uikit-shared';
+import { Layout } from '@newcoze-common/chat-uikit-shared';
 
 import { getShowFeedback } from '../../utils/get-show-feedback';
 import { useReportMessageFeedback } from '../../hooks/use-report-message-feedback';

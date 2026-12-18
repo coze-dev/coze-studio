@@ -20,22 +20,22 @@ import { useShallow } from 'zustand/react/shallow';
 import { merge } from 'lodash-es';
 import classNames from 'classnames';
 import { IconAlertCircle } from '@douyinfe/semi-icons';
-import { usePageRuntimeStore } from '@coze-studio/bot-detail-store/page-runtime';
-import { WorkflowRender } from '@coze-common/chat-workflow-render';
+import { usePageRuntimeStore } from '@newcoze/bot-detail-store/page-runtime';
+import { WorkflowRender } from '@newcoze-common/chat-workflow-render';
 import {
   ChatArea,
   type ComponentTypesMap,
   useChatArea,
   useInitStatus,
   useLatestSectionMessage,
-} from '@coze-common/chat-area';
-import { getSlardarInstance } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
-import { Spin, Toast } from '@coze-arch/bot-semi';
-import { CustomError } from '@coze-arch/bot-error';
-import { SendType } from '@coze-arch/bot-api/developer_api';
-import { ReceiveMessageBox } from '@coze-agent-ide/chat-components-adapter';
-import { MessageBoxActionBarAdapter } from '@coze-agent-ide/chat-answer-action-adapter';
+} from '@newcoze-common/chat-area';
+import { getSlardarInstance } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
+import { Spin, Toast } from '@newcoze-arch/bot-semi';
+import { CustomError } from '@newcoze-arch/bot-error';
+import { SendType } from '@newcoze-arch/bot-api/developer_api';
+import { ReceiveMessageBox } from '@newcoze-agent-ide/chat-components-adapter';
+import { MessageBoxActionBarAdapter } from '@newcoze-agent-ide/chat-answer-action-adapter';
 
 import { ShortcutBarRender } from './plugins/shortcut';
 import { useBotDebugChatAreaComponent } from './context';
@@ -158,12 +158,12 @@ const InitFail = () => {
     <div className={retryStyles['home-state']}>
       <IconAlertCircle className={retryStyles['fail-page-icon']} />
       <div className={retryStyles['fail-page-text']}>
-        <span>{I18n.t('coze_home_page_fail_text')}</span>
+        <span>{I18n.t('newcoze_home_page_fail_text')}</span>
         <span
           className={retryStyles['fail-page-retry']}
           onClick={refreshMessageList}
         >
-          {I18n.t('coze_home_page_fail_btn_retry')}
+          {I18n.t('newcoze_home_page_fail_btn_retry')}
         </span>
       </div>
       {!!sessionId && (

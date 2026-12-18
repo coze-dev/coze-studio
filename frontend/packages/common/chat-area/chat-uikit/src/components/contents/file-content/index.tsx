@@ -25,7 +25,7 @@ import {
   type IFileCopywritingConfig,
   type IBaseContentProps,
   type Layout,
-} from '@coze-common/chat-uikit-shared';
+} from '@newcoze-common/chat-uikit-shared';
 
 import { safeJSONParse } from '../../../utils/safe-json-parse';
 import { isFile } from '../../../utils/is-file';

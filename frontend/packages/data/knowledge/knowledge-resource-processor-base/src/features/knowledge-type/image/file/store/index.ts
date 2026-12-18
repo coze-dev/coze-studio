@@ -22,7 +22,7 @@ import {
   type UploadBaseState,
   type ProgressItem,
   type UnitItem,
-} from '@coze-data/knowledge-resource-processor-core';
+} from '@newcoze-data/knowledge-resource-processor-core';
 
 import { ImageAnnotationType, ImageFileAddStep } from '../types';
 

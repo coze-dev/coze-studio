@@ -17,8 +17,8 @@
 import React, { type CSSProperties, type ReactNode } from 'react';
 
 import classNames from 'classnames';
-import { Radio, RadioGroup, Popover } from '@coze-arch/bot-semi';
-import { IconInfo } from '@coze-arch/bot-icons';
+import { Radio, RadioGroup, Popover } from '@newcoze-arch/bot-semi';
+import { IconInfo } from '@newcoze-arch/bot-icons';
 
 import styles from './index.module.less';
 

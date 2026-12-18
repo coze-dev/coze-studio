@@ -19,7 +19,7 @@ import { useState, type FC, useEffect } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
 import cls from 'classnames';
-import { Layout } from '@coze-studio/open-chat/types';
+import { Layout } from '@newcoze/open-chat/types';
 
 import { getCssVars } from '@/util/style';
 import { type ChatContentProps } from '@/types/chat';
@@ -62,7 +62,7 @@ const ChatSlot: FC<
 
   return (
     <div
-      className={cls(styles.iframeWrapper, 'coze-chat-sdk', {
+      className={cls(styles.iframeWrapper, 'newcoze-chat-sdk', {
         [styles.mobile]: layout === Layout.MOBILE,
         [styles.autoFixContainer]: !isNewCreated,
       })}

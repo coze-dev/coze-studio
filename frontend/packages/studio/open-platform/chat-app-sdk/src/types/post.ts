@@ -17,7 +17,7 @@
 import {
   type PostMessage,
   PostMessageEvent,
-} from '@coze-studio/open-chat/types';
+} from '@newcoze/open-chat/types';
 
 export const postMessageUtil = {
   isImageClick(

@@ -18,7 +18,7 @@ import {
   type Model,
   ModelFuncConfigType,
   ModelFuncConfigStatus,
-} from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-api/developer_api';
 
 export type ModelCapabilityConfig = {
   [key in ModelFuncConfigType]: [

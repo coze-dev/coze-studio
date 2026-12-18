@@ -17,13 +17,13 @@
 import { type Node, type Edge } from 'reactflow';
 import { type CSSProperties } from 'react';
 
-import { type SpanCategory } from '@coze-arch/bot-api/ob_query_api';
-import { type LogBizScene } from '@coze-arch/bot-api/ob_data';
+import { type SpanCategory } from '@newcoze-arch/bot-api/ob_query_api';
+import { type LogBizScene } from '@newcoze-arch/bot-api/ob_data';
 import {
   type TopoInfo,
   type GetTopoInfoReq,
   type TopoType,
-} from '@coze-arch/bot-api/dp_manage_api';
+} from '@newcoze-arch/bot-api/dp_manage_api';
 
 import { type SpanNode } from '../../utils/cspan-graph';
 import { type DataSource } from '../../typings/graph';

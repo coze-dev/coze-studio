@@ -15,8 +15,8 @@
  */
 
 /* eslint-disable complexity */
-import { type TableMemoryItem } from '@coze-studio/bot-detail-store';
-import { I18n } from '@coze-arch/i18n';
+import { type TableMemoryItem } from '@newcoze/bot-detail-store';
+import { I18n } from '@newcoze-arch/i18n';
 
 import {
   type MapperItem,

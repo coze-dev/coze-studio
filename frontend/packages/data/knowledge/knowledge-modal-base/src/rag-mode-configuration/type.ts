@@ -18,7 +18,7 @@ import {
   type KnowledgeShowSourceMode,
   type KnowledgeNoRecallReplyMode,
   type RecallStrategy,
-} from '@coze-arch/bot-api/playground_api';
+} from '@newcoze-arch/bot-api/playground_api';
 export interface IDataSetInfo {
   min_score: number;
   top_k: number;

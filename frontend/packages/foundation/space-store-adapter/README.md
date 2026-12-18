@@ -1,10 +1,10 @@
-# @coze-foundation/space-store-adapter
+# @newcoze-foundation/space-store-adapter
 
 基座中的空间store
 
 ## Overview
 
-This package is part of the Coze Studio monorepo and provides state management functionality. It includes store.
+This package is part of the Newcoze monorepo and provides state management functionality. It includes store.
 
 ## Getting Started
 
@@ -15,7 +15,7 @@ Add this package to your `package.json`:
 ```json
 {
   "dependencies": {
-    "@coze-foundation/space-store-adapter": "workspace:*"
+    "@newcoze-foundation/space-store-adapter": "workspace:*"
   }
 }
 ```
@@ -29,7 +29,7 @@ rush update
 ### Usage
 
 ```typescript
-import { /* exported functions/components */ } from '@coze-foundation/space-store-adapter';
+import { /* exported functions/components */ } from '@newcoze-foundation/space-store-adapter';
 
 // Example usage
 // TODO: Add specific usage examples
@@ -59,7 +59,7 @@ This package is built with:
 
 ## Contributing
 
-This package is part of the Coze Studio monorepo. Please follow the monorepo contribution guidelines.
+This package is part of the Newcoze monorepo. Please follow the monorepo contribution guidelines.
 
 ## License
 

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type ValueExpressionDTO } from '@coze-workflow/base';
+import { type ValueExpressionDTO } from '@newcoze-workflow/base';
 
 export interface HeaderAndParamsDataDTO {
   name: string;

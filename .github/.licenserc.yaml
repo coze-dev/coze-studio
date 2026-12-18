@@ -1,7 +1,13 @@
 header:
   license:
     spdx-id: Apache-2.0
-    copyright-owner: coze-dev
+    # Owner used by `license-eye header fix` when a file has no header at all.
+    # Files inherited from Coze Studio keep "Copyright 2025 coze-dev Authors"
+    # (Apache-2.0 §4(c)); only files newly created here get the newcoze notice.
+    # `header check` is unaffected by this value: license-eye normalises the
+    # header before matching and drops the whole "Copyright ... Authors" line,
+    # so both notices pass.
+    copyright-owner: newcoze
 
   paths:
     - '**/*.go'

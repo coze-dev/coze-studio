@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { useStyling as useStylingCore } from '@coze-project-ide/core';
+import { useStyling as useStylingCore } from '@newcoze-project-ide/core';
 
 export const useStyling = () => {
   useStylingCore(

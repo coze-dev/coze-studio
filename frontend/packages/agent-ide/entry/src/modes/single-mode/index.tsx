@@ -18,16 +18,16 @@ import { type ReactNode, useState } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
 import classNames from 'classnames';
-import { usePageRuntimeStore } from '@coze-studio/bot-detail-store/page-runtime';
-import { useBotDetailIsReadonly } from '@coze-studio/bot-detail-store';
-import { BotPageFromEnum } from '@coze-arch/bot-typings/common';
-import { BotMode, TabStatus } from '@coze-arch/bot-api/developer_api';
-import { AbilityAreaContainer } from '@coze-agent-ide/tool';
-import { useBotPageStore } from '@coze-agent-ide/space-bot/store';
+import { usePageRuntimeStore } from '@newcoze/bot-detail-store/page-runtime';
+import { useBotDetailIsReadonly } from '@newcoze/bot-detail-store';
+import { BotPageFromEnum } from '@newcoze-arch/bot-typings/common';
+import { BotMode, TabStatus } from '@newcoze-arch/bot-api/developer_api';
+import { AbilityAreaContainer } from '@newcoze-agent-ide/tool';
+import { useBotPageStore } from '@newcoze-agent-ide/space-bot/store';
 import {
   ContentView,
   BotDebugPanel,
-} from '@coze-agent-ide/space-bot/component';
+} from '@newcoze-agent-ide/space-bot/component';
 
 import s from '../../index.module.less';
 import {

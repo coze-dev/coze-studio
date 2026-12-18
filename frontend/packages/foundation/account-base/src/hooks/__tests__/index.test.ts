@@ -35,7 +35,7 @@ vi.mock('../../store/user', () => ({
   useUserStore: vi.fn(),
 }));
 
-const UID_KEY = 'coze_current_uid';
+const UID_KEY = 'newcoze_current_uid';
 
 const localStorageMock = (() => {
   let store: Record<string, string> = {};

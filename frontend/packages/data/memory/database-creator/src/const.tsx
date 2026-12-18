@@ -18,9 +18,9 @@ import { nanoid } from 'nanoid';
 import {
   type DatabaseInfo,
   type TableMemoryItem,
-} from '@coze-studio/bot-detail-store';
-import { I18n } from '@coze-arch/i18n';
-import { FieldItemType, BotTableRWMode } from '@coze-arch/bot-api/memory';
+} from '@newcoze/bot-detail-store';
+import { I18n } from '@newcoze-arch/i18n';
+import { FieldItemType, BotTableRWMode } from '@newcoze-arch/bot-api/memory';
 
 import { type ReadAndWriteModeOptions } from './types';
 

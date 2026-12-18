@@ -1,10 +1,10 @@
-# @coze-common/chat-hooks
+# @newcoze-common/chat-hooks
 
 Simple pure helpful hooks.
 
 ## Overview
 
-This package is part of the Coze Studio monorepo and provides utilities functionality. It includes hook.
+This package is part of the Newcoze monorepo and provides utilities functionality. It includes hook.
 
 ## Getting Started
 
@@ -15,7 +15,7 @@ Add this package to your `package.json`:
 ```json
 {
   "dependencies": {
-    "@coze-common/chat-hooks": "workspace:*"
+    "@newcoze-common/chat-hooks": "workspace:*"
   }
 }
 ```
@@ -29,7 +29,7 @@ rush update
 ### Usage
 
 ```typescript
-import { /* exported functions/components */ } from '@coze-common/chat-hooks';
+import { /* exported functions/components */ } from '@newcoze-common/chat-hooks';
 
 // Example usage
 // TODO: Add specific usage examples
@@ -61,7 +61,7 @@ This package is built with:
 
 ## Contributing
 
-This package is part of the Coze Studio monorepo. Please follow the monorepo contribution guidelines.
+This package is part of the Newcoze monorepo. Please follow the monorepo contribution guidelines.
 
 ## License
 

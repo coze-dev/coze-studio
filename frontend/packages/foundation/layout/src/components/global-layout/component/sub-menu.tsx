@@ -16,7 +16,7 @@
 
 import { type FC, Suspense, useState, useCallback } from 'react';
 
-import { useRouteConfig } from '@coze-arch/bot-hooks';
+import { useRouteConfig } from '@newcoze-arch/bot-hooks';
 
 import styles from '../side-sheet.module.less';
 

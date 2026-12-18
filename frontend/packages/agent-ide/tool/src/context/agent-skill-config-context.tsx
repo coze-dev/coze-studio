@@ -21,7 +21,7 @@ import {
   useContext,
 } from 'react';
 
-import { type AgentSkillKey } from '@coze-agent-ide/tool-config';
+import { type AgentSkillKey } from '@newcoze-agent-ide/tool-config';
 
 interface IAgentSkillConfigContext {
   agentSkillKey?: AgentSkillKey;

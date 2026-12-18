@@ -15,11 +15,11 @@
  */
 
 /**
- * Node status bar for coze graph 2.0
+ * Node status bar for newcoze graph 2.0
  */
 import React from 'react';
 
-import { WorkflowExecStatus, NodeExeStatus } from '@coze-workflow/base';
+import { WorkflowExecStatus, NodeExeStatus } from '@newcoze-workflow/base';
 import { getNodeError } from '@flowgram-adapter/free-layout-editor';
 import type { FlowNodeEntity } from '@flowgram-adapter/free-layout-editor';
 

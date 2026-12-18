@@ -16,7 +16,7 @@
 
 import { z } from 'zod';
 import { type ValidatorProps } from '@flowgram-adapter/free-layout-editor';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { SettingOnErrorProcessType } from '../setting-on-error/types';
 
@@ -45,7 +45,7 @@ export const settingOnErrorValidator = ({
       }
       try {
         JSON.parse(settingOnError?.settingOnErrorJSON as string);
-        // eslint-disable-next-line @coze-arch/use-error-in-catch
+        // eslint-disable-next-line @newcoze-arch/use-error-in-catch
       } catch (e) {
         return false;
       }

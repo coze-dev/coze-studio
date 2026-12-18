@@ -16,13 +16,13 @@
 
 // @ts-expect-error -- linter-disable-autofix
 import { isEqual } from 'lodash-es';
-import { safeJSONParse } from '@coze-arch/bot-utils';
+import { safeJSONParse } from '@newcoze-arch/bot-utils';
 import {
   type BizCtx,
   TrafficScene,
   type MockSet,
-} from '@coze-arch/bot-api/debugger_api';
-import { type BasicMockSetInfo } from '@coze-studio/mockset-shared';
+} from '@newcoze-arch/bot-api/debugger_api';
+import { type BasicMockSetInfo } from '@newcoze/mockset-shared';
 
 import { REAL_DATA_MOCKSET } from '../component/const';
 export { safeJSONParse } from './utils';
@@ -38,7 +38,7 @@ export function isCurrent(sItem: BasicMockSetInfo, tItem: BasicMockSetInfo) {
   const { ext: compExt, ...baseCompBizCxt } = compBizCtx || {};
   const isCurrentScene = isSameScene(baseBizCtx, baseCompBizCxt);
   const isWorkflowExt =
-    bizCtx?.trafficScene !== TrafficScene.CozeWorkflowDebug ||
+    bizCtx?.trafficScene !== TrafficScene.NewcozeWorkflowDebug ||
     isSameWorkflowTool(
       ext?.mockSubjectInfo || '',
       compExt?.mockSubjectInfo || '',
@@ -64,13 +64,13 @@ export function isSameScene(sBizCtx: BizCtx, tBizCtx: BizCtx) {
 
 export function getUsedScene(scene?: TrafficScene): 'bot' | 'agent' | 'flow' {
   switch (scene) {
-    case TrafficScene.CozeSingleAgentDebug:
+    case TrafficScene.NewcozeSingleAgentDebug:
       return 'bot';
-    case TrafficScene.CozeMultiAgentDebug:
+    case TrafficScene.NewcozeMultiAgentDebug:
       return 'agent';
-    case TrafficScene.CozeWorkflowDebug:
+    case TrafficScene.NewcozeWorkflowDebug:
       return 'flow';
-    case TrafficScene.CozeToolDebug:
+    case TrafficScene.NewcozeToolDebug:
       return 'bot';
     default:
       return 'bot';

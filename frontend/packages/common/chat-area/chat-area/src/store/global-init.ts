@@ -16,7 +16,7 @@
 
 import { devtools, subscribeWithSelector } from 'zustand/middleware';
 import { create } from 'zustand';
-import { type ChatCore } from '@coze-common/chat-core';
+import { type ChatCore } from '@newcoze-common/chat-core';
 
 import { getFakeChatCore } from '../utils/fake-chat-core';
 

@@ -15,7 +15,7 @@
  */
 
 import { merge } from 'lodash-es';
-import { type UnitItem } from '@coze-data/knowledge-resource-processor-core';
+import { type UnitItem } from '@newcoze-data/knowledge-resource-processor-core';
 import {
   type CreateDocumentRequest,
   type DocumentBase,
@@ -24,7 +24,7 @@ import {
   type OpenSearchConfig,
   type Review,
   StorageLocation,
-} from '@coze-arch/bot-api/knowledge';
+} from '@newcoze-arch/bot-api/knowledge';
 
 import { convertFilterStrategyToParams } from '@/utils/convert-filter-strategy-to-params';
 import { type CustomSegmentRule, type SegmentMode } from '@/types';

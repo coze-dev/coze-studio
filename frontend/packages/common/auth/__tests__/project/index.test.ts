@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { SpaceRoleType, SpaceType } from '@coze-arch/idl/developer_api';
+import { SpaceRoleType, SpaceType } from '@newcoze-arch/idl/developer_api';
 
 import {
   EProjectPermission,

@@ -17,7 +17,7 @@
 import { type FC, useState } from 'react';
 
 import classnames from 'classnames';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   Button,
   Modal,

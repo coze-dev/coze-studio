@@ -72,9 +72,9 @@ struct LastPublishInfo {
 enum ConnectorClassification {
     APIOrSDK = 1 // API or SDK
     SocialPlatform = 2 // social platform
-    Coze = 3 // Coze Shop/Template
+    Newcoze = 3 // Newcoze Shop/Template
     MiniProgram = 4 // Mini Program
-    CozeSpaceExtensionLibrary = 5 // MCP Extension Library
+    NewcozeSpaceExtensionLibrary = 5 // MCP Extension Library
 }
 
 enum ConnectorConfigStatus {

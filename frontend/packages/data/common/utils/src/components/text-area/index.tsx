@@ -23,7 +23,7 @@ import s from './index.module.less';
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 const TextAreaInner: any = withField(TextArea, {});
-export const CozeFormTextArea: typeof TextAreaInner = forwardRef(
+export const NewcozeFormTextArea: typeof TextAreaInner = forwardRef(
   // @ts-expect-error -- to fix
   ({ fieldClassName, ...props }, ref) => (
     <TextAreaInner

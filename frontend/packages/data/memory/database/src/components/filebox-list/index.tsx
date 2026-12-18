@@ -17,9 +17,9 @@
 import { useEffect, useRef, type FC } from 'react';
 
 import { debounce } from 'lodash-es';
-import { I18n } from '@coze-arch/i18n';
-import { Space, UIButton, UISearch, Spin, UIEmpty } from '@coze-arch/bot-semi';
-import { IconSegmentEmpty } from '@coze-arch/bot-icons';
+import { I18n } from '@newcoze-arch/i18n';
+import { Space, UIButton, UISearch, Spin, UIEmpty } from '@newcoze-arch/bot-semi';
+import { IconSegmentEmpty } from '@newcoze-arch/bot-icons';
 
 import { type FileBoxListProps, FileBoxListType } from './types';
 import { useFileBoxListStore } from './store';

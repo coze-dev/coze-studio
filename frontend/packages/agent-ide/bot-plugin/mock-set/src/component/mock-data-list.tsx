@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { useParams } from 'react-router-dom';
 import {
   useState,
@@ -25,26 +25,26 @@ import {
 } from 'react';
 
 import classNames from 'classnames';
-import { logger } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
-import { type DynamicParams } from '@coze-arch/bot-typings/teamspace';
+import { logger } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
+import { type DynamicParams } from '@newcoze-arch/bot-typings/teamspace';
 import {
   EVENT_NAMES,
   sendTeaEvent,
   type ParamsTypeDefine,
-} from '@coze-arch/bot-tea';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { Empty, Spin, UIModal } from '@coze-arch/bot-semi';
-import { PageType, usePageJumpResponse } from '@coze-arch/bot-hooks';
-import { SpaceType } from '@coze-arch/bot-api/developer_api';
-import { infra, type MockRule } from '@coze-arch/bot-api/debugger_api';
-import { debuggerApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-tea';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { Empty, Spin, UIModal } from '@newcoze-arch/bot-semi';
+import { PageType, usePageJumpResponse } from '@newcoze-arch/bot-hooks';
+import { SpaceType } from '@newcoze-arch/bot-api/developer_api';
+import { infra, type MockRule } from '@newcoze-arch/bot-api/debugger_api';
+import { debuggerApi } from '@newcoze-arch/bot-api';
 import {
   IllustrationNoContent,
   IllustrationNoContentDark,
 } from '@douyinfe/semi-illustrations';
 import { IconAlertCircle } from '@douyinfe/semi-icons';
-import { getEnvironment } from '@coze-studio/mockset-shared';
+import { getEnvironment } from '@newcoze/mockset-shared';
 
 import { type MockDataInfo } from '../util/typings';
 import { SpaceHolder } from './space-holder';

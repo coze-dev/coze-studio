@@ -38,11 +38,11 @@ import (
 	"github.com/jackc/pgx/v5"
 	"gorm.io/gorm"
 
-	"github.com/coze-dev/coze-studio/backend/infra/eventbus"
-	ormpostgres "github.com/coze-dev/coze-studio/backend/infra/orm/impl/postgres"
-	"github.com/coze-dev/coze-studio/backend/pkg/envkey"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
-	"github.com/coze-dev/coze-studio/backend/pkg/safego"
+	"github.com/newcoze/newcoze/backend/infra/eventbus"
+	ormpostgres "github.com/newcoze/newcoze/backend/infra/orm/impl/postgres"
+	"github.com/newcoze/newcoze/backend/pkg/envkey"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/pkg/safego"
 )
 
 const (
@@ -50,7 +50,7 @@ const (
 	defaultLeaseSecs  = 300 // 5 minutes
 	defaultPollPeriod = 2 * time.Second
 	defaultWorkers    = 4
-	notifyChannelPref = "coze_event_"
+	notifyChannelPref = "newcoze_event_"
 )
 
 var (

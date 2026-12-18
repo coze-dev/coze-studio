@@ -22,8 +22,8 @@ import {
   ValueExpressionType,
   type ViewVariableType,
   type LiteralExpression,
-} from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 
 import AutoSizeTooltip from '@/ui-components/auto-size-tooltip';
 import { DataTypeTag } from '@/node-registries/common/components';

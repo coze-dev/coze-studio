@@ -19,4 +19,4 @@ export {
   type IWorkflowCardProps,
 } from './components/workflow-card';
 
-export { WorkflowModalFrom } from '@coze-workflow/components';
+export { WorkflowModalFrom } from '@newcoze-workflow/components';

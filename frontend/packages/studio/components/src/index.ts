@@ -30,7 +30,7 @@ export { PopoverContent } from './popover-content';
 
 export { SelectSpaceModal } from './select-space-modal';
 export { DuplicateBot } from './duplicate-bot';
-export { CozeBrand, type CozeBrandProps } from './coze-brand';
+export { NewcozeBrand, type NewcozeBrandProps } from './newcoze-brand';
 
 export { CardThumbnailPopover } from './card-thumbnail-popover';
 

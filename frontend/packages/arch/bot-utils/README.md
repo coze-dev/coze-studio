@@ -1,10 +1,10 @@
-# @coze-arch/bot-utils
+# @newcoze-arch/bot-utils
 
 common utils extracts from apps/bot
 
 ## Overview
 
-This package is part of the Coze Studio monorepo and provides utilities functionality. It includes modal, api.
+This package is part of the Newcoze monorepo and provides utilities functionality. It includes modal, api.
 
 ## Getting Started
 
@@ -15,7 +15,7 @@ Add this package to your `package.json`:
 ```json
 {
   "dependencies": {
-    "@coze-arch/bot-utils": "workspace:*"
+    "@newcoze-arch/bot-utils": "workspace:*"
   }
 }
 ```
@@ -29,7 +29,7 @@ rush update
 ### Usage
 
 ```typescript
-import { /* exported functions/components */ } from '@coze-arch/bot-utils';
+import { /* exported functions/components */ } from '@newcoze-arch/bot-utils';
 
 // Example usage
 // TODO: Add specific usage examples
@@ -70,7 +70,7 @@ This package is built with:
 
 ## Contributing
 
-This package is part of the Coze Studio monorepo. Please follow the monorepo contribution guidelines.
+This package is part of the Newcoze monorepo. Please follow the monorepo contribution guidelines.
 
 ## License
 

@@ -14,11 +14,11 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { get } from 'lodash-es';
-import { getDataTypeText } from '@coze-data/utils';
-import { getSrcFromImg } from '@coze-data/knowledge-modal-base';
-import { KnowledgeE2e } from '@coze-data/e2e';
+import { getDataTypeText } from '@newcoze-data/utils';
+import { getSrcFromImg } from '@newcoze-data/knowledge-modal-base';
+import { KnowledgeE2e } from '@newcoze-data/e2e';
 import {
   TextRender,
   ActionsRender,
@@ -27,11 +27,11 @@ import {
   type TableViewRecord,
   type TableViewColumns,
   colWidthCacheService,
-} from '@coze-common/table-view';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-common/table-view';
+import { I18n } from '@newcoze-arch/i18n';
 import { Tag, Tooltip, Typography } from '@coze-arch/coze-design';
-import { safeJSONParse } from '@coze-arch/bot-utils';
-import { ColumnType, SliceStatus } from '@coze-arch/bot-api/knowledge';
+import { safeJSONParse } from '@newcoze-arch/bot-utils';
+import { ColumnType, SliceStatus } from '@newcoze-arch/bot-api/knowledge';
 
 import { type TranSliceListParams } from '@/types/slice';
 

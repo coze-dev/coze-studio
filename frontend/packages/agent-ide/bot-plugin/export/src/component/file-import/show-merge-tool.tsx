@@ -14,10 +14,10 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
-import { UIModal } from '@coze-arch/bot-semi';
-import { IconWarningInfo } from '@coze-arch/bot-icons';
-import { type DuplicateAPIInfo } from '@coze-arch/bot-api/plugin_develop';
+import { I18n } from '@newcoze-arch/i18n';
+import { UIModal } from '@newcoze-arch/bot-semi';
+import { IconWarningInfo } from '@newcoze-arch/bot-icons';
+import { type DuplicateAPIInfo } from '@newcoze-arch/bot-api/plugin_develop';
 
 interface MergeToolInfoProps {
   onOk?: () => void;

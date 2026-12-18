@@ -29,7 +29,7 @@ import (
 func CreateRedisAllowList(ts string) (string, error) {
 	svc := redis.New(sess)
 
-	name := "opencoze-redis" + ts
+	name := "newcoze-redis" + ts
 	createAllowListInput := &redis.CreateAllowListInput{
 		AllowList:     volcengine.String("172.16.0.0/12"),
 		AllowListName: volcengine.String(name),
@@ -60,11 +60,11 @@ func CreateRedisInstance(zoneID, allowListID, vpcID, subnetID, ts string) (strin
 	}
 
 	reqTags := &redis.TagForCreateDBInstanceInput{
-		Key:   volcengine.String("opencoze"),
+		Key:   volcengine.String("newcoze"),
 		Value: volcengine.String("1"),
 	}
 
-	name := "opencoze-redis-" + ts
+	name := "newcoze-redis-" + ts
 	createDBInstanceInput := &redis.CreateDBInstanceInput{
 		AllowListIds:   volcengine.StringSlice([]string{allowListID}),
 		ChargeType:     volcengine.String("PostPaid"),

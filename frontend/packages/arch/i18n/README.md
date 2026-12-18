@@ -1,6 +1,6 @@
-# @coze-arch/i18n
+# @newcoze-arch/i18n
 
-A comprehensive internationalization (i18n) solution for the Coze platform, providing unified text localization and language management across all applications in the monorepo.
+A comprehensive internationalization (i18n) solution for the Newcoze platform, providing unified text localization and language management across all applications in the monorepo.
 
 ## Features
 
@@ -10,7 +10,7 @@ A comprehensive internationalization (i18n) solution for the Coze platform, prov
 - **🔌 Plugin Architecture**: Extensible plugin system with language detection and ICU formatting
 - **📱 React Integration**: Built-in React provider and context for seamless component integration
 - **🛡️ Fallback Handling**: Robust fallback mechanisms for missing translations
-- **🎨 Design System Integration**: Seamless integration with Coze Design components
+- **🎨 Design System Integration**: Seamless integration with Newcoze Design components
 
 ## Get Started
 
@@ -21,7 +21,7 @@ Add the package to your project:
 ```json
 {
   "dependencies": {
-    "@coze-arch/i18n": "workspace:*"
+    "@newcoze-arch/i18n": "workspace:*"
   }
 }
 ```
@@ -39,7 +39,7 @@ rush update
 Configure in your `edenx.config.ts`:
 
 ```typescript
-import { locale } from '@coze-arch/i18n/locales';
+import { locale } from '@newcoze-arch/i18n/locales';
 
 export default {
   intl: {
@@ -60,7 +60,7 @@ export default {
 Use in your components:
 
 ```typescript
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 
 function MyComponent() {
   const title = I18n.t('common.title');
@@ -75,7 +75,7 @@ function MyComponent() {
 Initialize before rendering:
 
 ```typescript
-import { initI18nInstance, I18n } from '@coze-arch/i18n/raw';
+import { initI18nInstance, I18n } from '@newcoze-arch/i18n/raw';
 import { createRoot } from 'react-dom/client';
 
 initI18nInstance({
@@ -90,7 +90,7 @@ initI18nInstance({
 Use translations:
 
 ```typescript
-import { I18n } from '@coze-arch/i18n/raw';
+import { I18n } from '@newcoze-arch/i18n/raw';
 
 function App() {
   const message = I18n.t('welcome.message');
@@ -101,8 +101,8 @@ function App() {
 #### React Provider Integration
 
 ```typescript
-import { I18nProvider } from '@coze-arch/i18n/i18n-provider';
-import { I18n } from '@coze-arch/i18n';
+import { I18nProvider } from '@newcoze-arch/i18n/i18n-provider';
+import { I18n } from '@newcoze-arch/i18n';
 
 function App() {
   return (
@@ -267,7 +267,7 @@ src/
 - **i18next**: Core internationalization framework
 - **i18next-browser-languagedetector**: Automatic language detection in browsers
 - **i18next-icu**: ICU message formatting support
-- **@coze-studio/studio-i18n-resource-adapter**: Internal resource adapter for locale data
+- **@newcoze/studio-i18n-resource-adapter**: Internal resource adapter for locale data
 - **@coze-arch/coze-design**: Design system integration
 
 ### Peer Dependencies
@@ -281,4 +281,4 @@ Internal package - ByteDance Ltd.
 
 ---
 
-For questions or support, please contact the Coze Architecture team.
+For questions or support, please contact the Newcoze Architecture team.

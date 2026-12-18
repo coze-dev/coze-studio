@@ -17,11 +17,11 @@
 /* eslint-disable complexity */
 /* eslint-disable max-lines-per-function */
 import { isFunction, isObject, isString } from 'lodash-es';
-import type { NodeResult } from '@coze-workflow/base/api';
-import { I18n } from '@coze-arch/i18n';
-import { safeJSONParse } from '@coze-arch/bot-utils';
-import { MockHitStatus } from '@coze-arch/bot-api/debugger_api';
-import { LogObjSpecialKey } from '@coze-common/json-viewer';
+import type { NodeResult } from '@newcoze-workflow/base/api';
+import { I18n } from '@newcoze-arch/i18n';
+import { safeJSONParse } from '@newcoze-arch/bot-utils';
+import { MockHitStatus } from '@newcoze-arch/bot-api/debugger_api';
+import { LogObjSpecialKey } from '@newcoze-common/json-viewer';
 
 import { ConditionRightType, type LogValueType } from '../types';
 import { EndTerminalPlan } from '../constants';

@@ -23,9 +23,9 @@ import React, {
 } from 'react';
 
 import cls from 'classnames';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Button } from '@coze-arch/coze-design';
-import { Toast, UIInput, Popover, Form } from '@coze-arch/bot-semi';
+import { Toast, UIInput, Popover, Form } from '@newcoze-arch/bot-semi';
 import { IconChevronDown } from '@douyinfe/semi-icons';
 
 import {

@@ -21,7 +21,7 @@ import {
   type AssistParameterType,
   type ParameterType,
   type PluginAPIInfo,
-} from '@coze-arch/bot-api/plugin_develop';
+} from '@newcoze-arch/bot-api/plugin_develop';
 
 import { type ParameterTypeExtend, type PluginParameterType } from '../config';
 

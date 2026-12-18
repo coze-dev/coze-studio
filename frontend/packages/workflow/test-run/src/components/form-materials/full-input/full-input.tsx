@@ -20,13 +20,13 @@ import { nanoid } from 'nanoid';
 import { debounce } from 'lodash-es';
 import cls from 'classnames';
 import { connect, mapProps } from '@formily/react';
-import type { Editor } from '@coze-common/md-editor-adapter';
+import type { Editor } from '@newcoze-common/md-editor-adapter';
 import {
   delta2md,
   md2html,
   LazyEditorFullInputInner,
   ToolbarItemEnum,
-} from '@coze-common/md-editor-adapter';
+} from '@newcoze-common/md-editor-adapter';
 import { Modal } from '@coze-arch/coze-design';
 
 import css from './full-input.module.less';

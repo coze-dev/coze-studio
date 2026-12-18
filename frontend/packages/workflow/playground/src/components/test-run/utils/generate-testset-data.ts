@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-import { type TestsetData } from '@coze-devops/testset-manage';
-import { safeJSONParse } from '@coze-arch/bot-utils';
-import { ComponentType } from '@coze-arch/bot-api/debugger_api';
+import { type TestsetData } from '@newcoze-devops/testset-manage';
+import { safeJSONParse } from '@newcoze-arch/bot-utils';
+import { ComponentType } from '@newcoze-arch/bot-api/debugger_api';
 
 import { FieldName } from '../constants';
 
@@ -27,7 +27,7 @@ const generateTestsetData = (testsetData?: TestsetData) => {
   let nodeData: Record<string, unknown> | undefined;
   dataArray.forEach(data => {
     /** Special Virtual Node */
-    if (data?.component_type === ComponentType.CozeVariableBot) {
+    if (data?.component_type === ComponentType.NewcozeVariableBot) {
       botData = data.inputs?.[0]?.value;
     } else {
       nodeData = data.inputs?.reduce(

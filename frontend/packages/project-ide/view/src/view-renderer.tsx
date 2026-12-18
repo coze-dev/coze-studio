@@ -19,7 +19,7 @@ import React, { useEffect, useRef } from 'react';
 import { debounce } from 'lodash';
 import { injectable, inject } from 'inversify';
 import { Emitter } from '@flowgram-adapter/common';
-import { EventService, useRefresh } from '@coze-project-ide/core';
+import { EventService, useRefresh } from '@newcoze-project-ide/core';
 
 import { type ReactWidget } from './widget/react-widget';
 import { createPortal } from './utils';

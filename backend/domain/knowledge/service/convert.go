@@ -24,12 +24,12 @@ import (
 
 	"github.com/cloudwego/eino/schema"
 
-	knowledge "github.com/coze-dev/coze-studio/backend/crossdomain/knowledge/model"
-	"github.com/coze-dev/coze-studio/backend/domain/knowledge/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/knowledge/internal/convert"
-	"github.com/coze-dev/coze-studio/backend/infra/document"
-	"github.com/coze-dev/coze-studio/backend/infra/document/searchstore"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
+	knowledge "github.com/newcoze/newcoze/backend/crossdomain/knowledge/model"
+	"github.com/newcoze/newcoze/backend/domain/knowledge/entity"
+	"github.com/newcoze/newcoze/backend/domain/knowledge/internal/convert"
+	"github.com/newcoze/newcoze/backend/infra/document"
+	"github.com/newcoze/newcoze/backend/infra/document/searchstore"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
 )
 
 const fieldNameDocumentID = "document_id"
@@ -330,7 +330,7 @@ var d2sMapping = map[knowledge.DocumentType]document2SliceFn{
 }
 
 func getCollectionName(knowledgeID int64) string {
-	return fmt.Sprintf("opencoze_%d", knowledgeID)
+	return fmt.Sprintf("newcoze_%d", knowledgeID)
 }
 
 func getIndexingFields(fields []*searchstore.Field) []string {

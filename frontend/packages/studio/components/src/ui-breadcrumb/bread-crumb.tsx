@@ -16,8 +16,8 @@
 
 import { useNavigate, useParams } from 'react-router-dom';
 
-import { SpaceAppEnum, BaseEnum } from '@coze-arch/web-context';
-import { I18n } from '@coze-arch/i18n';
+import { SpaceAppEnum, BaseEnum } from '@newcoze-arch/web-context';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozArrowLeft } from '@coze-arch/coze-design/icons';
 import {
   Typography,
@@ -25,19 +25,19 @@ import {
   Breadcrumb as SemiBreadcrumb,
   Button,
 } from '@coze-arch/coze-design';
-import { type DynamicParams } from '@coze-arch/bot-typings/teamspace';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { type BreadcrumbProps as SemiBreadcrumbProps } from '@coze-arch/bot-semi/Breadcrumb';
-import { useRouteConfig } from '@coze-arch/bot-hooks';
-import type { DataSetInfo } from '@coze-arch/bot-api/memory';
-import { type DocumentInfo } from '@coze-arch/bot-api/knowledge';
+import { type DynamicParams } from '@newcoze-arch/bot-typings/teamspace';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { type BreadcrumbProps as SemiBreadcrumbProps } from '@newcoze-arch/bot-semi/Breadcrumb';
+import { useRouteConfig } from '@newcoze-arch/bot-hooks';
+import type { DataSetInfo } from '@newcoze-arch/bot-api/memory';
+import { type DocumentInfo } from '@newcoze-arch/bot-api/knowledge';
 import {
   type DraftBot,
   type PluginMetaInfo,
   type PluginAPIInfo,
-} from '@coze-arch/bot-api/developer_api';
-import { type MockSet } from '@coze-arch/bot-api/debugger_api';
-import { useSpaceApp } from '@coze-foundation/space-store';
+} from '@newcoze-arch/bot-api/developer_api';
+import { type MockSet } from '@newcoze-arch/bot-api/debugger_api';
+import { useSpaceApp } from '@newcoze-foundation/space-store';
 
 import s from './index.module.less';
 
@@ -51,7 +51,7 @@ export interface BreadCrumbProps extends SemiBreadcrumbProps {
   mockSetInfo?: MockSet;
 }
 
-// eslint-disable-next-line @coze-arch/max-line-per-function
+// eslint-disable-next-line @newcoze-arch/max-line-per-function
 export const UIBreadcrumb: React.FC<BreadCrumbProps> = ({
   botInfo,
   datasetInfo,

@@ -14,12 +14,12 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   PublishStatus,
   ResType,
   type LibraryResourceListRequest,
-} from '@coze-arch/bot-api/plugin_develop';
+} from '@newcoze-arch/bot-api/plugin_develop';
 
 export const LIBRARY_PAGE_SIZE = 15;
 

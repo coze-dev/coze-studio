@@ -1,4 +1,4 @@
-# @coze-data/knowledge-ide-adapter
+# @newcoze-data/knowledge-ide-adapter
 
 > Project template for react component with storybook.
 

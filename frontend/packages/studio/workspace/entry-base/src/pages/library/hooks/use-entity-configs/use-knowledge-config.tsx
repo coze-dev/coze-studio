@@ -17,18 +17,18 @@
 import { useNavigate } from 'react-router-dom';
 
 import { useRequest } from 'ahooks';
-import { useCreateKnowledgeModalV2 } from '@coze-data/knowledge-modal-adapter';
+import { useCreateKnowledgeModalV2 } from '@newcoze-data/knowledge-modal-adapter';
 import {
   ActionKey,
   type ResourceInfo,
   ResType,
-} from '@coze-arch/idl/plugin_develop';
-import { DatasetStatus } from '@coze-arch/idl/knowledge';
-import { I18n, type I18nKeysNoOptionsType } from '@coze-arch/i18n';
+} from '@newcoze-arch/idl/plugin_develop';
+import { DatasetStatus } from '@newcoze-arch/idl/knowledge';
+import { I18n, type I18nKeysNoOptionsType } from '@newcoze-arch/i18n';
 import { IconCozClock, IconCozKnowledge } from '@coze-arch/coze-design/icons';
 import { Menu, Switch, Tag, Toast, Table } from '@coze-arch/coze-design';
-import { KnowledgeApi } from '@coze-arch/bot-api';
-import { safeJSONParse } from '@coze-agent-ide/space-bot/util';
+import { KnowledgeApi } from '@newcoze-arch/bot-api';
+import { safeJSONParse } from '@newcoze-agent-ide/space-bot/util';
 
 import { BaseLibraryItem } from '../../components/base-library-item';
 import DocDefaultIcon from '../../assets/doc_default_icon.png';

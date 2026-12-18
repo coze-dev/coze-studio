@@ -20,18 +20,18 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/data/database/table"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/agent"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/app"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/database"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/knowledge"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/plugin"
-	crossuser "github.com/coze-dev/coze-studio/backend/crossdomain/user"
-	crossworkflow "github.com/coze-dev/coze-studio/backend/crossdomain/workflow"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/entity/vo"
+	"github.com/newcoze/newcoze/backend/api/model/data/database/table"
+	"github.com/newcoze/newcoze/backend/crossdomain/agent"
+	"github.com/newcoze/newcoze/backend/crossdomain/app"
+	"github.com/newcoze/newcoze/backend/crossdomain/database"
+	"github.com/newcoze/newcoze/backend/crossdomain/knowledge"
+	"github.com/newcoze/newcoze/backend/crossdomain/plugin"
+	crossuser "github.com/newcoze/newcoze/backend/crossdomain/user"
+	crossworkflow "github.com/newcoze/newcoze/backend/crossdomain/workflow"
+	"github.com/newcoze/newcoze/backend/domain/workflow/entity/vo"
 
-	databaseModel "github.com/coze-dev/coze-studio/backend/crossdomain/database/model"
-	knowledgeModel "github.com/coze-dev/coze-studio/backend/crossdomain/knowledge/model"
+	databaseModel "github.com/newcoze/newcoze/backend/crossdomain/database/model"
+	knowledgeModel "github.com/newcoze/newcoze/backend/crossdomain/knowledge/model"
 )
 
 type AgentResourceQueryer struct {

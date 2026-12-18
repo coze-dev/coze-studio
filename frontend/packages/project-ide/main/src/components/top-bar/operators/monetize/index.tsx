@@ -20,18 +20,18 @@ import { useRequest } from 'ahooks';
 import {
   MonetizeConfigPanel,
   type MonetizeConfigValue,
-} from '@coze-studio/components/monetize';
-import { CollapsibleIconButton } from '@coze-studio/components/collapsible-icon-button';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze/components/monetize';
+import { CollapsibleIconButton } from '@newcoze/components/collapsible-icon-button';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozWallet } from '@coze-arch/coze-design/icons';
 import { Popover } from '@coze-arch/coze-design';
 import {
   BotMonetizationRefreshPeriod,
   MonetizationEntityType,
-} from '@coze-arch/bot-api/benefit';
-import { benefitApi } from '@coze-arch/bot-api';
-import { ProjectRoleType, useProjectRole } from '@coze-common/auth';
-import { useProjectId } from '@coze-project-ide/framework';
+} from '@newcoze-arch/bot-api/benefit';
+import { benefitApi } from '@newcoze-arch/bot-api';
+import { ProjectRoleType, useProjectRole } from '@newcoze-common/auth';
+import { useProjectId } from '@newcoze-project-ide/framework';
 
 export function MonetizeConfig() {
   const projectId = useProjectId();

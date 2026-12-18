@@ -23,7 +23,7 @@ import {
   PlaygroundConfigEntity,
 } from '@flowgram-adapter/free-layout-editor';
 import { type WorkflowJSON } from '@flowgram-adapter/free-layout-editor';
-import { PUBLIC_SPACE_ID } from '@coze-workflow/base/constants';
+import { PUBLIC_SPACE_ID } from '@newcoze-workflow/base/constants';
 import {
   workflowApi,
   type Workflow,
@@ -39,15 +39,15 @@ import {
   CollaboratorMode,
   PersistenceModel,
   BindBizType,
-} from '@coze-workflow/base/api';
-import { isGeneralWorkflow } from '@coze-workflow/base';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { reporter } from '@coze-arch/logger';
-import { I18n, type I18nKeysNoOptionsType } from '@coze-arch/i18n';
-import { CustomError } from '@coze-arch/bot-error';
-import { SpaceType } from '@coze-arch/bot-api/playground_api';
-import { SpaceMode, type BotSpace } from '@coze-arch/bot-api/developer_api';
-import { DeveloperApi } from '@coze-arch/bot-api';
+} from '@newcoze-workflow/base/api';
+import { isGeneralWorkflow } from '@newcoze-workflow/base';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { reporter } from '@newcoze-arch/logger';
+import { I18n, type I18nKeysNoOptionsType } from '@newcoze-arch/i18n';
+import { CustomError } from '@newcoze-arch/bot-error';
+import { SpaceType } from '@newcoze-arch/bot-api/playground_api';
+import { SpaceMode, type BotSpace } from '@newcoze-arch/bot-api/developer_api';
+import { DeveloperApi } from '@newcoze-arch/bot-api';
 
 const getAutoSaveTime = timestamp => {
   let autoSaveTime = dayjs().format('HH:mm:ss');

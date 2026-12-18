@@ -16,10 +16,10 @@
 
 import { type Ref, forwardRef, type FC } from 'react';
 
-import { useBotDetailIsReadonly } from '@coze-studio/bot-detail-store';
+import { useBotDetailIsReadonly } from '@newcoze/bot-detail-store';
 import { type IconButtonProps } from '@coze-arch/coze-design/types';
 import { Button, IconButton } from '@coze-arch/coze-design';
-import { type UIButton } from '@coze-arch/bot-semi';
+import { type UIButton } from '@newcoze-arch/bot-semi';
 
 import s from './index.module.less';
 

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import {
   type CSSProperties,
   type ForwardedRef,
@@ -29,14 +29,14 @@ import {
 import { object as zObject, string as zString, type TypeOf } from 'zod';
 import { isUndefined, omit } from 'lodash-es';
 import classNames from 'classnames';
-import { JsonViewer } from '@coze-common/json-viewer';
-import { VerboseMsgType } from '@coze-common/chat-core';
-import { typeSafeJsonParse } from '@coze-common/chat-area-utils';
-import { reporter } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
+import { JsonViewer } from '@newcoze-common/json-viewer';
+import { VerboseMsgType } from '@newcoze-common/chat-core';
+import { typeSafeJsonParse } from '@newcoze-common/chat-area-utils';
+import { reporter } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
 import { Collapsible, Tag, Button } from '@coze-arch/coze-design';
-import { MdBoxLazy } from '@coze-arch/bot-md-box-adapter/lazy';
-import { MockHitStatus } from '@coze-arch/bot-api/debugger_api';
+import { MdBoxLazy } from '@newcoze-arch/bot-md-box-adapter/lazy';
+import { MockHitStatus } from '@newcoze-arch/bot-api/debugger_api';
 
 import {
   isKnowledgeRecallVerboseContentDeprecated,

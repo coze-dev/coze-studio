@@ -22,7 +22,7 @@ import {
 import {
   variableUtils,
   provideMergeGroupVariablesEffect,
-} from '@coze-workflow/variable';
+} from '@newcoze-workflow/variable';
 
 import { nodeMetaValidate } from '../materials/node-meta-validate';
 import { variablesValidator } from './validators/variables-validator';

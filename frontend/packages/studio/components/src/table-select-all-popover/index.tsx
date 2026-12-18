@@ -17,7 +17,7 @@
 import { type FC, type PropsWithChildren } from 'react';
 
 import classNames from 'classnames';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Checkbox } from '@coze-arch/coze-design';
 
 const wrapperStyle = classNames(

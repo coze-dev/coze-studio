@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type IPlugin } from '@coze-arch/idl2ts-plugin';
-import { type IParseResultItem } from '@coze-arch/idl2ts-helper';
+import { type IPlugin } from '@newcoze-arch/idl2ts-plugin';
+import { type IParseResultItem } from '@newcoze-arch/idl2ts-helper';
 
 export interface Options {
   entries: string[];

@@ -18,8 +18,8 @@ import { clsx } from 'clsx';
 import {
   JsonEditor,
   safeFormatJsonString,
-} from '@coze-workflow/test-run-shared';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/test-run-shared';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozBroom } from '@coze-arch/coze-design/icons';
 import { Tooltip, IconButton } from '@coze-arch/coze-design';
 

@@ -21,4 +21,4 @@ export {
   getOpenSDKUrl,
   getOpenSDKPath,
   eventMeta,
-} from '@coze-studio/open-env-adapter';
+} from '@newcoze/open-env-adapter';

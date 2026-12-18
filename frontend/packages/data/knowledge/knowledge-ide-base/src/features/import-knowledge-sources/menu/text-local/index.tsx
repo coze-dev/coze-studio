@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-import { UnitType } from '@coze-data/knowledge-resource-processor-core';
-import { KnowledgeE2e } from '@coze-data/e2e';
-import { I18n } from '@coze-arch/i18n';
+import { UnitType } from '@newcoze-data/knowledge-resource-processor-core';
+import { KnowledgeE2e } from '@newcoze-data/e2e';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozDocument } from '@coze-arch/coze-design/icons';
 
 import { KnowledgeSourceMenuItem } from '@/components/knowledge-source-menu-item';

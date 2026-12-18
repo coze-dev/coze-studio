@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 /* eslint-disable @typescript-eslint/no-explicit-any */
 /* eslint-disable max-lines */
 /* eslint-disable max-lines-per-function */
@@ -34,28 +34,28 @@ import {
   useRequest,
   useUnmount,
 } from 'ahooks';
-import { userStoreService } from '@coze-studio/user-store';
-import { logger } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
+import { userStoreService } from '@newcoze/user-store';
+import { logger } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   EVENT_NAMES,
   type ParamsTypeDefine,
   sendTeaEvent,
-} from '@coze-arch/bot-tea';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-// eslint-disable-next-line @coze-arch/no-pkg-dir-import
-import { type SemiSelectActions } from '@coze-arch/bot-semi/src/components/ui-select';
-import { Spin, Tooltip, UIButton, UISelect } from '@coze-arch/bot-semi';
-import { IconAdd } from '@coze-arch/bot-icons';
-import { SceneType, usePageJumpService } from '@coze-arch/bot-hooks';
-import { SpaceType } from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-tea';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+// eslint-disable-next-line @newcoze-arch/no-pkg-dir-import
+import { type SemiSelectActions } from '@newcoze-arch/bot-semi/src/components/ui-select';
+import { Spin, Tooltip, UIButton, UISelect } from '@newcoze-arch/bot-semi';
+import { IconAdd } from '@newcoze-arch/bot-icons';
+import { SceneType, usePageJumpService } from '@newcoze-arch/bot-hooks';
+import { SpaceType } from '@newcoze-arch/bot-api/developer_api';
 import {
   TrafficScene,
   infra,
   type BizCtx,
   type MockSet,
-} from '@coze-arch/bot-api/debugger_api';
-import { debuggerApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/debugger_api';
+import { debuggerApi } from '@newcoze-arch/bot-api';
 import { IconTick, IconUploadError } from '@douyinfe/semi-icons';
 import {
   type MockSelectOptionProps,
@@ -65,11 +65,11 @@ import {
   getEnvironment,
   getMockSubjectInfo,
   getPluginInfo,
-} from '@coze-studio/mockset-shared';
+} from '@newcoze/mockset-shared';
 import {
   builtinSuccessCallback,
   MockSetEditModal,
-} from '@coze-studio/mockset-edit-modal-adapter';
+} from '@newcoze/mockset-edit-modal-adapter';
 
 import { MockSetDeleteModal } from '../mockset-delete-modal';
 import { useInitialGetEnabledMockSet } from '../hooks/use-get-mockset';
@@ -162,7 +162,7 @@ const MockSetSelectComp = (
   const bizCtx: BizCtx = {
     ...bizSceneCtx,
     connectorUID: uid,
-    connectorID: CONNECTOR_ID, // Business line for Coze
+    connectorID: CONNECTOR_ID, // Business line for Newcoze
   };
 
   const { jump } = usePageJumpService();
@@ -358,7 +358,7 @@ const MockSetSelectComp = (
     const { id } = record || {};
     if (spaceID && pluginID && toolID && id) {
       jump(
-        trafficScene === TrafficScene.CozeWorkflowDebug
+        trafficScene === TrafficScene.NewcozeWorkflowDebug
           ? SceneType.WORKFLOW__TO__PLUGIN_MOCK_DATA
           : SceneType.BOT__TO__PLUGIN_MOCK_DATA,
         {
@@ -388,7 +388,7 @@ const MockSetSelectComp = (
       >
         <IconAdd
           className="mr-[10px]"
-          style={{ fontSize: 14, color: '#4D53E8' }}
+          style={{ fontSize: 14, color: '#2B5CFF' }}
         />
         <span>{I18n.t('create_mockset')}</span>
       </div>
@@ -464,7 +464,7 @@ const MockSetSelectComp = (
         >
           <div className="w-[16px] h-[16px] mr-[8px]">
             {selected ? (
-              <IconTick style={{ fontSize: 14 }} className="text-[#4D53E8]" />
+              <IconTick style={{ fontSize: 14 }} className="text-[#2B5CFF]" />
             ) : (
               <div className="w-[16px]"></div>
             )}
@@ -547,7 +547,7 @@ const MockSetSelectComp = (
             name: subjectDetail?.name,
           }}
           needResetPopoverContainer={
-            bizCtx.trafficScene === TrafficScene.CozeWorkflowDebug
+            bizCtx.trafficScene === TrafficScene.NewcozeWorkflowDebug
           }
         />
       ) : null}
@@ -568,7 +568,7 @@ const MockSetSelectComp = (
           }}
           onCancel={() => setDeleteMockSet(undefined)}
           needResetPopoverContainer={
-            bizCtx.trafficScene === TrafficScene.CozeWorkflowDebug
+            bizCtx.trafficScene === TrafficScene.NewcozeWorkflowDebug
           }
         />
       ) : null}

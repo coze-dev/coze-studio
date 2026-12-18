@@ -16,7 +16,7 @@
 
 import classnames from 'classnames';
 import { IconCozCheckMarkFill } from '@coze-arch/coze-design/icons';
-import { type BotSpace } from '@coze-arch/bot-api/developer_api';
+import { type BotSpace } from '@newcoze-arch/bot-api/developer_api';
 
 interface ISelectorItemProps {
   space: BotSpace;

@@ -17,7 +17,7 @@
 import type {
   MessageOperateType,
   MessageBizType,
-} from '@coze-arch/bot-api/workflow_api';
+} from '@newcoze-arch/bot-api/workflow_api';
 
 export interface WsMessageProps {
   resId: string;

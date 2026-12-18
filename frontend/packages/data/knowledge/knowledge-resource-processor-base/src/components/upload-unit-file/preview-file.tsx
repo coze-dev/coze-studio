@@ -16,13 +16,13 @@
 
 import { type FC } from 'react';
 
-import { type RenderFileItemProps } from '@coze-arch/bot-semi/Upload';
+import { type RenderFileItemProps } from '@newcoze-arch/bot-semi/Upload';
 import {
   IconPDFFile,
   IconUnknowFile as IconUnknownFile,
   IconTextFile,
   IconDocxFile,
-} from '@coze-arch/bot-icons';
+} from '@newcoze-arch/bot-icons';
 
 import { getFileExtension } from '../../utils/common';
 import { type FileType } from './types';

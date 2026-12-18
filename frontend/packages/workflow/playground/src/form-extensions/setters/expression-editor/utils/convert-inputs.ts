@@ -14,11 +14,11 @@
  * limitations under the License.
  */
 
-import { type ExpressionEditorTreeHelper } from '@coze-workflow/components';
+import { type ExpressionEditorTreeHelper } from '@newcoze-workflow/components';
 import {
   type InputValueVO,
   type RefExpressionContent,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 export function convertInputs(
   inputs: InputValueVO[],

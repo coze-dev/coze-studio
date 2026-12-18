@@ -1,7 +1,7 @@
 {
-  "name": "@coze-arch/bot-monaco-editor",
+  "name": "@newcoze-arch/bot-monaco-editor",
   "version": "0.0.1",
-  "description": "coze's monaco-editor",
+  "description": "newcoze's monaco-editor",
   "license": "Apache-2.0",
   "author": "tanjizhen@bytedance.com",
   "maintainers": [
@@ -40,11 +40,11 @@
     "monaco-editor": "^0.45.0"
   },
   "devDependencies": {
-    "@coze-arch/bot-typings": "workspace:*",
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/stylelint-config": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
-    "@coze-arch/vitest-config": "workspace:*",
+    "@newcoze-arch/bot-typings": "workspace:*",
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/stylelint-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/vitest-config": "workspace:*",
     "@storybook/addon-essentials": "^7.6.24",
     "@storybook/addon-interactions": "^7.6.24",
     "@storybook/addon-links": "^7.6.24",

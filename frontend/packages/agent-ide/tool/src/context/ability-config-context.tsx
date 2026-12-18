@@ -24,7 +24,7 @@ import {
 import {
   type AbilityKey,
   type AbilityScope,
-} from '@coze-agent-ide/tool-config';
+} from '@newcoze-agent-ide/tool-config';
 
 interface IAbilityConfigContext {
   abilityKey?: AbilityKey;

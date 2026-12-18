@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type BotTable, BotTableRWMode } from '@coze-arch/bot-api/memory';
+import { type BotTable, BotTableRWMode } from '@newcoze-arch/bot-api/memory';
 
 import { transformBotInfo, useBotInfo } from './use-bot-info';
 

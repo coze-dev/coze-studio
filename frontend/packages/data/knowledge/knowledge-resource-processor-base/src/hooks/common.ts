@@ -19,25 +19,25 @@ import { useRef, useEffect } from 'react';
 import { type StoreApi, type UseBoundStore } from 'zustand';
 import { isString } from 'lodash-es';
 import { useRequest } from 'ahooks';
-import { useKnowledgeParams } from '@coze-data/knowledge-stores';
-import { DataNamespace, dataReporter } from '@coze-data/reporter';
+import { useKnowledgeParams } from '@newcoze-data/knowledge-stores';
+import { DataNamespace, dataReporter } from '@newcoze-data/reporter';
 import {
   CheckedStatus,
   CreateUnitStatus,
   type UploadBaseAction,
   type UploadBaseState,
   type ProgressItem,
-} from '@coze-data/knowledge-resource-processor-core';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
+} from '@newcoze-data/knowledge-resource-processor-core';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
 import {
   type DocumentFileInfo,
   DocumentStatus,
-} from '@coze-arch/bot-api/memory';
+} from '@newcoze-arch/bot-api/memory';
 import {
   type CreateDocumentRequest,
   type CreateDocumentResponse,
-} from '@coze-arch/bot-api/knowledge';
-import { KnowledgeApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/knowledge';
+import { KnowledgeApi } from '@newcoze-arch/bot-api';
 
 import { reportFailGetProgress, isStopPolling, clearPolling } from '../utils';
 import { useListDocumentReq } from '../services';

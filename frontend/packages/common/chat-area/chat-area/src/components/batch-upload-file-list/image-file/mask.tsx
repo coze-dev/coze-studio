@@ -16,7 +16,7 @@
 
 import { type PropsWithChildren } from 'react';
 
-import { IconRefresh } from '@coze-arch/bot-icons';
+import { IconRefresh } from '@newcoze-arch/bot-icons';
 import { IconSpin } from '@douyinfe/semi-icons';
 
 import { FileStatus, type FileData } from '../../../store/types';

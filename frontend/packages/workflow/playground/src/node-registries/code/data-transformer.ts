@@ -15,7 +15,7 @@
  */
 
 import { type NodeContext } from '@flowgram-adapter/free-layout-editor';
-import { type NodeDataDTO } from '@coze-workflow/base';
+import { type NodeDataDTO } from '@newcoze-workflow/base';
 
 import { getDefaultValue } from '@/form-extensions/setters/code/defaults';
 

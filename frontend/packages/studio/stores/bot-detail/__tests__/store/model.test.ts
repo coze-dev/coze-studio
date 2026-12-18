@@ -18,8 +18,8 @@ import {
   ContextMode,
   type GetDraftBotInfoAgwData,
   ModelStyle,
-} from '@coze-arch/idl/playground_api';
-import { ContextContentType } from '@coze-arch/idl/developer_api';
+} from '@newcoze-arch/idl/playground_api';
+import { ContextContentType } from '@newcoze-arch/idl/developer_api';
 
 import { getDefaultModelStore, useModelStore } from '../../src/store/model';
 import { useBotDetailStoreSet } from '../../src/store/index';

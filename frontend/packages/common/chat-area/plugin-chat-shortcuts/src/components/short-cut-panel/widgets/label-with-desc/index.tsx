@@ -16,8 +16,8 @@
 
 import { type FC } from 'react';
 
-import { Form, Tooltip, Typography } from '@coze-arch/bot-semi';
-import { IconInfo } from '@coze-arch/bot-icons';
+import { Form, Tooltip, Typography } from '@newcoze-arch/bot-semi';
+import { IconInfo } from '@newcoze-arch/bot-icons';
 
 import style from './index.module.less';
 

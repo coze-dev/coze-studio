@@ -25,7 +25,7 @@ import {
 } from 'react';
 
 import EventEmitter from 'eventemitter3';
-import { type BotMode } from '@coze-arch/bot-api/developer_api';
+import { type BotMode } from '@newcoze-arch/bot-api/developer_api';
 
 import { isValidContext } from '../utils/is-valid-context';
 import { type IAbilityStoreState } from '../typings/store';

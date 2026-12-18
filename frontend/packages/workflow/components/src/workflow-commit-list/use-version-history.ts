@@ -25,7 +25,7 @@ import {
   type VersionHistoryListRequest,
   type OperateType,
   workflowApi,
-} from '@coze-workflow/base/api';
+} from '@newcoze-workflow/base/api';
 
 type VersionHistoryQueryParams = Omit<
   VersionHistoryListRequest,

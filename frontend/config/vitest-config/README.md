@@ -1,8 +1,8 @@
-# @coze-arch/vitest-config
+# @newcoze-arch/vitest-config
 
-> Shared Vitest configuration for the Coze architecture ecosystem
+> Shared Vitest configuration for the Newcoze architecture ecosystem
 
-A unified testing configuration package that provides optimized Vitest setups for Node.js and web applications in the Coze monorepo. This package simplifies test configuration management and ensures consistency across all projects.
+A unified testing configuration package that provides optimized Vitest setups for Node.js and web applications in the Newcoze monorepo. This package simplifies test configuration management and ensures consistency across all projects.
 
 ## Features
 
@@ -24,7 +24,7 @@ Add the package to your project:
 # In your package.json
 {
   "devDependencies": {
-    "@coze-arch/vitest-config": "workspace:*"
+    "@newcoze-arch/vitest-config": "workspace:*"
   }
 }
 ```
@@ -40,7 +40,7 @@ rush update
 Create a `vitest.config.ts` file in your project root:
 
 ```typescript
-import { defineConfig } from '@coze-arch/vitest-config';
+import { defineConfig } from '@newcoze-arch/vitest-config';
 
 export default defineConfig({
   dirname: __dirname,
@@ -68,7 +68,7 @@ The main configuration function that creates a Vitest configuration based on you
 
 **Default Configuration:**
 ```typescript
-import { defineConfig } from '@coze-arch/vitest-config';
+import { defineConfig } from '@newcoze-arch/vitest-config';
 
 export default defineConfig({
   dirname: __dirname,
@@ -78,7 +78,7 @@ export default defineConfig({
 
 **Node.js Application:**
 ```typescript
-import { defineConfig } from '@coze-arch/vitest-config';
+import { defineConfig } from '@newcoze-arch/vitest-config';
 
 export default defineConfig({
   dirname: __dirname,
@@ -92,7 +92,7 @@ export default defineConfig({
 
 **React/Web Application:**
 ```typescript
-import { defineConfig } from '@coze-arch/vitest-config';
+import { defineConfig } from '@newcoze-arch/vitest-config';
 
 export default defineConfig({
   dirname: __dirname,
@@ -106,7 +106,7 @@ export default defineConfig({
 
 **With Semi Design Components:**
 ```typescript
-import { defineConfig } from '@coze-arch/vitest-config';
+import { defineConfig } from '@newcoze-arch/vitest-config';
 
 export default defineConfig({
   dirname: __dirname,
@@ -118,7 +118,7 @@ export default defineConfig({
 
 **Custom Coverage Configuration:**
 ```typescript
-import { defineConfig } from '@coze-arch/vitest-config';
+import { defineConfig } from '@newcoze-arch/vitest-config';
 
 export default defineConfig({
   dirname: __dirname,
@@ -214,4 +214,4 @@ src/
 
 ## License
 
-This package is part of the Coze architecture ecosystem and follows the project's licensing terms.
+This package is part of the Newcoze architecture ecosystem and follows the project's licensing terms.

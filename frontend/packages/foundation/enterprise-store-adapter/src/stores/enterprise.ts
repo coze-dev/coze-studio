@@ -23,7 +23,7 @@ import { create } from 'zustand';
 import {
   type GetEnterpriseResponseData,
   type ListEnterpriseResponseData,
-} from '@coze-arch/bot-api/pat_permission_api';
+} from '@newcoze-arch/bot-api/pat_permission_api';
 
 import { PERSONAL_ENTERPRISE_ID } from '../constants';
 

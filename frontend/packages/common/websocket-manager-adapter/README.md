@@ -1,4 +1,4 @@
-# @coze-common/websocket-manager-adapter
+# @newcoze-common/websocket-manager-adapter
 
 > Project template for react component with storybook.
 

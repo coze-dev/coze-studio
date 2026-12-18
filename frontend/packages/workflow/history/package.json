@@ -1,5 +1,5 @@
 {
-  "name": "@coze-workflow/history",
+  "name": "@newcoze-workflow/history",
   "version": "0.1.0",
   "author": "zhangyi.hanchayi@bytedance.com",
   "sideEffects": [
@@ -15,18 +15,18 @@
     "lint": "eslint ./ --cache"
   },
   "dependencies": {
-    "@coze-arch/bot-flags": "workspace:*",
-    "@coze-workflow/base": "workspace:*",
-    "@coze-workflow/render": "workspace:*",
+    "@newcoze-arch/bot-flags": "workspace:*",
+    "@newcoze-workflow/base": "workspace:*",
+    "@newcoze-workflow/render": "workspace:*",
     "@flowgram-adapter/common": "workspace:*",
     "@flowgram-adapter/free-layout-editor": "workspace:*",
     "inversify": "^6.2.2",
     "lodash-es": "^4.18.1"
   },
   "devDependencies": {
-    "@coze-arch/bot-typings": "workspace:*",
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/bot-typings": "workspace:*",
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
     "@types/react": "18.3.33",
     "@types/react-dom": "18.3.7",
     "less": "^3.13.1",

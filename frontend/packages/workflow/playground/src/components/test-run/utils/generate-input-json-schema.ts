@@ -20,4 +20,4 @@ export interface JsonSchema {
   name: string;
   schema: JSONEditorSchema;
 }
-export { generateInputJsonSchema } from '@coze-workflow/variable';
+export { generateInputJsonSchema } from '@newcoze-workflow/variable';

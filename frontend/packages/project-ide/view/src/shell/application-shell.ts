@@ -16,7 +16,7 @@
 
 import { inject, injectable, optional } from 'inversify';
 import { Emitter, type RecursivePartial } from '@flowgram-adapter/common';
-import { NavigationHistory, type URI } from '@coze-project-ide/core';
+import { NavigationHistory, type URI } from '@newcoze-project-ide/core';
 
 import { WidgetManager } from '../widget-manager';
 import {

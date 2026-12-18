@@ -18,8 +18,8 @@ import TeaNew, {
   type EVENT_NAMES,
   type UserGrowthEventParams,
   type ParamsTypeDefine,
-} from '@coze-arch/tea';
-import { logger } from '@coze-arch/logger';
+} from '@newcoze-arch/tea';
+import { logger } from '@newcoze-arch/logger';
 
 export {
   EVENT_NAMES,
@@ -45,9 +45,9 @@ export {
   ProductEventEntityType,
   ProductShowFrontParams,
   DocClickCommonParams,
-} from '@coze-arch/tea';
+} from '@newcoze-arch/tea';
 
-export const LANDING_PAGE_URL_KEY = 'coze_landing_page_url';
+export const LANDING_PAGE_URL_KEY = 'newcoze_landing_page_url';
 
 /**
  * The LandingPageUrl that UG expects to report is "the full URL of the page that netizens initially clicked on."

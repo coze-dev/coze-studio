@@ -21,9 +21,9 @@ import cls from 'classnames';
 import { type SchemaObject } from 'ajv';
 import { type EditorAPI } from '@coze-editor/editor/preset-code';
 import { json } from '@coze-editor/editor/language-json';
-import { I18n } from '@coze-arch/i18n';
-import { UIButton, withField } from '@coze-arch/bot-semi';
-import { type editor as monacoEditorNameSpace } from '@coze-arch/bot-monaco-editor/types';
+import { I18n } from '@newcoze-arch/i18n';
+import { UIButton, withField } from '@newcoze-arch/bot-semi';
+import { type editor as monacoEditorNameSpace } from '@newcoze-arch/bot-monaco-editor/types';
 import { IconCozBroom, IconCozRefresh } from '@coze-arch/coze-design/icons';
 import { Tooltip } from '@coze-arch/coze-design';
 import { EditorView } from '@codemirror/view';
@@ -168,7 +168,7 @@ export const JsonEditorAdapter: React.FC<JsonEditorProps> = ({
     try {
       const rs = JSON.parse(value);
       return typeof rs === 'object';
-      // eslint-disable-next-line @coze-arch/use-error-in-catch
+      // eslint-disable-next-line @newcoze-arch/use-error-in-catch
     } catch (error) {
       return false;
     }
@@ -249,7 +249,7 @@ export const JsonEditorAdapter: React.FC<JsonEditorProps> = ({
             options={{
               uri,
               languageId: 'json',
-              theme: theme === 'dark' ? 'coze-dark' : 'coze-light',
+              theme: theme === 'dark' ? 'newcoze-dark' : 'newcoze-light',
               fontSize: 12,
               height: height ? height : focus ? '264px' : '120px',
               readOnly: disabled,

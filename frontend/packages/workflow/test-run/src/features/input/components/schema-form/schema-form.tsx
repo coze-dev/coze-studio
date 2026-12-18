@@ -17,9 +17,9 @@
 import { useCallback, useMemo, useRef } from 'react';
 
 import { type Form } from '@formily/core';
-import { workflowApi } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
-import { type NodeEvent } from '@coze-arch/bot-api/workflow_api';
+import { workflowApi } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
+import { type NodeEvent } from '@newcoze-arch/bot-api/workflow_api';
 import { Button } from '@coze-arch/coze-design';
 
 import { translateSchema } from '../../utils';

@@ -19,7 +19,7 @@
  */
 import { useEffect } from 'react';
 
-import { useCommonConfigStore } from '@coze-foundation/global-store';
+import { useCommonConfigStore } from '@newcoze-foundation/global-store';
 
 export const useInitCommonConfig = () => {
   const setInitialized = useCommonConfigStore(state => state.setInitialized);

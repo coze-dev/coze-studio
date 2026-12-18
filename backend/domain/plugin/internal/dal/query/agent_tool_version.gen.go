@@ -32,7 +32,7 @@ import (
 
 	"gorm.io/plugin/dbresolver"
 
-	"github.com/coze-dev/coze-studio/backend/domain/plugin/internal/dal/model"
+	"github.com/newcoze/newcoze/backend/domain/plugin/internal/dal/model"
 )
 
 func newAgentToolVersion(db *gorm.DB, opts ...gen.DOOption) agentToolVersion {
@@ -77,7 +77,7 @@ type agentToolVersion struct {
 	Method       field.String // HTTP Request Method
 	Operation    field.Field  // Tool Openapi Operation Schema
 	CreatedAt    field.Int64  // Create Time in Milliseconds
-	Source       field.Int32  // tool source 1 coze saas 0 default
+	Source       field.Int32  // tool source 1 newcoze saas 0 default
 
 	fieldMap map[string]field.Expr
 }

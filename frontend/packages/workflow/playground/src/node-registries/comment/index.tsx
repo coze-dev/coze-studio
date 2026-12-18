@@ -19,7 +19,7 @@ import React from 'react';
 import {
   StandardNodeType,
   type WorkflowNodeRegistry,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import type { ICommentNodeVO, ICommentNodeDTO } from './type';
 import {

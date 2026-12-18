@@ -14,11 +14,11 @@
  * limitations under the License.
  */
 
-import { TriggerForm } from '@coze-workflow/nodes';
-import { FILE_TYPES, ViewVariableType } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+import { TriggerForm } from '@newcoze-workflow/nodes';
+import { FILE_TYPES, ViewVariableType } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 import { Switch } from '@coze-arch/coze-design';
-import { useFlags } from '@coze-arch/bot-flags';
+import { useFlags } from '@newcoze-arch/bot-flags';
 
 import { withNodeConfigForm } from '@/node-registries/common/hocs';
 import { useGlobalState } from '@/hooks';

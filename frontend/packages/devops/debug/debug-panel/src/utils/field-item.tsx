@@ -24,10 +24,10 @@ import {
   getSpanProp,
   type FieldItem,
   fieldItemHandlers,
-} from '@coze-devops/common-modules/query-trace';
-import { checkIsBatchBasicCSpan } from '@coze-devops/common-modules/query-trace';
-import { I18n, type I18nKeysNoOptionsType } from '@coze-arch/i18n';
-import { Tooltip } from '@coze-arch/bot-semi';
+} from '@newcoze-devops/common-modules/query-trace';
+import { checkIsBatchBasicCSpan } from '@newcoze-devops/common-modules/query-trace';
+import { I18n, type I18nKeysNoOptionsType } from '@newcoze-arch/i18n';
+import { Tooltip } from '@newcoze-arch/bot-semi';
 
 import { SPAN_STATUS_CONFIG_MAP } from '../consts/span';
 import { EMPTY_TEXT } from '../consts';

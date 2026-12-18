@@ -16,9 +16,9 @@
 
 import { useMemo } from 'react';
 
-import { type Form } from '@coze-workflow/test-run/formily';
-import { LazyFormCore } from '@coze-workflow/test-run';
-import { I18n } from '@coze-arch/i18n';
+import { type Form } from '@newcoze-workflow/test-run/formily';
+import { LazyFormCore } from '@newcoze-workflow/test-run';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { useRoleService } from '@/hooks';
 

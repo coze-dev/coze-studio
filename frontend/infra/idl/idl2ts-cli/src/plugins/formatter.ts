@@ -17,8 +17,8 @@
 import fs from 'fs';
 
 import { format } from 'prettier';
-import { type Program, on } from '@coze-arch/idl2ts-plugin';
-import { HOOK, type WriteFileCtx } from '@coze-arch/idl2ts-generator';
+import { type Program, on } from '@newcoze-arch/idl2ts-plugin';
+import { HOOK, type WriteFileCtx } from '@newcoze-arch/idl2ts-generator';
 interface IOption {
   path: string;
   formatter?: (content: string, filename: string) => string;
@@ -41,7 +41,7 @@ function readConfig(file: string) {
       const content = fs.readFileSync(file, { encoding: 'utf8' });
       config = JSON.parse(content);
     }
-    // eslint-disable-next-line @coze-arch/no-empty-catch
+    // eslint-disable-next-line @newcoze-arch/no-empty-catch
   } catch (error) {
     // just
   }

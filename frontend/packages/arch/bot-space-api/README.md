@@ -1,10 +1,10 @@
-# @coze-arch/bot-space-api
+# @newcoze-arch/bot-space-api
 
 bot space api instance that extracts from apps/bot/src/services/api/space-api.ts
 
 ## Overview
 
-This package is part of the Coze Studio monorepo and provides api & networking functionality. It includes store, service, plugin and more.
+This package is part of the Newcoze monorepo and provides api & networking functionality. It includes store, service, plugin and more.
 
 ## Getting Started
 
@@ -15,7 +15,7 @@ Add this package to your `package.json`:
 ```json
 {
   "dependencies": {
-    "@coze-arch/bot-space-api": "workspace:*"
+    "@newcoze-arch/bot-space-api": "workspace:*"
   }
 }
 ```
@@ -29,7 +29,7 @@ rush update
 ### Usage
 
 ```typescript
-import { /* exported functions/components */ } from '@coze-arch/bot-space-api';
+import { /* exported functions/components */ } from '@newcoze-arch/bot-space-api';
 
 // Example usage
 // TODO: Add specific usage examples
@@ -65,7 +65,7 @@ This package is built with:
 
 ## Contributing
 
-This package is part of the Coze Studio monorepo. Please follow the monorepo contribution guidelines.
+This package is part of the Newcoze monorepo. Please follow the monorepo contribution guidelines.
 
 ## License
 

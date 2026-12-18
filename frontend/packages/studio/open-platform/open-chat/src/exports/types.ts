@@ -17,7 +17,7 @@
 export { SDKErrorCode, ChatSdkError } from '../util/error';
 export {
   Layout,
-  type CozeChatConfig,
+  type NewcozeChatConfig,
   type IframeParams,
   type ComponentProps,
   type AuthProps,
@@ -35,4 +35,4 @@ export { Language } from '../types/i18n';
 export { type ImagePreview, type OnImageClick } from '../types';
 export { OpenApiSource } from '../types/open';
 export { type OpenUserInfo } from '../types/user';
-export type { ContentType } from '@coze-common/chat-core';
+export type { ContentType } from '@newcoze-common/chat-core';

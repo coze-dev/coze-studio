@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { flatMapByKeyList } from '@coze-common/chat-area-utils';
+import { flatMapByKeyList } from '@newcoze-common/chat-area-utils';
 
 import { type MessageGroup, type Message } from '../types';
 import { checkNoneMessageGroupMemberLeft } from '../../utils/message-group/message-group-exhaustive-check';
@@ -24,7 +24,7 @@ import { type SystemLifeCycleService } from '../../plugin/life-cycle';
 import { markGroupShowContextDivider } from './mark-group-context-divider';
 import { getDefaultDistributeMemberSetType } from './get-default-distribute-merber-set-type';
 /**
- * The message_id of the query is the same as the answer reply_id coze home and bot store
+ * The message_id of the query is the same as the answer reply_id newcoze home and bot store
  */
 const getMessageGroupId = (message: Message) => {
   if (message.role === 'assistant') {

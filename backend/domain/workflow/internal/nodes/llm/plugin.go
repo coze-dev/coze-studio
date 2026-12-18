@@ -21,8 +21,8 @@ import (
 	"github.com/cloudwego/eino/components/tool"
 	"github.com/cloudwego/eino/schema"
 
-	crossplugin "github.com/coze-dev/coze-studio/backend/crossdomain/plugin"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/internal/execute"
+	crossplugin "github.com/newcoze/newcoze/backend/crossdomain/plugin"
+	"github.com/newcoze/newcoze/backend/domain/workflow/internal/execute"
 )
 
 type pluginInvokableTool struct {

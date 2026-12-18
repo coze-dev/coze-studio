@@ -1,5 +1,5 @@
 {
-  "extends": "@coze-arch/ts-config/tsconfig.web.json",
+  "extends": "@newcoze-arch/ts-config/tsconfig.web.json",
   "$schema": "https://json.schemastore.org/tsconfig",
   "compilerOptions": {
     "outDir": "dist",
@@ -60,7 +60,7 @@
       "path": "..\\..\\common\\auth\\tsconfig.build.json"
     },
     {
-      "path": "..\\..\\common\\coze-mitt\\tsconfig.build.json"
+      "path": "..\\..\\common\\newcoze-mitt\\tsconfig.build.json"
     },
     {
       "path": "..\\local-storage\\tsconfig.build.json"

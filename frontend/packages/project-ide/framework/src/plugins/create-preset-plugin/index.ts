@@ -19,12 +19,12 @@ import {
   LifecycleContribution,
   WindowService,
   bindContributions,
-} from '@coze-project-ide/client';
+} from '@newcoze-project-ide/client';
 import {
   ViewContribution,
   definePluginCreator,
   type PluginCreator,
-} from '@coze-project-ide/client';
+} from '@newcoze-project-ide/client';
 
 import {
   ModalService,

@@ -22,8 +22,8 @@ import {
   useGetWorkflowVariableByKeyPath,
   GlobalVariableKey,
   useAvailableWorkflowVariables,
-} from '@coze-workflow/variable';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/variable';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozWarningCircleFillPalette,
   IconCozFolder,

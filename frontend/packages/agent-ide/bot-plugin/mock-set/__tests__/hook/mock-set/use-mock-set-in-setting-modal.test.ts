@@ -16,11 +16,11 @@
 
 import { describe, expect, it, vi } from 'vitest';
 import { renderHook, act } from '@testing-library/react-hooks';
-import { SpaceType } from '@coze-arch/bot-api/developer_api';
+import { SpaceType } from '@newcoze-arch/bot-api/developer_api';
 
 import { useMockSetInSettingModalController } from '../../../src/hook/use-mock-set-in-setting-modal';
 vi.stubGlobal('IS_PROD', false);
-vi.mock('@coze-arch/bot-api', () => ({
+vi.mock('@newcoze-arch/bot-api', () => ({
   debuggerApi: {
     BindMockSet: vi.fn().mockResolvedValue(null),
     GetMockSetUsageInfo: vi.fn().mockResolvedValue({ usersUsageCount: 0 }),
@@ -187,11 +187,11 @@ vi.mock('@coze-arch/bot-api', () => ({
   },
 }));
 
-vi.mock('@coze-arch/bot-studio-store', () => ({
+vi.mock('@newcoze-arch/bot-studio-store', () => ({
   useSpaceStore: vi.fn().mockReturnValue(SpaceType.Personal),
 }));
 
-vi.mock('@coze-studio/user-store', () => ({
+vi.mock('@newcoze/user-store', () => ({
   userStoreService: {
     useUserInfo: vi.fn().mockReturnValue({
       user_id_str: 'test-user-id',
@@ -215,7 +215,7 @@ vi.mock('@/util', () => ({
   },
 }));
 
-vi.mock('@coze-arch/logger', () => ({
+vi.mock('@newcoze-arch/logger', () => ({
   logger: {
     createLoggerWith: vi.fn(),
     error: vi.fn(),

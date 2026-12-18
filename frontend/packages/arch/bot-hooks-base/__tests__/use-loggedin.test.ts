@@ -20,13 +20,13 @@ import { renderHook } from '@testing-library/react';
 import { useLoggedIn } from '../src/use-loggedin';
 
 // Mock userStoreService
-vi.mock('@coze-studio/user-store', () => ({
+vi.mock('@newcoze/user-store', () => ({
   userStoreService: {
     useIsLogined: vi.fn(),
   },
 }));
 
-import { userStoreService } from '@coze-studio/user-store';
+import { userStoreService } from '@newcoze/user-store';
 
 describe('useLoggedIn', () => {
   it('should return true when user is logged in', () => {

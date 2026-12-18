@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { OrderBy, WorkFlowListStatus } from '@coze-workflow/base/api';
-import { I18n } from '@coze-arch/i18n';
+import { OrderBy, WorkFlowListStatus } from '@newcoze-workflow/base/api';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { WORKFLOW_LIST_STATUS_ALL } from '@/workflow-modal/type';
 

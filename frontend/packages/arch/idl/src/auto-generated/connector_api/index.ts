@@ -222,8 +222,8 @@ export default class ConnectorApiService<T> {
       Base: _req['Base'],
     };
     const headers = {
-      'COZE-WX-TEMPLATE-ID': _req['COZE-WX-TEMPLATE-ID'],
-      'COZE-DY-TEMPLATE-ID': _req['COZE-DY-TEMPLATE-ID'],
+      'NEWCOZE-WX-TEMPLATE-ID': _req['NEWCOZE-WX-TEMPLATE-ID'],
+      'NEWCOZE-DY-TEMPLATE-ID': _req['NEWCOZE-DY-TEMPLATE-ID'],
     };
     return this.request({ url, method, data, headers }, options);
   }

@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { NodeExeStatus } from '@coze-arch/idl/workflow_api';
-import { typeSafeJSONParse } from '@coze-arch/bot-utils';
+import { NodeExeStatus } from '@newcoze-arch/idl/workflow_api';
+import { typeSafeJSONParse } from '@newcoze-arch/bot-utils';
 
 import { useTestRunResult } from './use-test-run-result';
 

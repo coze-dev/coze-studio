@@ -18,28 +18,28 @@ import { useNavigate, useParams } from 'react-router-dom';
 import { useMemo, useRef, useState } from 'react';
 
 import { useRequest } from 'ahooks';
-import { userStoreService } from '@coze-studio/user-store';
-import { BackButton } from '@coze-foundation/layout';
-import { useReportTti } from '@coze-arch/report-tti';
+import { userStoreService } from '@newcoze/user-store';
+import { BackButton } from '@newcoze-foundation/layout';
+import { useReportTti } from '@newcoze-arch/report-tti';
 import {
   createReportEvent,
   REPORT_EVENTS as ReportEventNames,
-} from '@coze-arch/report-events';
-import { useErrorHandler } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
-import { type DynamicParams } from '@coze-arch/bot-typings/teamspace';
-import { SpaceApi } from '@coze-arch/bot-space-api';
-import { UILayout, UIButton, Spin, Tooltip } from '@coze-arch/bot-semi';
+} from '@newcoze-arch/report-events';
+import { useErrorHandler } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
+import { type DynamicParams } from '@newcoze-arch/bot-typings/teamspace';
+import { SpaceApi } from '@newcoze-arch/bot-space-api';
+import { UILayout, UIButton, Spin, Tooltip } from '@newcoze-arch/bot-semi';
 import {
   Publish,
   type PublishConnectorInfo,
   type ConnectorBrandInfo,
-} from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-api/developer_api';
 import {
   type PublishResultInfo,
   type PublishRef,
   PublishDisabledType,
-} from '@coze-agent-ide/space-bot';
+} from '@newcoze-agent-ide/space-bot';
 
 import { PublishTableContext, PublishTable } from './publish-table';
 import { PublishResult } from './publish-result';

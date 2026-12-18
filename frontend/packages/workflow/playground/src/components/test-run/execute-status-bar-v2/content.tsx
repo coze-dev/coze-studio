@@ -19,15 +19,15 @@ import React, { useMemo } from 'react';
 import classNames from 'classnames';
 import type { FlowNodeEntity } from '@flowgram-adapter/free-layout-editor';
 import { useNodeRender } from '@flowgram-adapter/free-layout-editor';
-import { NodeStatusBar } from '@coze-workflow/test-run/log';
-import { NodeExeStatus } from '@coze-workflow/base/api';
-import { CONVERSATION_NODES, StandardNodeType } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
-import { Spin, Typography } from '@coze-arch/bot-semi';
+import { NodeStatusBar } from '@newcoze-workflow/test-run/log';
+import { NodeExeStatus } from '@newcoze-workflow/base/api';
+import { CONVERSATION_NODES, StandardNodeType } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
+import { Spin, Typography } from '@newcoze-arch/bot-semi';
 import {
   IconWorkflowRunning,
   IconWorkflowRunSuccess,
-} from '@coze-arch/bot-icons';
+} from '@newcoze-arch/bot-icons';
 import {
   IconCozWarningCircleFill,
   IconCozInfoCircle,

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Toast } from '@coze-arch/coze-design';
 import type { WorkflowNodeEntity } from '@flowgram-adapter/free-layout-editor';
 

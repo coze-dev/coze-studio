@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { useWorkflowNode } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+import { useWorkflowNode } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 import { Typography } from '@coze-arch/coze-design';
 
 import { defaultTerminalPlanOptions } from '@/node-registries/end/constants';

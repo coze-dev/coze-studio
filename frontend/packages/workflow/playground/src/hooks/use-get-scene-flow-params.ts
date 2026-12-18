@@ -19,9 +19,9 @@ import { useQuery } from '@tanstack/react-query';
 import {
   type GetMetaRoleListResponse,
   RoleType,
-} from '@coze-arch/idl/social_api';
+} from '@newcoze-arch/idl/social_api';
 import { Toast } from '@coze-arch/coze-design';
-import { SocialApi } from '@coze-arch/bot-api';
+import { SocialApi } from '@newcoze-arch/bot-api';
 
 import { useGlobalState } from './use-global-state';
 import { useGetWorkflowMode } from './use-get-workflow-mode';

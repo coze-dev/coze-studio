@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type ExtendOnboardingContent } from '@coze-studio/bot-detail-store';
+import { type ExtendOnboardingContent } from '@newcoze/bot-detail-store';
 export type BotEditorOnboardingSuggestion =
   ExtendOnboardingContent['suggested_questions'][number];
 

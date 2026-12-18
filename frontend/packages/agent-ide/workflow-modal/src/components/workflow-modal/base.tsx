@@ -22,15 +22,15 @@ import {
   WorkflowModalFrom,
   type WorkflowModalProps,
   default as WorkflowModalBase,
-} from '@coze-workflow/components/workflow-modal';
-import { WorkflowMode } from '@coze-workflow/base/api';
-import { I18n } from '@coze-arch/i18n';
-import { OpenBlockEvent, emitEvent } from '@coze-arch/bot-utils';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { ProductEntityType } from '@coze-arch/bot-api/product_api';
-import { useBotSkillStore } from '@coze-studio/bot-detail-store/bot-skill';
-import { type WorkFlowItemType } from '@coze-studio/bot-detail-store';
-import { useNavigateWorkflowEditPage } from '@coze-agent-ide/navigate';
+} from '@newcoze-workflow/components/workflow-modal';
+import { WorkflowMode } from '@newcoze-workflow/base/api';
+import { I18n } from '@newcoze-arch/i18n';
+import { OpenBlockEvent, emitEvent } from '@newcoze-arch/bot-utils';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { ProductEntityType } from '@newcoze-arch/bot-api/product_api';
+import { useBotSkillStore } from '@newcoze/bot-detail-store/bot-skill';
+import { type WorkFlowItemType } from '@newcoze/bot-detail-store';
+import { useNavigateWorkflowEditPage } from '@newcoze-agent-ide/navigate';
 import { Toast, Space, Typography, Button } from '@coze-arch/coze-design';
 
 const { Text } = Typography;

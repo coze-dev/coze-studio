@@ -14,15 +14,15 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   Tag,
   Tooltip,
   Space,
   UITag,
   type UITagProps,
-} from '@coze-arch/bot-semi';
-import { IconInfoCircle } from '@coze-arch/bot-icons';
+} from '@newcoze-arch/bot-semi';
+import { IconInfoCircle } from '@newcoze-arch/bot-icons';
 import {
   AllowPublishStatus,
   BindType,
@@ -30,13 +30,13 @@ import {
   ConfigStatus,
   UserAuthStatus,
   type PublishConnectorInfo,
-} from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-api/developer_api';
 import {
   KvBindButton,
   DiffViewButton,
   AuthorizeButton,
-} from '@coze-agent-ide/space-bot/component';
-import { type ActionColumnProps } from '@coze-agent-ide/space-bot';
+} from '@newcoze-agent-ide/space-bot/component';
+import { type ActionColumnProps } from '@newcoze-agent-ide/space-bot';
 
 import styles from '../index.module.less';
 import { useAuthSuccess } from './hooks/use-auth-success';

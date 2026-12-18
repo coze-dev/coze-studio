@@ -17,24 +17,24 @@
 import { useRef } from 'react';
 
 import { useService } from '@flowgram-adapter/free-layout-editor';
-import { WorkflowNodesService } from '@coze-workflow/nodes';
+import { WorkflowNodesService } from '@newcoze-workflow/nodes';
 import {
   isSelectProjectCategory,
   useOpenWorkflowDetail,
   useWorkflowModal,
   WorkflowModalFrom,
   type WorkFlowModalModeProps,
-} from '@coze-workflow/components';
-import { type Workflow } from '@coze-workflow/base/api';
+} from '@newcoze-workflow/components';
+import { type Workflow } from '@newcoze-workflow/base/api';
 import {
   StandardNodeType,
   WorkflowMode,
   type WorkflowNodeJSON,
-} from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 import { Button, Space, Toast, Typography } from '@coze-arch/coze-design';
-import { From } from '@coze-agent-ide/plugin-shared';
-import { usePluginApisModal } from '@coze-agent-ide/bot-plugin/components/plugin-apis/use-plugin-apis-modal';
+import { From } from '@newcoze-agent-ide/plugin-shared';
+import { usePluginApisModal } from '@newcoze-agent-ide/bot-plugin/components/plugin-apis/use-plugin-apis-modal';
 
 import { WorkflowPlaygroundContext } from '@/workflow-playground-context';
 import { WorkflowEditService } from '@/services';

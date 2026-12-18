@@ -15,12 +15,12 @@
  */
 
 import 'reflect-metadata';
-vi.mock('@coze-arch/i18n', () => ({
+vi.mock('@newcoze-arch/i18n', () => ({
   I18n: {
     t: vi.fn(),
   },
 }));
-vi.mock('@coze-arch/bot-flags', () => ({
+vi.mock('@newcoze-arch/bot-flags', () => ({
   getFlags: () => ({
     'bot.automation.encapsulate': true,
   }),
@@ -31,7 +31,7 @@ vi.mock('@coze-arch/coze-design', () => ({
   },
   withField: vi.fn(),
 }));
-vi.mock('@coze-workflow/components', () => ({}));
+vi.mock('@newcoze-workflow/components', () => ({}));
 
 vi.stubGlobal('IS_DEV_MODE', true);
 vi.stubGlobal('IS_OVERSEA', false);

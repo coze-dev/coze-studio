@@ -17,8 +17,8 @@
 package parser
 
 import (
-	"github.com/coze-dev/coze-studio/backend/infra/document"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/sets"
+	"github.com/newcoze/newcoze/backend/infra/document"
+	"github.com/newcoze/newcoze/backend/pkg/lang/sets"
 )
 
 type Manager interface {

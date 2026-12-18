@@ -20,7 +20,7 @@ import {
   ConditionType,
   ValueExpressionType,
   type ValueExpression,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import { VariableDisplay } from './variable-display';
 import { ConditionTag } from './condition-tag';

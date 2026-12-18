@@ -14,13 +14,13 @@
  * limitations under the License.
  */
 
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { CustomError } from '@coze-arch/bot-error';
-import { PlaygroundApi } from '@coze-arch/bot-api';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { CustomError } from '@newcoze-arch/bot-error';
+import { PlaygroundApi } from '@newcoze-arch/bot-api';
 
 import { SpaceApiV2 } from '../src/space-api-v2';
 
-vi.mock('@coze-arch/bot-api', () => ({
+vi.mock('@newcoze-arch/bot-api', () => ({
   DeveloperApi: {
     InviteMemberLink: vi.fn(),
     SearchMember: vi.fn(),
@@ -31,14 +31,14 @@ vi.mock('@coze-arch/bot-api', () => ({
   },
 }));
 
-vi.mock('@coze-arch/bot-studio-store', () => ({
+vi.mock('@newcoze-arch/bot-studio-store', () => ({
   useSpaceStore: {
     getState: vi.fn().mockReturnValue({ getSpaceId: vi.fn() }),
   },
 }));
 
-vi.mock('@coze-arch/report-events', () => ({ REPORT_EVENTS: { a: 'a' } }));
-vi.mock('@coze-arch/bot-error', () => ({ CustomError: vi.fn() }));
+vi.mock('@newcoze-arch/report-events', () => ({ REPORT_EVENTS: { a: 'a' } }));
+vi.mock('@newcoze-arch/bot-error', () => ({ CustomError: vi.fn() }));
 vi.mock('axios', () => ({ default: { defaults: { transformResponse: [] } } }));
 
 describe('space api spec', () => {

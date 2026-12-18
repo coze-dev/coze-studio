@@ -21,13 +21,13 @@ import {
   CONTENT_ATTRIBUTE_NAME,
   getAncestorAttributeNode,
   type GrabPosition,
-} from '@coze-common/text-grab';
-import { NO_MESSAGE_ID_MARK } from '@coze-common/chat-uikit';
-import { useEventCallback } from '@coze-common/chat-hooks';
+} from '@newcoze-common/text-grab';
+import { NO_MESSAGE_ID_MARK } from '@newcoze-common/chat-uikit';
+import { useEventCallback } from '@newcoze-common/chat-hooks';
 import {
   type OnLinkElementContext,
   type useWriteablePlugin,
-} from '@coze-common/chat-area';
+} from '@newcoze-common/chat-area';
 
 import { getMouseNearbyRect } from '../utils/get-mouse-nearby-rect';
 import {
@@ -38,7 +38,7 @@ import { type MenuListRef } from '../custom-components/menu-list';
 
 const DELAY_DISAPPEAR_TIME = 100;
 const TIMEOUT = 100;
-// eslint-disable-next-line max-lines-per-function, @coze-arch/max-line-per-function
+// eslint-disable-next-line max-lines-per-function, @newcoze-arch/max-line-per-function
 export const useFloatMenuListener = ({
   plugin,
 }: {

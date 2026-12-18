@@ -19,10 +19,10 @@ import { type FormModelV2 } from '@flowgram-adapter/free-layout-editor';
 import { FlowNodeFormData } from '@flowgram-adapter/free-layout-editor';
 import { type FlowNodeEntity } from '@flowgram-adapter/free-layout-editor';
 import { WorkflowDocument } from '@flowgram-adapter/free-layout-editor';
-import { WorkflowNodeData } from '@coze-workflow/nodes';
-import { workflowApi, StandardNodeType, BlockInput } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
-import { type GetApiDetailRequest } from '@coze-arch/bot-api/workflow_api';
+import { WorkflowNodeData } from '@newcoze-workflow/nodes';
+import { workflowApi, StandardNodeType, BlockInput } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
+import { type GetApiDetailRequest } from '@newcoze-arch/bot-api/workflow_api';
 import { Modal } from '@coze-arch/coze-design';
 
 import { WorkflowPlaygroundContext } from '@/workflow-playground-context';

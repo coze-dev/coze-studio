@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type DatabaseCondition } from '@coze-workflow/base';
-import { MemoryApi } from '@coze-arch/bot-api';
+import { type DatabaseCondition } from '@newcoze-workflow/base';
+import { MemoryApi } from '@newcoze-arch/bot-api';
 
 import { generateArrayInputParameters } from './generate-test-form-fields';
 

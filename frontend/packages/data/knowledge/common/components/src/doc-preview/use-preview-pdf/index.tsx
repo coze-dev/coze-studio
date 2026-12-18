@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { Document, Page, pdfjs } from 'react-pdf';
 import {
   useEffect,
@@ -25,8 +25,8 @@ import {
 } from 'react';
 
 import cls from 'classnames';
-import { FixedSizeList as List, AutoSizer } from '@coze-common/virtual-list';
-import { I18n } from '@coze-arch/i18n';
+import { FixedSizeList as List, AutoSizer } from '@newcoze-common/virtual-list';
+import { I18n } from '@newcoze-arch/i18n';
 import { Spin } from '@coze-arch/coze-design';
 import 'react-pdf/dist/Page/TextLayer.css';
 import 'react-pdf/dist/Page/AnnotationLayer.css';

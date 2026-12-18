@@ -15,10 +15,10 @@
  */
 
 import { useRequest } from 'ahooks';
-import { DataNamespace, dataReporter } from '@coze-data/reporter';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { CustomError } from '@coze-arch/bot-error';
-import { KnowledgeApi } from '@coze-arch/bot-api';
+import { DataNamespace, dataReporter } from '@newcoze-data/reporter';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { CustomError } from '@newcoze-arch/bot-error';
+import { KnowledgeApi } from '@newcoze-arch/bot-api';
 
 import { createRemoteChunk } from '@/text-knowledge-editor/services/inner/chunk-op.service';
 

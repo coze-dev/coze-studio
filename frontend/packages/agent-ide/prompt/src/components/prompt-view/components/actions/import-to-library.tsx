@@ -15,14 +15,14 @@
  */
 
 import { useShallow } from 'zustand/react/shallow';
-import { useDiffTaskStore } from '@coze-studio/bot-detail-store/diff-task';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
-import { I18n } from '@coze-arch/i18n';
+import { useDiffTaskStore } from '@newcoze/bot-detail-store/diff-task';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozTrayArrowUp } from '@coze-arch/coze-design/icons';
 import { IconButton, Tooltip } from '@coze-arch/coze-design';
-import { useEditor } from '@coze-common/prompt-kit-base/editor';
-import { type EditorAPI } from '@coze-common/prompt-kit-base/editor';
-import { usePromptConfiguratorModal } from '@coze-common/prompt-kit-adapter/create-prompt';
+import { useEditor } from '@newcoze-common/prompt-kit-base/editor';
+import { type EditorAPI } from '@newcoze-common/prompt-kit-base/editor';
+import { usePromptConfiguratorModal } from '@newcoze-common/prompt-kit-adapter/create-prompt';
 export const ImportToLibrary = (props: {
   readonly: boolean;
   enableDiff: boolean;

@@ -17,7 +17,7 @@
 import { useRef, type PropsWithChildren } from 'react';
 
 import classNames from 'classnames';
-import { BotMode } from '@coze-arch/bot-api/developer_api';
+import { BotMode } from '@newcoze-arch/bot-api/developer_api';
 
 import s from './index.module.less';
 

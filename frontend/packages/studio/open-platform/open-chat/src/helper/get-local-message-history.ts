@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type MixInitResponse } from '@coze-common/chat-area';
+import { type MixInitResponse } from '@newcoze-common/chat-area';
 
 import { storageUtil } from '@/util';
 

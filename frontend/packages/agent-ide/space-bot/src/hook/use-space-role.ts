@@ -17,8 +17,8 @@
 import { useState } from 'react';
 
 import { useRequest } from 'ahooks';
-import { SpaceApiV2 } from '@coze-arch/bot-space-api';
-import { SpaceRoleType } from '@coze-arch/bot-api/playground_api';
+import { SpaceApiV2 } from '@newcoze-arch/bot-space-api';
+import { SpaceRoleType } from '@newcoze-arch/bot-api/playground_api';
 
 export const useSpaceRole = () => {
   const [isOwner, setIsOwner] = useState(false);

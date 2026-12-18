@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 
 import { useState } from 'react';
 
@@ -22,9 +22,9 @@ import { sortBy } from 'lodash-es';
 import classNames from 'classnames';
 import { useBoolean } from 'ahooks';
 import { type WorkflowNodeJSON } from '@flowgram-adapter/free-layout-editor';
-import { ParametersPopover } from '@coze-studio/components/parameters-popover';
-import { CardThumbnailPopover } from '@coze-studio/components';
-import { I18n } from '@coze-arch/i18n';
+import { ParametersPopover } from '@newcoze/components/parameters-popover';
+import { CardThumbnailPopover } from '@newcoze/components';
+import { I18n } from '@newcoze-arch/i18n';
 import { Popconfirm } from '@coze-arch/coze-design';
 import {
   Space,
@@ -32,10 +32,10 @@ import {
   Typography,
   UIButton,
   UITag,
-} from '@coze-arch/bot-semi';
-import { ProductStatus, type public_api } from '@coze-arch/bot-api/product_api';
-import { type PluginApi } from '@coze-arch/bot-api/plugin_develop';
-import { useViewExample } from '@coze-agent-ide/bot-plugin-tools/useViewExample';
+} from '@newcoze-arch/bot-semi';
+import { ProductStatus, type public_api } from '@newcoze-arch/bot-api/product_api';
+import { type PluginApi } from '@newcoze-arch/bot-api/plugin_develop';
+import { useViewExample } from '@newcoze-agent-ide/bot-plugin-tools/useViewExample';
 import { OverflowList } from '@blueprintjs/core';
 
 import { From } from '../../types/plugin-modal-types';

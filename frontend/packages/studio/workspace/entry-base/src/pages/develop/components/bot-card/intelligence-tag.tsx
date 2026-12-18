@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { IntelligenceType } from '@coze-arch/idl/intelligence_api';
-import { I18n } from '@coze-arch/i18n';
+import { IntelligenceType } from '@newcoze-arch/idl/intelligence_api';
+import { I18n } from '@newcoze-arch/i18n';
 import { Tag } from '@coze-arch/coze-design';
 export interface IntelligenceTagProps {
   intelligenceType: IntelligenceType | undefined;

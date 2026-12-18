@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { displayType } from '@coze-common/md-editor-adapter';
+import { displayType } from '@newcoze-common/md-editor-adapter';
 
 export const getSchema = () => ({
   image: {

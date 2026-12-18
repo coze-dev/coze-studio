@@ -17,10 +17,10 @@
 import React, { useEffect, useState, useMemo } from 'react';
 
 import { debounce } from 'lodash-es';
-import { workflowApi } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+import { workflowApi } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 import { Typography, Select, type SelectProps } from '@coze-arch/coze-design';
-import { CreateMethod, CreateEnv } from '@coze-arch/bot-api/workflow_api';
+import { CreateMethod, CreateEnv } from '@newcoze-arch/bot-api/workflow_api';
 import { IconSearch } from '@douyinfe/semi-icons';
 
 import { useGlobalState } from '@/hooks/use-global-state';

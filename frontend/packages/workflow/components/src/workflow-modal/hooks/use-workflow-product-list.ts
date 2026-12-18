@@ -20,15 +20,15 @@ import {
   useInfiniteQuery,
   type UseInfiniteQueryResult,
 } from '@tanstack/react-query';
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
-import { CustomError } from '@coze-arch/bot-error';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
+import { CustomError } from '@newcoze-arch/bot-error';
 import {
   ProductEntityType,
   type ProductInfo,
   type public_api,
   SortType,
-} from '@coze-arch/bot-api/product_api';
-import { ProductApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/product_api';
+import { ProductApi } from '@newcoze-arch/bot-api';
 
 export type GetProductListRequest = public_api.GetProductListRequest;
 
@@ -53,7 +53,7 @@ interface WorkflowProductListReturn {
   }>;
 }
 
-// eslint-disable-next-line max-lines-per-function,@coze-arch/max-line-per-function
+// eslint-disable-next-line max-lines-per-function,@newcoze-arch/max-line-per-function
 export function useWorkflowProductList({
   pageSize = 12,
   enabled = false,

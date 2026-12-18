@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Convert Coze Studio MySQL schema.sql to PostgreSQL schema.sql.
+"""Convert Newcoze MySQL schema.sql to PostgreSQL schema.sql.
 
 Source : docker/volumes/mysql/schema.sql
 Target : docker/volumes/postgres/schema.sql
@@ -209,8 +209,8 @@ def parse():
             else:
                 raise ValueError(f"unparsed table part in {tname}: {part[:120]}")
 
-        # Columns present in atlas/opencoze_latest_schema.hcl but missing from
-        # the stale docker/volumes/mysql/schema.sql snapshot.
+        # Columns present in the live schema but missing from the stale
+        # docker/volumes/mysql/schema.sql snapshot.
         if tname == "conversation":
             columns.append('    "user_id" VARCHAR(255) DEFAULT \'\' NOT NULL')
             column_comments.append((tname, "user_id", "user id with runtime"))
@@ -255,7 +255,7 @@ def main():
         t["indexes"] = new_indexes
 
     out = []
-    out.append("-- Coze Studio business schema for PostgreSQL (converted from docker/volumes/mysql/schema.sql)")
+    out.append("-- Newcoze business schema for PostgreSQL (converted from docker/volumes/mysql/schema.sql)")
     out.append("-- Generated for PostgreSQL 16/17/18")
     out.append("")
     out.append("CREATE EXTENSION IF NOT EXISTS vector;")

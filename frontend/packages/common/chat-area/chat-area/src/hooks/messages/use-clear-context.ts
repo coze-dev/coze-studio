@@ -16,12 +16,12 @@
 
 import { useEffect, useRef } from 'react';
 
-import { useImperativeLayoutEffect } from '@coze-common/chat-hooks';
+import { useImperativeLayoutEffect } from '@newcoze-common/chat-hooks';
 import {
   type ClearMessageContextProps,
   ContentType,
   type Message,
-} from '@coze-common/chat-core';
+} from '@newcoze-common/chat-core';
 
 import {
   useChatAreaContext,

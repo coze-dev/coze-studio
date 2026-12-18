@@ -16,9 +16,9 @@
 
 import { devtools } from 'zustand/middleware';
 import { create } from 'zustand';
-import { reporter } from '@coze-arch/logger';
-import { type WorkflowGrayFeatureItem } from '@coze-arch/bot-api/developer_api';
-import { workflowApi } from '@coze-arch/bot-api';
+import { reporter } from '@newcoze-arch/logger';
+import { type WorkflowGrayFeatureItem } from '@newcoze-arch/bot-api/developer_api';
+import { workflowApi } from '@newcoze-arch/bot-api';
 
 export enum TccKey {
   ImageGenerateConverter = 'ImageGenerateConverter',

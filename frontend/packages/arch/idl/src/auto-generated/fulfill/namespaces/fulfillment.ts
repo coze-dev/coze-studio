@@ -26,17 +26,17 @@ export type Int64 = string | number;
 
 export enum RecipientType {
   Unknown = 0,
-  CozeUser = 1,
+  NewcozeUser = 1,
 }
 
 /** 用于增加实体调用数量的结构定义。
- 如增加 coze token */
+ 如增加 newcoze token */
 export interface AddEntityAmountContent {
   /** 实体类型 */
   EntityType?: common.EntityType;
   /** 实体 id */
   EntityID?: Int64;
-  /** 如 EntityType 为 coze token，则添加的数量为 coze token 的添加数量 */
+  /** 如 EntityType 为 newcoze token，则添加的数量为 newcoze token 的添加数量 */
   Amount?: Int64;
 }
 

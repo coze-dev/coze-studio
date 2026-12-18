@@ -25,11 +25,11 @@ import {
  * Selected border and control point styles
  */
 export const selectedBorderProps = {
-  borderColor: '#4D53E8',
+  borderColor: '#2B5CFF',
   borderWidth: 2,
   cornerStyle: 'circle',
   cornerColor: '#ffffff',
-  cornerStrokeColor: '#4D53E8',
+  cornerStrokeColor: '#2B5CFF',
   transparentCorners: false,
   borderOpacityWhenMoving: 0.8,
 };

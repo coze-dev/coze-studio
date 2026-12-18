@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type RequiredAction } from '@coze-arch/bot-api/developer_api';
+import { type RequiredAction } from '@newcoze-arch/bot-api/developer_api';
 
 import { type PartiallyRequired } from '../../shared/utils/data-handler';
 import { type FileType } from '../../shared/const';

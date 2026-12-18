@@ -14,16 +14,16 @@
  * limitations under the License.
  */
 
-import { KnowledgeIDEBaseLayout } from '@coze-data/knowledge-ide-base/layout/base';
+import { KnowledgeIDEBaseLayout } from '@newcoze-data/knowledge-ide-base/layout/base';
 import {
   type TextKnowledgeWorkspaceProps,
   TextKnowledgeWorkspace,
-} from '@coze-data/knowledge-ide-base/features/text-knowledge-workspace';
-import { BaseKnowledgeIDENavBar } from '@coze-data/knowledge-ide-base/features/nav-bar/base';
+} from '@newcoze-data/knowledge-ide-base/features/text-knowledge-workspace';
+import { BaseKnowledgeIDENavBar } from '@newcoze-data/knowledge-ide-base/features/nav-bar/base';
 import {
   KnowledgeIDERegistryContext,
   type KnowledgeIDERegistry,
-} from '@coze-data/knowledge-ide-base/context/knowledge-ide-registry-context';
+} from '@newcoze-data/knowledge-ide-base/context/knowledge-ide-registry-context';
 
 import { type BaseKnowledgeIDEProps } from '../types';
 import { importKnowledgeSourceMenuContributes } from './import-knowledge-source-menu-contributes';

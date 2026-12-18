@@ -16,7 +16,7 @@
 
 import React, { type FC } from 'react';
 
-import { WebSdkChat } from '@coze-studio/open-chat';
+import { WebSdkChat } from '@newcoze/open-chat';
 
 import { getChatConfig } from '@/util/get-chat-config';
 import { type ChatContentProps } from '@/types/chat';

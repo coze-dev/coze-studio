@@ -16,14 +16,14 @@
 
 import classNames from 'classnames';
 import { useRequest } from 'ahooks';
-import { useDataModalWithCoze } from '@coze-data/utils';
-import { DataNamespace, dataReporter } from '@coze-data/reporter';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { I18n } from '@coze-arch/i18n';
+import { useDataModalWithNewcoze } from '@newcoze-data/utils';
+import { DataNamespace, dataReporter } from '@newcoze-data/reporter';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { I18n } from '@newcoze-arch/i18n';
 import { type ButtonColor } from '@coze-arch/coze-design/types';
 import { Toast } from '@coze-arch/coze-design';
-import { CustomError } from '@coze-arch/bot-error';
-import { KnowledgeApi } from '@coze-arch/bot-api';
+import { CustomError } from '@newcoze-arch/bot-error';
+import { KnowledgeApi } from '@newcoze-arch/bot-api';
 
 import { DATA_REFACTOR_CLASS_NAME } from '../constant';
 
@@ -64,7 +64,7 @@ export const useDeleteUnitModal = ({ docId, onDel }: IDeleteUnitModalProps) => {
     },
   );
 
-  const { modal, open, close } = useDataModalWithCoze({
+  const { modal, open, close } = useDataModalWithNewcoze({
     width: 320,
     title: I18n.t('kl2_007'),
     cancelText: I18n.t('Cancel'),

@@ -16,8 +16,8 @@
 
 import React from 'react';
 
-import { ViewVariableType } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+import { ViewVariableType } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { OutputsField } from '@/node-registries/common/fields';
 import { NodeConfigForm } from '@/node-registries/common/components';

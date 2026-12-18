@@ -16,7 +16,7 @@
 
 import { useCallback, useLayoutEffect, useRef, useState } from 'react';
 
-import { type URI, useCurrentWidget } from '@coze-project-ide/client';
+import { type URI, useCurrentWidget } from '@newcoze-project-ide/client';
 
 import { type ProjectIDEWidget } from '../widgets/project-ide-widget';
 

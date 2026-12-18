@@ -20,14 +20,14 @@ import { mergeWith, isArray } from 'lodash-es';
 import {
   RequestScene,
   type RequestManagerOptions,
-} from '@coze-common/chat-core';
+} from '@newcoze-common/chat-core';
 
 import { openApiHostByRegionWithToken } from '@/util/env';
 
 import { useChatAppProps } from '../../store';
 import { useUserInfo } from '../../hooks';
 import { type ChatProviderFunc } from './type';
-import { useChatCozeSdk } from './context';
+import { useChatNewcozeSdk } from './context';
 import {
   useClearMessageContextAdapter,
   useSendMessageAdapter,
@@ -45,7 +45,7 @@ export const useCoreManager = ({
   refChatFunc?: React.MutableRefObject<ChatProviderFunc | undefined>;
 }): RequestManagerOptions => {
   const userInfo = useUserInfo();
-  const { refreshToken } = useChatCozeSdk();
+  const { refreshToken } = useChatNewcozeSdk();
   const clearMessageContextAdapter = useClearMessageContextAdapter();
   const sendMessageAdapter = useSendMessageAdapter(
     userInfo || undefined,

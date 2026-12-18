@@ -17,7 +17,7 @@
 import React, { type JSX } from 'react';
 
 import classnames from 'classnames';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozSetting } from '@coze-arch/coze-design/icons';
 import {
   Typography,
@@ -26,8 +26,8 @@ import {
   Divider,
   Avatar,
 } from '@coze-arch/coze-design';
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
 import { useNavigate } from 'react-router-dom';
 
 import { SpaceAppList } from '../space-app-list';

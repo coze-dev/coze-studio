@@ -22,8 +22,8 @@ import { useCurrentEntity } from '@flowgram-adapter/free-layout-editor';
 import {
   SETTING_ON_ERROR_NODES_CONFIG,
   type SettingOnErrorExt,
-} from '@coze-workflow/nodes';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/nodes';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozInfoCircle } from '@coze-arch/coze-design/icons';
 import { Tooltip } from '@coze-arch/coze-design';
 

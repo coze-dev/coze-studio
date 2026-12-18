@@ -16,13 +16,13 @@
 
 import { get, isNil, omit } from 'lodash-es';
 import { type NodeFormContext } from '@flowgram-adapter/free-layout-editor';
-import { variableUtils } from '@coze-workflow/variable';
+import { variableUtils } from '@newcoze-workflow/variable';
 import {
   formatModelData,
   getDefaultLLMParams,
   INTENT_NODE_MODE,
-} from '@coze-workflow/nodes';
-import { type NodeDataDTO, type ValueExpression } from '@coze-workflow/base';
+} from '@newcoze-workflow/nodes';
+import { type NodeDataDTO, type ValueExpression } from '@newcoze-workflow/base';
 
 import { type FormData } from './types';
 import { getDefaultOutputs } from './constants';

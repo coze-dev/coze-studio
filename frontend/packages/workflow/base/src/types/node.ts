@@ -38,4 +38,4 @@ export interface WorkflowJSON {
 }
 
 // Node template type
-export { NodeTemplateType } from '@coze-arch/bot-api/workflow_api';
+export { NodeTemplateType } from '@newcoze-arch/bot-api/workflow_api';

@@ -23,10 +23,10 @@ import ChatCore, {
   type PresetBot,
   Scene,
   type CreateProps,
-} from '@coze-common/chat-core';
-import { getReportError } from '@coze-common/chat-area-utils';
-import { type Reporter } from '@coze-arch/logger';
-import { DeveloperApi } from '@coze-arch/bot-api';
+} from '@newcoze-common/chat-core';
+import { getReportError } from '@newcoze-common/chat-area-utils';
+import { type Reporter } from '@newcoze-arch/logger';
+import { DeveloperApi } from '@newcoze-arch/bot-api';
 
 import { LoadMoreEnvTools } from '../load-more/load-more-env-tools';
 import { LoadMoreClient } from '../load-more';

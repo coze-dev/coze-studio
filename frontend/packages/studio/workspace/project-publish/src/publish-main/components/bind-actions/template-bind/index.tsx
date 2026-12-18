@@ -20,11 +20,11 @@ import { type MouseEventHandler, useEffect, useRef, useState } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
 import classNames from 'classnames';
-import { ProductEntityType, type UserInfo } from '@coze-arch/idl/product_api';
-import { type PublishConnectorInfo } from '@coze-arch/idl/intelligence_api';
-import { I18n } from '@coze-arch/i18n';
-import { type DynamicParams } from '@coze-arch/bot-typings/teamspace';
-import { ProductApi } from '@coze-arch/bot-api';
+import { ProductEntityType, type UserInfo } from '@newcoze-arch/idl/product_api';
+import { type PublishConnectorInfo } from '@newcoze-arch/idl/intelligence_api';
+import { I18n } from '@newcoze-arch/i18n';
+import { type DynamicParams } from '@newcoze-arch/bot-typings/teamspace';
+import { ProductApi } from '@newcoze-arch/bot-api';
 import { Button, Modal } from '@coze-arch/coze-design';
 
 import { useProjectPublishStore } from '@/store';

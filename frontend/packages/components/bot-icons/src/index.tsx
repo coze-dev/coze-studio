@@ -153,9 +153,9 @@ import { ReactComponent as SvgEffectsFilled } from './assets/icons/icon_effects_
 import { ReactComponent as SvgDiscussOutlined } from './assets/icons/icon_discuss_outlined.svg';
 import { ReactComponent as SvgDateListPickerIcon } from './assets/icons/icon_date_list_picker.svg';
 import { ReactComponent as SvgVariableTabIcon } from './assets/icons/icon_data-sheet_outlined.svg';
-import { ReactComponent as SvgCozeTxtEn } from './assets/icons/icon_coze_txt_en.svg';
-import { ReactComponent as SvgCozeTxtCn } from './assets/icons/icon_coze_txt_cn.svg';
-import { ReactComponent as SvgCozeLogo } from './assets/icons/icon_coze_logo.svg';
+import { ReactComponent as SvgNewcozeTxtEn } from './assets/icons/icon_newcoze_txt_en.svg';
+import { ReactComponent as SvgNewcozeTxtCn } from './assets/icons/icon_newcoze_txt_cn.svg';
+import { ReactComponent as SvgNewcozeLogo } from './assets/icons/icon_newcoze_logo.svg';
 import { ReactComponent as SvgConversionOutlined } from './assets/icons/icon_conversion_outlined.svg';
 import { ReactComponent as SvgConnect } from './assets/icons/icon_connect.svg';
 import { ReactComponent as SvgCommunityTabOutlined } from './assets/icons/icon_community-tab_outlined.svg';
@@ -334,7 +334,6 @@ import { ReactComponent as SvgMenuArena } from './assets/icons/icon-menu-arena.s
 import { ReactComponent as SvgMenuArenaSelected } from './assets/icons/icon-menu-arena-select.svg';
 import { ReactComponent as SvgMemory } from './assets/icons/icon-memory.svg';
 import { ReactComponent as SvgLogo } from './assets/icons/icon-logo.svg';
-import { ReactComponent as SvgLogoWife } from './assets/icons/icon-logo-wife.svg';
 import { ReactComponent as SvgListCheck } from './assets/icons/icon-list-check.svg';
 import { ReactComponent as SvgLinkStroked } from './assets/icons/icon-link-stroked.svg';
 import { ReactComponent as SvgLeftArrow } from './assets/icons/icon-left-arrow.svg';
@@ -411,8 +410,8 @@ import { ReactComponent as SvgDatasetsSelected } from './assets/icons/icon-datas
 import { ReactComponent as SvgDataSheet } from './assets/icons/icon-data-sheet-outlined.svg';
 import { ReactComponent as SvgDataSetting } from './assets/icons/icon-data-setting.svg';
 import { ReactComponent as SvgDataSet } from './assets/icons/icon-data-set.svg';
-import { ReactComponent as SvgCozeZHIcon } from './assets/icons/icon-coze-zh.svg';
-import { ReactComponent as SvgCozeENIcon } from './assets/icons/icon-coze-en.svg';
+import { ReactComponent as SvgNewcozeZHIcon } from './assets/icons/icon-newcoze-zh.svg';
+import { ReactComponent as SvgNewcozeENIcon } from './assets/icons/icon-newcoze-en.svg';
 import { ReactComponent as SvgCopyOutlined } from './assets/icons/icon-copy-outlined.svg';
 import { ReactComponent as SvgConfig } from './assets/icons/icon-config.svg';
 import { ReactComponent as SvgCommunityWeixin } from './assets/icons/icon-community-weixin.svg';
@@ -502,7 +501,7 @@ import { ReactComponent as SvgLocalFile } from './assets/icons/file-type/icon-lo
 import { ReactComponent as SvgDocxFile } from './assets/icons/file-type/icon-docx.svg';
 import { ReactComponent as SvgDeleteOutline2File } from './assets/icons/file-type/icon-delete-outline2.svg';
 import { ReactComponent as SvgCustomData } from './assets/icons/file-type/icon-custom-data.svg';
-import { ReactComponent as SvgCozeCross } from './assets/icons/coze_cross.svg';
+import { ReactComponent as SvgNewcozeCross } from './assets/icons/newcoze_cross.svg';
 import { ReactComponent as SvtUserGuideIconFill } from './assets/icons/coz_user_guide_fill.svg';
 import { ReactComponent as SvtUserGuideIcon } from './assets/icons/coz_user_guide.svg';
 import { ReactComponent as SvgTextStyle } from './assets/icons/coz_text_style.svg';
@@ -575,7 +574,7 @@ export const IconThumbupOutlined = IconFactory(<SvgThumbupOutlined />);
 export const IconThumbdownOutlined = IconFactory(<SvgThumbdownOutlined />);
 export const IconSpaceDownOutlined = IconFactory(<SvgSpaceDownOutlined />);
 export const IconArenaDice = IconFactory(<SvgArenaDice />);
-export const IconCozeBattle = IconFactory(<SvgArenaBattle />);
+export const IconNewcozeBattle = IconFactory(<SvgArenaBattle />);
 export const IconAddDesktop = IconFactory(<SvgAddDesktopIcon />);
 export const IconAvatarEditMask = IconFactory(<SvgAvatarEditMask />);
 export const IconDeleteOutline1 = IconFactory(<SvgDeleteOutline1 />);
@@ -817,7 +816,6 @@ export const IconCommunityDiscord = IconFactory(<SvgCommunityDiscord />);
 export const IconGoogleLogo16 = IconFactory(<SvgIconGoogle16 />);
 export const IconDropdownTrigger = IconFactory(<SvgDropdownTrigger />);
 export const IconLogo = IconFactory(<SvgLogo />);
-export const IconLogoWife = IconFactory(<SvgLogoWife />);
 export const IconAddCircle = IconFactory(<SvgAddCircle />);
 export const IconSlash = IconFactory(<SvgSlash />);
 export const IconListCheck = IconFactory(<SvgListCheck />);
@@ -1036,9 +1034,9 @@ export const IconViewDiff = IconFactory(<SvgDiff />);
 export const IconYesFilled = IconFactory(<SvgYesFilled />);
 export const IconSideFoldOutlined = IconFactory(<SVGIconSideFoldOutlined />);
 
-export const IconSvgCozeTxtEn = IconFactory(<SvgCozeTxtEn />);
-export const IconSvgCozeTxtCn = IconFactory(<SvgCozeTxtCn />);
-export const IconSvgCozeLogo = IconFactory(<SvgCozeLogo />);
+export const IconSvgNewcozeTxtEn = IconFactory(<SvgNewcozeTxtEn />);
+export const IconSvgNewcozeTxtCn = IconFactory(<SvgNewcozeTxtCn />);
+export const IconSvgNewcozeLogo = IconFactory(<SvgNewcozeLogo />);
 
 export const IconInvisible = IconFactory(<SvgInvisible />);
 export const IconVisible = IconFactory(<SvgVisible />);
@@ -1122,8 +1120,8 @@ export const IconStoreMenuWorkflowSelected = IconFactory(
   <SvgStoreMenuWorkflowSelected />,
 );
 
-export const IconCozeEN = IconFactory(<SvgCozeENIcon />);
-export const IconCozeZH = IconFactory(<SvgCozeZHIcon />);
+export const IconNewcozeEN = IconFactory(<SvgNewcozeENIcon />);
+export const IconNewcozeZH = IconFactory(<SvgNewcozeZHIcon />);
 export const IconSvgBitableFormOutlined = IconFactory(
   <SvgBitableFormOutlined />,
 );
@@ -1140,7 +1138,7 @@ export const IconBotStoreMemoryMenu = IconFactory(<SvgBotstoreMemoryIcon />);
 export const IconUpOutlinedBold = IconFactory(<SvgUpOutlinedBold />);
 export const IconSvgAddIcon = IconFactory(<SvgAddIcon />);
 export const IconKnowledgeEditOutlined = IconFactory(<SvgKnowledgeEdit />);
-export const IconCozeCross = IconFactory(<SvgCozeCross />);
+export const IconNewcozeCross = IconFactory(<SvgNewcozeCross />);
 export const IconLocalPlugin = IconFactory(<SvgLocalPluginIcon />);
 export const IconDocLinkOutlined = IconFactory(<SvgDocLinkOutlinedIcon />);
 export const IconDocRefreshOutlined = IconFactory(

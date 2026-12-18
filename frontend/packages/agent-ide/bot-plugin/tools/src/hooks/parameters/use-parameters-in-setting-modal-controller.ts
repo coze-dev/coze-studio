@@ -18,10 +18,10 @@
 import { useEffect, useMemo, useState } from 'react';
 
 import { cloneDeep } from 'lodash-es';
-import { useErrorHandler } from '@coze-arch/logger';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { type APIParameter } from '@coze-arch/bot-api/plugin_develop';
-import { PluginDevelopApi } from '@coze-arch/bot-api';
+import { useErrorHandler } from '@newcoze-arch/logger';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { type APIParameter } from '@newcoze-arch/bot-api/plugin_develop';
+import { PluginDevelopApi } from '@newcoze-arch/bot-api';
 
 import {
   addDepthAndValue,

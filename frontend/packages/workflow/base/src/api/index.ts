@@ -14,10 +14,10 @@
  * limitations under the License.
  */
 
-import { workflowApi as archWorkflowApi } from '@coze-arch/bot-api';
+import { workflowApi as archWorkflowApi } from '@newcoze-arch/bot-api';
 
-// eslint-disable-next-line @coze-arch/no-batch-import-or-export
-export * from '@coze-arch/bot-api/workflow_api';
+// eslint-disable-next-line @newcoze-arch/no-batch-import-or-export
+export * from '@newcoze-arch/bot-api/workflow_api';
 
 export { withQueryClient, workflowQueryClient } from './with-query-client';
 

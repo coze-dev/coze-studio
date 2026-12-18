@@ -14,11 +14,11 @@
  * limitations under the License.
  */
 
-import { DEFAULT_NODE_META_PATH } from '@coze-workflow/nodes';
+import { DEFAULT_NODE_META_PATH } from '@newcoze-workflow/nodes';
 import {
   StandardNodeType,
   type WorkflowNodeRegistry,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import { CONTINUE_FORM_META } from './form-meta';
 

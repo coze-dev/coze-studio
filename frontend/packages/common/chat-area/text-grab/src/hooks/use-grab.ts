@@ -17,7 +17,7 @@
 import { useEffect, useRef, useState, type MutableRefObject } from 'react';
 
 import { defer } from 'lodash-es';
-import { useEventCallback } from '@coze-common/chat-hooks';
+import { useEventCallback } from '@newcoze-common/chat-hooks';
 
 import { isTouchDevice } from '../utils/is-touch-device';
 import { getSelectionData } from '../utils/get-selection-data';
@@ -54,7 +54,7 @@ interface GrabParams {
   resizeThrottleTime?: number;
 }
 
-// eslint-disable-next-line @coze-arch/max-line-per-function, max-lines-per-function
+// eslint-disable-next-line @newcoze-arch/max-line-per-function, max-lines-per-function
 export const useGrab = ({
   contentRef,
   floatMenuRef,

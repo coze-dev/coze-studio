@@ -18,8 +18,8 @@ import { type FC } from 'react';
 
 import classNames from 'classnames';
 import { Divider, Space } from '@coze-arch/coze-design';
-import { IconMenuLogo } from '@coze-arch/bot-icons';
-import { useRouteConfig } from '@coze-arch/bot-hooks';
+import { IconMenuLogo } from '@newcoze-arch/bot-icons';
+import { useRouteConfig } from '@newcoze-arch/bot-hooks';
 
 import { type LayoutProps } from '../types';
 import { SubMenu } from './sub-menu';

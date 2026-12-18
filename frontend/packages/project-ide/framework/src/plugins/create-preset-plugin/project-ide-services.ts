@@ -20,7 +20,7 @@ import {
   MenuService,
   type URI,
   ContextKeyService,
-} from '@coze-project-ide/client';
+} from '@newcoze-project-ide/client';
 
 import {
   type ContextMenuService,

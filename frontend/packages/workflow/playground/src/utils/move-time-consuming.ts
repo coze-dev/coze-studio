@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { reporter } from '@coze-arch/logger';
+import { reporter } from '@newcoze-arch/logger';
 
 const timerMap: Record<string, { timer?: NodeJS.Timeout; start: number }> = {};
 

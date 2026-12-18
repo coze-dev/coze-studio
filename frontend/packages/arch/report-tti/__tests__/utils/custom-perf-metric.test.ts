@@ -15,13 +15,13 @@
  */
 
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
-import { reporter } from '@coze-arch/logger';
+import { reporter } from '@newcoze-arch/logger';
 
 const mockSlardarInstance = vi.fn();
 mockSlardarInstance.config = vi.fn();
 
 // Analog loggers and reporters
-vi.mock('@coze-arch/logger', () => ({
+vi.mock('@newcoze-arch/logger', () => ({
   logger: {
     info: vi.fn(),
   },
@@ -121,8 +121,8 @@ describe('custom-perf-metric', () => {
       await vi.importActual<any>('../../src/utils/custom-perf-metric');
 
     expect(PerfMetricNames).toBeDefined();
-    expect(PerfMetricNames.TTI).toBe('coze_custom_tti');
-    expect(PerfMetricNames.TTI_HOT).toBe('coze_custom_tti_hot');
+    expect(PerfMetricNames.TTI).toBe('newcoze_custom_tti');
+    expect(PerfMetricNames.TTI_HOT).toBe('newcoze_custom_tti_hot');
     expect(REPORT_TTI_DEFAULT_SCENE).toBe('init');
     expect(reportTti).toBeInstanceOf(Function);
   });

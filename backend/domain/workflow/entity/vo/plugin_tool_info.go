@@ -17,8 +17,8 @@
 package vo
 
 import (
-	"github.com/coze-dev/coze-studio/backend/api/model/workflow"
-	"github.com/coze-dev/coze-studio/backend/pkg/sonic"
+	"github.com/newcoze/newcoze/backend/api/model/workflow"
+	"github.com/newcoze/newcoze/backend/pkg/sonic"
 )
 
 type WorkFlowAsToolInfo struct {

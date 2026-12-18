@@ -16,7 +16,7 @@
 
 import React from 'react';
 
-import { IconAdd } from '@coze-arch/bot-icons';
+import { IconAdd } from '@newcoze-arch/bot-icons';
 import { IconCozAddNode } from '@coze-arch/coze-design/icons';
 import { IconButton, type ButtonProps } from '@coze-arch/coze-design';
 
@@ -51,14 +51,14 @@ export default function AddOperation({
       data-testid={restProps['data-testid']}
       onClick={onClick}
       className={`${
-        disabled ? 'disabled:text-[rgb(28,31,35,0.35)]' : 'text-[#4d53e8]'
+        disabled ? 'disabled:text-[rgb(28,31,35,0.35)]' : 'text-[#2b5cff]'
       } ${className}`}
       style={style}
       icon={
         subitem ? (
           <IconCozAddNode />
         ) : (
-          <IconAdd className="text-[#4d53e8] disabled:text-[rgb(28,31,35,0.35)]" />
+          <IconAdd className="text-[#2b5cff] disabled:text-[rgb(28,31,35,0.35)]" />
         )
       }
       disabled={disabled}

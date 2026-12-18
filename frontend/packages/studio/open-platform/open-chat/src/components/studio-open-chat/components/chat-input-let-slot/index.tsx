@@ -17,7 +17,7 @@
 import { type FC, useEffect, useState } from 'react';
 
 import cls from 'classnames';
-import { OutlinedIconButton, UIKitTooltip } from '@coze-common/chat-uikit';
+import { OutlinedIconButton, UIKitTooltip } from '@newcoze-common/chat-uikit';
 import { IconCozMore } from '@coze-arch/coze-design/icons';
 import { Button, Popover, Space } from '@coze-arch/coze-design';
 

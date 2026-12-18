@@ -17,17 +17,17 @@
 import { useRef } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
-import { BotMode } from '@coze-arch/bot-api/playground_api';
-import { useBotSkillStore } from '@coze-studio/bot-detail-store/bot-skill';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
-import { manuallySwitchAgent } from '@coze-studio/bot-detail-store';
+import { BotMode } from '@newcoze-arch/bot-api/playground_api';
+import { useBotSkillStore } from '@newcoze/bot-detail-store/bot-skill';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
+import { manuallySwitchAgent } from '@newcoze/bot-detail-store';
 import {
   ShortcutBar,
   getUIModeByBizScene,
   type ShortCutCommand,
-} from '@coze-common/chat-area-plugins-chat-shortcuts';
-import { useShowBackGround } from '@coze-common/chat-area/hooks/public/use-show-bgackground';
-import { type ChatInputIntegrationController } from '@coze-common/chat-area';
+} from '@newcoze-common/chat-area-plugins-chat-shortcuts';
+import { useShowBackGround } from '@newcoze-common/chat-area/hooks/public/use-show-bgackground';
+import { type ChatInputIntegrationController } from '@newcoze-common/chat-area';
 
 import s from '../../index.module.less';
 

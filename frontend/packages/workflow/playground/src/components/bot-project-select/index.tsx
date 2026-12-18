@@ -18,9 +18,9 @@
 import React from 'react';
 
 import { useMount } from 'ahooks';
-import { IntelligenceType } from '@coze-arch/idl/intelligence_api';
-import { I18n } from '@coze-arch/i18n';
-import { withField } from '@coze-arch/bot-semi';
+import { IntelligenceType } from '@newcoze-arch/idl/intelligence_api';
+import { I18n } from '@newcoze-arch/i18n';
+import { withField } from '@newcoze-arch/bot-semi';
 
 import { Variables } from './variables';
 import { useVariables } from './use-variables';

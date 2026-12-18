@@ -20,8 +20,8 @@ import {
   type EntityTaskData,
   IntelligenceStatus,
   type TaskStruct,
-} from '@coze-arch/idl/intelligence_api';
-import { intelligenceApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/idl/intelligence_api';
+import { intelligenceApi } from '@newcoze-arch/bot-api';
 
 // eslint-disable-next-line @typescript-eslint/consistent-type-definitions
 export type PollCopyTaskEvent = {

@@ -187,8 +187,8 @@ export enum BotPopupType {
 }
 
 export enum BotSource {
-  /** coze创建 */
-  Coze = 1,
+  /** newcoze创建 */
+  Newcoze = 1,
   /** 豆包创建 */
   DouBao = 2,
   /** API接口创建 */
@@ -196,8 +196,8 @@ export enum BotSource {
 }
 
 export enum BotSourceForNl2Bot {
-  /** nl2bot, bot由coze小助手创建 */
-  CozeHome = 1,
+  /** nl2bot, bot由newcoze小助手创建 */
+  NewcozeHome = 1,
   /** nl2bot, bot由空间创建 */
   Space = 2,
 }
@@ -306,7 +306,7 @@ export enum CopyTaskStatus {
   Fail = 4,
 }
 
-export enum CozeAccountType {
+export enum NewcozeAccountType {
   /** 个人账号 */
   Personal = 1,
   /** 组织账号 */
@@ -777,7 +777,7 @@ export enum Scene {
   Default = 0,
   Explore = 1,
   BotStore = 2,
-  CozeHome = 3,
+  NewcozeHome = 3,
   Playground = 4,
   /** 评测平台 */
   Evaluation = 5,
@@ -896,7 +896,7 @@ export enum SwitchStatus {
 }
 
 export enum SwitchType {
-  CozeAssistantGuide = 1,
+  NewcozeAssistantGuide = 1,
 }
 
 /** --------------------voice end--------------------------------
@@ -1915,11 +1915,11 @@ export interface CheckBotAllModelPluginIdsResponse {
   msg: string;
 }
 
-export interface CheckCozeInnerTokenRequest {
+export interface CheckNewcozeInnerTokenRequest {
   token?: string;
 }
 
-export interface CheckCozeInnerTokenResponse {
+export interface CheckNewcozeInnerTokenResponse {
   user_id?: string;
 }
 
@@ -2139,55 +2139,55 @@ export interface CountVoiceList {
   total?: number;
 }
 
-export interface CozeBanner {
+export interface NewcozeBanner {
   banner_content?: string;
   color_scheme?: string;
 }
 
-export interface CozeProCopyGenerateAuthLinkData {
+export interface NewcozeProCopyGenerateAuthLinkData {
   auth_code: string;
 }
 
-/** coze专业版复制授权链接生成 */
-export interface CozeProCopyGenerateAuthLinkRequest {
+/** newcoze专业版复制授权链接生成 */
+export interface NewcozeProCopyGenerateAuthLinkRequest {
   /** 普通版用户的id */
   copy_user_id: string;
   /** 目标空间id */
   target_space_id: string;
 }
 
-export interface CozeProCopyGenerateAuthLinkResponse {
-  data: CozeProCopyGenerateAuthLinkData;
+export interface NewcozeProCopyGenerateAuthLinkResponse {
+  data: NewcozeProCopyGenerateAuthLinkData;
   code: Int64;
   msg: string;
 }
 
-export interface CozeProCopyGetLinkMetaInfoData {
+export interface NewcozeProCopyGetLinkMetaInfoData {
   target_user_name: string;
 }
 
-/** coze专业版复制授权链接元信息获取 */
-export interface CozeProCopyGetLinkMetaInfoRequest {
+/** newcoze专业版复制授权链接元信息获取 */
+export interface NewcozeProCopyGetLinkMetaInfoRequest {
   auth_code: string;
 }
 
-export interface CozeProCopyGetLinkMetaInfoResponse {
-  data: CozeProCopyGetLinkMetaInfoData;
+export interface NewcozeProCopyGetLinkMetaInfoResponse {
+  data: NewcozeProCopyGetLinkMetaInfoData;
   code: Int64;
   msg: string;
 }
 
-/** coze专业版复制任务确认 */
-export interface CozeProCopyTaskConfirmRequest {
+/** newcoze专业版复制任务确认 */
+export interface NewcozeProCopyTaskConfirmRequest {
   auth_code: string;
 }
 
-export interface CozeProCopyTaskConfirmResponse {
+export interface NewcozeProCopyTaskConfirmResponse {
   code: Int64;
   msg: string;
 }
 
-export interface CozeRights {
+export interface NewcozeRights {
   /** 权益名称 */
   rights_name?: string;
   /** 权益内容 */
@@ -3153,7 +3153,7 @@ export interface GetBotCollaborationQuotaRequest {
   /** 传入true则只获取额度配置，提供给permission使用 */
   only_config_item?: boolean;
   /** 账号类型，不传则默认为个人账户 */
-  account_type?: CozeAccountType;
+  account_type?: NewcozeAccountType;
 }
 
 export interface GetBotCollaborationQuotaResponse {
@@ -3436,50 +3436,50 @@ export interface GetConversationResponse {
   ConversationInfo: ConversationInfo;
 }
 
-export interface GetCozeInnerTokenRequest {
+export interface GetNewcozeInnerTokenRequest {
   user_id?: string;
 }
 
-export interface GetCozeInnerTokenResponse {
+export interface GetNewcozeInnerTokenResponse {
   token?: string;
 }
 
-export interface GetCozeLaneInfoRequest {}
+export interface GetNewcozeLaneInfoRequest {}
 
-export interface GetCozeLaneInfoResponse {
+export interface GetNewcozeLaneInfoResponse {
   /** 设置一个泳道cookie */
   'set-cookie'?: Array<string>;
 }
 
-export interface GetCozeMessageListData {
+export interface GetNewcozeMessageListData {
   MessageList: Array<ChatMessage>;
   Cursor?: string;
   HasMore?: boolean;
   BotShortMemoryPolicy?: ShortMemPolicy;
 }
 
-export interface GetCozeMessageListRequest {
+export interface GetNewcozeMessageListRequest {
   BotId: Int64;
   UserId?: Int64;
   Cursor?: string;
   Count?: number;
 }
 
-export interface GetCozeMessageListResponse {
-  Data?: GetCozeMessageListData;
+export interface GetNewcozeMessageListResponse {
+  Data?: GetNewcozeMessageListData;
 }
 
-export interface GetCozeProRightsRequest {}
+export interface GetNewcozeProRightsRequest {}
 
-export interface GetCozeProRightsResponse {
-  /** 是否已经开通coze专业版权益，至少需要开通一条权益 */
-  is_open_coze_pro_rights?: boolean;
+export interface GetNewcozeProRightsResponse {
+  /** 是否已经开通newcoze专业版权益，至少需要开通一条权益 */
+  is_open_newcoze_pro_rights?: boolean;
   /** 火山账号id，绑定则非0，没绑定则为0 */
   account_id?: Int64;
   /** 未开通专业版展示信息 */
-  not_open_coze_pro_rights_info?: NotOpenCozeProRightsInfo;
+  not_open_newcoze_pro_rights_info?: NotNewcozeProRightsInfo;
   /** 开通专业版展示信息 */
-  open_coze_pro_rights_info?: OpenCozeProRightsInfo;
+  open_newcoze_pro_rights_info?: NewcozeProRightsInfo;
   /** 火山实例Id */
   instance_id?: string;
   /** 火山用户类型 */
@@ -3836,7 +3836,7 @@ export interface GetModelListRequest {
 export interface GetModelListResponse {
   ModelDescMap?: Record<Int64, ModelDetail>;
   /** 专业版用户默认模型id */
-  CozeProDefaultModelId?: Int64;
+  NewcozeProDefaultModelId?: Int64;
 }
 
 export interface GetNoticeListData {
@@ -3977,7 +3977,7 @@ export interface GetPicTaskResponse {
 
 export interface GetPlatformCommonConfigData {
   BotIDEGuideVideoUrl?: string;
-  CozeBanner?: CozeBanner;
+  NewcozeBanner?: NewcozeBanner;
   home_banner_display?: Array<HomeBannerDisplay>;
   quick_start?: Array<QuickStartConfig>;
   OceanProjectSpaces?: Array<string>;
@@ -4762,7 +4762,7 @@ export interface KnowledgeDetail {
   name?: string;
   icon_url?: string;
   format_type?: DataSetType;
-  /** 火山 or coze知识库 */
+  /** 火山 or newcoze知识库 */
   type?: bot_common.KnowledgeType;
   /** 火山知识库详情 */
   volcano_dataset_info?: VolcanoDataset;
@@ -5348,11 +5348,11 @@ export interface NoticeSender {
   sender_icon_url?: string;
 }
 
-export interface NotOpenCozeProRightsInfo {
+export interface NotNewcozeProRightsInfo {
   /** 火山专业版信息列表 */
-  coze_pro_rights_list?: Array<CozeRights>;
+  newcoze_pro_rights_list?: Array<NewcozeRights>;
   /** 火山基础版信息列表 */
-  coze_base_rights_list?: Array<CozeRights>;
+  newcoze_base_rights_list?: Array<NewcozeRights>;
 }
 
 /** Onboarding json结构 */
@@ -5379,9 +5379,9 @@ export interface OnCompleteGenGifRequest {
 
 export interface OnCompleteGenGifResponse {}
 
-export interface OpenCozeProRightsInfo {
+export interface NewcozeProRightsInfo {
   /** 开通了的火山专业版信息列表 */
-  open_coze_pro_rights_list?: Array<CozeRights>;
+  open_newcoze_pro_rights_list?: Array<NewcozeRights>;
 }
 
 /** 操作空间申请管理 */
@@ -5758,7 +5758,7 @@ export interface PushContent {
   text?: string;
 }
 
-export interface PushCozeEventRequest {
+export interface PushNewcozeEventRequest {
   /** 事件ID-幂等键 */
   EventId: string;
   /** 事件类型, */
@@ -5773,7 +5773,7 @@ export interface PushCozeEventRequest {
   EventInfo: Record<string, string>;
 }
 
-export interface PushCozeEventResponse {}
+export interface PushNewcozeEventResponse {}
 
 export interface PushEvent {
   /** 1 消息类型 2 命令类型 */
@@ -5892,10 +5892,10 @@ export interface ResourceIdentifier {
 export interface RetrieveFileAtomicRequest {
   /** 文件ID */
   ID: string;
-  /** 创建者, 对应 permission 的 coze uid */
+  /** 创建者, 对应 permission 的 newcoze uid */
   CreatorID?: string;
-  /** coze account id */
-  CozeAccountID?: string;
+  /** newcoze account id */
+  NewcozeAccountID?: string;
 }
 
 export interface RetrieveFileAtomicResponse {
@@ -7420,7 +7420,7 @@ export interface VoicePreview {
 }
 
 export interface VoicesInfo {
-  /** 对应 Coze Voices
+  /** 对应 Newcoze Voices
 是否开启声音 true:禁用  false:开启 */
   muted?: boolean;
   /** 多语音音色配置 */
@@ -7448,7 +7448,7 @@ export interface VoiceType {
 export interface VolcanoAccountLogoutRequest {
   /** 火山账号id */
   AccountId: Int64;
-  /** coze uid */
+  /** newcoze uid */
   UserId: Int64;
 }
 

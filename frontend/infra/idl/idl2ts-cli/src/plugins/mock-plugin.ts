@@ -16,15 +16,15 @@
 
 import dayjs from 'dayjs';
 import { faker } from '@faker-js/faker';
-import { type IPlugin, type Program, before } from '@coze-arch/idl2ts-plugin';
+import { type IPlugin, type Program, before } from '@newcoze-arch/idl2ts-plugin';
 import {
   type IntConstant,
   isBaseType,
   SyntaxType,
   getBaseTypeConverts,
-} from '@coze-arch/idl2ts-helper';
-import { type GenMockFieldCtx, HOOK } from '@coze-arch/idl2ts-generator';
-// eslint-disable-next-line @coze-arch/no-batch-import-or-export
+} from '@newcoze-arch/idl2ts-helper';
+import { type GenMockFieldCtx, HOOK } from '@newcoze-arch/idl2ts-generator';
+// eslint-disable-next-line @newcoze-arch/no-batch-import-or-export
 import * as t from '@babel/types';
 
 const NumMapper = {

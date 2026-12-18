@@ -22,8 +22,8 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
-	"github.com/coze-dev/coze-studio/backend/pkg/safego"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/pkg/safego"
 )
 
 // Search index writes are performed synchronously by PublishProject /
@@ -97,7 +97,7 @@ func reconcileOnce(ctx context.Context) {
 		 WHERE pd.type = 2
 		   AND NOT EXISTS (SELECT 1 FROM app_draft d WHERE d.id = pd.id AND d.deleted_at IS NULL)`,
 		// Missing knowledge resources (ResType_Knowledge = 4).
-		`INSERT INTO coze_resource
+		`INSERT INTO newcoze_resource
 			(res_id, res_type, res_sub_type, name, owner_id, space_id, app_id,
 			 publish_status, publish_time_ms, create_time_ms, update_time_ms, updated_at)
 		 SELECT k.id, 4, k.format_type, k.name, k.creator_id, k.space_id, k.app_id,
@@ -106,7 +106,7 @@ func reconcileOnce(ctx context.Context) {
 		 WHERE k.deleted_at IS NULL
 		 ON CONFLICT (res_id) DO NOTHING`,
 		// Orphan knowledge resources.
-		`DELETE FROM coze_resource r
+		`DELETE FROM newcoze_resource r
 		 WHERE r.res_type = 4
 		   AND NOT EXISTS (SELECT 1 FROM knowledge k WHERE k.id = r.res_id AND k.deleted_at IS NULL)`,
 	}

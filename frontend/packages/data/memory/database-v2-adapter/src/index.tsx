@@ -14,4 +14,4 @@
  * limitations under the License.
  */
 
-export { DatabaseDetailWaring } from '@coze-data/database-v2-base/features/database-detail-waring';
+export { DatabaseDetailWaring } from '@newcoze-data/database-v2-base/features/database-detail-waring';

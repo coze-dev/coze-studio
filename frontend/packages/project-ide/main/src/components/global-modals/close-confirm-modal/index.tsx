@@ -16,7 +16,7 @@
 
 import React, { useState, useCallback, useEffect, useRef } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Modal } from '@coze-arch/coze-design';
 import {
   useIDEService,
@@ -25,7 +25,7 @@ import {
   ModalService,
   ModalType,
   type CustomTitleType,
-} from '@coze-project-ide/framework';
+} from '@newcoze-project-ide/framework';
 
 import styles from './styles.module.less';
 

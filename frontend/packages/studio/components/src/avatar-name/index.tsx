@@ -16,7 +16,7 @@
 
 import classNames from 'classnames';
 import { Space, Typography, Tooltip } from '@coze-arch/coze-design';
-import { Image } from '@coze-arch/bot-semi';
+import { Image } from '@newcoze-arch/bot-semi';
 
 import AvatarDefault from '../../assets/avatar_default.png';
 

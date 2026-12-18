@@ -1,4 +1,4 @@
-# @coze-common/md-editor-adapter
+# @newcoze-common/md-editor-adapter
 
 > Project template for react component with storybook.
 

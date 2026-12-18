@@ -23,14 +23,14 @@ import (
 
 	"github.com/pkg/errors"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/app/bot_open_api"
-	openapimodel "github.com/coze-dev/coze-studio/backend/api/model/permission/openapiauth"
-	"github.com/coze-dev/coze-studio/backend/application/base/ctxutil"
-	openapi "github.com/coze-dev/coze-studio/backend/domain/openauth/openapiauth"
-	"github.com/coze-dev/coze-studio/backend/domain/openauth/openapiauth/entity"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/slices"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/api/model/app/bot_open_api"
+	openapimodel "github.com/newcoze/newcoze/backend/api/model/permission/openapiauth"
+	"github.com/newcoze/newcoze/backend/application/base/ctxutil"
+	openapi "github.com/newcoze/newcoze/backend/domain/openauth/openapiauth"
+	"github.com/newcoze/newcoze/backend/domain/openauth/openapiauth/entity"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/pkg/lang/slices"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
 )
 
 type OpenAuthApplicationService struct {
@@ -113,8 +113,8 @@ func (s *OpenAuthApplicationService) CreatePersonalAccessToken(ctx context.Conte
 	return resp, nil
 }
 
-func (s *OpenAuthApplicationService) ImpersonateCozeUserAccessToken(ctx context.Context, req *bot_open_api.ImpersonateCozeUserRequest) (*bot_open_api.ImpersonateCozeUserResponse, error) {
-	resp := new(bot_open_api.ImpersonateCozeUserResponse)
+func (s *OpenAuthApplicationService) ImpersonateNewcozeUserAccessToken(ctx context.Context, req *bot_open_api.ImpersonateNewcozeUserRequest) (*bot_open_api.ImpersonateNewcozeUserResponse, error) {
+	resp := new(bot_open_api.ImpersonateNewcozeUserResponse)
 	userID := ctxutil.GetUIDFromCtx(ctx)
 
 	expiredSecond := time.Now().Add(time.Duration(time.Second * 60 * 15)).Unix()
@@ -131,7 +131,7 @@ func (s *OpenAuthApplicationService) ImpersonateCozeUserAccessToken(ctx context.
 		logs.CtxErrorf(ctx, "OpenAuthApplicationService.CreatePersonalAccessToken failed, err=%v", err)
 		return resp, errors.New("CreatePersonalAccessToken failed")
 	}
-	resp.Data = &bot_open_api.ImpersonateCozeUserResponseData{
+	resp.Data = &bot_open_api.ImpersonateNewcozeUserResponseData{
 		AccessToken: apiKeyResp.ApiKey,
 		ExpiresIn:   expiredSecond,
 		TokenType:   "Bearer",

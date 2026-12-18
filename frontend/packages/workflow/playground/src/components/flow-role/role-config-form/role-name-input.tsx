@@ -16,7 +16,7 @@
 
 import { useState, useEffect } from 'react';
 
-import { Input } from '@coze-workflow/test-run/formily';
+import { Input } from '@newcoze-workflow/test-run/formily';
 
 import { useGlobalState } from '@/hooks';
 

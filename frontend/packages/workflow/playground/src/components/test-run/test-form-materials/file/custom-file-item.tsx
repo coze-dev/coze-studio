@@ -20,7 +20,7 @@ import cls from 'classnames';
 import { useHover } from 'ahooks';
 import { IconCozTrashCan } from '@coze-arch/coze-design/icons';
 import { IconButton, Typography, Spin } from '@coze-arch/coze-design';
-import type { RenderFileItemProps } from '@coze-arch/bot-semi/Upload';
+import type { RenderFileItemProps } from '@newcoze-arch/bot-semi/Upload';
 
 import styles from './custom-file-item.module.less';
 

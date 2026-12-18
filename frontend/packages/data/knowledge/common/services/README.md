@@ -1,4 +1,4 @@
-# @coze-data/knowledge-common-services
+# @newcoze-data/knowledge-common-services
 
 > Project template for react component with storybook.
 

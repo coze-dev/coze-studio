@@ -18,7 +18,7 @@ import {
   isRequireInfoInterruptMessage,
   type OnMessageBoxRenderContext,
   WriteableRenderLifeCycleService,
-} from '@coze-common/chat-area';
+} from '@newcoze-common/chat-area';
 
 import { InterruptMessageBox } from '../custom-components/interrupt-message';
 

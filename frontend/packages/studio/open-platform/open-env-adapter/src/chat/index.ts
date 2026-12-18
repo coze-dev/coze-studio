@@ -20,7 +20,7 @@
 const sdkRegion = 'cn';
 export const iframeAppHost = '';
 
-export const cozeOfficialHost = '';
+export const newcozeOfficialHost = '';
 
 export const openApiCdnUrlByRegion = IS_OVERSEA
   ? // cp-disable-next-line

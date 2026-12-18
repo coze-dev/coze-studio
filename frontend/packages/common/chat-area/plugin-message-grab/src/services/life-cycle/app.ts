@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type GrabNode } from '@coze-common/text-grab';
-import { WriteableAppLifeCycleService } from '@coze-common/chat-area';
+import { type GrabNode } from '@newcoze-common/text-grab';
+import { WriteableAppLifeCycleService } from '@newcoze-common/chat-area';
 
 import {
   PublicEventNames,

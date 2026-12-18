@@ -15,9 +15,9 @@
  */
 
 import { get, isBoolean, isString, isUndefined } from 'lodash-es';
-import { ViewVariableType } from '@coze-workflow/base';
-import { IntelligenceType } from '@coze-arch/idl/intelligence_api';
-import { typeSafeJSONParse } from '@coze-arch/bot-utils';
+import { ViewVariableType } from '@newcoze-workflow/base';
+import { IntelligenceType } from '@newcoze-arch/idl/intelligence_api';
+import { typeSafeJSONParse } from '@newcoze-arch/bot-utils';
 
 import type {
   TestFormSchema,

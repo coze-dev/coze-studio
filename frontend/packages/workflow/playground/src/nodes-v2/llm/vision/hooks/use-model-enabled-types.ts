@@ -15,7 +15,7 @@
  */
 
 import { useService } from '@flowgram-adapter/free-layout-editor';
-import { ViewVariableType } from '@coze-workflow/base';
+import { ViewVariableType } from '@newcoze-workflow/base';
 
 import { WorkflowModelsService } from '@/services';
 

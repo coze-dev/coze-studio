@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type SendMessageOptions } from '@coze-common/chat-core';
-import { type SendTextMessagePayload } from '@coze-common/chat-uikit-shared';
+import { type SendMessageOptions } from '@newcoze-common/chat-core';
+import { type SendTextMessagePayload } from '@newcoze-common/chat-uikit-shared';
 
 import { useMethodCommonDeps } from '../../context/use-method-common-deps';
 import { toastBySendMessageResult } from '../../../utils/message';

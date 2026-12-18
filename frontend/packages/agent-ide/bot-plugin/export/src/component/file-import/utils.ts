@@ -17,16 +17,16 @@
 import { parse as yamlParse, stringify as yamlStringify } from 'yaml';
 import { isObject } from 'lodash-es';
 import axios from 'axios';
-import { safeJSONParse } from '@coze-arch/bot-utils';
-import { CustomError } from '@coze-arch/bot-error';
-import { PluginDataFormat } from '@coze-arch/bot-api/plugin_develop';
+import { safeJSONParse } from '@newcoze-arch/bot-utils';
+import { CustomError } from '@newcoze-arch/bot-error';
+import { PluginDataFormat } from '@newcoze-arch/bot-api/plugin_develop';
 import {
   AuthorizationServiceLocation,
   AuthorizationType,
   ParameterLocation,
   type commonParamSchema,
   type PluginMetaInfo,
-} from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-api/developer_api';
 
 interface PluginInfo {
   aiPlugin?: string;

@@ -22,16 +22,16 @@ import {
   getGlobalVariableAlias,
   type RefExpression,
   useWorkflowVariableByKeyPath,
-} from '@coze-workflow/variable';
-import { type NodeData, WorkflowNodeData } from '@coze-workflow/nodes';
+} from '@newcoze-workflow/variable';
+import { type NodeData, WorkflowNodeData } from '@newcoze-workflow/nodes';
 import {
   useNodeTestId,
   // FILE_TYPES,
   VARIABLE_TYPE_ALIAS_MAP,
   type ViewVariableType,
   WorkflowNode,
-} from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozInfoCircle } from '@coze-arch/coze-design/icons';
 import { Popover, Tag } from '@coze-arch/coze-design';
 

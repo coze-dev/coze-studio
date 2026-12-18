@@ -16,7 +16,7 @@
 
 import { useEffect } from 'react';
 
-import { useIDEService, useRefresh } from '@coze-project-ide/core';
+import { useIDEService, useRefresh } from '@newcoze-project-ide/core';
 
 import { type ReactWidget } from '../widget/react-widget';
 import { type LayoutPanelType } from '../types';

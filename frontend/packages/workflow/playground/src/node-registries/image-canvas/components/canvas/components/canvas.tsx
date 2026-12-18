@@ -21,8 +21,8 @@ import {
   FabricEditor,
   FabricPreview,
   type FabricSchema,
-} from '@coze-workflow/fabric-canvas';
-import { type InputVariable } from '@coze-workflow/base/types';
+} from '@newcoze-workflow/fabric-canvas';
+import { type InputVariable } from '@newcoze-workflow/base/types';
 import { IconCozScaling } from '@coze-arch/coze-design/icons';
 import { IconButton } from '@coze-arch/coze-design';
 

@@ -16,13 +16,13 @@
 
 import { useEffect, useRef, useState } from 'react';
 
-import { type TableMemoryItem } from '@coze-studio/bot-detail-store';
+import { type TableMemoryItem } from '@newcoze/bot-detail-store';
 import {
   FIELD_TYPE_OPTIONS,
   SYSTEM_FIELDS,
-} from '@coze-data/database-v2-base/constants';
-import { DatabaseFieldTitle } from '@coze-data/database-v2-base/components/database-field-title';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-data/database-v2-base/constants';
+import { DatabaseFieldTitle } from '@newcoze-data/database-v2-base/components/database-field-title';
+import { I18n } from '@newcoze-arch/i18n';
 import { Image, Table, type ColumnProps } from '@coze-arch/coze-design';
 
 import keyExample from '../../assets/key-example.png';

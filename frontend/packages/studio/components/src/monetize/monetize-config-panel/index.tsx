@@ -15,7 +15,7 @@
  */
 
 import { useDebounceFn } from 'ahooks';
-import { type BotMonetizationRefreshPeriod } from '@coze-arch/bot-api/benefit';
+import { type BotMonetizationRefreshPeriod } from '@newcoze-arch/bot-api/benefit';
 
 import { MonetizeSwitch } from '../monetize-switch';
 import { MonetizeFreeChatCount } from '../monetize-free-chat-count';

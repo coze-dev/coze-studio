@@ -17,11 +17,11 @@
 import React, { useEffect, useRef, useState } from 'react';
 
 import classNames from 'classnames';
-import { PUBLIC_SPACE_ID, workflowApi } from '@coze-workflow/base';
-import { type Workflow } from '@coze-arch/idl/workflow_api';
-import { I18n } from '@coze-arch/i18n';
+import { PUBLIC_SPACE_ID, workflowApi } from '@newcoze-workflow/base';
+import { type Workflow } from '@newcoze-arch/idl/workflow_api';
+import { I18n } from '@newcoze-arch/i18n';
 import { Toast } from '@coze-arch/coze-design';
-import { Image } from '@coze-arch/bot-semi';
+import { Image } from '@newcoze-arch/bot-semi';
 import {
   type WorkflowJSON,
   useService,

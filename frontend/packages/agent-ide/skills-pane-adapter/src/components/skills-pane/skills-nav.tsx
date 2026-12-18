@@ -16,9 +16,9 @@
 
 import { type FC } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozUserPermission } from '@coze-arch/coze-design/icons';
-import { NavModalItem } from '@coze-agent-ide/space-bot/component';
+import { NavModalItem } from '@newcoze-agent-ide/space-bot/component';
 
 export const enum SkillsNavItem {
   Permission = 'Permission',

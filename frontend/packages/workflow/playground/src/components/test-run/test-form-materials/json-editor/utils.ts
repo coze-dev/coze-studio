@@ -15,7 +15,7 @@
  */
 
 import { type SchemaObject } from 'ajv';
-import { type MonacoEditor } from '@coze-arch/bot-monaco-editor/types';
+import { type MonacoEditor } from '@newcoze-arch/bot-monaco-editor/types';
 
 const getGlobalSchemas = (monaco: MonacoEditor) =>
   monaco.languages.json.jsonDefaults.diagnosticsOptions.schemas || [];

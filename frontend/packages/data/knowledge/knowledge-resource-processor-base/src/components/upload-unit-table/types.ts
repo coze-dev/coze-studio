@@ -19,9 +19,9 @@ import { type ReactNode } from 'react';
 import {
   type UnitType,
   type UnitItem,
-} from '@coze-data/knowledge-resource-processor-core';
-import { type UIActionItemProps } from '@coze-arch/bot-semi';
-import { type FormatType } from '@coze-arch/bot-api/memory';
+} from '@newcoze-data/knowledge-resource-processor-core';
+import { type UIActionItemProps } from '@newcoze-arch/bot-semi';
+import { type FormatType } from '@newcoze-arch/bot-api/memory';
 
 export interface UploadStateProps {
   record: UnitItem;

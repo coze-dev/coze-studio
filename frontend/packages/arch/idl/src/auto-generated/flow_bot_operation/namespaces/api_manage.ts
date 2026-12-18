@@ -58,8 +58,8 @@ export enum NameSpace {
 export enum OpenAPISource {
   /** 开放平台 */
   Open = 1,
-  /** coze */
-  Coze = 2,
+  /** newcoze */
+  Newcoze = 2,
 }
 
 export enum PermissionScope {

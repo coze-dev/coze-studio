@@ -16,8 +16,8 @@
 
 import { type MutableRefObject, useEffect } from 'react';
 
-import { type InfiniteListDataProps } from '@coze-community/components';
-import { setCache, getCache, clearCache } from '@coze-arch/bot-utils';
+import { type InfiniteListDataProps } from '@newcoze-community/components';
+import { setCache, getCache, clearCache } from '@newcoze-arch/bot-utils';
 import {
   DEFAULT_PAGE_SIZE,
   MineActiveEnum,
@@ -25,7 +25,7 @@ import {
   type CommonQuery,
   type ListItemCommon,
   type RequestServiceResp,
-} from '@coze-agent-ide/plugin-shared';
+} from '@newcoze-agent-ide/plugin-shared';
 
 interface Data {
   list: object[];
@@ -48,7 +48,7 @@ export interface InfiniteScrollViewportOptions<
       isTemplate: boolean;
       isFavorite: boolean;
       isProject: boolean;
-      isCoze: boolean;
+      isNewcoze: boolean;
     },
   ) => Promise<RequestServiceResp<ListItem> | undefined>;
   // @ts-expect-error -- linter-disable-autofix
@@ -81,7 +81,7 @@ export function useInfiniteScrollCacheLoad<
   const isTeam = type === PluginFilterType.Team;
   const isFavorite = type === PluginFilterType.Favorite;
   const isProject = type === PluginFilterType.Project;
-  const isCoze = type === PluginFilterType.Coze;
+  const isNewcoze = type === PluginFilterType.Newcoze;
 
   // team tools -> my creator
   const isCreatorMine = mineActive === MineActiveEnum.Mine;
@@ -154,7 +154,7 @@ export function useInfiniteScrollCacheLoad<
         isTemplate,
         isFavorite,
         isProject,
-        isCoze,
+        isNewcoze,
       });
       setCacheData(cachedKey, DEFAULT_CACHE_TIME, res);
     }

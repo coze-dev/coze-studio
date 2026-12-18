@@ -1,12 +1,12 @@
 {
-  "extends": "@coze-arch/ts-config/tsconfig.web.json",
+  "extends": "@newcoze-arch/ts-config/tsconfig.web.json",
   "$schema": "https://json.schemastore.org/tsconfig",
   "include": [
     "__tests__",
     "stories",
     "vitest.config.ts",
     "tailwind.config.ts",
-    "../../studio/coze-pro-volcano/src/components/coze-pro-user-rights"
+    "../../studio/newcoze-pro-volcano/src/components/newcoze-pro-user-rights"
   ],
   "exclude": ["./dist"],
   "references": [

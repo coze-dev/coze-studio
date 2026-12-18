@@ -1,5 +1,5 @@
 {
-  "name": "@coze-arch/eslint-plugin",
+  "name": "@newcoze-arch/eslint-plugin",
   "version": "1.0.0",
   "description": "eslint plugin for flow app",
   "license": "Apache-2.0",
@@ -27,7 +27,7 @@
   "devDependencies": {
     "@babel/eslint-parser": "~7.29.20",
     "@babel/eslint-plugin": "~7.29.17",
-    "@coze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
     "@eslint/js": "~9.39.5",
     "@types/eslint": "~9.6.1",
     "@types/estree": "^1.0.11",

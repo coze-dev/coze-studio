@@ -15,7 +15,7 @@
  */
 
 import { IconCozEdit, IconCozTrashCan } from '@coze-arch/coze-design/icons';
-import { type RowKey } from '@coze-arch/bot-semi/Table';
+import { type RowKey } from '@newcoze-arch/bot-semi/Table';
 
 import {
   type TableViewRecord,

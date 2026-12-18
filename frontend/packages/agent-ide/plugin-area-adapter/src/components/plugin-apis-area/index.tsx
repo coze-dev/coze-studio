@@ -18,30 +18,30 @@ import { type FC, useEffect, useRef, useState } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
 import { groupBy } from 'lodash-es';
-import { SkillKeyEnum } from '@coze-agent-ide/tool-config';
+import { SkillKeyEnum } from '@newcoze-agent-ide/tool-config';
 import {
   AddButton,
   ToolContentBlock,
   useToolValidData,
   type ToolEntryCommonProps,
-} from '@coze-agent-ide/tool';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-agent-ide/tool';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   removeEvent,
   OpenModalEvent,
   OpenBlockEvent,
   handleEvent,
-} from '@coze-arch/bot-utils';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { type PluginInfoForPlayground } from '@coze-arch/bot-api/plugin_develop';
-import { usePageRuntimeStore } from '@coze-studio/bot-detail-store/page-runtime';
-import { useBotSkillStore } from '@coze-studio/bot-detail-store/bot-skill';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
-import { useBotDetailIsReadonly } from '@coze-studio/bot-detail-store';
-import { useDefaultExPandCheck } from '@coze-arch/bot-hooks';
-import { handlePluginRiskWarning } from '@coze-agent-ide/plugin-risk-warning';
-import { PluginContent } from '@coze-agent-ide/plugin-content-adapter';
-import { usePluginApisModal } from '@coze-agent-ide/bot-plugin/component';
+} from '@newcoze-arch/bot-utils';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { type PluginInfoForPlayground } from '@newcoze-arch/bot-api/plugin_develop';
+import { usePageRuntimeStore } from '@newcoze/bot-detail-store/page-runtime';
+import { useBotSkillStore } from '@newcoze/bot-detail-store/bot-skill';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
+import { useBotDetailIsReadonly } from '@newcoze/bot-detail-store';
+import { useDefaultExPandCheck } from '@newcoze-arch/bot-hooks';
+import { handlePluginRiskWarning } from '@newcoze-agent-ide/plugin-risk-warning';
+import { PluginContent } from '@newcoze-agent-ide/plugin-content-adapter';
+import { usePluginApisModal } from '@newcoze-agent-ide/bot-plugin/component';
 
 import s from './index.module.less';
 

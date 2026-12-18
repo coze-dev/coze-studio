@@ -17,8 +17,8 @@
 import React from 'react';
 
 import classnames from 'classnames';
-import { type PopoverProps } from '@coze-arch/bot-semi/Popover';
-import { Popover } from '@coze-arch/bot-semi';
+import { type PopoverProps } from '@newcoze-arch/bot-semi/Popover';
+import { Popover } from '@newcoze-arch/bot-semi';
 
 import styles from './index.module.less';
 

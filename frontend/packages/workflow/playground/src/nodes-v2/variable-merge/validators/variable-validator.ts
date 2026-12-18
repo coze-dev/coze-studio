@@ -15,7 +15,7 @@
  */
 
 import { get, isUndefined } from 'lodash-es';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { type Validate } from '@flowgram-adapter/free-layout-editor';
 
 import { isVariableTypeMatched } from '../utils/is-variable-type-matched';

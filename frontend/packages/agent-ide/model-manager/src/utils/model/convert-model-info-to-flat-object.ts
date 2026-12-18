@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type ModelInfo } from '@coze-arch/bot-api/developer_api';
+import { type ModelInfo } from '@newcoze-arch/bot-api/developer_api';
 
 import { type NestedObject, flattenObject } from '../flatten-object';
 

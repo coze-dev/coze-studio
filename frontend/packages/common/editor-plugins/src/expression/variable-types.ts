@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-// modified from @coze-workflow/nodes
+// modified from @newcoze-workflow/nodes
 
 /* eslint-disable @typescript-eslint/naming-convention */
 /**

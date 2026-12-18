@@ -32,24 +32,24 @@ import (
 	"github.com/stretchr/testify/assert"
 	"go.uber.org/mock/gomock"
 
-	"github.com/coze-dev/coze-studio/backend/bizpkg/llm/modelbuilder"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/entity/vo"
-	compose2 "github.com/coze-dev/coze-studio/backend/domain/workflow/internal/compose"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/internal/nodes/entry"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/internal/nodes/exit"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/internal/nodes/qa"
-	repo2 "github.com/coze-dev/coze-studio/backend/domain/workflow/internal/repo"
-	schema2 "github.com/coze-dev/coze-studio/backend/domain/workflow/internal/schema"
-	cachepostgres "github.com/coze-dev/coze-studio/backend/infra/cache/impl/postgres"
-	"github.com/coze-dev/coze-studio/backend/infra/checkpoint"
-	ormPostgres "github.com/coze-dev/coze-studio/backend/infra/orm/impl/postgres"
-	mock "github.com/coze-dev/coze-studio/backend/internal/mock/infra/idgen"
-	storageMock "github.com/coze-dev/coze-studio/backend/internal/mock/infra/storage"
+	"github.com/newcoze/newcoze/backend/bizpkg/llm/modelbuilder"
+	"github.com/newcoze/newcoze/backend/domain/workflow"
+	"github.com/newcoze/newcoze/backend/domain/workflow/entity"
+	"github.com/newcoze/newcoze/backend/domain/workflow/entity/vo"
+	compose2 "github.com/newcoze/newcoze/backend/domain/workflow/internal/compose"
+	"github.com/newcoze/newcoze/backend/domain/workflow/internal/nodes/entry"
+	"github.com/newcoze/newcoze/backend/domain/workflow/internal/nodes/exit"
+	"github.com/newcoze/newcoze/backend/domain/workflow/internal/nodes/qa"
+	repo2 "github.com/newcoze/newcoze/backend/domain/workflow/internal/repo"
+	schema2 "github.com/newcoze/newcoze/backend/domain/workflow/internal/schema"
+	cachepostgres "github.com/newcoze/newcoze/backend/infra/cache/impl/postgres"
+	"github.com/newcoze/newcoze/backend/infra/checkpoint"
+	ormPostgres "github.com/newcoze/newcoze/backend/infra/orm/impl/postgres"
+	mock "github.com/newcoze/newcoze/backend/internal/mock/infra/idgen"
+	storageMock "github.com/newcoze/newcoze/backend/internal/mock/infra/storage"
 
-	"github.com/coze-dev/coze-studio/backend/internal/testutil"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/internal/testutil"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
 )
 
 func TestQuestionAnswer(t *testing.T) {
@@ -336,7 +336,7 @@ func TestQuestionAnswer(t *testing.T) {
 
 			checkPointID := fmt.Sprintf("%d", time.Now().Nanosecond())
 			_, err = wf.Runner.Invoke(context.Background(), map[string]any{
-				"query":   "what's would you make in Coze?",
+				"query":   "what's would you make in Newcoze?",
 				"choice1": "make agent",
 				"choice2": "make workflow",
 			}, compose.WithCheckPointID(checkPointID))
@@ -344,7 +344,7 @@ func TestQuestionAnswer(t *testing.T) {
 
 			info, existed := compose.ExtractInterruptInfo(err)
 			assert.True(t, existed)
-			assert.Equal(t, "what's would you make in Coze?", info.State.(*compose2.State).
+			assert.Equal(t, "what's would you make in Newcoze?", info.State.(*compose2.State).
 				IntermediateResult[ns.Key][qa.QuestionsKey].([]map[string]any)[0][qa.QuestionKey].(string))
 			assert.Equal(t, "make agent", info.State.(*compose2.State).
 				IntermediateResult[ns.Key][qa.QuestionsKey].([]map[string]any)[0][qa.ChoicesKey].([]string)[0])

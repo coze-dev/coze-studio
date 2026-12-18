@@ -23,13 +23,13 @@ import {
   useBenefitAvailable,
   PremiumPaywallScene,
   usePremiumPaywallModal,
-} from '@coze-studio/premium-components-adapter';
-import { I18n } from '@coze-arch/i18n';
-import { type Model, ModelTagClass } from '@coze-arch/bot-api/developer_api';
+} from '@newcoze/premium-components-adapter';
+import { I18n } from '@newcoze-arch/i18n';
+import { type Model, ModelTagClass } from '@newcoze-arch/bot-api/developer_api';
 import {
   useBotCreatorContext,
   BotCreatorScene,
-} from '@coze-agent-ide/bot-creator-context';
+} from '@newcoze-agent-ide/bot-creator-context';
 import {
   IconCozLongArrowTopRight,
   IconCozSetting,
@@ -73,7 +73,7 @@ export type ModelOptionProps = {
       }
   );
 
-// eslint-disable-next-line @coze-arch/max-line-per-function
+// eslint-disable-next-line @newcoze-arch/max-line-per-function
 export function ModelOption({
   model,
   selected,

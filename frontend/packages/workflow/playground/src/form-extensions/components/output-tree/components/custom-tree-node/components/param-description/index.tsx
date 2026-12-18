@@ -14,13 +14,13 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/no-deep-relative-import */
+/* eslint-disable @newcoze-arch/no-deep-relative-import */
 import React, { useState } from 'react';
 
 import cs from 'classnames';
-import { useNodeTestId } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
-import { type TextAreaProps } from '@coze-arch/bot-semi/Input';
+import { useNodeTestId } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
+import { type TextAreaProps } from '@newcoze-arch/bot-semi/Input';
 
 import { type TreeNodeCustomData } from '../../type';
 import { DescriptionLine } from '../../constants';

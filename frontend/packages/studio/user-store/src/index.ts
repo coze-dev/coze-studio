@@ -17,7 +17,7 @@
 import {
   type UserAuthInfo,
   type UserLabel,
-} from '@coze-arch/idl/developer_api';
+} from '@newcoze-arch/idl/developer_api';
 import {
   getIsSettled,
   getIsLogined,
@@ -30,7 +30,7 @@ import {
   useUserLabel,
   subscribeUserAuthInfos,
   type UserInfo,
-} from '@coze-arch/foundation-sdk';
+} from '@newcoze-arch/foundation-sdk';
 
 export { type UserAuthInfo, type UserLabel, type UserInfo };
 

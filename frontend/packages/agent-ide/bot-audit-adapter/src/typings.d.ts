@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/// <reference types='@coze-arch/bot-typings' />
+/// <reference types='@newcoze-arch/bot-typings' />
 declare module '*.less' {
   const resource: { [key: string]: string };
   export = resource;

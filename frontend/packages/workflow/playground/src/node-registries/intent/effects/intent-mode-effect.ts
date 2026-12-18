@@ -19,7 +19,7 @@ import {
   type Effect,
   FlowNodeFormData,
 } from '@flowgram-adapter/free-layout-editor';
-import { INTENT_NODE_MODE, DEFAULT_OUTPUTS_PATH } from '@coze-workflow/nodes';
+import { INTENT_NODE_MODE, DEFAULT_OUTPUTS_PATH } from '@newcoze-workflow/nodes';
 
 import { WorkflowLinesService } from '@/services/workflow-line-service';
 import { getDefaultOutputs } from '@/node-registries/intent/constants';

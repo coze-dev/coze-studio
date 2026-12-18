@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { workflowApi } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+import { workflowApi } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 import { Toast } from '@coze-arch/coze-design';
 
 import { useGlobalState, useScrollToNode } from '@/hooks';

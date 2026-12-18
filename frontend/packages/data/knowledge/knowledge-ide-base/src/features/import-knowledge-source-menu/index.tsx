@@ -16,7 +16,7 @@
 
 import type { ReactNode } from 'react';
 
-import { type UnitType } from '@coze-data/knowledge-resource-processor-core';
+import { type UnitType } from '@newcoze-data/knowledge-resource-processor-core';
 
 import { useKnowledgeIDERegistry } from '../../context/knowledge-ide-registry-context';
 import { KnowledgeSourceMenu as KnowledgeSourceMenuComponent } from '../../components/knowledge-source-menu';

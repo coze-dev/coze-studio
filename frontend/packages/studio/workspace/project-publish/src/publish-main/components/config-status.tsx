@@ -19,8 +19,8 @@ import {
   ConnectorClassification,
   ConnectorStatus,
   type PublishConnectorInfo,
-} from '@coze-arch/idl/intelligence_api';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-arch/idl/intelligence_api';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozInfoCircle } from '@coze-arch/coze-design/icons';
 import { Tag, type TagProps, Tooltip } from '@coze-arch/coze-design';
 
@@ -49,7 +49,7 @@ const TipTag: React.FC<TipTagProps> = ({ showText, tip, tagProps }) => (
 const Classes = [
   ConnectorClassification.SocialPlatform,
   ConnectorClassification.MiniProgram,
-  ConnectorClassification.CozeSpaceExtensionLibrary,
+  ConnectorClassification.NewcozeSpaceExtensionLibrary,
 ];
 
 export const ConfigStatus = ({ record }: { record: PublishConnectorInfo }) => {

@@ -17,7 +17,7 @@
 import React from 'react';
 
 import { Spin } from '@coze-arch/coze-design';
-import { useCurrentWidget } from '@coze-project-ide/client';
+import { useCurrentWidget } from '@newcoze-project-ide/client';
 
 import { type ProjectIDEWidget } from '@/widgets/project-ide-widget';
 import { type RegistryHandler } from '@/types';

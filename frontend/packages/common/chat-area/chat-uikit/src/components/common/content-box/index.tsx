@@ -24,8 +24,8 @@ import {
   type Layout,
   type IContentConfigs,
   type IMessage,
-} from '@coze-common/chat-uikit-shared';
-import { ContentType } from '@coze-common/chat-core';
+} from '@newcoze-common/chat-uikit-shared';
+import { ContentType } from '@newcoze-common/chat-core';
 
 import { TextContent } from '../../contents/text-content';
 import { SingleImageContentWithAutoSize } from '../../contents/single-image-content/auto-size';
@@ -99,7 +99,7 @@ export interface IContentBoxProps {
   enhancedContentConfigList?: EnhancedContentConfig[];
 }
 
-// eslint-disable-next-line complexity, @coze-arch/max-line-per-function, @coze-arch/max-line-per-function
+// eslint-disable-next-line complexity, @newcoze-arch/max-line-per-function, @newcoze-arch/max-line-per-function
 export const ContentBox: FC<IContentBoxProps> = props => {
   const {
     message,

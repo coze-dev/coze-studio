@@ -19,7 +19,7 @@ import {
   useWorkflowNode,
   VARIABLE_TYPE_ALIAS_MAP,
   ValueExpression,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 import { useCurrentEntity } from '@flowgram-adapter/free-layout-editor';
 
 import { isOutputVariable } from '@/nodes-v2/variable-merge/utils/is-output-variable';

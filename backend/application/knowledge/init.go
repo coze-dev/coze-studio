@@ -21,10 +21,10 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/coze-dev/coze-studio/backend/application/search"
-	knowledgeImpl "github.com/coze-dev/coze-studio/backend/domain/knowledge/service"
-	"github.com/coze-dev/coze-studio/backend/infra/eventbus"
-	"github.com/coze-dev/coze-studio/backend/types/consts"
+	"github.com/newcoze/newcoze/backend/application/search"
+	knowledgeImpl "github.com/newcoze/newcoze/backend/domain/knowledge/service"
+	"github.com/newcoze/newcoze/backend/infra/eventbus"
+	"github.com/newcoze/newcoze/backend/types/consts"
 )
 
 type ServiceComponents = knowledgeImpl.KnowledgeSVCConfig

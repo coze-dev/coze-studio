@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { useParams } from 'react-router-dom';
 import React, {
   useCallback,
@@ -26,11 +26,11 @@ import React, {
 import { useShallow } from 'zustand/react/shallow';
 import { nanoid } from 'nanoid';
 import classNames from 'classnames';
-import { I18n } from '@coze-arch/i18n';
-import { type DynamicParams } from '@coze-arch/bot-typings/teamspace';
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
-import { type TreeProps } from '@coze-arch/bot-semi/Tree';
-import { type VariableChannel } from '@coze-arch/bot-api/memory';
+import { I18n } from '@newcoze-arch/i18n';
+import { type DynamicParams } from '@newcoze-arch/bot-typings/teamspace';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
+import { type TreeProps } from '@newcoze-arch/bot-semi/Tree';
+import { type VariableChannel } from '@newcoze-arch/bot-api/memory';
 import { IconCozPlus } from '@coze-arch/coze-design/icons';
 import { IconButton, Toast, Tree, useFormApi } from '@coze-arch/coze-design';
 

@@ -16,7 +16,7 @@
 
 // FIXME: Unable to resolve path to module 'vitest/config'
 import { defaultExclude } from 'vitest/config';
-import { defineConfig } from '@coze-arch/vitest-config';
+import { defineConfig } from '@newcoze-arch/vitest-config';
 
 export default defineConfig({
   preset: 'node',

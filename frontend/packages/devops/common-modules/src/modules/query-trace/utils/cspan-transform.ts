@@ -19,7 +19,7 @@ import {
   type Span,
   SpanStatus,
   type SpanCategory,
-} from '@coze-arch/bot-api/ob_query_api';
+} from '@newcoze-arch/bot-api/ob_query_api';
 
 import {
   type CSpanSingle,

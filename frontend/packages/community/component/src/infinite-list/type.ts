@@ -19,8 +19,8 @@ import { type ReactElement, type RefObject } from 'react';
 import {
   type ResponsiveTokenMap,
   type ScreenRange,
-} from '@coze-arch/responsive-kit';
-import { type ListProps } from '@coze-arch/bot-semi/List';
+} from '@newcoze-arch/responsive-kit';
+import { type ListProps } from '@newcoze-arch/bot-semi/List';
 
 export interface EmptyProps {
   isError?: boolean;

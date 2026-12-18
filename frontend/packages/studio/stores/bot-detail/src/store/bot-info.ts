@@ -22,12 +22,12 @@ import {
   type GetDraftBotInfoAgwData,
   type UserInfo,
   type BusinessType,
-} from '@coze-arch/idl/playground_api';
+} from '@newcoze-arch/idl/playground_api';
 import {
   BotMarketStatus,
   BotMode,
   type ConnectorInfo,
-} from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-api/developer_api';
 
 import {
   type SetterAction,

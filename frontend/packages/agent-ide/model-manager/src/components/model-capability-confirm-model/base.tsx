@@ -17,8 +17,8 @@
 import { useState, type FC } from 'react';
 
 import { groupBy } from 'lodash-es';
-import { useBotSkillStore } from '@coze-studio/bot-detail-store/bot-skill';
-import { I18n } from '@coze-arch/i18n';
+import { useBotSkillStore } from '@newcoze/bot-detail-store/bot-skill';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozCross } from '@coze-arch/coze-design/icons';
 import {
   Button,
@@ -31,13 +31,13 @@ import {
   type Model,
   ModelFuncConfigStatus,
   ModelFuncConfigType,
-} from '@coze-arch/bot-api/developer_api';
-import { ToolGroupKey, ToolKey } from '@coze-agent-ide/tool-config';
+} from '@newcoze-arch/bot-api/developer_api';
+import { ToolGroupKey, ToolKey } from '@newcoze-agent-ide/tool-config';
 import {
   type useRegisteredToolKeyConfigList,
   abilityKey2ModelFunctionConfigType,
-} from '@coze-agent-ide/tool';
-import { mergeModelFuncConfigStatus } from '@coze-agent-ide/bot-editor-context-store';
+} from '@newcoze-agent-ide/tool';
+import { mergeModelFuncConfigStatus } from '@newcoze-agent-ide/bot-editor-context-store';
 
 type IRegisteredToolKeyConfig = ReturnType<
   typeof useRegisteredToolKeyConfigList

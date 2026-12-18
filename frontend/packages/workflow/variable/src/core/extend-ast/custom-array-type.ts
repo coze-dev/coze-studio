@@ -29,7 +29,7 @@ export class CustomArrayType extends ArrayType {
     // }
 
     if (this.canDrilldownItems) {
-      // The bottom line in Coze is item 0
+      // The bottom line in Newcoze is item 0
       return this.items.getByKeyPath(keyPath);
     }
 

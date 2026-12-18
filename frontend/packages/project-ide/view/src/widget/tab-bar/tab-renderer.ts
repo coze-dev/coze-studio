@@ -21,7 +21,7 @@ import {
   Command,
   CommandService,
   ShortcutsService,
-} from '@coze-project-ide/core';
+} from '@newcoze-project-ide/core';
 
 import { type ReactWidget } from '../react-widget';
 import { codicon } from '../../utils';

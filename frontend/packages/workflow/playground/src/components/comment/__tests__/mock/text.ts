@@ -30,8 +30,8 @@ item order 1
 item order 2
 item order 3
 [Hyper Link]
-Coze 👉🏻 coze.com
-Coze for CN 👉🏻 coze.cn
+Newcoze 👉🏻 newcoze.com
+Newcoze for CN 👉🏻 newcoze.com
 [Heading]
 Heading 1
 Heading 2

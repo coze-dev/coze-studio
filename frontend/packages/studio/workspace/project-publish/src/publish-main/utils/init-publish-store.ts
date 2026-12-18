@@ -17,9 +17,9 @@
 import {
   ConnectorClassification,
   type ConnectorPublishConfig,
-} from '@coze-arch/idl/intelligence_api';
-import { MonetizationEntityType } from '@coze-arch/idl/benefit';
-import { benefitApi, intelligenceApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/idl/intelligence_api';
+import { MonetizationEntityType } from '@newcoze-arch/idl/benefit';
+import { benefitApi, intelligenceApi } from '@newcoze-arch/bot-api';
 
 import {
   DEFAULT_VERSION_NUMBER,

@@ -18,24 +18,24 @@ import { useState, useEffect } from 'react';
 
 import copy from 'copy-to-clipboard';
 import classNames from 'classnames';
-import { userStoreService } from '@coze-studio/user-store';
-import { I18n } from '@coze-arch/i18n';
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
+import { userStoreService } from '@newcoze/user-store';
+import { I18n } from '@newcoze-arch/i18n';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
 import {
   UIButton,
   UIModal,
   Space,
   UIToast,
   RadioGroup,
-} from '@coze-arch/bot-semi';
-import { Editor as MonacoEditor } from '@coze-arch/bot-monaco-editor';
-import { ProgramLang } from '@coze-arch/bot-api/plugin_develop';
+} from '@newcoze-arch/bot-semi';
+import { Editor as MonacoEditor } from '@newcoze-arch/bot-monaco-editor';
+import { ProgramLang } from '@newcoze-arch/bot-api/plugin_develop';
 import {
   SpaceType,
   type PluginAPIInfo,
-} from '@coze-arch/bot-api/developer_api';
-import { PluginDevelopApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/developer_api';
+import { PluginDevelopApi } from '@newcoze-arch/bot-api';
 
 import { getEnv } from '../../util';
 

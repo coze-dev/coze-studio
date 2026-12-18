@@ -16,15 +16,15 @@
 
 import { useCallback, useEffect, useState, type FC } from 'react';
 
-import { Language } from '@coze-studio/open-chat/types';
-import { initI18nInstance, I18n } from '@coze-arch/i18n/raw';
-import { I18nProvider } from '@coze-arch/i18n/i18n-provider';
+import { Language } from '@newcoze/open-chat/types';
+import { initI18nInstance, I18n } from '@newcoze-arch/i18n/raw';
+import { I18nProvider } from '@newcoze-arch/i18n/i18n-provider';
 import {
   zhCN,
   enUS,
   ConfigProvider,
   LocaleProvider,
-} from '@coze-arch/bot-semi';
+} from '@newcoze-arch/bot-semi';
 
 import { type ChatContentProps } from '@/types/chat';
 import { useGlobalStore } from '@/store';
@@ -63,7 +63,7 @@ export const ChatNonIframe: FC<ChatContentProps> = ({ client }) => {
     <I18nProvider i18n={I18n}>
       <ConfigProvider>
         <LocaleProvider locale={locale}>
-          <div className={styles.cozeIframe}>
+          <div className={styles.newcozeIframe}>
             {options?.config?.type === 'app' ? (
               <NonIframeApp client={client} onImageClick={onImageClick} />
             ) : (

@@ -16,7 +16,7 @@
 
 import { useMemo } from 'react';
 
-import { IntelligenceType } from '@coze-arch/idl/intelligence_api';
+import { IntelligenceType } from '@newcoze-arch/idl/intelligence_api';
 
 import { useProjectItemInfo } from './use-project-info';
 import { transformBotInfo, useBotInfo } from './use-bot-info';

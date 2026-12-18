@@ -29,7 +29,7 @@ import {
   type ViewVariableMeta,
   VARIABLE_TYPE_ALIAS_MAP,
   ValueExpressionDTO,
-} from '@coze-workflow/base/types';
+} from '@newcoze-workflow/base/types';
 
 import { variableUtils } from '../legacy/variable-utils';
 import { type GlobalVariableKey, isGlobalVariableKey } from '../constants';

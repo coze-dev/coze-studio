@@ -18,7 +18,7 @@ import path from 'path';
 
 import { DefinePlugin, ProgressPlugin, type Configuration } from '@rspack/core';
 import { SemiRspackPlugin } from '@douyinfe/semi-rspack-plugin';
-import PkgRootWebpackPlugin from '@coze-arch/pkg-root-webpack-plugin';
+import PkgRootWebpackPlugin from '@newcoze-arch/pkg-root-webpack-plugin';
 
 import { PREFIX_CLASS } from './semi-css-var-postcss-plugin';
 import { cssLoaders, sideEffectsRules, swcTsLoader } from './rules';
@@ -52,7 +52,7 @@ const config: Configuration = {
     filename: pathData =>
       pathData.chunk?.name === 'main' ? 'index.js' : '[name].js',
     library: {
-      name: 'CozeWebSDK[name]',
+      name: 'NewcozeWebSDK[name]',
       type: 'umd',
     },
   },
@@ -60,9 +60,9 @@ const config: Configuration = {
   resolve: {
     tsConfigPath: path.resolve(__rootName, './tsconfig.json'), // https://www.rspack.dev/config/resolve.html#resolvetsconfigpath
     alias: {
-      '@coze-arch/i18n$': path.resolve(
+      '@newcoze-arch/i18n$': path.resolve(
         __rootName,
-        './node_modules/@coze-arch/i18n/src/raw/index.ts',
+        './node_modules/@newcoze-arch/i18n/src/raw/index.ts',
       ),
       /**
        * swc.env.mode='usage'

@@ -19,9 +19,9 @@ package crossapp
 import (
 	"context"
 
-	crossapp "github.com/coze-dev/coze-studio/backend/crossdomain/app"
-	"github.com/coze-dev/coze-studio/backend/domain/app/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/app/service"
+	crossapp "github.com/newcoze/newcoze/backend/crossdomain/app"
+	"github.com/newcoze/newcoze/backend/domain/app/entity"
+	"github.com/newcoze/newcoze/backend/domain/app/service"
 )
 
 type appServiceImpl struct {

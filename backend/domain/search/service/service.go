@@ -19,7 +19,7 @@ package service
 import (
 	"context"
 
-	"github.com/coze-dev/coze-studio/backend/domain/search/entity"
+	"github.com/newcoze/newcoze/backend/domain/search/entity"
 )
 
 type ProjectEventBus interface {

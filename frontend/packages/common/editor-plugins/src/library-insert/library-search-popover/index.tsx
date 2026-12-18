@@ -23,7 +23,7 @@ import {
   useEditor,
 } from '@coze-editor/editor/react';
 import { type EditorAPI } from '@coze-editor/editor/preset-prompt';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Popover } from '@coze-arch/coze-design';
 import { type ViewUpdate } from '@codemirror/view';
 import { syntaxTree } from '@codemirror/language';

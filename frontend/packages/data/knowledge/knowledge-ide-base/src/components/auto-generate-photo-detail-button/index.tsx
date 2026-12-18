@@ -16,12 +16,12 @@
 
 import React from 'react';
 
-import { DataNamespace, dataReporter } from '@coze-data/reporter';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { I18n } from '@coze-arch/i18n';
-import { UIIconButton, Icon, Tooltip, UIModal } from '@coze-arch/bot-semi';
-import { IconCloseKnowledge, IconWarningSize24 } from '@coze-arch/bot-icons';
-import { KnowledgeApi } from '@coze-arch/bot-api';
+import { DataNamespace, dataReporter } from '@newcoze-data/reporter';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { I18n } from '@newcoze-arch/i18n';
+import { UIIconButton, Icon, Tooltip, UIModal } from '@newcoze-arch/bot-semi';
+import { IconCloseKnowledge, IconWarningSize24 } from '@newcoze-arch/bot-icons';
+import { KnowledgeApi } from '@newcoze-arch/bot-api';
 
 import { ReactComponent as SvgTranslate } from '@/assets/icon_translate.svg';
 
@@ -91,7 +91,7 @@ export const AutoGenerateButton: React.FC<AutoGenerateButtonProps> = ({
           <Icon
             svg={
               <SvgTranslate
-                color={disable ? 'rgba(28, 31, 35, 0.35)' : '#4D53E8'}
+                color={disable ? 'rgba(28, 31, 35, 0.35)' : '#2B5CFF'}
               />
             }
           />

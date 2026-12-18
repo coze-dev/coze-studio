@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { ResType } from '@coze-arch/bot-api/plugin_develop';
+import { ResType } from '@newcoze-arch/bot-api/plugin_develop';
 
 export const useNavigateResource =
   ({

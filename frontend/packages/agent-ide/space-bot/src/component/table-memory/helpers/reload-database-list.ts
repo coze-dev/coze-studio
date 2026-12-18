@@ -15,20 +15,20 @@
  */
 
 import { nanoid } from 'nanoid';
-import { useBotSkillStore } from '@coze-studio/bot-detail-store/bot-skill';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
+import { useBotSkillStore } from '@newcoze/bot-detail-store/bot-skill';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
 import {
   type TableMemoryItem,
   type DatabaseList,
-} from '@coze-studio/bot-detail-store';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
+} from '@newcoze/bot-detail-store';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
 import {
   type GetBotTableResponse,
   TableType,
   type BotTableRWMode,
-} from '@coze-arch/bot-api/memory';
-import { MemoryApi } from '@coze-arch/bot-api';
-import { dataReporter, DataNamespace } from '@coze-data/reporter';
+} from '@newcoze-arch/bot-api/memory';
+import { MemoryApi } from '@newcoze-arch/bot-api';
+import { dataReporter, DataNamespace } from '@newcoze-data/reporter';
 
 export const reloadDatabaseList = async () => {
   const { updateSkillDatabaseList } = useBotSkillStore.getState();

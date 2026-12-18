@@ -21,10 +21,10 @@ import (
 
 	"gorm.io/gorm"
 
-	"github.com/coze-dev/coze-studio/backend/domain/upload/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/upload/internal/dal/model"
-	"github.com/coze-dev/coze-studio/backend/domain/upload/internal/dal/query"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/slices"
+	"github.com/newcoze/newcoze/backend/domain/upload/entity"
+	"github.com/newcoze/newcoze/backend/domain/upload/internal/dal/model"
+	"github.com/newcoze/newcoze/backend/domain/upload/internal/dal/query"
+	"github.com/newcoze/newcoze/backend/pkg/lang/slices"
 )
 
 type FilesDAO struct {
@@ -88,7 +88,7 @@ func (dao *FilesDAO) fromModelToEntity(model *model.Files) *entity.File {
 		Comment:       model.Comment,
 		Source:        entity.FileSource(model.Source),
 		CreatorID:     model.CreatorID,
-		CozeAccountID: model.CozeAccountID,
+		NewcozeAccountID: model.NewcozeAccountID,
 		ContentType:   model.ContentType,
 		CreatedAt:     model.CreatedAt,
 		UpdatedAt:     model.UpdatedAt,
@@ -105,7 +105,7 @@ func (dao *FilesDAO) fromEntityToModel(entity *entity.File) *model.Files {
 		Comment:       entity.Comment,
 		Source:        int32(entity.Source),
 		CreatorID:     entity.CreatorID,
-		CozeAccountID: entity.CozeAccountID,
+		NewcozeAccountID: entity.NewcozeAccountID,
 		ContentType:   entity.ContentType,
 		CreatedAt:     entity.CreatedAt,
 		UpdatedAt:     entity.UpdatedAt,

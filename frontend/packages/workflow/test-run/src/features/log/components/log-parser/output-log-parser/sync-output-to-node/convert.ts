@@ -16,7 +16,7 @@
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import { isInteger } from 'lodash-es';
-import { ViewVariableType } from '@coze-workflow/base/types';
+import { ViewVariableType } from '@newcoze-workflow/base/types';
 
 interface BotsParam {
   name: string;

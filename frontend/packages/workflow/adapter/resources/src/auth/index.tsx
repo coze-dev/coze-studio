@@ -20,14 +20,14 @@
 import { create } from 'zustand';
 
 export const CollaboratorsBtn = _props => null;
-export const getIsCozePro = _props => false;
+export const getIsNewcozePro = _props => false;
 
-interface CozeProRightsStore {
+interface NewcozeProRightsStore {
   rightsInfo: {};
   getRights: (refresh?: boolean) => Promise<{}>;
 }
 
-export const useCozeProRightsStore = create<CozeProRightsStore>(() => ({
+export const useNewcozeProRightsStore = create<NewcozeProRightsStore>(() => ({
   rightsInfo: {},
   getRights: _refresh => Promise.resolve({}),
 }));

@@ -18,7 +18,7 @@ import ReactFlow, { ReactFlowProvider } from 'reactflow';
 import { useMemo } from 'react';
 
 import classNames from 'classnames';
-import { Spin } from '@coze-arch/bot-semi';
+import { Spin } from '@newcoze-arch/bot-semi';
 
 import { type TopologyFlowProps } from './typing';
 

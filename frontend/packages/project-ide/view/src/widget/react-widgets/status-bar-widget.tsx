@@ -17,7 +17,7 @@
 import React from 'react';
 
 import { injectable } from 'inversify';
-import { URI } from '@coze-project-ide/core';
+import { URI } from '@newcoze-project-ide/core';
 
 import { ReactWidget } from '../react-widget';
 import { type StatusBarItem } from '../../types/view';

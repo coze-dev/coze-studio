@@ -24,27 +24,27 @@ import (
 
 	"gorm.io/gorm"
 
-	"github.com/coze-dev/coze-studio/backend/bizpkg/config"
-	"github.com/coze-dev/coze-studio/backend/bizpkg/llm/modelbuilder"
-	"github.com/coze-dev/coze-studio/backend/infra/cache"
-	cacheredis "github.com/coze-dev/coze-studio/backend/infra/cache/impl/redis"
-	coderunner "github.com/coze-dev/coze-studio/backend/infra/coderunner/impl"
-	messages2query "github.com/coze-dev/coze-studio/backend/infra/document/messages2query/impl"
-	nl2sql "github.com/coze-dev/coze-studio/backend/infra/document/nl2sql/impl"
-	ocr "github.com/coze-dev/coze-studio/backend/infra/document/ocr/impl"
-	parser "github.com/coze-dev/coze-studio/backend/infra/document/parser/impl"
-	rerank "github.com/coze-dev/coze-studio/backend/infra/document/rerank/impl"
-	searchstore "github.com/coze-dev/coze-studio/backend/infra/document/searchstore/impl"
-	searchstorepgvector "github.com/coze-dev/coze-studio/backend/infra/document/searchstore/impl/pgvector"
-	eventbus "github.com/coze-dev/coze-studio/backend/infra/eventbus/impl"
-	eventbuspostgres "github.com/coze-dev/coze-studio/backend/infra/eventbus/impl/postgres"
-	"github.com/coze-dev/coze-studio/backend/infra/idgen/impl/idgen"
-	"github.com/coze-dev/coze-studio/backend/infra/imagex"
-	"github.com/coze-dev/coze-studio/backend/infra/imagex/impl/veimagex"
-	"github.com/coze-dev/coze-studio/backend/infra/orm/impl/postgres"
-	storage "github.com/coze-dev/coze-studio/backend/infra/storage/impl"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
-	"github.com/coze-dev/coze-studio/backend/types/consts"
+	"github.com/newcoze/newcoze/backend/bizpkg/config"
+	"github.com/newcoze/newcoze/backend/bizpkg/llm/modelbuilder"
+	"github.com/newcoze/newcoze/backend/infra/cache"
+	cacheredis "github.com/newcoze/newcoze/backend/infra/cache/impl/redis"
+	coderunner "github.com/newcoze/newcoze/backend/infra/coderunner/impl"
+	messages2query "github.com/newcoze/newcoze/backend/infra/document/messages2query/impl"
+	nl2sql "github.com/newcoze/newcoze/backend/infra/document/nl2sql/impl"
+	ocr "github.com/newcoze/newcoze/backend/infra/document/ocr/impl"
+	parser "github.com/newcoze/newcoze/backend/infra/document/parser/impl"
+	rerank "github.com/newcoze/newcoze/backend/infra/document/rerank/impl"
+	searchstore "github.com/newcoze/newcoze/backend/infra/document/searchstore/impl"
+	searchstorepgvector "github.com/newcoze/newcoze/backend/infra/document/searchstore/impl/pgvector"
+	eventbus "github.com/newcoze/newcoze/backend/infra/eventbus/impl"
+	eventbuspostgres "github.com/newcoze/newcoze/backend/infra/eventbus/impl/postgres"
+	"github.com/newcoze/newcoze/backend/infra/idgen/impl/idgen"
+	"github.com/newcoze/newcoze/backend/infra/imagex"
+	"github.com/newcoze/newcoze/backend/infra/imagex/impl/veimagex"
+	"github.com/newcoze/newcoze/backend/infra/orm/impl/postgres"
+	storage "github.com/newcoze/newcoze/backend/infra/storage/impl"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/types/consts"
 )
 
 type AppDependencies struct {
@@ -93,7 +93,7 @@ func Init(ctx context.Context) (*AppDependencies, error) {
 
 	// Serialize startup default config/model initialization across instances
 	// (PostgreSQL advisory lock; no-op on other dialects).
-	err = postgres.WithAdvisoryLock(ctx, deps.DB, "coze_init", func() error {
+	err = postgres.WithAdvisoryLock(ctx, deps.DB, "newcoze_init", func() error {
 		return config.Init(ctx, deps.DB, deps.OSS) // Depends on DB, Idgen and OSS initialization
 	})
 	if err != nil {

@@ -14,13 +14,13 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 /* eslint-disable react-hooks/exhaustive-deps */
 import React, { useEffect, useState } from 'react';
 
-import { DataNamespace, dataReporter } from '@coze-data/reporter';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { I18n } from '@coze-arch/i18n';
+import { DataNamespace, dataReporter } from '@newcoze-data/reporter';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   UIModal,
   Image,
@@ -28,9 +28,9 @@ import {
   Spin,
   IconButton,
   Icon,
-} from '@coze-arch/bot-semi';
-import { DocumentStatus, type PhotoInfo } from '@coze-arch/bot-api/knowledge';
-import { KnowledgeApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-semi';
+import { DocumentStatus, type PhotoInfo } from '@newcoze-arch/bot-api/knowledge';
+import { KnowledgeApi } from '@newcoze-arch/bot-api';
 
 import { type ProgressMap } from '@/types';
 import { ReactComponent as SvgArrowLeft } from '@/assets/icon_arrow_left.svg';

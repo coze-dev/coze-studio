@@ -18,11 +18,11 @@ import { act, renderHook } from '@testing-library/react-hooks';
 
 import { useCustomPlatformController } from '@/hook/publish-platform-setting/use-custom-platform-controller';
 
-vi.mock('@coze-foundation/enterprise-store-adapter', () => ({
+vi.mock('@newcoze-foundation/enterprise-store-adapter', () => ({
   useCurrentEnterpriseInfo: () => ({}),
 }));
 
-vi.mock('@coze-arch/bot-api', () => ({
+vi.mock('@newcoze-arch/bot-api', () => ({
   connectorApi: {
     ListConnector: vi
       .fn()

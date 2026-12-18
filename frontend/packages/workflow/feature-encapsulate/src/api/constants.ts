@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { WorkflowMode } from '@coze-workflow/base/api';
+import { WorkflowMode } from '@newcoze-workflow/base/api';
 
 export const ICON_URIS = {
   [WorkflowMode.Workflow]: 'plugin_icon/workflow.png',

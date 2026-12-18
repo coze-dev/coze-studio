@@ -18,10 +18,10 @@
 import React, { useState } from 'react';
 
 import copy from 'copy-to-clipboard';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Tooltip, Toast } from '@coze-arch/coze-design';
-import { UITag } from '@coze-arch/bot-semi';
-import { IconChevronDown } from '@coze-arch/bot-icons';
+import { UITag } from '@newcoze-arch/bot-semi';
+import { IconChevronDown } from '@newcoze-arch/bot-icons';
 
 import styles from './index.module.less';
 

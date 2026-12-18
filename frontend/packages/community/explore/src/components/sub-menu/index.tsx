@@ -16,8 +16,8 @@
 
 import { useNavigate } from 'react-router-dom';
 
-import { SubMenuItem } from '@coze-community/components';
-import { I18n } from '@coze-arch/i18n';
+import { SubMenuItem } from '@newcoze-community/components';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozTemplate,
   IconCozTemplateFill,

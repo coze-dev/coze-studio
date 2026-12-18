@@ -18,7 +18,7 @@ import { type FlowNodeEntity } from '@flowgram-adapter/free-layout-editor';
 import {
   type BasicStandardNodeTypes,
   type StandardNodeType,
-} from '@coze-workflow/base/types';
+} from '@newcoze-workflow/base/types';
 
 import { type PlaygroundContext } from '../typings';
 import { type NodeData, WorkflowNodeData } from '../entity-datas';

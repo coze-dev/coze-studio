@@ -14,6 +14,7 @@
  * limitations under the License.
  */
 
+import { cloneDeep } from 'lodash-es';
 import { injectable, multiInject, optional } from 'inversify';
 import {
   WorkflowDocument,
@@ -94,7 +95,10 @@ export class WorkflowDocumentWithFormat extends WorkflowDocument {
   }
 
   toNodeJSON(node: WorkflowNodeEntity): WorkflowNodeJSON {
-    const json = super.toNodeJSON(node);
+    // state. json.data returned by the form model may share nested arrays/objects
+    // (e.g. inputParameters/outputs) with the live form values. The submit formatters
+    // mutate the json in place, so cloning here keeps the form state intact.
+    const json = cloneDeep(super.toNodeJSON(node));
     // format
     const formattedJSON = this.formatWorkflowJSON<WorkflowNodeJSON>(
       json,

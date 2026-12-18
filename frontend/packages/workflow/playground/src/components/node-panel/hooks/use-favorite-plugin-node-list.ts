@@ -17,8 +17,8 @@
 import { useState } from 'react';
 
 import { uniqBy } from 'lodash-es';
-import { StandardNodeType } from '@coze-workflow/base';
-import { type FavoriteProductInfo } from '@coze-arch/bot-api/product_api';
+import { StandardNodeType } from '@newcoze-workflow/base';
+import { type FavoriteProductInfo } from '@newcoze-arch/bot-api/product_api';
 import { useService } from '@flowgram-adapter/free-layout-editor';
 
 import { WorkflowPlaygroundContext } from '@/workflow-playground-context';

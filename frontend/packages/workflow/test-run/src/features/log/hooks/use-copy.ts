@@ -18,8 +18,8 @@ import { useCallback } from 'react';
 
 import { isObject, toString } from 'lodash-es';
 import copy from 'copy-to-clipboard';
-import { logger } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
+import { logger } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
 import { Toast } from '@coze-arch/coze-design';
 
 const SPACE = 2;

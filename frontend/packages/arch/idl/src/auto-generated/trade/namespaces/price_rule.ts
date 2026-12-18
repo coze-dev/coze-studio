@@ -30,8 +30,8 @@ export interface GetPricingRulesData {
 
 export interface GetPricingRulesRequest {
   scene: common.Scene;
-  coze_account_id?: Int64;
-  coze_account_type?: common.CozeAccountType;
+  newcoze_account_id?: Int64;
+  newcoze_account_type?: common.NewcozeAccountType;
 }
 
 export interface GetPricingRulesResponse {

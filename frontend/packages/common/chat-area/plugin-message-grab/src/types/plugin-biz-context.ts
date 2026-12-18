@@ -15,11 +15,11 @@
  */
 
 import { type Emitter } from 'mitt';
-import { type GrabNode } from '@coze-common/text-grab';
+import { type GrabNode } from '@newcoze-common/text-grab';
 import {
   type OnLinkElementContext,
   type MessageSource,
-} from '@coze-common/chat-area';
+} from '@newcoze-common/chat-area';
 
 import { type SelectionStore } from '../stores/selection';
 import { type QuoteStore } from '../stores/quote';

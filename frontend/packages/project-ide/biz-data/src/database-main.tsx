@@ -25,14 +25,14 @@ import {
   useSpaceId,
   useProjectId,
   useCommitVersion,
-} from '@coze-project-ide/framework';
-import { usePrimarySidebarStore } from '@coze-project-ide/biz-components';
-import { KnowledgeParamsStoreProvider } from '@coze-data/knowledge-stores';
+} from '@newcoze-project-ide/framework';
+import { usePrimarySidebarStore } from '@newcoze-project-ide/biz-components';
+import { KnowledgeParamsStoreProvider } from '@newcoze-data/knowledge-stores';
 import {
   type UnitType,
   type OptType,
-} from '@coze-data/knowledge-resource-processor-core';
-import { DatabaseDetail, type DatabaseTabs } from '@coze-data/database-v2';
+} from '@newcoze-data/knowledge-resource-processor-core';
+import { DatabaseDetail, type DatabaseTabs } from '@newcoze-data/database-v2';
 
 const Main = () => {
   const spaceID = useSpaceId();

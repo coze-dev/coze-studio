@@ -19,14 +19,14 @@ import { useCallback, useEffect } from 'react';
 import { nanoid } from 'nanoid';
 import classNames from 'classnames';
 import { useUpdateEffect } from 'ahooks';
-import { ViewVariableType } from '@coze-workflow/base/types';
-import { I18n } from '@coze-arch/i18n';
+import { ViewVariableType } from '@newcoze-workflow/base/types';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   Upload,
   Toast,
   type FileItem as SemiFileItem,
 } from '@coze-arch/coze-design';
-import { typeSafeJSONParse } from '@coze-arch/bot-utils';
+import { typeSafeJSONParse } from '@newcoze-arch/bot-utils';
 import { type SetterComponentProps } from '@flowgram-adapter/free-layout-editor';
 
 import {

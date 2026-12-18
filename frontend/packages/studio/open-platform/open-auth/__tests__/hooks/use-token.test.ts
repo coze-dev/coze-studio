@@ -24,7 +24,7 @@ import {
   usePATPermission,
 } from '@/hooks/pat/use-token';
 
-vi.mock('@coze-arch/bot-api', () => ({
+vi.mock('@newcoze-arch/bot-api', () => ({
   patPermissionApi: {
     ListPersonalAccessTokensByCreator: vi
       .fn()
@@ -208,14 +208,14 @@ vi.mock('@coze-arch/bot-api', () => ({
   },
 }));
 
-vi.mock('@coze-arch/bot-flags', () => ({
+vi.mock('@newcoze-arch/bot-flags', () => ({
   getFlags: vi.fn(),
 }));
 vi.mock('../../src/utils/time.ts', () => ({
   getExpireAt: vi.fn(() => '-'),
 }));
 vi.mock('@coze-arch/coze-design', () => ({}));
-vi.mock('@coze-studio/bot-detail-store', () => ({
+vi.mock('@newcoze/bot-detail-store', () => ({
   initBotDetailStore: vi.fn(),
   useBotDetailStoreSet: {
     clear: vi.fn(),

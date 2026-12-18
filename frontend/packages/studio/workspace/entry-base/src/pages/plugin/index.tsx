@@ -14,6 +14,6 @@
  * limitations under the License.
  */
 
-import { PluginDetailPage } from '@coze-agent-ide/bot-plugin/page';
+import { PluginDetailPage } from '@newcoze-agent-ide/bot-plugin/page';
 
 export default PluginDetailPage;

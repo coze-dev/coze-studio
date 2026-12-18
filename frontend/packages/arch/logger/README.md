@@ -1,6 +1,6 @@
-# @coze-arch/logger
+# @newcoze-arch/logger
 
-A comprehensive logging and error reporting library for the Coze architecture ecosystem, providing unified console logging, Slardar integration, React error boundaries, and performance tracing capabilities.
+A comprehensive logging and error reporting library for the Newcoze architecture ecosystem, providing unified console logging, Slardar integration, React error boundaries, and performance tracing capabilities.
 
 ## Features
 
@@ -20,7 +20,7 @@ A comprehensive logging and error reporting library for the Coze architecture ec
 
 ```bash
 # Add to your Rush.js workspace
-rush add -p @coze-arch/logger --dev
+rush add -p @newcoze-arch/logger --dev
 
 # Update dependencies
 rush update
@@ -31,7 +31,7 @@ rush update
 #### Console Logging
 
 ```typescript
-import { logger } from '@coze-arch/logger';
+import { logger } from '@newcoze-arch/logger';
 
 // Simple string messages
 logger.info('Operation completed successfully');
@@ -54,7 +54,7 @@ logger.info({
 #### Remote Reporting
 
 ```typescript
-import { reporter } from '@coze-arch/logger';
+import { reporter } from '@newcoze-arch/logger';
 
 // Initialize with Slardar instance
 const slardarInstance = getSlardarInstance();
@@ -86,7 +86,7 @@ reporter.error({
 The main logger instance for console output and basic logging.
 
 ```typescript
-import { logger, Logger } from '@coze-arch/logger';
+import { logger, Logger } from '@newcoze-arch/logger';
 
 // Create custom logger with preset context
 const apiLogger = logger.createLoggerWith({
@@ -112,7 +112,7 @@ logger.setup({ 'no-console': true }); // Disable console output
 Handles remote logging and event reporting with Slardar integration.
 
 ```typescript
-import { reporter, Reporter } from '@coze-arch/logger';
+import { reporter, Reporter } from '@newcoze-arch/logger';
 
 // Initialize reporter
 reporter.init(slardarInstance);
@@ -140,7 +140,7 @@ reporter.errorEvent({ eventName: 'login_failed', error: new Error() });
 Track duration across multiple steps in a workflow.
 
 ```typescript
-import { reporter } from '@coze-arch/logger';
+import { reporter } from '@newcoze-arch/logger';
 
 // Create tracer for a specific event
 const { trace } = reporter.tracer({ eventName: 'api_request' });
@@ -168,7 +168,7 @@ trace('error', {
 React component for catching and reporting JavaScript errors.
 
 ```typescript
-import { ErrorBoundary } from '@coze-arch/logger';
+import { ErrorBoundary } from '@newcoze-arch/logger';
 
 function App() {
   return (
@@ -201,7 +201,7 @@ function ErrorFallback({ error, resetErrorBoundary }) {
 ### Error Boundary Hooks
 
 ```typescript
-import { useErrorBoundary, useErrorHandler } from '@coze-arch/logger';
+import { useErrorBoundary, useErrorHandler } from '@newcoze-arch/logger';
 
 function ComponentWithErrorHandling() {
   const { showBoundary } = useErrorBoundary();
@@ -225,7 +225,7 @@ function ComponentWithErrorHandling() {
 Provide logger instances through React context.
 
 ```typescript
-import { LoggerContext, useLogger } from '@coze-arch/logger';
+import { LoggerContext, useLogger } from '@newcoze-arch/logger';
 
 // Provider
 function App() {
@@ -259,7 +259,7 @@ import type {
   CustomEvent,
   ErrorEvent,
   LoggerCommonProperties
-} from '@coze-arch/logger';
+} from '@newcoze-arch/logger';
 
 // Log levels
 enum LogLevel {
@@ -323,22 +323,22 @@ rushx ts-check
 
 ### Production Dependencies
 
-- **@coze-studio/slardar-interface**: Slardar integration interface
-- **@coze-arch/bot-env**: Environment configuration utilities
-- **@coze-arch/bot-typings**: Shared type definitions
+- **@newcoze/slardar-interface**: Slardar integration interface
+- **@newcoze-arch/bot-env**: Environment configuration utilities
+- **@newcoze-arch/bot-typings**: Shared type definitions
 - **lodash-es**: Utility functions library
 - **react**: React library for error boundary components
 - **react-error-boundary**: React error boundary utilities
 
 ### Development Dependencies
 
-- **@coze-arch/eslint-config**: Shared ESLint configuration
-- **@coze-arch/ts-config**: Shared TypeScript configuration
-- **@coze-arch/vitest-config**: Shared Vitest configuration
+- **@newcoze-arch/eslint-config**: Shared ESLint configuration
+- **@newcoze-arch/ts-config**: Shared TypeScript configuration
+- **@newcoze-arch/vitest-config**: Shared Vitest configuration
 - **@types/lodash-es**: TypeScript definitions for lodash-es
 - **@types/react**: TypeScript definitions for React
 - **vitest**: Testing framework
 
 ## License
 
-This package is part of the Coze architecture ecosystem and follows the project's licensing terms.
+This package is part of the Newcoze architecture ecosystem and follows the project's licensing terms.

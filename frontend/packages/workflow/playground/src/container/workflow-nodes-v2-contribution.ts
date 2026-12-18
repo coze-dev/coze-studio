@@ -24,7 +24,7 @@ import {
   addBasicNodeData,
   WorkflowNodeData,
   WorkflowNodeTestRunData,
-} from '@coze-workflow/nodes';
+} from '@newcoze-workflow/nodes';
 
 import { isNodeV2, NODES_V2 } from '@/nodes-v2';
 import { nodeV2RegistryUtils } from '@/node-registries/common/utils/nodes-v2-registry-utils';

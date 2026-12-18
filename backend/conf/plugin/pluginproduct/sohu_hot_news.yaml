@@ -37,7 +37,7 @@ paths:
                     type: number
                   data:
                     properties:
-                      coze_ark_001:
+                      newcoze_ark_001:
                         properties:
                           list:
                             items:

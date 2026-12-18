@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { ViewVariableType } from '@coze-workflow/base';
+import { ViewVariableType } from '@newcoze-workflow/base';
 import { languages } from '@coze-editor/editor/preset-code';
 import { typescript } from '@coze-editor/editor/language-typescript';
 

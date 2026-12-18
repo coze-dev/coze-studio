@@ -17,12 +17,12 @@
 import React from 'react';
 
 import classNames from 'classnames';
-import { FormatType } from '@coze-arch/bot-api/memory';
+import { FormatType } from '@newcoze-arch/bot-api/memory';
 import {
   IconSvgFile,
   IconSvgSheet,
   IconSvgUnbound,
-} from '@coze-arch/bot-icons';
+} from '@newcoze-arch/bot-icons';
 
 import style from './index.module.less';
 

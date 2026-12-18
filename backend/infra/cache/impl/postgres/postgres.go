@@ -30,11 +30,11 @@ import (
 
 	"gorm.io/gorm"
 
-	"github.com/coze-dev/coze-studio/backend/infra/cache"
-	ormpostgres "github.com/coze-dev/coze-studio/backend/infra/orm/impl/postgres"
-	"github.com/coze-dev/coze-studio/backend/pkg/envkey"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
-	"github.com/coze-dev/coze-studio/backend/pkg/safego"
+	"github.com/newcoze/newcoze/backend/infra/cache"
+	ormpostgres "github.com/newcoze/newcoze/backend/infra/orm/impl/postgres"
+	"github.com/newcoze/newcoze/backend/pkg/envkey"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/pkg/safego"
 )
 
 // ErrNil mirrors redis.Nil: returned when a key does not exist.

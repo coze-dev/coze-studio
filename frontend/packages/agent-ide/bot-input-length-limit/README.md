@@ -1,4 +1,4 @@
-# @coze-agent-ide/bot-input-length-limit
+# @newcoze-agent-ide/bot-input-length-limit
 
 限制 bot 描述、bot 开场白等输入内容长度的逻辑
 

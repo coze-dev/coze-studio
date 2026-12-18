@@ -18,7 +18,7 @@ import { useRef } from 'react';
 
 import { set } from 'lodash-es';
 import { useService } from '@flowgram-adapter/free-layout-editor';
-import { StandardNodeType } from '@coze-workflow/base';
+import { StandardNodeType } from '@newcoze-workflow/base';
 
 import { getWorkflowVersionByPluginId } from '@/utils';
 import { type HandleAddNode } from '@/typing';

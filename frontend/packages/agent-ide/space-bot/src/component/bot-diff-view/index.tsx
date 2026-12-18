@@ -14,17 +14,17 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
-import { Table, Typography, UITag } from '@coze-arch/bot-semi';
+import { I18n } from '@newcoze-arch/i18n';
+import { Table, Typography, UITag } from '@newcoze-arch/bot-semi';
 import {
   type DiffDisplayNode,
   DiffActionType,
-} from '@coze-arch/bot-api/dp_manage_api';
+} from '@newcoze-arch/bot-api/dp_manage_api';
 import {
   DIFF_TABLE_INDENT_BASE,
   DIFF_TABLE_INDENT_LENGTH,
   DiffNodeRender,
-} from '@coze-agent-ide/agent-ide-commons';
+} from '@newcoze-agent-ide/agent-ide-commons';
 
 import { flatDataSource } from '../../util';
 import EmptyIcon from '../../assets/image/diff-empty.svg';

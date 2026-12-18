@@ -18,7 +18,7 @@ import React, { useMemo } from 'react';
 
 import { last } from 'lodash-es';
 import cls from 'classnames';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconTreeTriangleRight } from '@douyinfe/semi-icons';
 
 import { Line } from '../line';

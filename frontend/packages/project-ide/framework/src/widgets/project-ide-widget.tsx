@@ -15,7 +15,7 @@
  */
 
 import { type interfaces } from 'inversify';
-import { Emitter, ReactWidget } from '@coze-project-ide/client';
+import { Emitter, ReactWidget } from '@newcoze-project-ide/client';
 
 import { type WidgetContext } from '@/context/widget-context';
 

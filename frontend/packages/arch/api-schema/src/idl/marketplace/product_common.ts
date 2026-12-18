@@ -48,8 +48,8 @@ export enum ProductEntityType {
   ImageflowTemplateV2 = 25,
   /** project template */
   ProjectTemplate = 26,
-  /** Coze token products, theoretically there will only be one */
-  CozeToken = 50,
+  /** Newcoze token products, theoretically there will only be one */
+  NewcozeToken = 50,
   /** Subscribe to the traffic package of credit, theoretically there will only be one */
   MsgCredit = 55,
   /** There is only one subscription product in theory */
@@ -57,7 +57,7 @@ export enum ProductEntityType {
   Common = 99,
   /** Special Topics (Compatible with previous designs) */
   Topic = 101,
-  /** Saas plugin,the plugins from coze saas */
+  /** Saas plugin,the plugins from newcoze saas */
   SaasPlugin = 901,
 }
 export enum SortType {

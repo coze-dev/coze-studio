@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { IconCloseNoCycle } from '@coze-arch/bot-icons';
+import { IconCloseNoCycle } from '@newcoze-arch/bot-icons';
 
 import { useDeleteFile } from '../../../hooks/file/use-delete-file';
 

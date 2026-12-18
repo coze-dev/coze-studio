@@ -1,4 +1,4 @@
-# @coze-common/text-grab
+# @newcoze-common/text-grab
 
 > Project template for react component with storybook.
 

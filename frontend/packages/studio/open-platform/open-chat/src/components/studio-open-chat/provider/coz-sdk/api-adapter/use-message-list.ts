@@ -16,19 +16,19 @@
 
 import { useCallback, useMemo } from 'react';
 
-import { type SceneConfig } from '@coze-common/chat-core';
-import { type MixInitResponse } from '@coze-common/chat-area';
+import { type SceneConfig } from '@newcoze-common/chat-core';
+import { type MixInitResponse } from '@newcoze-common/chat-area';
 
-import { useChatCozeSdk } from '../context';
+import { useChatNewcozeSdk } from '../context';
 import { useChatAppProps } from '../../../store';
-import { messageConverterToCoze } from './message';
+import { messageConverterToNewcoze } from './message';
 
 type ChatMessageList = MixInitResponse['messageList'];
 export const useMessageList = (): SceneConfig => {
   const getMessageListByPairs = useGetMessageListByPairs();
   const { chatConfig } = useChatAppProps();
   const { bot_id: botId } = chatConfig || {};
-  const { refMessageListLeft } = useChatCozeSdk();
+  const { refMessageListLeft } = useChatNewcozeSdk();
   return useMemo(() => {
     const onAfterResponse = [
       response => {
@@ -47,7 +47,7 @@ export const useMessageList = (): SceneConfig => {
             data.data[0].chat_id = lastAnswerChatId;
           }
         }
-        const dataForCoze = messageConverterToCoze.convertMessageListResponse(
+        const dataForNewcoze = messageConverterToNewcoze.convertMessageListResponse(
           data,
           botId,
         );
@@ -55,10 +55,10 @@ export const useMessageList = (): SceneConfig => {
         return {
           ...response,
           data: {
-            ...dataForCoze,
+            ...dataForNewcoze,
             message_list: getMessageListByPairs(
               conversationId,
-              dataForCoze.message_list,
+              dataForNewcoze.message_list,
             ),
           },
         };
@@ -93,7 +93,7 @@ export const useMessageList = (): SceneConfig => {
 
 // 接口返回的数据，并能保证 问题、回答 成对返回，因此需要将多返回的 回答 保存下来，等下次请求数据中的第一条数据是同一个 对话的时候，拼接上去。
 export const useGetMessageListByPairs = () => {
-  const { refMessageListLeft } = useChatCozeSdk();
+  const { refMessageListLeft } = useChatNewcozeSdk();
   return useCallback(
     (conversationId: string, messageList: ChatMessageList = []) => {
       const messageListLeft: ChatMessageList = []; // 需要留下来的

@@ -20,7 +20,7 @@ import { isNil } from 'lodash-es';
 import {
   type BotMonetizationConfigData,
   BotMonetizationRefreshPeriod,
-} from '@coze-arch/idl/benefit';
+} from '@newcoze-arch/idl/benefit';
 
 export interface MonetizeConfigState {
   /** Whether to start payment */

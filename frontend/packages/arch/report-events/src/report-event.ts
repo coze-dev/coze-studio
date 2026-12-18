@@ -15,7 +15,7 @@
  */
 
 import { set } from 'lodash-es';
-import { logger as globalLogger, type Logger } from '@coze-arch/logger';
+import { logger as globalLogger, type Logger } from '@newcoze-arch/logger';
 
 import { type EventNames } from './events';
 

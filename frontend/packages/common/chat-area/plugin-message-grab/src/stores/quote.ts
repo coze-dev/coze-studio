@@ -17,7 +17,7 @@
 import { devtools, subscribeWithSelector } from 'zustand/middleware';
 import { create } from 'zustand';
 import { produce } from 'immer';
-import { type GrabNode } from '@coze-common/text-grab';
+import { type GrabNode } from '@newcoze-common/text-grab';
 
 import { type EventCallbacks } from '../types/plugin-biz-context';
 

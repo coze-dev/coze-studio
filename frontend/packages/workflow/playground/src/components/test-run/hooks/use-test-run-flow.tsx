@@ -16,9 +16,9 @@
 
 import { useService } from '@flowgram-adapter/free-layout-editor';
 import { WorkflowDocument } from '@flowgram-adapter/free-layout-editor';
-import { useGlobalVariableServiceState } from '@coze-workflow/variable';
-import { ValidateErrorType } from '@coze-workflow/base/api';
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
+import { useGlobalVariableServiceState } from '@newcoze-workflow/variable';
+import { ValidateErrorType } from '@newcoze-workflow/base/api';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
 
 import { useFloatLayoutService } from '@/hooks/use-float-layout-service';
 import { LayoutPanelKey } from '@/constants';

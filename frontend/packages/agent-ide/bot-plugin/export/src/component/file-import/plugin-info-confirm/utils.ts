@@ -14,10 +14,10 @@
  * limitations under the License.
  */
 
-import { type UploadValue } from '@coze-common/biz-components';
-import { I18n } from '@coze-arch/i18n';
-import { safeJSONParse } from '@coze-arch/bot-utils';
-import { type PluginMetaInfo } from '@coze-arch/bot-api/developer_api';
+import { type UploadValue } from '@newcoze-common/biz-components';
+import { I18n } from '@newcoze-arch/i18n';
+import { safeJSONParse } from '@newcoze-arch/bot-utils';
+import { type PluginMetaInfo } from '@newcoze-arch/bot-api/developer_api';
 
 export const formRuleList = {
   name: [

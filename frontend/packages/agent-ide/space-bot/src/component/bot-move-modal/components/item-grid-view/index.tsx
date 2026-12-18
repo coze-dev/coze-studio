@@ -20,8 +20,8 @@ import {
   IconCozCheckMarkCircleFill,
   IconCozInfoCircleFill,
 } from '@coze-arch/coze-design/icons';
-import { Typography } from '@coze-arch/bot-semi';
-import { type TransferResourceInfo } from '@coze-arch/bot-api/playground_api';
+import { Typography } from '@newcoze-arch/bot-semi';
+import { type TransferResourceInfo } from '@newcoze-arch/bot-api/playground_api';
 
 interface IResource extends TransferResourceInfo {
   spaceID: string;

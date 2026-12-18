@@ -17,13 +17,13 @@
 import React, { useState } from 'react';
 
 import classNames from 'classnames';
-import { type ExpressionEditorTreeNode } from '@coze-workflow/components';
+import { type ExpressionEditorTreeNode } from '@newcoze-workflow/components';
 import {
   useAvailableWorkflowVariables,
   useGetWorkflowVariableByKeyPath,
   isGlobalVariableKey,
-} from '@coze-workflow/variable';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/variable';
+import { I18n } from '@newcoze-arch/i18n';
 import { Tooltip } from '@coze-arch/coze-design';
 
 import { VariableExtension } from '@/node-registries/http/components/variable-support';

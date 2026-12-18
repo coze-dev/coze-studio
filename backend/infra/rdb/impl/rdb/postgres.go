@@ -30,11 +30,11 @@ import (
 
 	"gorm.io/gorm"
 
-	"github.com/coze-dev/coze-studio/backend/infra/idgen"
-	"github.com/coze-dev/coze-studio/backend/infra/rdb"
-	"github.com/coze-dev/coze-studio/backend/infra/rdb/entity"
-	"github.com/coze-dev/coze-studio/backend/infra/sqlparser"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/infra/idgen"
+	"github.com/newcoze/newcoze/backend/infra/rdb"
+	"github.com/newcoze/newcoze/backend/infra/rdb/entity"
+	"github.com/newcoze/newcoze/backend/infra/sqlparser"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
 )
 
 type postgresService struct {

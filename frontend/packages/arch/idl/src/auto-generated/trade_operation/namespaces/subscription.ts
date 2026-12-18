@@ -230,10 +230,10 @@ export interface PublicGetSubscriptionDetailResponse {
 export interface PublicGetSubscriptionDetailV2Request {
   /** 不传仅返回用户信息 */
   benefit_types?: Array<common.BenefitType>;
-  /** 必填。这里指的是Coze的AccountID */
-  coze_account_id?: string;
-  /** 这里指的是Coze的AccountType */
-  coze_account_type?: common.CozeAccountType;
+  /** 必填。这里指的是Newcoze的AccountID */
+  newcoze_account_id?: string;
+  /** 这里指的是Newcoze的AccountType */
+  newcoze_account_type?: common.NewcozeAccountType;
   /** 是否需要返回资源包信息 */
   with_resource_package?: boolean;
 }
@@ -255,10 +255,10 @@ export interface PublicGetSubscriptionProductDetailResponse {
 }
 
 export interface PublicGetSubscriptionProductDetailV2Request {
-  /** 这里指的是Coze的AccountID, 不传则返回默认套餐价格 */
-  coze_account_id?: string;
-  /** 这里指的是Coze的AccountType */
-  coze_account_type?: common.CozeAccountType;
+  /** 这里指的是Newcoze的AccountID, 不传则返回默认套餐价格 */
+  newcoze_account_id?: string;
+  /** 这里指的是Newcoze的AccountType */
+  newcoze_account_type?: common.NewcozeAccountType;
 }
 
 export interface PublicGetSubscriptionProductDetailV2Response {
@@ -486,8 +486,8 @@ export interface VolcAccountInfo {
   is_volcano_pro_account?: boolean;
   /** 实例ID */
   instance_id?: string;
-  /** 扣子专业版是否可用（含套餐及存量专业版）。存量专业版仅返回此字段 */
-  coze_instance_status?: common.AccountStatus;
+  /** 纽扣专业版是否可用（含套餐及存量专业版）。存量专业版仅返回此字段 */
+  newcoze_instance_status?: common.AccountStatus;
   /** 套餐（实例）状态。仅订阅套餐返回此字段 */
   instance_status?: common.InstanceStatus;
   /** 套餐（实例）是否受限（欠费）。仅订阅套餐返回此字段 */

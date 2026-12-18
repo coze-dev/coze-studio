@@ -18,11 +18,11 @@ import React, { useMemo, useRef } from 'react';
 
 import { get, isNumber } from 'lodash-es';
 import classNames from 'classnames';
-import { KnowledgeE2e } from '@coze-data/e2e';
-import { I18n } from '@coze-arch/i18n';
-import { type FormApi } from '@coze-arch/bot-semi/Form';
-import { Form } from '@coze-arch/bot-semi';
-import { type GetDocumentTableInfoResponse } from '@coze-arch/bot-api/memory';
+import { KnowledgeE2e } from '@newcoze-data/e2e';
+import { I18n } from '@newcoze-arch/i18n';
+import { type FormApi } from '@newcoze-arch/bot-semi/Form';
+import { Form } from '@newcoze-arch/bot-semi';
+import { type GetDocumentTableInfoResponse } from '@newcoze-arch/bot-api/memory';
 import { FormSelect } from '@coze-arch/coze-design';
 
 import { type TableSettings } from '@/types';

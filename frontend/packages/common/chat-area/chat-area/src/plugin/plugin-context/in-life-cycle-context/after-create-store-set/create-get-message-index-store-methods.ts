@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/no-deep-relative-import */
+/* eslint-disable @newcoze-arch/no-deep-relative-import */
 import { type MessageIndexStore } from '../../../../store/message-index';
 
 export const getMessageIndexStoreMethods = (

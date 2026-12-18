@@ -16,19 +16,19 @@
 
 import { useRef, useState } from 'react';
 
-import { useDataModalWithCoze } from '@coze-data/utils';
-import { useDataNavigate } from '@coze-data/knowledge-stores';
-import { UnitType } from '@coze-data/knowledge-resource-processor-core';
+import { useDataModalWithNewcoze } from '@newcoze-data/utils';
+import { useDataNavigate } from '@newcoze-data/knowledge-stores';
+import { UnitType } from '@newcoze-data/knowledge-resource-processor-core';
 import {
-  CozeKnowledgeAddTypeContent,
-  type CozeKnowledgeAddTypeContentFormData,
-} from '@coze-data/knowledge-modal-base/create-knowledge-modal-v2';
-import { KnowledgeE2e } from '@coze-data/e2e';
-import { I18n } from '@coze-arch/i18n';
+  NewcozeKnowledgeAddTypeContent,
+  type NewcozeKnowledgeAddTypeContentFormData,
+} from '@newcoze-data/knowledge-modal-base/create-knowledge-modal-v2';
+import { KnowledgeE2e } from '@newcoze-data/e2e';
+import { I18n } from '@newcoze-arch/i18n';
 import { Button, Form, LoadingButton } from '@coze-arch/coze-design';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { FormatType } from '@coze-arch/bot-api/memory';
-import { KnowledgeApi } from '@coze-arch/bot-api';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { FormatType } from '@newcoze-arch/bot-api/memory';
+import { KnowledgeApi } from '@newcoze-arch/bot-api';
 
 import styles from './index.module.less';
 
@@ -41,7 +41,7 @@ export const useCreateKnowledgeModalV2 = (
   params: UseCreateKnowledgeModalParams = {},
 ) => {
   const { onFinish, beforeCreate, projectID } = params;
-  const formRef = useRef<Form<CozeKnowledgeAddTypeContentFormData>>(null);
+  const formRef = useRef<Form<NewcozeKnowledgeAddTypeContentFormData>>(null);
   // Use useState to ensure re-rendering
   const [currentFormatType, setCurrentFormatType] = useState(FormatType.Text);
   const spaceId = useSpaceStore(store => store.getSpaceId());
@@ -63,7 +63,7 @@ export const useCreateKnowledgeModalV2 = (
     return datasetId;
   };
 
-  const { open, close, modal } = useDataModalWithCoze({
+  const { open, close, modal } = useDataModalWithNewcoze({
     title: (
       <div data-testid={KnowledgeE2e.CreateKnowledgeModalTitle}>
         {I18n.t('datasets_model_create_title')}
@@ -119,12 +119,12 @@ export const useCreateKnowledgeModalV2 = (
 
   return {
     modal: modal(
-      <Form<CozeKnowledgeAddTypeContentFormData>
+      <Form<NewcozeKnowledgeAddTypeContentFormData>
         ref={formRef}
         showValidateIcon={false}
         className={styles['create-form']}
       >
-        <CozeKnowledgeAddTypeContent
+        <NewcozeKnowledgeAddTypeContent
           onImportKnowledgeTypeChange={setUnitType}
           onSelectFormatTypeChange={setCurrentFormatType}
         />

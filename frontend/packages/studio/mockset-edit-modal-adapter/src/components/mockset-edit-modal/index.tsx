@@ -14,30 +14,30 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { useRef } from 'react';
 
-import { withSlardarIdButton } from '@coze-studio/bot-utils';
-import { I18n } from '@coze-arch/i18n';
+import { withSlardarIdButton } from '@newcoze/bot-utils';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   EVENT_NAMES,
   type ParamsTypeDefine,
   PluginMockDataGenerateMode,
   sendTeaEvent,
-} from '@coze-arch/bot-tea';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { type RuleItem, type FormApi } from '@coze-arch/bot-semi/Form';
-import { Form, UIFormTextArea, UIModal, UIToast } from '@coze-arch/bot-semi';
-import { SpaceType } from '@coze-arch/bot-api/developer_api';
-import { type MockSet } from '@coze-arch/bot-api/debugger_api';
-import { debuggerApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-tea';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { type RuleItem, type FormApi } from '@newcoze-arch/bot-semi/Form';
+import { Form, UIFormTextArea, UIModal, UIToast } from '@newcoze-arch/bot-semi';
+import { SpaceType } from '@newcoze-arch/bot-api/developer_api';
+import { type MockSet } from '@newcoze-arch/bot-api/debugger_api';
+import { debuggerApi } from '@newcoze-arch/bot-api';
 import {
   type BasicMockSetInfo,
   MOCK_SET_ERR_CODE,
   getEnvironment,
   getMockSubjectInfo,
   getPluginInfo,
-} from '@coze-studio/mockset-shared';
+} from '@newcoze/mockset-shared';
 
 import styles from './index.module.less';
 

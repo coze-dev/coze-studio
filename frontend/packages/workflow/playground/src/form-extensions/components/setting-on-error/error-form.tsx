@@ -16,7 +16,7 @@
 
 import React, { useMemo } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Switch } from '@coze-arch/coze-design';
 
 import { JsonEditorAdapter as JsonEditorAdapterNew } from '@/components/test-run/test-form-materials/json-editor/new';
@@ -119,7 +119,7 @@ export const ErrorForm: React.FC<ErrorFormProps> = ({
           };
         }
         return { rs: true };
-        // eslint-disable-next-line @coze-arch/use-error-in-catch
+        // eslint-disable-next-line @newcoze-arch/use-error-in-catch
       } catch (e) {
         return {
           rs: false,

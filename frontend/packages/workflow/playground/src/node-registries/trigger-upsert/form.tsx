@@ -18,14 +18,14 @@ import { useMemo, useState } from 'react';
 
 import { useAsyncEffect } from 'ahooks';
 import { useService } from '@flowgram-adapter/free-layout-editor';
-import { type BotPluginWorkFlowItem } from '@coze-workflow/components';
+import { type BotPluginWorkFlowItem } from '@newcoze-workflow/components';
 import {
   ValueExpressionType,
   variableUtils,
   ViewVariableType,
-} from '@coze-workflow/variable';
-import type { OutputValueVO, VariableMetaDTO } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/variable';
+import type { OutputValueVO, VariableMetaDTO } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { TriggerService } from '@/services';
 import {

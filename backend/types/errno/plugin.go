@@ -19,7 +19,7 @@ package errno
 import (
 	"fmt"
 
-	"github.com/coze-dev/coze-studio/backend/pkg/errorx/code"
+	"github.com/newcoze/newcoze/backend/pkg/errorx/code"
 )
 
 // Plugin: 109 000 000 ~ 109 999 999
@@ -41,12 +41,12 @@ const (
 	ErrPluginIDExist                      = 109000014
 	ErrToolIDExist                        = 109000015
 
-	ErrPluginCallCozeAPIFailed                    = 109000016
-	ErrPluginParseCozeAPIResponseFailed           = 109000017
-	ErrPluginCallCozeSearchAPIFailed              = 109000018
-	ErrPluginParseCozeSearchAPIResponseFailed     = 109000019
-	ErrPluginCallCozeCategoriesAPIFailed          = 109000020
-	ErrPluginParseCozeCategoriesAPIResponseFailed = 109000021
+	ErrPluginCallNewcozeAPIFailed                    = 109000016
+	ErrPluginParseNewcozeAPIResponseFailed           = 109000017
+	ErrPluginCallNewcozeSearchAPIFailed              = 109000018
+	ErrPluginParseNewcozeSearchAPIResponseFailed     = 109000019
+	ErrPluginCallNewcozeCategoriesAPIFailed          = 109000020
+	ErrPluginParseNewcozeCategoriesAPIResponseFailed = 109000021
 )
 
 const (
@@ -144,38 +144,38 @@ func init() {
 	)
 
 	code.Register(
-		ErrPluginCallCozeAPIFailed,
-		fmt.Sprintf("failed to call coze.cn API : {%s}", PluginMsgKey),
+		ErrPluginCallNewcozeAPIFailed,
+		fmt.Sprintf("failed to call newcoze.com API : {%s}", PluginMsgKey),
 		code.WithAffectStability(false),
 	)
 
 	code.Register(
-		ErrPluginParseCozeAPIResponseFailed,
-		fmt.Sprintf("failed to parse coze.cn API response : {%s}", PluginMsgKey),
+		ErrPluginParseNewcozeAPIResponseFailed,
+		fmt.Sprintf("failed to parse newcoze.com API response : {%s}", PluginMsgKey),
 		code.WithAffectStability(false),
 	)
 
 	code.Register(
-		ErrPluginCallCozeSearchAPIFailed,
-		fmt.Sprintf("failed to call coze.cn search API : {%s}", PluginMsgKey),
+		ErrPluginCallNewcozeSearchAPIFailed,
+		fmt.Sprintf("failed to call newcoze.com search API : {%s}", PluginMsgKey),
 		code.WithAffectStability(false),
 	)
 
 	code.Register(
-		ErrPluginParseCozeSearchAPIResponseFailed,
-		fmt.Sprintf("failed to parse coze.cn search API response : {%s}", PluginMsgKey),
+		ErrPluginParseNewcozeSearchAPIResponseFailed,
+		fmt.Sprintf("failed to parse newcoze.com search API response : {%s}", PluginMsgKey),
 		code.WithAffectStability(false),
 	)
 
 	code.Register(
-		ErrPluginCallCozeCategoriesAPIFailed,
-		fmt.Sprintf("failed to call coze.cn categories API : {%s}", PluginMsgKey),
+		ErrPluginCallNewcozeCategoriesAPIFailed,
+		fmt.Sprintf("failed to call newcoze.com categories API : {%s}", PluginMsgKey),
 		code.WithAffectStability(false),
 	)
 
 	code.Register(
-		ErrPluginParseCozeCategoriesAPIResponseFailed,
-		fmt.Sprintf("failed to parse coze.cn categories API response : {%s}", PluginMsgKey),
+		ErrPluginParseNewcozeCategoriesAPIResponseFailed,
+		fmt.Sprintf("failed to parse newcoze.com categories API response : {%s}", PluginMsgKey),
 		code.WithAffectStability(false),
 	)
 }

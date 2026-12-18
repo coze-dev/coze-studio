@@ -14,4 +14,4 @@
  * limitations under the License.
  */
 
-export { Text } from '@coze-workflow/components';
+export { Text } from '@newcoze-workflow/components';

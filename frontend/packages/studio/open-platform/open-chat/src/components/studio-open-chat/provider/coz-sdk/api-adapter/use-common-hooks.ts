@@ -17,7 +17,7 @@
 import { useMemo } from 'react';
 
 import axios from 'axios';
-import { type RequestManagerOptions } from '@coze-common/chat-core';
+import { type RequestManagerOptions } from '@newcoze-common/chat-core';
 
 import { isAuthError } from '@/util/error';
 import { useChatAppProps } from '@/components/studio-open-chat/store';
@@ -29,10 +29,10 @@ export const useCommonOnBeforeRequestHooks =
       // 去除无用的头部
       requestConfig => {
         requestConfig.headers.delete('x-requested-with');
-        Object.keys(debug?.cozeApiRequestHeader || {}).forEach(key => {
+        Object.keys(debug?.newcozeApiRequestHeader || {}).forEach(key => {
           requestConfig.headers.set(
             key,
-            debug?.cozeApiRequestHeader?.[key] || '',
+            debug?.newcozeApiRequestHeader?.[key] || '',
           );
         });
         return requestConfig;

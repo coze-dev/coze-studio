@@ -17,7 +17,7 @@
 import { useLocation, useNavigate } from 'react-router-dom';
 
 import { renderHook } from '@testing-library/react';
-import { useCheckLoginBase } from '@coze-foundation/account-base';
+import { useCheckLoginBase } from '@newcoze-foundation/account-base';
 
 import { signPath, signRedirectKey } from '../../utils/constants';
 import { checkLoginImpl } from '../../utils';
@@ -32,7 +32,7 @@ vi.mock('../../src/utils', () => ({
   checkLoginImpl: vi.fn(),
 }));
 
-vi.mock('@coze-foundation/account-base', () => ({
+vi.mock('@newcoze-foundation/account-base', () => ({
   useCheckLoginBase: vi.fn(),
 }));
 

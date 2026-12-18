@@ -22,7 +22,7 @@ import {
   CommandRegistry,
   ShortcutsService,
   type URI,
-} from '@coze-project-ide/core';
+} from '@newcoze-project-ide/core';
 
 import { ReactWidget } from '../react-widget';
 import { WidgetManager } from '../../widget-manager';

@@ -17,12 +17,12 @@
 import {
   type ExpressionEditorTreeNode,
   ExpressionEditorTreeHelper,
-} from '@coze-workflow/components';
-import { type WorkflowVariableFacade } from '@coze-workflow/variable/src/core/workflow-variable-facade';
+} from '@newcoze-workflow/components';
+import { type WorkflowVariableFacade } from '@newcoze-workflow/variable/src/core/workflow-variable-facade';
 import {
   getGlobalVariableAlias,
   TRANS_WORKFLOW_VARIABLE_SOURCE,
-} from '@coze-workflow/variable';
+} from '@newcoze-workflow/variable';
 
 export const useVariableTree = ({
   variables,

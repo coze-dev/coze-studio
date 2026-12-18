@@ -15,8 +15,8 @@
  */
 
 import { isUndefined } from 'lodash-es';
-import { ValueExpression } from '@coze-workflow/base/types';
-import { I18n } from '@coze-arch/i18n';
+import { ValueExpression } from '@newcoze-workflow/base/types';
+import { I18n } from '@newcoze-arch/i18n';
 
 export const undefinedChecker = value => {
   let rs = true;

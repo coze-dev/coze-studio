@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { AvatarName } from '@coze-studio/components';
-import { type public_api } from '@coze-arch/bot-api/product_api';
+import { AvatarName } from '@newcoze/components';
+import { type public_api } from '@newcoze-arch/bot-api/product_api';
 
 type ProductMetaInfo = public_api.ProductMetaInfo;
 export const StoreAvatarName = (props: {

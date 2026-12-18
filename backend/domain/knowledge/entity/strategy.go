@@ -17,8 +17,8 @@
 package entity
 
 import (
-	model "github.com/coze-dev/coze-studio/backend/crossdomain/knowledge/model"
-	"github.com/coze-dev/coze-studio/backend/infra/document/parser"
+	model "github.com/newcoze/newcoze/backend/crossdomain/knowledge/model"
+	"github.com/newcoze/newcoze/backend/infra/document/parser"
 )
 
 type RetrievalStrategy = model.RetrievalStrategy

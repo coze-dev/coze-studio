@@ -22,7 +22,7 @@ import {
   type StandardNodeType,
   useWorkflowNode,
   type RefExpressionContent,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import { isInputAsOutput } from '../utils';
 

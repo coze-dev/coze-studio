@@ -17,25 +17,25 @@
 import React, { useEffect } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
-import { userStoreService } from '@coze-studio/user-store';
-import { SkillKeyEnum } from '@coze-agent-ide/tool-config';
+import { userStoreService } from '@newcoze/user-store';
+import { SkillKeyEnum } from '@newcoze-agent-ide/tool-config';
 import {
   AddButton,
   ToolContentBlock,
   useToolValidData,
   type ToolEntryCommonProps,
-} from '@coze-agent-ide/tool';
-import { I18n } from '@coze-arch/i18n';
-import { OpenBlockEvent, emitEvent } from '@coze-arch/bot-utils';
-import { useBotSkillStore } from '@coze-studio/bot-detail-store/bot-skill';
-import { useBotDetailIsReadonly } from '@coze-studio/bot-detail-store';
-import { useDefaultExPandCheck } from '@coze-arch/bot-hooks';
-import { useBackgroundContent } from '@coze-agent-ide/chat-background-shared';
-import { type UseChatBackgroundUploaderProps } from '@coze-agent-ide/chat-background';
+} from '@newcoze-agent-ide/tool';
+import { I18n } from '@newcoze-arch/i18n';
+import { OpenBlockEvent, emitEvent } from '@newcoze-arch/bot-utils';
+import { useBotSkillStore } from '@newcoze/bot-detail-store/bot-skill';
+import { useBotDetailIsReadonly } from '@newcoze/bot-detail-store';
+import { useDefaultExPandCheck } from '@newcoze-arch/bot-hooks';
+import { useBackgroundContent } from '@newcoze-agent-ide/chat-background-shared';
+import { type UseChatBackgroundUploaderProps } from '@newcoze-agent-ide/chat-background';
 import {
   useChatBackgroundUploader,
   ChatBackGroundContent,
-} from '@coze-agent-ide/chat-background';
+} from '@newcoze-agent-ide/chat-background';
 
 type ITextToSpeechProps = ToolEntryCommonProps;
 export const ChatBackground: React.FC<ITextToSpeechProps> = ({ title }) => {

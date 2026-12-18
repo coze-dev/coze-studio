@@ -15,8 +15,8 @@
  */
 
 import { cloneDeep } from 'lodash-es';
-import { type ILevelSegment } from '@coze-data/knowledge-stores';
-import { I18n } from '@coze-arch/i18n';
+import { type ILevelSegment } from '@newcoze-data/knowledge-stores';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { type LevelDocumentTree } from '../types';
 

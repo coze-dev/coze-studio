@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type Program, after, type IPlugin } from '@coze-arch/idl2ts-plugin';
-import { type IParseEntryCtx, isPbFile } from '@coze-arch/idl2ts-helper';
+import { type Program, after, type IPlugin } from '@newcoze-arch/idl2ts-plugin';
+import { type IParseEntryCtx, isPbFile } from '@newcoze-arch/idl2ts-helper';
 
 import { HOOK } from '../context';
 

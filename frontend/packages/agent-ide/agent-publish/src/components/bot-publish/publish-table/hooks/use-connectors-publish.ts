@@ -17,19 +17,19 @@
 import { useParams } from 'react-router-dom';
 
 import { useLockFn, useRequest } from 'ahooks';
-import { type PublisherBotInfo } from '@coze-agent-ide/space-bot';
-import { verifyBracesAndToast } from '@coze-studio/bot-detail-store';
+import { type PublisherBotInfo } from '@newcoze-agent-ide/space-bot';
+import { verifyBracesAndToast } from '@newcoze/bot-detail-store';
 import {
   createReportEvent,
   REPORT_EVENTS as ReportEventNames,
-} from '@coze-arch/report-events';
-import { type DynamicParams } from '@coze-arch/bot-typings/teamspace';
-import { CustomError } from '@coze-arch/bot-error';
+} from '@newcoze-arch/report-events';
+import { type DynamicParams } from '@newcoze-arch/bot-typings/teamspace';
+import { CustomError } from '@newcoze-arch/bot-error';
 import {
   type PublishDraftBotData,
   PublishType,
-} from '@coze-arch/bot-api/developer_api';
-import { DeveloperApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/developer_api';
+import { DeveloperApi } from '@newcoze-arch/bot-api';
 
 export interface UsePublishParamsType {
   botId: string;

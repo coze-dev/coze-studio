@@ -20,9 +20,9 @@ import dayjs from 'dayjs';
 import classnames from 'classnames';
 import { useLatest } from 'ahooks';
 import { type SetterComponentProps } from '@flowgram-adapter/free-layout-editor';
-import { cronJobTranslator } from '@coze-workflow/components';
-import { TriggerSetType, workflowApi } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+import { cronJobTranslator } from '@newcoze-workflow/components';
+import { TriggerSetType, workflowApi } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozIllusEmpty,
   IconCozIllusEmptyDark,

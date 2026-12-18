@@ -18,7 +18,7 @@ import {
   type PublishRecordDetail,
   PublishRecordStatus,
   ConnectorPublishStatus,
-} from '@coze-arch/idl/intelligence_api';
+} from '@newcoze-arch/idl/intelligence_api';
 
 /**
  * Determine whether the publishing process has ended and stop polling

@@ -20,7 +20,7 @@ import {
   type Int64,
   type WebStatus,
   type DocumentProgress,
-} from '@coze-arch/bot-api/knowledge';
+} from '@newcoze-arch/bot-api/knowledge';
 
 import type { FileNodeType, EntityStatus, UploadStatus } from '../constants';
 

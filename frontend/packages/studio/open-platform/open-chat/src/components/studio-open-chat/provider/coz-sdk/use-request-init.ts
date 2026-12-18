@@ -16,12 +16,12 @@
 
 import { useCallback } from 'react';
 
-import { type ShortCutCommand } from '@coze-common/chat-area-plugins-chat-shortcuts';
+import { type ShortCutCommand } from '@newcoze-common/chat-area-plugins-chat-shortcuts';
 import {
   type UserSenderInfo,
   type MixInitResponse,
-} from '@coze-common/chat-area';
-import i18n from '@coze-arch/i18n/intl';
+} from '@newcoze-common/chat-area';
+import i18n from '@newcoze-arch/i18n/intl';
 import { type BotInfo, type CozeAPI } from '@coze/api';
 
 import { type OpenRequestInit, EInputMode } from '@/types/props';
@@ -32,16 +32,16 @@ import {
   convertShortcutData,
   type ShortcutCommandInOpenApi,
 } from './helper/convert-shortcut-data';
-import { useChatCozeSdk } from './context';
+import { useChatNewcozeSdk } from './context';
 import {
-  messageConverterToCoze,
+  messageConverterToNewcoze,
   messageConverterToSdk,
   useGetMessageListByPairs,
 } from './api-adapter';
 const messageGetLimit = 10;
 interface GetRequestInfoProps {
   botId: string;
-  cozeApiSdk: CozeAPI;
+  newcozeApiSdk: CozeAPI;
 }
 
 type BotInfoResp = BotInfo & {
@@ -52,7 +52,7 @@ type BotInfoResp = BotInfo & {
 };
 const getBotOnlineInfo = async ({
   botId,
-  cozeApiSdk,
+  newcozeApiSdk,
 }: GetRequestInfoProps & { connectorId: string }): Promise<
   Pick<
     MixInitResponse,
@@ -68,7 +68,7 @@ const getBotOnlineInfo = async ({
     voiceCallClose?: boolean;
   }
 > => {
-  const botRes = await cozeApiSdk.get<
+  const botRes = await newcozeApiSdk.get<
     undefined,
     {
       code: number;
@@ -131,7 +131,7 @@ const getBotOnlineInfo = async ({
 };
 const getConversationInfo = async ({
   botId,
-  cozeApiSdk,
+  newcozeApiSdk,
   conversationId: conversationIdIn,
   sectionId: sectionIdIn,
   connectorId,
@@ -159,7 +159,7 @@ const getConversationInfo = async ({
   let conversationId: string = conversationIdIn || '';
   let sectionId: string = sectionIdIn || '';
   if (!conversationId) {
-    const { data: conversationRes } = (await cozeApiSdk.get(
+    const { data: conversationRes } = (await newcozeApiSdk.get(
       '/v1/conversations',
       {
         bot_id: botId,
@@ -185,7 +185,7 @@ const getConversationInfo = async ({
 
       try {
         const { id: conversationIdCreated, last_section_id: sectionIdCreated } =
-          await cozeApiSdk.conversations.create(
+          await newcozeApiSdk.conversations.create(
             {
               bot_id: botId,
               messages: historyMessage,
@@ -206,7 +206,7 @@ const getConversationInfo = async ({
       } catch (err) {
         ///historyMessage 可能导致失败，兜底一下
         const { id: conversationIdCreated, last_section_id: sectionIdCreated } =
-          await cozeApiSdk.conversations.create(
+          await newcozeApiSdk.conversations.create(
             {
               bot_id: botId,
               // @ts-expect-error: connector_id is not in the type
@@ -227,7 +227,7 @@ const getConversationInfo = async ({
     sectionId = sectionIdNew;
   }
 
-  const resMessage = await cozeApiSdk.conversations.messages.list(
+  const resMessage = await newcozeApiSdk.conversations.messages.list(
     conversationId,
     {
       limit: messageGetLimit,
@@ -238,7 +238,7 @@ const getConversationInfo = async ({
     hasmore: hasMore,
     cursor,
     next_cursor: nextCursor,
-  } = messageConverterToCoze.convertMessageListResponse(resMessage, botId);
+  } = messageConverterToNewcoze.convertMessageListResponse(resMessage, botId);
 
   return {
     lastSectionId: sectionId,
@@ -250,20 +250,20 @@ const getConversationInfo = async ({
   };
 };
 const getCustomInitInfo = async ({
-  cozeApiSdk,
+  newcozeApiSdk,
   openRequestInit,
 }: {
-  cozeApiSdk: CozeAPI;
+  newcozeApiSdk: CozeAPI;
   openRequestInit?:
     | OpenRequestInit
     | {
-        (cozeApi?: CozeAPI): Promise<OpenRequestInit> | OpenRequestInit;
+        (newcozeApi?: CozeAPI): Promise<OpenRequestInit> | OpenRequestInit;
       };
 }) => {
   let result: OpenRequestInit;
   if (openRequestInit) {
     if (typeof openRequestInit === 'function') {
-      result = await openRequestInit(cozeApiSdk);
+      result = await openRequestInit(newcozeApiSdk);
     } else {
       result = openRequestInit;
     }
@@ -300,7 +300,7 @@ export const useRequestInit = () => {
     onDefaultHistoryClear,
   } = useChatAppProps();
 
-  const { cozeApiSdk } = useChatCozeSdk();
+  const { newcozeApiSdk } = useChatNewcozeSdk();
   const setInitError = useChatAppStore(s => s.setInitError);
   const setDefaultInputMode = useChatAppStore(s => s.setDefaultInputMode);
   const updateShortcuts = useChatAppStore(s => s.updateShortcuts);
@@ -316,22 +316,22 @@ export const useRequestInit = () => {
     () => Promise<MixInitResponse>
     // @ts-expect-error -- linter-disable-autofix
   >(async () => {
-    if (!cozeApiSdk) {
+    if (!newcozeApiSdk) {
       return {};
     }
     try {
       const { conversationId, sectionId, botOnlineInfo } =
         (await getCustomInitInfo({
-          cozeApiSdk,
+          newcozeApiSdk,
           openRequestInit,
         })) || {};
 
       const [requestDataBotInfo, requestDataConversationInfo] =
         await Promise.all([
-          botOnlineInfo || getBotOnlineInfo({ botId, cozeApiSdk, connectorId }),
+          botOnlineInfo || getBotOnlineInfo({ botId, newcozeApiSdk, connectorId }),
           getConversationInfo({
             botId,
-            cozeApiSdk,
+            newcozeApiSdk,
             conversationId,
             sectionId,
             connectorId,
@@ -384,6 +384,6 @@ export const useRequestInit = () => {
         setInitError({ code: -1, msg: '' });
       }
     }
-  }, [botId, cozeApiSdk, defaultHistoryMessage, onDefaultHistoryClear]);
+  }, [botId, newcozeApiSdk, defaultHistoryMessage, onDefaultHistoryClear]);
   return requestToInit;
 };

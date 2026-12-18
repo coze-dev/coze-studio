@@ -22,8 +22,8 @@ import (
 	"gorm.io/gorm"
 	"gorm.io/gorm/clause"
 
-	"github.com/coze-dev/coze-studio/backend/domain/datacopy/internal/dal/model"
-	"github.com/coze-dev/coze-studio/backend/domain/datacopy/internal/dal/query"
+	"github.com/newcoze/newcoze/backend/domain/datacopy/internal/dal/model"
+	"github.com/newcoze/newcoze/backend/domain/datacopy/internal/dal/query"
 )
 
 type DataCopyTaskRepo interface {

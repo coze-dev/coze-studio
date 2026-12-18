@@ -17,10 +17,10 @@
 import { useEffect, useRef, useState } from 'react';
 
 import { useInfiniteScroll } from 'ahooks';
-import { logger } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
-import { Empty, UIButton, Spin, SideSheet, UIToast } from '@coze-arch/bot-semi';
-import { debuggerApi } from '@coze-arch/bot-api';
+import { logger } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
+import { Empty, UIButton, Spin, SideSheet, UIToast } from '@newcoze-arch/bot-semi';
+import { debuggerApi } from '@newcoze-arch/bot-api';
 import {
   IllustrationNoContent,
   IllustrationNoContentDark,
@@ -95,7 +95,7 @@ const DEFAULT_PAGE_SIZE = 30;
  * </TestsetManageProvider>
  * ```
  */
-// eslint-disable-next-line @coze-arch/max-line-per-function -- large components > 150 lines, only less than 5 lines
+// eslint-disable-next-line @newcoze-arch/max-line-per-function -- large components > 150 lines, only less than 5 lines
 export function TestsetSideSheet({
   visible,
   onClose,

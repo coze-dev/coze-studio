@@ -17,8 +17,8 @@
 import { type FC } from 'react';
 
 import classNames from 'classnames';
-import { I18n } from '@coze-arch/i18n';
-import { Divider } from '@coze-arch/bot-semi';
+import { I18n } from '@newcoze-arch/i18n';
+import { Divider } from '@newcoze-arch/bot-semi';
 
 import { FileBoxListType } from '../types';
 import { useFileBoxListStore } from '../store';

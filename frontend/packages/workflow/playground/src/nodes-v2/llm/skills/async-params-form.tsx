@@ -16,7 +16,7 @@
 
 import { type FC } from 'react';
 
-import { type WithCustomStyle } from '@coze-workflow/base/types';
+import { type WithCustomStyle } from '@newcoze-workflow/base/types';
 
 import { type PluginFCSetting } from './types';
 

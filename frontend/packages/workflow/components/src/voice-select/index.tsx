@@ -17,7 +17,7 @@
 import React, { useEffect, useState } from 'react';
 
 import { useRequest } from 'ahooks';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozPauseFill,
   IconCozPlus,
@@ -25,13 +25,13 @@ import {
   IconCozVolume,
 } from '@coze-arch/coze-design/icons';
 import { Avatar, Button, IconButton } from '@coze-arch/coze-design';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { type VoiceDetail } from '@coze-arch/bot-api/multimedia_api';
-import { MultimediaApi } from '@coze-arch/bot-api';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { type VoiceDetail } from '@newcoze-arch/bot-api/multimedia_api';
+import { MultimediaApi } from '@newcoze-arch/bot-api';
 import {
   useSelectVoiceModal,
   useAudioPlayer,
-} from '@coze-workflow/resources-adapter';
+} from '@newcoze-workflow/resources-adapter';
 
 interface CardProps {
   voice: VoiceDetail | null;
@@ -57,7 +57,7 @@ const VoiceCard = ({ voice, onDelete, disabled }: CardProps) => {
         height: '44px',
         border: '1px solid var(--coz-stroke-primary)',
         padding: '6px',
-        borderRadius: 'var(--coze-8)',
+        borderRadius: 'var(--newcoze-8)',
         cursor: 'pointer',
       }}
     >
@@ -81,7 +81,7 @@ const VoiceCard = ({ voice, onDelete, disabled }: CardProps) => {
             onClick={togglePlayPause}
             size="small"
             color="secondary"
-            icon={<IconCozPauseFill color="#4E40E5" />}
+            icon={<IconCozPauseFill color="#234BF2" />}
           />
         ) : (
           <IconButton
@@ -90,7 +90,7 @@ const VoiceCard = ({ voice, onDelete, disabled }: CardProps) => {
             onClick={togglePlayPause}
             size="small"
             color="secondary"
-            icon={<IconCozVolume color="#4E40E5" />}
+            icon={<IconCozVolume color="#234BF2" />}
           />
         )}
       </div>

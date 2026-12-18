@@ -15,7 +15,7 @@
  */
 
 import { cloneDeep } from 'lodash-es';
-import { type ContentType } from '@coze-common/chat-core';
+import { type ContentType } from '@newcoze-common/chat-core';
 
 import { type FileStatus, type Message } from '../store/types';
 import { addFileType } from './add-file-type';

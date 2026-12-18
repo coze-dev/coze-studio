@@ -1,5 +1,5 @@
 {
-  "name": "@coze-studio/autosave",
+  "name": "@newcoze/autosave",
   "version": "0.0.1",
   "description": "autosave",
   "license": "Apache-2.0",
@@ -19,8 +19,8 @@
     "test:cov": "npm run test -- --coverage"
   },
   "dependencies": {
-    "@coze-arch/bot-api": "workspace:*",
-    "@coze-arch/logger": "workspace:*",
+    "@newcoze-arch/bot-api": "workspace:*",
+    "@newcoze-arch/logger": "workspace:*",
     "ahooks": "^3.11.0",
     "dayjs": "^1.11.23",
     "deep-diff": "~1.0.2",
@@ -29,10 +29,10 @@
     "zustand": "^4.5.7"
   },
   "devDependencies": {
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/stylelint-config": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
-    "@coze-arch/vitest-config": "workspace:*",
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/stylelint-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/vitest-config": "workspace:*",
     "@swc/core": "^1.16.31",
     "@swc/helpers": "^0.4.37",
     "@testing-library/jest-dom": "^6.10.0",

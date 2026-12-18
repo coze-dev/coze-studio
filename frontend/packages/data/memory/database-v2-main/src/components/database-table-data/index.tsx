@@ -19,9 +19,9 @@ import { useState, useMemo, useRef, useEffect } from 'react';
 import classNames from 'classnames';
 import { useRequest } from 'ahooks';
 import { IllustrationNoContent } from '@douyinfe/semi-illustrations';
-import { I18n } from '@coze-arch/i18n';
-import { type TableType, type FieldItem } from '@coze-arch/bot-api/memory';
-import { MemoryApi } from '@coze-arch/bot-api';
+import { I18n } from '@newcoze-arch/i18n';
+import { type TableType, type FieldItem } from '@newcoze-arch/bot-api/memory';
+import { MemoryApi } from '@newcoze-arch/bot-api';
 import {
   Modal,
   Table,
@@ -54,7 +54,7 @@ interface DatabaseTableDataProps {
   onAfterEditRecords?: () => void;
 }
 
-// eslint-disable-next-line @coze-arch/max-line-per-function
+// eslint-disable-next-line @newcoze-arch/max-line-per-function
 export function DatabaseTableData({
   databaseId,
   tableType,

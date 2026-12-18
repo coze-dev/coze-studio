@@ -17,12 +17,12 @@
 import { useMemo, useState } from 'react';
 
 import { clsx } from 'clsx';
-import { gotoDebugFlow } from '@coze-workflow/test-run-shared';
-import { I18n } from '@coze-arch/i18n';
+import { gotoDebugFlow } from '@newcoze-workflow/test-run-shared';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   type Span,
   type TraceFrontendSpan,
-} from '@coze-arch/bot-api/workflow_api';
+} from '@newcoze-arch/bot-api/workflow_api';
 import { IconCozExit } from '@coze-arch/coze-design/icons';
 import { Typography, Select, IconButton } from '@coze-arch/coze-design';
 

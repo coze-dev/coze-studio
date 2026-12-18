@@ -14,15 +14,15 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import React, { type PropsWithChildren, useState } from 'react';
 
 import { nanoid } from 'nanoid';
 import { cloneDeep } from 'lodash-es';
 import classNames from 'classnames';
-import { I18n } from '@coze-arch/i18n';
-import { type TreeNodeData } from '@coze-arch/bot-semi/Tree';
-import { Toast, Tree } from '@coze-arch/bot-semi';
+import { I18n } from '@newcoze-arch/i18n';
+import { type TreeNodeData } from '@newcoze-arch/bot-semi/Tree';
+import { Toast, Tree } from '@newcoze-arch/bot-semi';
 
 import { findCustomTreeNodeDataResult, formatTreeData } from './utils/utils';
 import { traverse } from './utils/traverse';

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type IFileContent } from '@coze-common/chat-uikit-shared';
+import { type IFileContent } from '@newcoze-common/chat-uikit-shared';
 
 export const isFile = (
   // eslint-disable-next-line @typescript-eslint/no-explicit-any

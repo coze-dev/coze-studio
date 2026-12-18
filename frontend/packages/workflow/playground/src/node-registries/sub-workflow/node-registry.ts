@@ -26,14 +26,14 @@ import {
   DEFAULT_NODE_META_PATH,
   DEFAULT_OUTPUTS_PATH,
   WorkflowNodeData,
-} from '@coze-workflow/nodes';
+} from '@newcoze-workflow/nodes';
 import {
   CONVERSATION_NAME,
   StandardNodeType,
   ValueExpression,
   WorkflowMode,
   type WorkflowNodeRegistry,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import { type WorkflowPlaygroundContext } from '@/workflow-playground-context';
 import { type NodeTestMeta } from '@/test-run-kit';

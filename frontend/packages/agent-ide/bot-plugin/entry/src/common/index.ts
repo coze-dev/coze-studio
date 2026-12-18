@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
-import { type TagColor } from '@coze-arch/bot-semi/Tag';
-import { PluginType } from '@coze-arch/bot-api/plugin_develop';
+import { I18n } from '@newcoze-arch/i18n';
+import { type TagColor } from '@newcoze-arch/bot-semi/Tag';
+import { PluginType } from '@newcoze-arch/bot-api/plugin_develop';
 
 export const PLUGIN_TYPE_MAP = new Map<
   PluginType,

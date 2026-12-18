@@ -16,14 +16,14 @@
 
 import { type ReactNode } from 'react';
 
-import { I18n, type I18nKeysNoOptionsType } from '@coze-arch/i18n';
+import { I18n, type I18nKeysNoOptionsType } from '@newcoze-arch/i18n';
 import {
   IconCozBot,
   IconCozWorkflow,
   IconCozWorkspace,
 } from '@coze-arch/coze-design/icons';
 import { Tag, type TagProps } from '@coze-arch/coze-design';
-import { ProductEntityType } from '@coze-arch/bot-api/product_api';
+import { ProductEntityType } from '@newcoze-arch/bot-api/product_api';
 
 interface IProps {
   type: ProductEntityType;

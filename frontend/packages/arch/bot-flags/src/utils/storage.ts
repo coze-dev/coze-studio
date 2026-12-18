@@ -15,7 +15,7 @@
  */
 
 import EventEmitter from 'eventemitter3';
-import { logger } from '@coze-arch/logger';
+import { logger } from '@newcoze-arch/logger';
 
 import type { FEATURE_FLAGS } from '../types';
 import { IS_DEV } from '../constant';
@@ -102,7 +102,7 @@ class FeatureFlagStorage extends EventEmitter {
       const error = new Error(
         'Trying access feature flag values before the storage been init.',
       );
-      logger.persist.error({ namespace: '@coze-arch/bot-flags', error });
+      logger.persist.error({ namespace: '@newcoze-arch/bot-flags', error });
       if (IS_DEV) {
         throw error;
       }

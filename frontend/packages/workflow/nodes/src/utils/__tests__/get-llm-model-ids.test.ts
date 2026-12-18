@@ -19,7 +19,7 @@ import type {
   WorkflowJSON,
   WorkflowDocument,
 } from '@flowgram-adapter/free-layout-editor';
-import { StandardNodeType } from '@coze-workflow/base/types';
+import { StandardNodeType } from '@newcoze-workflow/base/types';
 
 import { getLLMModelIds } from '../get-llm-model-ids';
 import { mockSchemaForLLM } from './__mocks__/mock-schema';

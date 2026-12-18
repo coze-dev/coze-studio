@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type DatabaseSettingField } from '@coze-workflow/base';
+import { type DatabaseSettingField } from '@newcoze-workflow/base';
 
 import { ValueExpressionInputField } from '@/node-registries/common/fields';
 import { DataTypeTag } from '@/node-registries/common/components';

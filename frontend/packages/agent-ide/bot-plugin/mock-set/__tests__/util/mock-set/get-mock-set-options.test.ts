@@ -18,7 +18,7 @@ import { describe, expect, it, vi } from 'vitest';
 
 import { getMockSetReqOptions } from '../../../src/util/get-mock-set-options';
 
-vi.mock('@coze-arch/bot-flags', () => ({
+vi.mock('@newcoze-arch/bot-flags', () => ({
   getFlags: vi
     .fn()
     .mockReturnValueOnce({

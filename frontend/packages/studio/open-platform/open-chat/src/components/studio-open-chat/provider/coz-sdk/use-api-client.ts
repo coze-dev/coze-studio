@@ -18,12 +18,12 @@ import { useEffect, useMemo } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
 import { useMemoizedFn } from 'ahooks';
-import { TokenManager } from '@coze-common/chat-core';
+import { TokenManager } from '@newcoze-common/chat-core';
 
 import { openApiHostByRegionWithToken } from '@/util/env';
 
 import { useChatAppStore, useChatAppProps } from '../../store';
-import { CozeApiCustom } from './helper/coze-api-custom';
+import { NewcozeApiCustom } from './helper/newcoze-api-custom';
 export const useApiClient = () => {
   const { debug } = useChatAppProps();
 
@@ -31,13 +31,13 @@ export const useApiClient = () => {
     token = '',
     refreshToken: refreshTokenRaw,
     setToken,
-    setCozeApi,
+    setNewcozeApi,
   } = useChatAppStore(
     useShallow(s => ({
       token: s.token,
       setToken: s.setToken,
       refreshToken: s.refreshToken,
-      setCozeApi: s.setCozeApi,
+      setNewcozeApi: s.setNewcozeApi,
     })),
   );
 
@@ -49,16 +49,16 @@ export const useApiClient = () => {
     [],
   );
 
-  // coze Api相关的 实例
-  const cozeApiClient = useMemo<CozeApiCustom>(
+  // newcoze Api相关的 实例
+  const newcozeApiClient = useMemo<NewcozeApiCustom>(
     () =>
-      new CozeApiCustom({
+      new NewcozeApiCustom({
         token,
         allowPersonalAccessTokenInBrowser: true,
         baseURL: openApiHostByRegionWithToken,
         axiosOptions: {
           headers: {
-            ...(debug?.cozeApiRequestHeader || {}),
+            ...(debug?.newcozeApiRequestHeader || {}),
           },
         },
       }),
@@ -68,7 +68,7 @@ export const useApiClient = () => {
   // 更新各client实例的token，
   const updateToken = useMemoizedFn(newToken => {
     tokenManagerClient?.updateApiKey(newToken);
-    cozeApiClient.token = newToken;
+    newcozeApiClient.token = newToken;
   });
   // 刷新token的逻辑
   const refreshToken = useMemoizedFn(async () => {
@@ -80,19 +80,19 @@ export const useApiClient = () => {
     return newToken;
   });
 
-  cozeApiClient.setRefreshToken(refreshToken);
+  newcozeApiClient.setRefreshToken(refreshToken);
 
   useEffect(() => {
     updateToken(token);
   }, [token]);
 
   useEffect(() => {
-    setCozeApi(cozeApiClient);
-  }, [cozeApiClient]);
+    setNewcozeApi(newcozeApiClient);
+  }, [newcozeApiClient]);
 
   return {
     tokenManagerClient,
-    cozeApiClient,
+    newcozeApiClient,
     refreshToken,
   };
 };

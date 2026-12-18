@@ -30,7 +30,7 @@ import { Root, createRoot } from 'react-dom/client';
 import { assign } from 'lodash-es';
 import classNames from 'classnames';
 import { useSize } from 'ahooks';
-import { i18nContext, type I18nContext } from '@coze-arch/i18n/i18n-provider';
+import { i18nContext, type I18nContext } from '@newcoze-arch/i18n/i18n-provider';
 import { TableProps } from '@douyinfe/semi-ui/lib/es/table';
 import { Table, Spin } from '@douyinfe/semi-ui';
 import { IconSpin } from '@douyinfe/semi-icons';

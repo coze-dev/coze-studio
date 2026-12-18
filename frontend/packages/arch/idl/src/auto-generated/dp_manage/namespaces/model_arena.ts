@@ -23,7 +23,7 @@ export type Int64 = string | number;
 
 export enum ArenaModelStatus {
   Normal = 0,
-  UnReleasedInCoze = 1,
+  UnReleasedInNewcoze = 1,
 }
 
 export enum ArenaScene {

@@ -14,14 +14,14 @@
  * limitations under the License.
  */
 
-import { variableUtils } from '@coze-workflow/variable';
+import { variableUtils } from '@newcoze-workflow/variable';
 import {
   type DTODefine,
   ValueExpressionType,
   VariableTypeDTO,
   type ValueExpression,
   type LiteralExpression,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 const parseUploadURLFileName = (url: string) => {
   try {

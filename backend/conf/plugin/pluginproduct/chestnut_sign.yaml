@@ -47,4 +47,4 @@ paths:
           description: ""
       summary: 根据用户提问拆解任务，生成任务看板
 servers:
-  - url: https://banlikanban.com/ai/coze
+  - url: https://banlikanban.com/ai/newcoze

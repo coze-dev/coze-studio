@@ -16,8 +16,8 @@
 
 import React from 'react';
 
-import { NodeExeStatus } from '@coze-arch/idl/workflow_api';
-import { I18n } from '@coze-arch/i18n';
+import { NodeExeStatus } from '@newcoze-arch/idl/workflow_api';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { FormCard } from '../../../form-extensions/components/form-card';
 import { useTestRunResult } from './use-test-run-result';

@@ -15,7 +15,7 @@
  */
 
 import { connect, mapProps } from '@formily/react';
-import { VoiceSelect as VoiceSelectBase } from '@coze-workflow/components';
+import { VoiceSelect as VoiceSelectBase } from '@newcoze-workflow/components';
 
 const VoiceSelectAdapter = props => <VoiceSelectBase {...props} />;
 

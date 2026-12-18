@@ -16,7 +16,7 @@
 
 import React, { useState } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { ExpressionEditor } from '@/nodes-v2/components/expression-editor';
 import { AutoGenerate } from '@/form-extensions/setters/sql/sql/auto-generate';

@@ -23,7 +23,7 @@ import {
   useService,
 } from '@flowgram-adapter/free-layout-editor';
 import { WorkflowDocument } from '@flowgram-adapter/free-layout-editor';
-import { reportTti } from '@coze-arch/report-tti/custom-perf-metric';
+import { reportTti } from '@newcoze-arch/report-tti/custom-perf-metric';
 
 import styles from './index.module.less';
 
@@ -42,7 +42,7 @@ export const WorkflowLoader: React.FC = () => {
   useEffect(() => {
     const disposable = loggerService.onLogger(({ event }) => {
       if (event === LoggerEvent.CANVAS_TTI) {
-        // Report to coze
+        // Report to newcoze
         reportTti();
       }
     });

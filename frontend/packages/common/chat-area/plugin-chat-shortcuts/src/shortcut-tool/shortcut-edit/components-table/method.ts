@@ -14,12 +14,12 @@
  * limitations under the License.
  */
 
-import { type FormApi } from '@coze-arch/bot-semi/Form';
+import { type FormApi } from '@newcoze-arch/bot-semi/Form';
 import {
   InputType,
   type shortcut_command,
   type ToolInfo,
-} from '@coze-arch/bot-api/playground_api';
+} from '@newcoze-arch/bot-api/playground_api';
 
 import { shortid } from '../../../utils/uuid';
 import { type UploadItemType } from '../../../utils/file-const';

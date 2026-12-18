@@ -16,7 +16,7 @@
 
 // Package localfs implements storage.Storage on top of a shared local
 // directory (e.g. an NFS mount or a Kubernetes RWX volume shared by all
-// coze-studio instances). It is the high-availability fallback when an
+// newcoze instances). It is the high-availability fallback when an
 // S3/OSS-compatible object storage is not available.
 //
 // Object URLs are HMAC-SHA256 signed and served by a dedicated HTTP handler
@@ -45,15 +45,15 @@ import (
 	"sync"
 	"time"
 
-	"github.com/coze-dev/coze-studio/backend/infra/storage"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/infra/storage"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
 )
 
 const (
 	envRoot     = "LOCALFS_ROOT"
 	envSecret   = "LOCALFS_URL_SECRET"
 	envURLBase  = "LOCALFS_URL_BASE"
-	DefaultRoot = "/data/coze-files"
+	DefaultRoot = "/data/newcoze-files"
 	DefaultBase = "/api/static"
 	DefaultTTL  = 24 * 60 * 60 // seconds
 )

@@ -18,7 +18,7 @@ import {
   type IFormSchema,
   isFormSchemaPropertyEmpty,
   TestFormFieldName,
-} from '@coze-workflow/test-run-next';
+} from '@newcoze-workflow/test-run-next';
 
 import type { WorkflowNodeEntity } from '../types';
 

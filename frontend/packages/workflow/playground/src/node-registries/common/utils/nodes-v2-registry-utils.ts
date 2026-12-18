@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type WorkflowNodeRegistry } from '@coze-workflow/base';
+import { type WorkflowNodeRegistry } from '@newcoze-workflow/base';
 
 import { withSettingOnError } from './with-setting-on-error';
 

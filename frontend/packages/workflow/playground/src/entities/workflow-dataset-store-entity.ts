@@ -15,10 +15,10 @@
  */
 
 import { debounce } from 'lodash-es';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Toast } from '@coze-arch/coze-design';
-import { type Dataset } from '@coze-arch/bot-api/knowledge';
-import { KnowledgeApi as knowledgeApi } from '@coze-arch/bot-api';
+import { type Dataset } from '@newcoze-arch/bot-api/knowledge';
+import { KnowledgeApi as knowledgeApi } from '@newcoze-arch/bot-api';
 
 /**
  * Knowledge Base Global State Management (Singleton)

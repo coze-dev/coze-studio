@@ -14,16 +14,16 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/no-deep-relative-import */
+/* eslint-disable @newcoze-arch/no-deep-relative-import */
 import React from 'react';
 
 import classNames from 'classnames';
-import { I18n } from '@coze-arch/i18n';
-import { Typography, IconButton, Spin } from '@coze-arch/bot-semi';
+import { I18n } from '@newcoze-arch/i18n';
+import { Typography, IconButton, Spin } from '@newcoze-arch/bot-semi';
 import {
   IconSvgBitableFormOutlined,
   IconArrowRight,
-} from '@coze-arch/bot-icons';
+} from '@newcoze-arch/bot-icons';
 
 import { ExecuteLogId } from '../execute-log-id';
 import { SingletonInnerSideSheet } from '../../../workflow-inner-side-sheet';

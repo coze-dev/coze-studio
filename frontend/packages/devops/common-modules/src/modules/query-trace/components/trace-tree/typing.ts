@@ -37,7 +37,7 @@ export type TraceTreeProps = {
 >;
 
 export interface SpanDetail {
-  isCozeWorkflowNode: boolean;
+  isNewcozeWorkflowNode: boolean;
   workflowLevel: number; // Workflow Hierarchy
   workflowVersion?: string; // Parent node passes through to sub-node
 }

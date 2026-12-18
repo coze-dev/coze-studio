@@ -17,13 +17,13 @@
 import { type ReactCropperElement } from 'react-cropper';
 import { useRef, type RefObject } from 'react';
 
-import { logger } from '@coze-arch/logger';
-import { type FileItem } from '@coze-arch/bot-semi/Upload';
+import { logger } from '@newcoze-arch/logger';
+import { type FileItem } from '@newcoze-arch/bot-semi/Upload';
 import {
   type BackgroundImageDetail,
   type BackgroundImageInfo,
-} from '@coze-arch/bot-api/developer_api';
-import { useBotInfoAuditor } from '@coze-studio/bot-audit-adapter';
+} from '@newcoze-arch/bot-api/developer_api';
+import { useBotInfoAuditor } from '@newcoze/bot-audit-adapter';
 
 import { canvasPosition, computePosition, computeThemeColor } from '../utils';
 import { useUploadImage } from './use-upload-img';

@@ -15,8 +15,8 @@
  */
 
 import classNames from 'classnames';
-import { type Ellipsis, type TextProps } from '@coze-arch/bot-semi/Typography';
-import { Typography } from '@coze-arch/bot-semi';
+import { type Ellipsis, type TextProps } from '@newcoze-arch/bot-semi/Typography';
+import { Typography } from '@newcoze-arch/bot-semi';
 
 import s from './index.module.less';
 

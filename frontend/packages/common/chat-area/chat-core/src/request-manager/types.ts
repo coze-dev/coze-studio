@@ -19,7 +19,7 @@ import {
   type AxiosResponse,
   type AxiosRequestConfig,
 } from 'axios';
-import { type FetchSteamConfig } from '@coze-arch/fetch-stream';
+import { type FetchSteamConfig } from '@newcoze-arch/fetch-stream';
 
 import { type ParsedEvent } from '@/channel/http-chunk/types';
 
@@ -62,7 +62,7 @@ interface Hooks {
       | InternalChannelSendMessageConfig
       | Promise<InternalChannelSendMessageConfig>
   >;
-  //The reason for this is that OpenSdk and CozeSdk messages are too different, missing Ack messages and need to be constructed.
+  //The reason for this is that OpenSdk and NewcozeSdk messages are too different, missing Ack messages and need to be constructed.
   onGetMessageStreamParser?: (
     requestMessageRawBody: Record<string, unknown>,
   ) => FetchSteamConfig<ParsedEvent>['streamParser'];

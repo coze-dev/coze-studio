@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import type { BotPrompt, PromptType } from '@coze-arch/bot-api/developer_api';
+import type { BotPrompt, PromptType } from '@newcoze-arch/bot-api/developer_api';
 
 export interface RequiredBotPrompt extends BotPrompt {
   prompt_type: PromptType;

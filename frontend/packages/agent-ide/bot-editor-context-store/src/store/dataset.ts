@@ -16,8 +16,8 @@
 
 import { devtools, subscribeWithSelector } from 'zustand/middleware';
 import { create } from 'zustand';
-import { type Dataset } from '@coze-arch/bot-api/knowledge';
-import { KnowledgeApi } from '@coze-arch/bot-api';
+import { type Dataset } from '@newcoze-arch/bot-api/knowledge';
+import { KnowledgeApi } from '@newcoze-arch/bot-api';
 
 type DatasetsIdMap = Record<string, Dataset>;
 

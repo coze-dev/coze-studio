@@ -16,7 +16,7 @@
 
 import { type FormData, type NodeDataDTO } from './types';
 import { get, set } from 'lodash-es';
-import { VariableTypeDTO } from '@coze-workflow/base';
+import { VariableTypeDTO } from '@newcoze-workflow/base';
 
 /**
  * Node Backend Data - > Frontend Form Data

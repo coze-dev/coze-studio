@@ -31,9 +31,9 @@ import {
   ViewVariableType,
   useNodeTestId,
   type LiteralExpression,
-} from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
-import { type SelectProps } from '@coze-arch/bot-semi/Select';
+} from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
+import { type SelectProps } from '@newcoze-arch/bot-semi/Select';
 import { IconCozApply } from '@coze-arch/coze-design/icons';
 import { IconButton } from '@coze-arch/coze-design';
 

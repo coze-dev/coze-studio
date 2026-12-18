@@ -17,7 +17,7 @@
 import { useLocation } from 'react-router-dom';
 import { useEffect } from 'react';
 
-import { logger } from '@coze-arch/logger';
+import { logger } from '@newcoze-arch/logger';
 
 export enum CustomPerfMarkNames {
   RouteChange = 'route_change',

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozEdit } from '@coze-arch/coze-design/icons';
 import { Tooltip, Divider, IconButton } from '@coze-arch/coze-design';
 interface PromptHeaderProps {

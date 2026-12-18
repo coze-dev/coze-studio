@@ -29,7 +29,7 @@ import {
   type ReactWidget,
   type ProjectIDEWidget,
   OptionsService,
-} from '@coze-project-ide/framework';
+} from '@newcoze-project-ide/framework';
 
 import { saveLayoutData, readLayoutData } from './utils/layout-store';
 
@@ -171,7 +171,7 @@ export class LayoutRestoreService {
   }
 
   listen() {
-    '{"primarySidebar":{"isHidden":false},"mainPanel":{"main":{"type":"tab-area","widgets":[{"uri":"coze-project:///workflow/7446703015509245996","title":"project_more_version","iconType":"0"},{"uri":"coze-project:///plugin/7446710920656896044","title":"头条新闻forautotest"},{"uri":"coze-project:///workflow/7446703015509377068","title":"wl_pro_to_pro_use_library_plug_462971","iconType":"0"},{"uri":"coze-project:///workflow/7446703015509311532","title":"wl_pro_to_library","iconType":"0"},{"uri":"coze-project:///workflow/7446703015509344300","title":"wl_pro_to_pro_use_library_plug","iconType":"0"}],"currentIndex":1}}}';
+    '{"primarySidebar":{"isHidden":false},"mainPanel":{"main":{"type":"tab-area","widgets":[{"uri":"newcoze-project:///workflow/7446703015509245996","title":"project_more_version","iconType":"0"},{"uri":"newcoze-project:///plugin/7446710920656896044","title":"头条新闻forautotest"},{"uri":"newcoze-project:///workflow/7446703015509377068","title":"wl_pro_to_pro_use_library_plug_462971","iconType":"0"},{"uri":"newcoze-project:///workflow/7446703015509311532","title":"wl_pro_to_library","iconType":"0"},{"uri":"newcoze-project:///workflow/7446703015509344300","title":"wl_pro_to_pro_use_library_plug","iconType":"0"}],"currentIndex":1}}}';
 
     const listener = () => {
       this.storeLayout();

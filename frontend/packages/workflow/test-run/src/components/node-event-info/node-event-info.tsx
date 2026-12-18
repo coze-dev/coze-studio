@@ -17,7 +17,7 @@
 import React from 'react';
 
 import { Avatar, Typography } from '@coze-arch/coze-design';
-import { type NodeEvent } from '@coze-arch/bot-api/workflow_api';
+import { type NodeEvent } from '@newcoze-arch/bot-api/workflow_api';
 
 import styles from './node-event-info.module.less';
 

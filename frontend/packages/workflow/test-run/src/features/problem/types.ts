@@ -15,7 +15,7 @@
  */
 
 import { type FeedbackStatus } from '@flowgram-adapter/free-layout-editor';
-import { type WorkflowValidateError } from '@coze-workflow/base/services';
+import { type WorkflowValidateError } from '@newcoze-workflow/base/services';
 export type WorkflowProblem = WorkflowValidateError & {
   problems: {
     node: ProblemItem[];

@@ -16,16 +16,16 @@
 
 import { type PropsWithChildren } from 'react';
 
-import { Scene } from '@coze-common/chat-core';
+import { Scene } from '@newcoze-common/chat-core';
 import {
   type MixInitResponse,
   ChatAreaProvider,
   type PluginRegistryEntry,
-} from '@coze-common/chat-area';
-import { reporter } from '@coze-arch/logger';
-// import { CreateRoomScene } from '@coze-arch/idl';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { useUserSenderInfo, useMessageReportEvent } from '@coze-arch/bot-hooks';
+} from '@newcoze-common/chat-area';
+import { reporter } from '@newcoze-arch/logger';
+// import { CreateRoomScene } from '@newcoze-arch/idl';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { useUserSenderInfo, useMessageReportEvent } from '@newcoze-arch/bot-hooks';
 export interface BotDebugChatAreaProviderProps {
   botId: string;
   // eslint-disable-next-line @typescript-eslint/no-explicit-any -- biz context type

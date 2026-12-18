@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-import { variableUtils } from '@coze-workflow/variable';
-import { ViewVariableType } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+import { variableUtils } from '@newcoze-workflow/variable';
+import { ViewVariableType } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { ACCEPT_MAP } from './constants';
 

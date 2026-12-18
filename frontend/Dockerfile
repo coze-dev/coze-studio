@@ -34,7 +34,7 @@ RUN find . -name "*.sh" -type f -exec dos2unix {} \;
 RUN chmod +x scripts/hooks/post-rush-install.sh && rm -rf /app/common/temp && rush install
 
 # Use rush build to build the specific project
-RUN rush build --to @coze-studio/app
+RUN rush build --to @newcoze/app
 
 # Production image stage
 FROM nginx:1.28-alpine
@@ -46,7 +46,7 @@ RUN sed -i 's/dl-cdn.alpinelinux.org/mirrors.aliyun.com/g' /etc/apk/repositories
 RUN apk add --no-cache bash
 
 # Copy build artifacts to nginx static directory
-COPY --from=builder /app/frontend/apps/coze-studio/dist /usr/share/nginx/html
+COPY --from=builder /app/frontend/apps/newcoze/dist /usr/share/nginx/html
 
 EXPOSE 8888
 

@@ -23,7 +23,7 @@ import {
   useService,
 } from '@flowgram-adapter/free-layout-editor';
 import { DisposableCollection } from '@flowgram-adapter/common';
-import { type ViewVariableMeta } from '@coze-workflow/base';
+import { type ViewVariableMeta } from '@newcoze-workflow/base';
 
 import { WorkflowVariableFacadeService } from '../core';
 

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type Extension } from '@coze-common/editor-plugins/types';
+import { type Extension } from '@newcoze-common/editor-plugins/types';
 import { EditorView } from '@codemirror/view';
 
 export const defaultTheme: Extension = EditorView.theme({

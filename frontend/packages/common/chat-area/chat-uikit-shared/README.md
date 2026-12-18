@@ -1,4 +1,4 @@
-# @coze-common/chat-uikit-shared
+# @newcoze-common/chat-uikit-shared
 
 > Project template for react component with storybook.
 

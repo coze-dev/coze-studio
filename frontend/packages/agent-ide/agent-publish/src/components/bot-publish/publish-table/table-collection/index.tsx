@@ -18,21 +18,21 @@ import { type ReactNode, useMemo, useState } from 'react';
 
 import { partition } from 'lodash-es';
 import classNames from 'classnames';
-import { PublishPlatformDescription } from '@coze-agent-ide/space-bot/component';
+import { PublishPlatformDescription } from '@newcoze-agent-ide/space-bot/component';
 import {
   type PublisherBotInfo,
   type MouseInValue,
   type PublishTableProps,
-} from '@coze-agent-ide/space-bot';
-import { MonetizePublishInfo } from '@coze-studio/components/monetize';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-agent-ide/space-bot';
+import { MonetizePublishInfo } from '@newcoze/components/monetize';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozArrowRight,
   IconCozDiamondFill,
 } from '@coze-arch/coze-design/icons';
 import { Tooltip } from '@coze-arch/coze-design';
-import { type ColumnProps } from '@coze-arch/bot-semi/Table';
-import { Avatar, Space, Typography, UITable } from '@coze-arch/bot-semi';
+import { type ColumnProps } from '@newcoze-arch/bot-semi/Table';
+import { Avatar, Space, Typography, UITable } from '@newcoze-arch/bot-semi';
 import {
   AllowPublishStatus,
   BindType,
@@ -40,13 +40,13 @@ import {
   ConfigStatus,
   type ConnectorBrandInfo,
   type PublishConnectorInfo,
-} from '@coze-arch/bot-api/developer_api';
-import { type BotMonetizationConfigData } from '@coze-arch/bot-api/benefit';
+} from '@newcoze-arch/bot-api/developer_api';
+import { type BotMonetizationConfigData } from '@newcoze-arch/bot-api/benefit';
 import {
   useBenefitAvailable,
   PremiumPaywallScene,
   usePremiumPaywallModal,
-} from '@coze-studio/premium-components-adapter';
+} from '@newcoze/premium-components-adapter';
 
 import styles from '../index.module.less';
 import { usePublishTableContext } from '../context';
@@ -259,13 +259,13 @@ export const TableCollection = (props: PublishTableProps) => {
 function TableTitle({ type }: { type: 'connector' | 'api' }) {
   const apiTitle = IS_OVERSEA
     ? I18n.t('api_sdk_published', {
-        coze_token: (
+        newcoze_token: (
           <Typography.Text
             link
             size="small"
             onClick={() => window.open('/docs/guides/token')}
           >
-            {I18n.t('Coze_token_title')}
+            {I18n.t('Newcoze_token_title')}
           </Typography.Text>
         ),
       })

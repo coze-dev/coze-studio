@@ -19,13 +19,13 @@ import { useMemo, useState, useEffect } from 'react';
 import { uniq } from 'lodash-es';
 import classNames from 'classnames';
 import { useCurrentEntity } from '@flowgram-adapter/free-layout-editor';
-import { useVariableTypeChange } from '@coze-workflow/variable';
+import { useVariableTypeChange } from '@newcoze-workflow/variable';
 import {
   ValueExpression,
   ValueExpressionType,
   ViewVariableType,
   useNodeTestId,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import { useVariableService } from '@/hooks';
 import { VariableTypeSelector } from '@/form-extensions/components/variable-type-selector';

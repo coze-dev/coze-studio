@@ -1,5 +1,5 @@
 {
-  "name": "@coze-arch/monorepo-kits",
+  "name": "@newcoze-arch/monorepo-kits",
   "version": "0.0.1",
   "description": "monorepo kits",
   "license": "Apache-2.0",
@@ -16,9 +16,9 @@
     "@rushstack/rush-sdk": "5.182.2"
   },
   "devDependencies": {
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
-    "@coze-arch/vitest-config": "workspace:*",
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/vitest-config": "workspace:*",
     "@types/node": "^18.19.130",
     "@vitest/coverage-v8": "~3.2.7",
     "sucrase": "^3.35.1",

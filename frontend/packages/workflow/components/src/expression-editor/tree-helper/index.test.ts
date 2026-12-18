@@ -17,7 +17,7 @@
 /* eslint-disable @typescript-eslint/consistent-type-assertions */
 
 import 'reflect-metadata';
-import { ViewVariableType } from '@coze-workflow/base';
+import { ViewVariableType } from '@newcoze-workflow/base';
 
 import type {
   ExpressionEditorTreeNode,
@@ -27,7 +27,7 @@ import type {
 import { ExpressionEditorSegmentType } from '../constant';
 import { ExpressionEditorTreeHelper } from '.';
 
-vi.mock('@coze-workflow/base', () => {
+vi.mock('@newcoze-workflow/base', () => {
   enum VariableType {
     String = 1,
     Integer,

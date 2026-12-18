@@ -15,7 +15,7 @@
  */
 
 import { useUpdateEffect } from 'ahooks';
-import { useBotInfo, useChatArea } from '@coze-common/chat-area';
+import { useBotInfo, useChatArea } from '@newcoze-common/chat-area';
 
 import { useGetAppDataCombineWithProps } from '../context/builder-chat-context';
 

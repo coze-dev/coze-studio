@@ -1,5 +1,5 @@
 {
-  "name": "@coze-arch/rush-logger",
+  "name": "@newcoze-arch/rush-logger",
   "version": "0.0.2-beta.6",
   "description": "rush logger ",
   "license": "Apache-2.0",
@@ -20,9 +20,9 @@
     "@rushstack/node-core-library": "3.66.1"
   },
   "devDependencies": {
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
-    "@coze-arch/vitest-config": "workspace:*",
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/vitest-config": "workspace:*",
     "@vitest/coverage-v8": "~3.2.7",
     "vitest": "~3.2.7"
   }

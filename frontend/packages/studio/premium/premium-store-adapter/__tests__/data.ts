@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type SubscriptionDetailV2 } from '@coze-arch/bot-api/trade';
+import { type SubscriptionDetailV2 } from '@newcoze-arch/bot-api/trade';
 
 export const mockUserBenefit = {
   user_basic_info: {
@@ -23,7 +23,7 @@ export const mockUserBenefit = {
       account_id: 12345,
       is_volcano_pro_account: false,
       instance_id: 'mock_instance_id',
-      coze_instance_status: 1,
+      newcoze_instance_status: 1,
       instance_status: 1,
       volcano_user_type: 0,
     },
@@ -339,7 +339,7 @@ export const mockPremiumPlansCN = [
       {
         right_type_code: 'prompts',
         right_type_name: '开发调试',
-        right_type_remark: '扣子罗盘',
+        right_type_remark: '纽扣罗盘',
         right: [
           {
             right_code: 'prompts_version',

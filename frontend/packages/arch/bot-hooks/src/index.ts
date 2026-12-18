@@ -17,7 +17,7 @@
 export {
   useSetResponsiveBodyStyle,
   useIsResponsive,
-} from '@coze-arch/bot-hooks-adapter';
+} from '@newcoze-arch/bot-hooks-adapter';
 export {
   useRouteConfig,
   TRouteConfigGlobal,
@@ -40,7 +40,7 @@ export {
   PageStateUpdateFunc,
   useUserSenderInfo,
   useMessageReportEvent,
-} from '@coze-arch/bot-hooks-base';
+} from '@newcoze-arch/bot-hooks-base';
 
 export {
   usePageJumpService,

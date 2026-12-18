@@ -17,14 +17,14 @@
 import React, { forwardRef, useState } from 'react';
 
 import classNames from 'classnames';
-import { logger } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
+import { logger } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   type RenderFileItemProps,
   type FileItem,
   type UploadProps,
-} from '@coze-arch/bot-semi/Upload';
-import { type TextAreaProps } from '@coze-arch/bot-semi/Input';
+} from '@newcoze-arch/bot-semi/Upload';
+import { type TextAreaProps } from '@newcoze-arch/bot-semi/Input';
 import {
   Progress,
   TextArea,
@@ -34,8 +34,8 @@ import {
   UIToast,
   Upload,
   Image,
-} from '@coze-arch/bot-semi';
-import { IconDeleteOutline, IconError } from '@coze-arch/bot-icons';
+} from '@newcoze-arch/bot-semi';
+import { IconDeleteOutline, IconError } from '@newcoze-arch/bot-icons';
 
 import YAMLImg from '@/assets/yaml.png';
 import JsonImg from '@/assets/json-file.png';

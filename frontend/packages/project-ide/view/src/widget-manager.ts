@@ -20,7 +20,7 @@ import {
   ContributionProvider,
   type MaybePromise,
 } from '@flowgram-adapter/common';
-import { ContainerFactory, type URI } from '@coze-project-ide/core';
+import { ContainerFactory, type URI } from '@newcoze-project-ide/core';
 
 import { WidgetFactory } from './widget/widget-factory';
 import { CustomRenderWidgetFactory } from './widget/react-widgets/custom-render-widget-factory';

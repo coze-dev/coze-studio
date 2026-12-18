@@ -15,7 +15,7 @@
  */
 
 import { get } from 'lodash-es';
-import type { ErrorEvent, CustomEvent } from '@coze-arch/logger';
+import type { ErrorEvent, CustomEvent } from '@newcoze-arch/logger';
 
 import { type DataNamespace } from '../constants';
 import { reporterFun } from './utils';

@@ -20,9 +20,9 @@ import {
   type User,
   type IntelligenceBasicInfo,
   type IntelligencePublishInfo,
-} from '@coze-arch/idl/intelligence_api';
-import { type ProjectFormValues } from '@coze-studio/project-entity-adapter';
-import { useIDEService, useIDEGlobalStore } from '@coze-project-ide/framework';
+} from '@newcoze-arch/idl/intelligence_api';
+import { type ProjectFormValues } from '@newcoze/project-entity-adapter';
+import { useIDEService, useIDEGlobalStore } from '@newcoze-project-ide/framework';
 
 import { ProjectInfoService } from '../plugins/create-app-plugin/project-info-service';
 

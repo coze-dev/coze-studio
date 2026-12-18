@@ -17,30 +17,30 @@
 import { type FC, useState, useRef } from 'react';
 
 import classNames from 'classnames';
-import { useGlobalVariableServiceState } from '@coze-workflow/variable';
-import { NLPromptModal } from '@coze-workflow/resources-adapter';
-import { type ExpressionEditorTreeNode } from '@coze-workflow/components';
-import { useNodeTestId } from '@coze-workflow/base';
+import { useGlobalVariableServiceState } from '@newcoze-workflow/variable';
+import { NLPromptModal } from '@newcoze-workflow/resources-adapter';
+import { type ExpressionEditorTreeNode } from '@newcoze-workflow/components';
+import { useNodeTestId } from '@newcoze-workflow/base';
 import { useEditor } from '@coze-editor/editor/react';
 import { type EditorAPI } from '@coze-editor/editor/preset-prompt';
-import { usePromptConfiguratorModal } from '@coze-common/prompt-kit-adapter/create-prompt';
-import { usePromptLibraryModal } from '@coze-common/prompt-kit';
+import { usePromptConfiguratorModal } from '@newcoze-common/prompt-kit-adapter/create-prompt';
+import { usePromptLibraryModal } from '@newcoze-common/prompt-kit';
 import {
   ContentSearchPopover,
   type ContentSearchPopoverProps,
-} from '@coze-common/editor-plugins/library-variable-insert';
+} from '@newcoze-common/editor-plugins/library-variable-insert';
 import {
   type ILibraryItem,
   LibraryBlockWidget,
-} from '@coze-common/editor-plugins/library-insert';
-import { InputSlotWidget } from '@coze-common/editor-plugins/input-slot';
+} from '@newcoze-common/editor-plugins/library-insert';
+import { InputSlotWidget } from '@newcoze-common/editor-plugins/input-slot';
 import {
   Completion,
   Validation,
   HighlightExpressionOnActive,
-} from '@coze-common/editor-plugins/expression';
-import { I18n } from '@coze-arch/i18n';
-import { useFlags } from '@coze-arch/bot-flags';
+} from '@newcoze-common/editor-plugins/expression';
+import { I18n } from '@newcoze-arch/i18n';
+import { useFlags } from '@newcoze-arch/bot-flags';
 
 import { useGlobalState } from '@/hooks';
 import { FormCard } from '@/form-extensions/components/form-card';

@@ -19,8 +19,8 @@ import { useEffect, type FC } from 'react';
 import {
   ReportMessageAction,
   type SendMessageOptions,
-} from '@coze-common/chat-core';
-import { type SendTextMessagePayload } from '@coze-common/chat-uikit-shared';
+} from '@newcoze-common/chat-core';
+import { type SendTextMessagePayload } from '@newcoze-common/chat-uikit-shared';
 
 import { EventNames } from '../../utils/event-bus/uikit-event-bus';
 import { type Message } from '../../store/types';

@@ -15,7 +15,7 @@
  */
 
 import classNames from 'classnames';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Tag, Tooltip } from '@coze-arch/coze-design';
 
 import {

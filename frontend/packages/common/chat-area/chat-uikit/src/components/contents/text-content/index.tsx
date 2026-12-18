@@ -21,13 +21,13 @@ import {
   type IOnLinkClickParams,
   type IBaseContentProps,
   type MdBoxProps,
-} from '@coze-common/chat-uikit-shared';
-import { Image } from '@coze-arch/bot-md-box-adapter/slots';
-import { type ImageOptions } from '@coze-arch/bot-md-box-adapter';
+} from '@newcoze-common/chat-uikit-shared';
+import { Image } from '@newcoze-arch/bot-md-box-adapter/slots';
+import { type ImageOptions } from '@newcoze-arch/bot-md-box-adapter';
 
-import { CozeLink } from '../../md-box-slots/link';
-import { CozeImage } from '../../md-box-slots/coze-image';
-import { LazyCozeMdBox } from '../../common/coze-md-box/lazy';
+import { NewcozeLink } from '../../md-box-slots/link';
+import { NewcozeImage } from '../../md-box-slots/newcoze-image';
+import { LazyNewcozeMdBox } from '../../common/newcoze-md-box/lazy';
 import { isText } from '../../../utils/is-text';
 import './index.less';
 
@@ -52,7 +52,7 @@ export const TextContent: FC<IMessageContentProps> = props => {
     enableAutoSizeImage,
     imageOptions,
   } = props;
-  const MdBoxLazy = LazyCozeMdBox;
+  const MdBoxLazy = LazyNewcozeMdBox;
   const contentRef = useRef<HTMLDivElement | null>(null);
   const { content } = message;
 
@@ -101,8 +101,8 @@ export const TextContent: FC<IMessageContentProps> = props => {
         }}
         {...mdBoxProps}
         slots={{
-          Image: enableAutoSizeImage ? CozeImage : Image,
-          Link: CozeLink,
+          Image: enableAutoSizeImage ? NewcozeImage : Image,
+          Link: NewcozeLink,
           ...mdBoxProps?.slots,
         }}
       ></MdBoxLazy>

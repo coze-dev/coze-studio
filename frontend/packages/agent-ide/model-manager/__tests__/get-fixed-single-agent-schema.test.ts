@@ -20,9 +20,9 @@ import {
   ModelFormVoidFieldComponent,
 } from '../src/constant/model-form-component';
 
-vi.mock('@coze-studio/bot-detail-store', () => ({}));
+vi.mock('@newcoze/bot-detail-store', () => ({}));
 
-vi.mock('@coze-arch/i18n', () => ({
+vi.mock('@newcoze-arch/i18n', () => ({
   I18n: {
     t: () => 'mockedI18n',
   },

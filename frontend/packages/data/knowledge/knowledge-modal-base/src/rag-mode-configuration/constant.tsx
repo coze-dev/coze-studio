@@ -15,14 +15,14 @@
  */
 
 import copy from 'copy-to-clipboard';
-import { BotE2e } from '@coze-data/e2e';
-import { I18n, getUnReactiveLanguage } from '@coze-arch/i18n';
-import { UITag, Toast, Tooltip, Image, Typography } from '@coze-arch/bot-semi';
-import { IconCopy } from '@coze-arch/bot-icons';
+import { BotE2e } from '@newcoze-data/e2e';
+import { I18n, getUnReactiveLanguage } from '@newcoze-arch/i18n';
+import { UITag, Toast, Tooltip, Image, Typography } from '@newcoze-arch/bot-semi';
+import { IconCopy } from '@newcoze-arch/bot-icons';
 import {
   KnowledgeShowSourceMode,
   KnowledgeNoRecallReplyMode,
-} from '@coze-arch/bot-api/playground_api';
+} from '@newcoze-arch/bot-api/playground_api';
 
 import ZhCustomizePromptPNG from '../assets/customize-prompt-zh.png';
 import EnCustomizePromptPNG from '../assets/customize-prompt-en.png';
@@ -163,7 +163,7 @@ export const getShowSourceModeOptions = (): RadioItem[] => {
           <div className={styles.space}>
             {[
               {
-                title: I18n.t('what_is_coze'),
+                title: I18n.t('what_is_newcoze'),
                 content: I18n.t('landingpage_description'),
                 guideModule: 'welcome',
               },

@@ -27,10 +27,10 @@ import (
 	"github.com/cloudwego/eino/components/embedding"
 	"github.com/volcengine/volcengine-go-sdk/service/arkruntime/model"
 
-	contract "github.com/coze-dev/coze-studio/backend/infra/embedding"
-	"github.com/coze-dev/coze-studio/backend/pkg/errorx"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/slices"
-	"github.com/coze-dev/coze-studio/backend/types/errno"
+	contract "github.com/newcoze/newcoze/backend/infra/embedding"
+	"github.com/newcoze/newcoze/backend/pkg/errorx"
+	"github.com/newcoze/newcoze/backend/pkg/lang/slices"
+	"github.com/newcoze/newcoze/backend/types/errno"
 )
 
 type EmbeddingConfig = ark.EmbeddingConfig

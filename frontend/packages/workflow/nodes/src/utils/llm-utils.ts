@@ -19,8 +19,8 @@ import {
   GenerationDiversity,
   VariableTypeDTO,
   type InputValueDTO,
-} from '@coze-workflow/base';
-import { ModelParamType, type Model } from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-workflow/base';
+import { ModelParamType, type Model } from '@newcoze-arch/bot-api/developer_api';
 
 import { DEFAULT_MODEL_TYPE } from '../constants';
 

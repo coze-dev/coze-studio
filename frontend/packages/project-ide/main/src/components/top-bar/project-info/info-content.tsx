@@ -20,12 +20,12 @@ import dayjs from 'dayjs';
 import {
   type IntelligenceBasicInfo,
   type IntelligencePublishInfo,
-} from '@coze-arch/idl/intelligence_api';
-import { I18n } from '@coze-arch/i18n';
-import { useSpace } from '@coze-arch/foundation-sdk';
+} from '@newcoze-arch/idl/intelligence_api';
+import { I18n } from '@newcoze-arch/i18n';
+import { useSpace } from '@newcoze-arch/foundation-sdk';
 import { IconCozCheckMarkCircleFillPalette } from '@coze-arch/coze-design/icons';
 import { CozAvatar, Tag } from '@coze-arch/coze-design';
-import { type User } from '@coze-arch/bot-api/intelligence_api';
+import { type User } from '@newcoze-arch/bot-api/intelligence_api';
 
 import styles from './styles.module.less';
 

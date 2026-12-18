@@ -15,7 +15,7 @@
  */
 
 import dayjs from 'dayjs';
-import { I18n, type I18nKeysNoOptionsType } from '@coze-arch/i18n';
+import { I18n, type I18nKeysNoOptionsType } from '@newcoze-arch/i18n';
 
 export const disabledDate = (date?: Date) => {
   const today = dayjs().startOf('day'); // Start time of the day

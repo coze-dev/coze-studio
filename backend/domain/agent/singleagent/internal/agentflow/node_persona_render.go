@@ -23,7 +23,7 @@ import (
 	"github.com/cloudwego/eino/components/prompt"
 	"github.com/cloudwego/eino/schema"
 
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/maps"
+	"github.com/newcoze/newcoze/backend/pkg/lang/maps"
 )
 
 type personaRender struct {

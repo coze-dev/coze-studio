@@ -1,10 +1,10 @@
-# @coze-studio/bot-audit-base
+# @newcoze/bot-audit-base
 
 > Audit base package for bot content validation and error handling
 
 ## Project Overview
 
-This package provides foundational components and interfaces for bot content auditing within the Coze Studio platform. It includes UI components for displaying audit error messages and TypeScript interfaces for audit functionality integration.
+This package provides foundational components and interfaces for bot content auditing within the Newcoze platform. It includes UI components for displaying audit error messages and TypeScript interfaces for audit functionality integration.
 
 ## Features
 
@@ -22,7 +22,7 @@ Add this package to your `package.json` dependencies and set it to `workspace:*`
 ```json
 {
   "dependencies": {
-    "@coze-studio/bot-audit-base": "workspace:*"
+    "@newcoze/bot-audit-base": "workspace:*"
   }
 }
 ```
@@ -37,7 +37,7 @@ rush update
 #### Using the AuditErrorMessage Component
 
 ```tsx
-import { AuditErrorMessage } from '@coze-studio/bot-audit-base';
+import { AuditErrorMessage } from '@newcoze/bot-audit-base';
 
 function MyComponent() {
   return (
@@ -51,7 +51,7 @@ function MyComponent() {
 #### Implementing Audit Functionality
 
 ```tsx
-import type { UseBotInfoAuditorHook, BotInfoAuditFunc } from '@coze-studio/bot-audit-base';
+import type { UseBotInfoAuditorHook, BotInfoAuditFunc } from '@newcoze/bot-audit-base';
 
 // Example hook implementation
 const useBotAuditor: UseBotInfoAuditorHook = () => {
@@ -123,8 +123,8 @@ src/
 ## Dependencies
 
 This package depends on:
-- `@coze-arch/bot-api` - Bot API types and interfaces
-- `@coze-arch/i18n` - Internationalization utilities
+- `@newcoze-arch/bot-api` - Bot API types and interfaces
+- `@newcoze-arch/i18n` - Internationalization utilities
 - `classnames` - CSS class utility
 
 ## License

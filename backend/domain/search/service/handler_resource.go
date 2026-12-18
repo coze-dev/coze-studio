@@ -21,12 +21,12 @@ import (
 
 	"github.com/bytedance/sonic"
 
-	"github.com/coze-dev/coze-studio/backend/domain/search/entity"
-	"github.com/coze-dev/coze-studio/backend/infra/eventbus"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/domain/search/entity"
+	"github.com/newcoze/newcoze/backend/infra/eventbus"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
 )
 
-const resourceIndexName = "coze_resource"
+const resourceIndexName = "newcoze_resource"
 
 type resourceHandlerImpl struct{}
 

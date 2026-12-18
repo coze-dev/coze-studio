@@ -1,4 +1,4 @@
-# @coze-agent-ide/chat-answer-action
+# @newcoze-agent-ide/chat-answer-action
 
 > Project template for react component with storybook.
 

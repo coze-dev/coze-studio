@@ -16,7 +16,7 @@
 
 import React, { type ReactElement, type ReactNode } from 'react';
 
-import { type AgentSkillKey } from '@coze-agent-ide/tool-config';
+import { type AgentSkillKey } from '@newcoze-agent-ide/tool-config';
 
 export function hasValidAgentSkillKey(
   child: ReactNode,

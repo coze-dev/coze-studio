@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { getMinMax } from '@coze-common/chat-area-utils';
+import { getMinMax } from '@newcoze-common/chat-area-utils';
 
 import type { Message } from '../../types';
 import { type MessageIndexRange } from '../../messages';

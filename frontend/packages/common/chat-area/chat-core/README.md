@@ -1,10 +1,10 @@
-# @coze-common/chat-core
+# @newcoze-common/chat-core
 
 bot chat core js
 
 ## Overview
 
-This package is part of the Coze Studio monorepo and provides utilities functionality. It includes manager, plugin, api and more.
+This package is part of the Newcoze monorepo and provides utilities functionality. It includes manager, plugin, api and more.
 
 ## Getting Started
 
@@ -15,7 +15,7 @@ Add this package to your `package.json`:
 ```json
 {
   "dependencies": {
-    "@coze-common/chat-core": "workspace:*"
+    "@newcoze-common/chat-core": "workspace:*"
   }
 }
 ```
@@ -29,7 +29,7 @@ rush update
 ### Usage
 
 ```typescript
-import { /* exported functions/components */ } from '@coze-common/chat-core';
+import { /* exported functions/components */ } from '@newcoze-common/chat-core';
 
 // Example usage
 // TODO: Add specific usage examples
@@ -111,7 +111,7 @@ This package is built with:
 
 ## Contributing
 
-This package is part of the Coze Studio monorepo. Please follow the monorepo contribution guidelines.
+This package is part of the Newcoze monorepo. Please follow the monorepo contribution guidelines.
 
 ## License
 

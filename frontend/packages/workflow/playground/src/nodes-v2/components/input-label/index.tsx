@@ -17,7 +17,7 @@
 import { type ReactNode, type CSSProperties } from 'react';
 
 import classNames from 'classnames';
-import { IconInfo } from '@coze-arch/bot-icons';
+import { IconInfo } from '@newcoze-arch/bot-icons';
 
 import AutoSizeTooltip from '@/ui-components/auto-size-tooltip';
 

@@ -33,7 +33,7 @@ export enum AppType {
   /** 不区分应用类型 */
   All = 0,
   PSM = 1,
-  CozeBot = 2,
+  NewcozeBot = 2,
   PTaaS = 3,
   Model = 4,
   FornaxSaas = 5,
@@ -145,8 +145,8 @@ export interface InsightIndicatorFilter {
   app_type: AppType;
   /** psm列表 */
   psm?: Array<string>;
-  /** coze bot id列表 */
-  coze_bot_id?: Array<string>;
+  /** newcoze bot id列表 */
+  newcoze_bot_id?: Array<string>;
   /** prompt key+version列表，version为空代表不过滤version */
   prompt_key_version?: Array<PromptKeyVersion>;
   /** 是不是评测流量，false:不是评测流量，true:是评测流量，不填:不区分评测流量 */

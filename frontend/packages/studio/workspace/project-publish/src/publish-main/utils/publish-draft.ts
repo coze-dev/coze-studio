@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type ConnectorPublishConfig } from '@coze-arch/idl/intelligence_api';
-import { typeSafeJSONParse } from '@coze-arch/bot-utils';
+import { type ConnectorPublishConfig } from '@newcoze-arch/idl/intelligence_api';
+import { typeSafeJSONParse } from '@newcoze-arch/bot-utils';
 
 export const PUBLISH_DRAFT_KEY = 'coz_project_publish_draft';
 

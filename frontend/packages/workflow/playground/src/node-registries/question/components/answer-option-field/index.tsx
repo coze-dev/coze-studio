@@ -18,9 +18,9 @@ import React, { useMemo, useState } from 'react';
 
 import update from 'immutability-helper';
 import classNames from 'classnames';
-import { ViewVariableType } from '@coze-workflow/variable';
-import { useNodeTestId } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+import { ViewVariableType } from '@newcoze-workflow/variable';
+import { useNodeTestId } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 import { Tooltip } from '@coze-arch/coze-design';
 
 import { ValueExpressionInputField } from '@/node-registries/common/fields';

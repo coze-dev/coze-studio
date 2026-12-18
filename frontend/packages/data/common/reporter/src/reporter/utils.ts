@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { reporter, type CustomEvent, type ErrorEvent } from '@coze-arch/logger';
+import { reporter, type CustomEvent, type ErrorEvent } from '@newcoze-arch/logger';
 
 import { type DataNamespace } from '../constants';
 export const reporterFun = <EventEnum extends string>(

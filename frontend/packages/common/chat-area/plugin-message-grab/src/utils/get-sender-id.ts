@@ -17,7 +17,7 @@
 import {
   type ChatAreaPluginContext,
   type PluginMode,
-} from '@coze-common/chat-area';
+} from '@newcoze-common/chat-area';
 
 export const getSenderId = ({
   messageId,

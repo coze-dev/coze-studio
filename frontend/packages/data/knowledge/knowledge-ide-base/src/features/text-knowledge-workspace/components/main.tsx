@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 
 /* eslint-disable complexity */
 import { type ReactNode, useRef } from 'react';
@@ -24,18 +24,18 @@ import {
   useDataNavigate,
   useKnowledgeParams,
   useKnowledgeStore,
-} from '@coze-data/knowledge-stores';
+} from '@newcoze-data/knowledge-stores';
 import {
   OptType,
   UnitType,
-} from '@coze-data/knowledge-resource-processor-core';
-import { SegmentMenu } from '@coze-data/knowledge-common-components';
+} from '@newcoze-data/knowledge-resource-processor-core';
+import { SegmentMenu } from '@newcoze-data/knowledge-common-components';
 import { Spin } from '@coze-arch/coze-design';
 import {
   ChunkType,
   DocumentSource,
   type DocumentInfo,
-} from '@coze-arch/bot-api/knowledge';
+} from '@newcoze-arch/bot-api/knowledge';
 
 import { type ProgressMap } from '@/types';
 

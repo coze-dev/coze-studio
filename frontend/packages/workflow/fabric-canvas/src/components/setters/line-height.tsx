@@ -17,7 +17,7 @@
 import { type FC, useCallback, useMemo } from 'react';
 
 import { clamp } from 'lodash-es';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozFontHeight } from '@coze-arch/coze-design/icons';
 import { Select, Tooltip, type SelectProps } from '@coze-arch/coze-design';
 

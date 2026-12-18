@@ -14,6 +14,6 @@
  * limitations under the License.
  */
 
-import '@coze-arch/bot-typings';
-import '@coze-arch/bot-env/typings';
+import '@newcoze-arch/bot-typings';
+import '@newcoze-arch/bot-env/typings';
 export { usePromptLibraryModal } from './prompt-library';

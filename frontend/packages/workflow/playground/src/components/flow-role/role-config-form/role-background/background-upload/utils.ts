@@ -19,15 +19,15 @@ import { type RefObject } from 'react';
 
 import { floor, pick } from 'lodash-es';
 import ColorThiefModule from 'colorthief';
-import { MODE_CONFIG } from '@coze-common/chat-uikit';
-import { I18n } from '@coze-arch/i18n';
+import { MODE_CONFIG } from '@newcoze-common/chat-uikit';
+import { I18n } from '@newcoze-arch/i18n';
 import { Toast } from '@coze-arch/coze-design';
-import { CustomError } from '@coze-arch/bot-error';
-import { type BackgroundImageInfo } from '@coze-arch/bot-api/workflow_api';
+import { CustomError } from '@newcoze-arch/bot-error';
+import { type BackgroundImageInfo } from '@newcoze-arch/bot-api/workflow_api';
 import {
   type CanvasPosition,
   type GradientPosition,
-} from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-api/developer_api';
 
 // colorthief@2.7.0 points `types` at the Node entry (named exports), while bundlers
 // resolve the browser build whose default export is the ColorThief class.

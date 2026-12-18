@@ -15,7 +15,7 @@
  */
 
 import { isNumber, isString, mapValues, omitBy, isNil } from 'lodash-es';
-import type { SlardarInstance } from '@coze-studio/slardar-interface';
+import type { SlardarInstance } from '@newcoze/slardar-interface';
 
 import {
   type CommonLogOptions,

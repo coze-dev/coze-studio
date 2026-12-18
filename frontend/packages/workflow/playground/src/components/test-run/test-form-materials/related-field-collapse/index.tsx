@@ -19,15 +19,15 @@
 import { useMemo } from 'react';
 
 import { useService } from '@flowgram-adapter/free-layout-editor';
-import { GlobalVariableService } from '@coze-workflow/variable';
+import { GlobalVariableService } from '@newcoze-workflow/variable';
 import {
   FormBaseGroupCollapse,
   useCurrentFieldState,
   FormBaseFieldItem,
   TestFormFieldName,
-} from '@coze-workflow/test-run-next';
-import { I18n } from '@coze-arch/i18n';
-import { IntelligenceType } from '@coze-arch/bot-api/intelligence_api';
+} from '@newcoze-workflow/test-run-next';
+import { I18n } from '@newcoze-arch/i18n';
+import { IntelligenceType } from '@newcoze-arch/bot-api/intelligence_api';
 
 import { useGlobalState } from '@/hooks';
 

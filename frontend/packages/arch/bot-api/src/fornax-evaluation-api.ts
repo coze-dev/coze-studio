@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import EvaluationApiService from '@coze-arch/idl/evaluation_api';
+import EvaluationApiService from '@newcoze-arch/idl/evaluation_api';
 
 import { axiosInstance, type BotAPIRequestConfig } from './axios';
 

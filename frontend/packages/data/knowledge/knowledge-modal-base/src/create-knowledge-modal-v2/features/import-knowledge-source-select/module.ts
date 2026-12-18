@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type UnitType } from '@coze-data/knowledge-resource-processor-core';
-import { type FormatType } from '@coze-arch/bot-api/knowledge';
+import { type UnitType } from '@newcoze-data/knowledge-resource-processor-core';
+import { type FormatType } from '@newcoze-arch/bot-api/knowledge';
 
 export interface ImportKnowledgeSourceSelectModuleProps {
   formatType: FormatType;

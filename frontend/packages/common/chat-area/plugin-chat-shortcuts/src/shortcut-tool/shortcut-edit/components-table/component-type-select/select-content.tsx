@@ -24,10 +24,10 @@ import {
   type FC,
 } from 'react';
 
-import { SortableList } from '@coze-studio/components/sortable-list';
-import { type TItemRender } from '@coze-studio/components';
-import { I18n } from '@coze-arch/i18n';
-import { type CommonFieldProps } from '@coze-arch/bot-semi/Form';
+import { SortableList } from '@newcoze/components/sortable-list';
+import { type TItemRender } from '@newcoze/components';
+import { I18n } from '@newcoze-arch/i18n';
+import { type CommonFieldProps } from '@newcoze-arch/bot-semi/Form';
 import {
   IconButton,
   Tooltip,
@@ -36,12 +36,12 @@ import {
   useFieldApi,
   useFieldState,
   withField,
-} from '@coze-arch/bot-semi';
+} from '@newcoze-arch/bot-semi';
 import {
   IconAdd,
   IconShortcutDisorder,
   IconShortcutTrash,
-} from '@coze-arch/bot-icons';
+} from '@newcoze-arch/bot-icons';
 
 import { shortid } from '../../../../utils/uuid';
 

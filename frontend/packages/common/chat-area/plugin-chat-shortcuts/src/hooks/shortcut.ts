@@ -15,21 +15,21 @@
  */
 
 import { cloneDeep, merge } from 'lodash-es';
-import websocketManager from '@coze-common/websocket-manager-adapter';
+import websocketManager from '@newcoze-common/websocket-manager-adapter';
 import {
   getFileInfo,
   type TextAndFileMixMessageProps,
-} from '@coze-common/chat-core';
+} from '@newcoze-common/chat-core';
 import {
   ContentType,
   type SendMessageOptions,
   useSendMultimodalMessage,
   useSendTextMessage,
-} from '@coze-common/chat-area';
-import { type PartialRequired } from '@coze-arch/bot-typings/common';
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
-import { ToolType } from '@coze-arch/bot-api/playground_api';
-import type { ShortCutCommand } from '@coze-agent-ide/tool-config';
+} from '@newcoze-common/chat-area';
+import { type PartialRequired } from '@newcoze-arch/bot-typings/common';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
+import { ToolType } from '@newcoze-arch/bot-api/playground_api';
+import type { ShortCutCommand } from '@newcoze-agent-ide/tool-config';
 
 import { getQueryFromTemplate } from '../utils/shortcut-query';
 import { enableSendTypePanelHideTemplate } from '../shortcut-tool/shortcut-edit/method';

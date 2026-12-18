@@ -14,10 +14,10 @@
  * limitations under the License.
  */
 
-import { Typography, UIIconButton } from '@coze-arch/bot-semi';
-import { IconArrowLeft } from '@coze-arch/bot-icons';
-import { LoadingButton } from '@coze-common/loading-button';
-import { I18n } from '@coze-arch/i18n';
+import { Typography, UIIconButton } from '@newcoze-arch/bot-semi';
+import { IconArrowLeft } from '@newcoze-arch/bot-icons';
+import { LoadingButton } from '@newcoze-common/loading-button';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { useMerge } from '../use-merge';
 

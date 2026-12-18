@@ -28,12 +28,12 @@ import {
   type InputNativeCallbacks,
   type InputController,
   type InputState,
-} from '@coze-common/chat-uikit-shared';
-import { useImperativeLayoutEffect } from '@coze-common/chat-hooks';
+} from '@newcoze-common/chat-uikit-shared';
+import { useImperativeLayoutEffect } from '@newcoze-common/chat-hooks';
 
 type KeyboardGeneralEvent = KeyboardEvent<HTMLElement>;
 
-// eslint-disable-next-line max-lines-per-function, @coze-arch/max-line-per-function -- x.x
+// eslint-disable-next-line max-lines-per-function, @newcoze-arch/max-line-per-function -- x.x
 export const useTextSend = ({
   onSubmit,
   defaultValue = '',

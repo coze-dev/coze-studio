@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { InputForm as InputFormCore } from '@coze-workflow/test-run/input';
-import { EventType } from '@coze-arch/bot-api/workflow_api';
+import { InputForm as InputFormCore } from '@newcoze-workflow/test-run/input';
+import { EventType } from '@newcoze-arch/bot-api/workflow_api';
 
 import { useExecStateEntity, useGlobalState } from '@/hooks';
 

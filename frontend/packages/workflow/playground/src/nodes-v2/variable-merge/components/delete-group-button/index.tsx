@@ -16,7 +16,7 @@
 
 import React, { type FC } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozMinus } from '@coze-arch/coze-design/icons';
 import { IconButton } from '@coze-arch/coze-design';
 import { type FieldArrayRenderProps } from '@flowgram-adapter/free-layout-editor';

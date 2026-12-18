@@ -34,8 +34,8 @@ import {
   IconSpanBMConnector,
   IconSpanBMParallel,
   IconSpanBMBatch,
-} from '@coze-arch/bot-icons';
-import { SpanStatus, SpanCategory } from '@coze-arch/bot-api/ob_query_api';
+} from '@newcoze-arch/bot-icons';
+import { SpanStatus, SpanCategory } from '@newcoze-arch/bot-api/ob_query_api';
 
 import { type LineStyle } from '../tree';
 import { type TraceTreeProps } from './typing';

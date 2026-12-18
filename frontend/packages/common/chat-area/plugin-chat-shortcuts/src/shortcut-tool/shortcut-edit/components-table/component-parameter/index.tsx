@@ -16,11 +16,11 @@
 
 import React, { type FC } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Tooltip } from '@coze-arch/coze-design';
-import { Typography } from '@coze-arch/bot-semi';
-import { IconInfo } from '@coze-arch/bot-icons';
-import { type ToolInfo } from '@coze-arch/bot-api/playground_api';
+import { Typography } from '@newcoze-arch/bot-semi';
+import { IconInfo } from '@newcoze-arch/bot-icons';
+import { type ToolInfo } from '@newcoze-arch/bot-api/playground_api';
 
 const { Text } = Typography;
 
@@ -68,7 +68,7 @@ export const ComponentParameter: FC<ComponentParameterProps> = ({
                 </span>
               )}
             </div>
-            <span className="mt-[3px] coze-fg-primary text-sm">
+            <span className="mt-[3px] newcoze-fg-primary text-sm">
               {desc || '-'}
             </span>
           </div>

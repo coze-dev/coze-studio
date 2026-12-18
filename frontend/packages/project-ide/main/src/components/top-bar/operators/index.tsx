@@ -17,24 +17,24 @@
 import { useNavigate } from 'react-router-dom';
 import React, { type PropsWithChildren, useCallback } from 'react';
 
-import { PublishButton } from '@coze-studio/project-publish';
+import { PublishButton } from '@newcoze/project-publish';
 import {
   useCopyProjectModal,
   useDeleteIntelligence,
-} from '@coze-studio/project-entity-adapter';
-import { CollapsibleIconButtonGroup } from '@coze-studio/components/collapsible-icon-button';
-import { LeftContentButtons } from '@coze-project-ide/ui-adapter';
+} from '@newcoze/project-entity-adapter';
+import { CollapsibleIconButtonGroup } from '@newcoze/components/collapsible-icon-button';
+import { LeftContentButtons } from '@newcoze-project-ide/ui-adapter';
 import {
   useProjectId,
   useSpaceId,
   useCommitVersion,
-} from '@coze-project-ide/framework';
+} from '@newcoze-project-ide/framework';
 import {
   useProjectAuth,
   EProjectPermission,
   useProjectRole,
-} from '@coze-common/auth';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-common/auth';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozEye, IconCozMore } from '@coze-arch/coze-design/icons';
 import {
   Button,

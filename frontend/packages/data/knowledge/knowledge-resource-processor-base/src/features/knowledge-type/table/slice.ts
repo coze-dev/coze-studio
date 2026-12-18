@@ -19,8 +19,8 @@ import {
   CreateUnitStatus,
   type ProgressItem,
   type UnitItem,
-} from '@coze-data/knowledge-resource-processor-core';
-import { type DocumentInfo } from '@coze-arch/bot-api/knowledge';
+} from '@newcoze-data/knowledge-resource-processor-core';
+import { type DocumentInfo } from '@newcoze-arch/bot-api/knowledge';
 
 import type { SemanticValidate, TableInfo, TableSettings } from '@/types';
 import { TableStatus, DEFAULT_TABLE_SETTINGS_FROM_ONE } from '@/constants';

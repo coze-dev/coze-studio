@@ -40,7 +40,7 @@ export enum ApiAppEventStatus {
 
 export enum APISource {
   OpenAPI = 1,
-  Coze = 2,
+  Newcoze = 2,
 }
 
 export enum AppType {
@@ -53,7 +53,7 @@ export enum ConnectorApiAppStatus {
   Configured = 2,
 }
 
-export enum CozeVersion {
+export enum NewcozeVersion {
   Inhouse = 1,
   Release = 2,
   Ppe = 3,
@@ -136,7 +136,7 @@ export enum RateLimitEntityType {
   Global = 1,
   /** 给 RateLimitType=2(Base) 用的，entity type 有三种 free/professional/enterprise */
   BenefitLevel = 2,
-  CozeUID = 3,
+  NewcozeUID = 3,
   EnterpriseID = 4,
   /** 目前仅 chat 接口可以 */
   SpaceID = 5,
@@ -468,7 +468,7 @@ export interface GetPermissionListReq {
   /** 可以用id来精准匹配 */
   permission_id_list?: Array<string>;
   /** 可以选择传入 "release" "inhouse" 来选择版本 */
-  version?: CozeVersion;
+  version?: NewcozeVersion;
   permission_type?: PermissionType;
   /** 完整 permission key 匹配. 格式 Bog::chat，并同时会把分组节点查询出来。 key_list 用于 v1 版本查询 */
   full_key_list?: Array<string>;
@@ -482,7 +482,7 @@ export interface GetPermissionListReqV2 {
   /** 可以用id来精准匹配 */
   permission_id_list?: Array<string>;
   /** 可以选择传入 "release" "inhouse" 来选择版本 */
-  version?: CozeVersion;
+  version?: NewcozeVersion;
   permission_type?: PermissionType;
   Base?: base.Base;
 }
@@ -519,7 +519,7 @@ export interface GetPlaygroundApiInfoReq {
 }
 
 export interface GetPlaygroundApiInfoResp {
-  /** eg. https://api.coze.cn/v1/bot/create */
+  /** eg. https://api.newcoze.com/v1/bot/create */
   url: string;
   /** eg. /v1/bot/create */
   path: string;
@@ -595,8 +595,8 @@ export interface GetRateLimitResp {
 export interface GetSubscribedApiAppListReq {
   event_type: string;
   /** 以下三选一
-coze 账户 ID */
-  coze_account_id?: Int64;
+newcoze 账户 ID */
+  newcoze_account_id?: Int64;
   /** 渠道 ID */
   connector_id?: Int64;
   /** 火山账户 id */

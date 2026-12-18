@@ -17,8 +17,8 @@
 package model
 
 import (
-	publishAPI "github.com/coze-dev/coze-studio/backend/api/model/app/intelligence/publish"
-	"github.com/coze-dev/coze-studio/backend/types/consts"
+	publishAPI "github.com/newcoze/newcoze/backend/api/model/app/intelligence/publish"
+	"github.com/newcoze/newcoze/backend/types/consts"
 )
 
 var ConnectorIDWhiteList = []int64{

@@ -38,14 +38,14 @@ export {
 export {
   useStateWithLocalCache,
   MessageBoxTheme,
-} from '@coze-common/chat-uikit';
+} from '@newcoze-common/chat-uikit';
 export {
   CURSOR_TO_LOAD_LATEST_MESSAGE,
   CURSOR_TO_LOAD_LAST_READ_MESSAGE,
 } from './constants/message';
 
 export { ComponentTypesMap } from './components/types';
-export { ContentType, Scene } from '@coze-common/chat-core';
+export { ContentType, Scene } from '@newcoze-common/chat-core';
 export { useChatArea } from './hooks/context/use-chat-area';
 export { ContextDivider } from './components/context-divider';
 export { type ChatAreaCustomComponents } from './context/chat-area-custom-component-context';
@@ -123,9 +123,9 @@ export { usePreference } from './context/preference';
 export { useClearContext } from './hooks/messages/use-clear-context';
 export { useClearHistory } from './hooks/messages/use-clear-history';
 
-export { MessageBox as UIKitMessageBox } from '@coze-common/chat-uikit';
-export { SuggestionItem as UIKitSuggestionItem } from '@coze-common/chat-uikit';
-export { UIKitCustomComponentsMap } from '@coze-common/chat-uikit';
+export { MessageBox as UIKitMessageBox } from '@newcoze-common/chat-uikit';
+export { SuggestionItem as UIKitSuggestionItem } from '@newcoze-common/chat-uikit';
+export { UIKitCustomComponentsMap } from '@newcoze-common/chat-uikit';
 export {
   type BotInfoUpdate,
   type UpdateBotInfoByImmer,
@@ -284,7 +284,7 @@ export {
  */
 export { useLatestSectionId } from './hooks/public/use-latest-section-id';
 export { PluginAsyncQuote } from './components/plugin-async-quote';
-export { type InsertedElementItem } from '@coze-arch/bot-md-box-adapter';
+export { type InsertedElementItem } from '@newcoze-arch/bot-md-box-adapter';
 
 export { MessageListFloatSlot } from './plugin/types/plugin-component/content-box';
 export { proxyFreeze } from './utils/proxy-freeze';
@@ -298,8 +298,8 @@ export {
   type SendMessageOptions,
   messageSource,
   MessageSource,
-} from '@coze-common/chat-core';
+} from '@newcoze-common/chat-core';
 export { type OnboardingSelectChangeCallback } from './context/chat-area-context/chat-area-callback';
 export { ChatInputArea } from './components/chat-input';
-export { type ChatMessage } from '@coze-arch/bot-api/developer_api';
+export { type ChatMessage } from '@newcoze-arch/bot-api/developer_api';
 export { useBuiltinButtonStatus } from './hooks/uikit/use-builtin-button-status';

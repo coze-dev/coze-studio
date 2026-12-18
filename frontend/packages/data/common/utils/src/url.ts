@@ -24,7 +24,7 @@ export function isValidUrl(url: string): boolean {
       // cp-disable-next-line
       (url.indexOf('https://') !== -1 || url.indexOf('http://') !== -1)
     );
-    // eslint-disable-next-line @coze-arch/use-error-in-catch -- no need to throw error according to function function
+    // eslint-disable-next-line @newcoze-arch/use-error-in-catch -- no need to throw error according to function function
   } catch {
     return false;
   }

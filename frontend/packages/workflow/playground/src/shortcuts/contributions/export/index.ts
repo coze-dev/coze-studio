@@ -23,7 +23,7 @@ import {
 import type {
   WorkflowShortcutsContribution,
   WorkflowShortcutsRegistry,
-} from '@coze-workflow/render';
+} from '@newcoze-workflow/render';
 
 import { WorkflowGlobalStateEntity } from '@/typing';
 import { type WorkflowExportData } from '@/shortcuts/type';
@@ -75,7 +75,7 @@ export class WorkflowExportShortcutsContribution
     );
   }
   private get filename(): string {
-    return `coze-workflow-${this.globalState.workflowId}.flow`;
+    return `newcoze-workflow-${this.globalState.workflowId}.flow`;
   }
   private download(params: {
     data: WorkflowExportData;

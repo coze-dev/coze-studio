@@ -16,7 +16,7 @@
 
 import { createContext, useContext } from 'react';
 
-import { type ComponentTypesMap } from '@coze-common/chat-area';
+import { type ComponentTypesMap } from '@newcoze-common/chat-area';
 
 export const BotDebugChatAreaComponentContext = createContext<
   Partial<ComponentTypesMap>

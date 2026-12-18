@@ -17,10 +17,10 @@
 import { useEffect } from 'react';
 
 import { useRequest } from 'ahooks';
-import { I18n } from '@coze-arch/i18n';
-import { CustomError } from '@coze-arch/bot-error';
-import { type project_memory as ProjectMemory } from '@coze-arch/bot-api/memory';
-import { MemoryApi } from '@coze-arch/bot-api';
+import { I18n } from '@newcoze-arch/i18n';
+import { CustomError } from '@newcoze-arch/bot-error';
+import { type project_memory as ProjectMemory } from '@newcoze-arch/bot-api/memory';
+import { MemoryApi } from '@newcoze-arch/bot-api';
 import { Toast } from '@coze-arch/coze-design';
 
 import { useVariableGroupsStore } from '../../store';

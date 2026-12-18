@@ -19,21 +19,21 @@ import {
   ContentType,
   type RequestManagerOptions,
   type ParsedEvent,
-} from '@coze-common/chat-core';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-common/chat-core';
+import { I18n } from '@newcoze-arch/i18n';
 import { Toast } from '@coze-arch/coze-design';
-import { safeJSONParse } from '@coze-arch/bot-utils';
+import { safeJSONParse } from '@newcoze-arch/bot-utils';
 import { type CreateChatData, type ChatV3Message } from '@coze/api';
 
 import { catchParse } from '@/util';
 import { type OpenUserInfo } from '@/types/user';
 
-import { messageConverterToCoze } from './message-convert-to-coze';
+import { messageConverterToNewcoze } from './message-convert-to-newcoze';
 
 type MessageParserFunc = ReturnType<
   Required<Required<RequestManagerOptions>['hooks']>['onGetMessageStreamParser']
 >;
-// 消息解析，主要用于从服务端获取到消息后，解析成coze能适配的数据结构
+// 消息解析，主要用于从服务端获取到消息后，解析成newcoze能适配的数据结构
 enum ChunkEvent {
   ERROR = 'error',
   DONE = 'done',
@@ -134,7 +134,7 @@ export class MessageParser {
       !dataValue.chat_id || dataValue.chat_id === '0' ? '' : dataValue.chat_id;
     dataValue.id = !dataValue.id || dataValue.id === '0' ? '' : dataValue.id;
 
-    const message = messageConverterToCoze.convertMessage(
+    const message = messageConverterToNewcoze.convertMessage(
       dataValue,
       this.botId,
     );
@@ -186,8 +186,8 @@ export class MessageParser {
           extra_info: {
             local_message_id: this.localMessageId,
             chatflow_execute_id: dataValue?.execute_id,
-            coze_api_message_id: messageId,
-            coze_api_chat_id: chatId,
+            newcoze_api_message_id: messageId,
+            newcoze_api_chat_id: chatId,
           },
           message_id: replyId,
           reply_id: replyId,

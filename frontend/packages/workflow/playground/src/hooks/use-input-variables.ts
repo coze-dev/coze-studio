@@ -17,12 +17,12 @@
 import { useState } from 'react';
 
 import { useThrottleEffect } from 'ahooks';
-import { ExpressionEditorTreeHelper } from '@coze-workflow/components';
+import { ExpressionEditorTreeHelper } from '@newcoze-workflow/components';
 import {
   type InputVariable,
   useWorkflowNode,
   type ViewVariableType,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import { useNodeAvailableVariablesWithNode } from '../form-extensions/hooks';
 

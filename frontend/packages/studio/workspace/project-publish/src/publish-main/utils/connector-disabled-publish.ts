@@ -18,7 +18,7 @@ import {
   type PublishConnectorInfo,
   ConnectorBindType,
   ConnectorConfigStatus,
-} from '@coze-arch/idl/intelligence_api';
+} from '@newcoze-arch/idl/intelligence_api';
 
 // Unconfigured/Authorized Scenario
 export const getConnectorNotConfigured = (

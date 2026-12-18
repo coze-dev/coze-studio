@@ -17,7 +17,7 @@
 import { useNavigate, type NavigateOptions } from 'react-router-dom';
 import { useCallback } from 'react';
 
-import { URI } from '@coze-project-ide/client';
+import { URI } from '@newcoze-project-ide/client';
 
 import { addPreservedSearchParams } from '../utils';
 import { URI_SCHEME, UI_BUILDER_URI } from '../constants';

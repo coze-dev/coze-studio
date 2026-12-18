@@ -54,9 +54,9 @@ export {
   Command,
   WindowService,
   type CustomTitleType,
-} from '@coze-project-ide/client';
+} from '@newcoze-project-ide/client';
 
-export { useCommitVersion } from '@coze-project-ide/base-adapter';
+export { useCommitVersion } from '@newcoze-project-ide/base-adapter';
 
 export {
   useCurrentWidgetContext,

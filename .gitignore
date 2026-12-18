@@ -61,3 +61,4 @@ values-dev.yaml
 *.tsbuildinfo
 .trae/*
 .workbuddy/
+*.miora

@@ -16,7 +16,7 @@
 
 import { type FC, type PropsWithChildren } from 'react';
 
-import { ToolbarButton } from '@coze-common/md-editor-adapter';
+import { ToolbarButton } from '@newcoze-common/md-editor-adapter';
 
 const PLUGIN_KEY = 'insertTemplate';
 

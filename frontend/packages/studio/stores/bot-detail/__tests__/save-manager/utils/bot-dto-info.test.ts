@@ -15,7 +15,7 @@
  */
 
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
-import { BotMode } from '@coze-arch/bot-api/developer_api';
+import { BotMode } from '@newcoze-arch/bot-api/developer_api';
 
 import { useQueryCollectStore } from '../../../src/store/query-collect';
 import { usePersonaStore } from '../../../src/store/persona';
@@ -26,7 +26,7 @@ import { useBotInfoStore } from '../../../src/store/bot-info';
 import { getBotDetailDtoInfo } from '../../../src/save-manager/utils/bot-dto-info';
 
 // simulated dependency
-vi.mock('@coze-arch/report-events', () => ({
+vi.mock('@newcoze-arch/report-events', () => ({
   REPORT_EVENTS: {
     botDebugSaveAll: 'botDebugSaveAll',
   },

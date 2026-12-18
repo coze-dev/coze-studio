@@ -19,7 +19,7 @@ import {
   PluginName,
   useWriteablePlugin,
   type CustomTextMessageInnerTopSlot,
-} from '@coze-common/chat-area';
+} from '@newcoze-common/chat-area';
 
 import { QuoteNode } from '../quote-node';
 import { type GrabPluginBizContext } from '../../types/plugin-biz-context';

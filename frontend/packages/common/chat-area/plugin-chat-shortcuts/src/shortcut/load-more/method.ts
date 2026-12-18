@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type ShortCutCommand } from '@coze-agent-ide/tool-config';
+import { type ShortCutCommand } from '@newcoze-agent-ide/tool-config';
 
 export const shortcutIconAndNameVisibleControl = (
   shortcut: ShortCutCommand,

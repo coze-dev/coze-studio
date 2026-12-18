@@ -24,10 +24,10 @@ import {
   PptIcon,
   DocxIcon as DocIcon,
   XlsxIcon as TableIcon,
-} from '@coze-common/chat-uikit';
-import { FILE_TYPE_CONFIG, FileTypeEnum } from '@coze-common/chat-core';
-import { I18n } from '@coze-arch/i18n';
-import { InputType, shortcut_command } from '@coze-arch/bot-api/playground_api';
+} from '@newcoze-common/chat-uikit';
+import { FILE_TYPE_CONFIG, FileTypeEnum } from '@newcoze-common/chat-core';
+import { I18n } from '@newcoze-arch/i18n';
+import { InputType, shortcut_command } from '@newcoze-arch/bot-api/playground_api';
 
 export type UploadItemType =
   | InputType.UploadImage

@@ -18,11 +18,11 @@ import {
   useIDENavigate,
   getURIByResource,
   useProjectIDEServices,
-} from '@coze-project-ide/framework';
-import { usePrimarySidebarStore } from '@coze-project-ide/biz-components';
-import { I18n } from '@coze-arch/i18n';
-import { WorkflowMode } from '@coze-arch/bot-api/workflow_api';
-import { workflowApi } from '@coze-arch/bot-api';
+} from '@newcoze-project-ide/framework';
+import { usePrimarySidebarStore } from '@newcoze-project-ide/biz-components';
+import { I18n } from '@newcoze-arch/i18n';
+import { WorkflowMode } from '@newcoze-arch/bot-api/workflow_api';
+import { workflowApi } from '@newcoze-arch/bot-api';
 import { Toast } from '@coze-arch/coze-design';
 export const useChangeFlowMode = () => {
   const refetch = usePrimarySidebarStore(state => state.refetch);

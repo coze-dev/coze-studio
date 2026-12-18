@@ -23,12 +23,12 @@ import (
 	einoCompose "github.com/cloudwego/eino/compose"
 	"github.com/cloudwego/eino/schema"
 
-	workflowModel "github.com/coze-dev/coze-studio/backend/crossdomain/workflow/model"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/entity"
-	workflowEntity "github.com/coze-dev/coze-studio/backend/domain/workflow/entity"
+	workflowModel "github.com/newcoze/newcoze/backend/crossdomain/workflow/model"
+	"github.com/newcoze/newcoze/backend/domain/workflow"
+	"github.com/newcoze/newcoze/backend/domain/workflow/entity"
+	workflowEntity "github.com/newcoze/newcoze/backend/domain/workflow/entity"
 
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/entity/vo"
+	"github.com/newcoze/newcoze/backend/domain/workflow/entity/vo"
 )
 
 // TODO (@fanlv): Parameter references need to be modified.

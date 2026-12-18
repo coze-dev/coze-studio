@@ -16,13 +16,13 @@
 
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import { renderHook, act } from '@testing-library/react';
-import { ResourceType } from '@coze-arch/bot-api/permission_authz';
+import { ResourceType } from '@newcoze-arch/bot-api/permission_authz';
 import {
   PlaygroundApi,
   patPermissionApi,
   workflowApi,
   intelligenceApi,
-} from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api';
 
 import { useAuthStore } from '../../src/auth';
 
@@ -30,7 +30,7 @@ import { useAuthStore } from '../../src/auth';
 vi.stubGlobal('IS_DEV_MODE', false);
 
 // simulated dependency
-vi.mock('@coze-arch/bot-api', () => ({
+vi.mock('@newcoze-arch/bot-api', () => ({
   PlaygroundApi: {
     DraftBotCollaboration: vi.fn().mockResolvedValue({
       data: {
@@ -76,7 +76,7 @@ vi.mock('@coze-arch/bot-api', () => ({
 }));
 
 // Analog logger
-vi.mock('@coze-arch/logger', () => ({
+vi.mock('@newcoze-arch/logger', () => ({
   reporter: {
     error: vi.fn(),
   },
@@ -86,7 +86,7 @@ vi.mock('@coze-arch/logger', () => ({
 }));
 
 // Simulate CustomError
-vi.mock('@coze-arch/bot-error', () => ({
+vi.mock('@newcoze-arch/bot-error', () => ({
   CustomError: vi.fn(),
 }));
 

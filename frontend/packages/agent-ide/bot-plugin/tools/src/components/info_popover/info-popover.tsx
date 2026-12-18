@@ -18,7 +18,7 @@ import { Fragment } from 'react';
 
 import { IconCozInfoCircle } from '@coze-arch/coze-design/icons';
 import { Tooltip, Typography } from '@coze-arch/coze-design';
-import { type ExtInfoText } from '@coze-studio/plugin-shared';
+import { type ExtInfoText } from '@newcoze/plugin-shared';
 
 interface InfoPopoverProps {
   data: ExtInfoText[];

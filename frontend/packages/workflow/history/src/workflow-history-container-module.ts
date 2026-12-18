@@ -17,7 +17,7 @@
 import { ContainerModule } from 'inversify';
 import { OperationContribution } from '@flowgram-adapter/free-layout-editor';
 import { bindContributions } from '@flowgram-adapter/common';
-import { WorkflowShortcutsContribution } from '@coze-workflow/render';
+import { WorkflowShortcutsContribution } from '@newcoze-workflow/render';
 
 import { WorkflowHistoryShortcutsContribution } from './workflow-history-shortcuts-contribution';
 import { WorklfowHistoryOperationsContribution } from './workflow-history-operations-contribution';

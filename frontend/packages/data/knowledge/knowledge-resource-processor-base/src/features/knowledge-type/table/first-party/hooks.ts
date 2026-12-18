@@ -17,7 +17,7 @@
 import { useEffect } from 'react';
 
 import { type StoreApi, type UseBoundStore } from 'zustand';
-import { useKnowledgeParams } from '@coze-data/knowledge-stores';
+import { useKnowledgeParams } from '@newcoze-data/knowledge-stores';
 
 import { useListDocumentReq } from '@/services';
 

@@ -16,27 +16,27 @@
 
 import { useEffect, type PropsWithChildren } from 'react';
 
-import { usePageRuntimeStore } from '@coze-studio/bot-detail-store/page-runtime';
-import { useBotSkillStore } from '@coze-studio/bot-detail-store/bot-skill';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
-import { useEventCallback } from '@coze-common/chat-hooks';
-import { Scene } from '@coze-common/chat-core';
-import { ResumePluginRegistry } from '@coze-common/chat-area-plugin-resume';
-import { ReasoningPluginRegistry } from '@coze-common/chat-area-plugin-reasoning';
-import { useCreateGrabPlugin } from '@coze-common/chat-area-plugin-message-grab';
-import { type MixInitResponse, type SenderInfo } from '@coze-common/chat-area';
-import { useMessageReportEvent } from '@coze-arch/bot-hooks';
+import { usePageRuntimeStore } from '@newcoze/bot-detail-store/page-runtime';
+import { useBotSkillStore } from '@newcoze/bot-detail-store/bot-skill';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
+import { useEventCallback } from '@newcoze-common/chat-hooks';
+import { Scene } from '@newcoze-common/chat-core';
+import { ResumePluginRegistry } from '@newcoze-common/chat-area-plugin-resume';
+import { ReasoningPluginRegistry } from '@newcoze-common/chat-area-plugin-reasoning';
+import { useCreateGrabPlugin } from '@newcoze-common/chat-area-plugin-message-grab';
+import { type MixInitResponse, type SenderInfo } from '@newcoze-common/chat-area';
+import { useMessageReportEvent } from '@newcoze-arch/bot-hooks';
 import {
   type GetMessageListRequest,
   Scene as SceneFromIDL,
-} from '@coze-arch/bot-api/developer_api';
-import { DeveloperApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/developer_api';
+import { DeveloperApi } from '@newcoze-arch/bot-api';
 import {
   BotDebugChatAreaProvider as BaseProvider,
   type BotDebugChatAreaProviderProps,
   useBotEditorChatBackground,
-} from '@coze-agent-ide/chat-area-provider';
-import { getDebugCommonPluginRegistry } from '@coze-agent-ide/chat-area-plugin-debug-common';
+} from '@newcoze-agent-ide/chat-area-provider';
+import { getDebugCommonPluginRegistry } from '@newcoze-agent-ide/chat-area-plugin-debug-common';
 
 export interface BotDebugChatAreaProviderAdapterProps
   extends Pick<BotDebugChatAreaProviderProps, 'botId'> {

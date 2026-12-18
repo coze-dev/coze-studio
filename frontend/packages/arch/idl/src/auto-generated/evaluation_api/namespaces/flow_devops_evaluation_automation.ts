@@ -25,7 +25,7 @@ export type Int64 = string | number;
 
 export enum AutomationObjectType {
   Unknown = 0,
-  CozeBot = 1,
+  NewcozeBot = 1,
   FornaxApp = 2,
 }
 
@@ -43,7 +43,7 @@ export enum EvalRunEventTaskOp {
 
 export interface AutomationObject {
   Type: AutomationObjectType;
-  CozeBot?: CozeBot;
+  NewcozeBot?: NewcozeBot;
   FornaxApp?: FornaxApp;
 }
 
@@ -56,7 +56,7 @@ export interface AutomationTask {
   SpaceID: Int64;
 }
 
-export interface CozeBot {
+export interface NewcozeBot {
   BotID: Int64;
 }
 

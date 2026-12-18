@@ -32,9 +32,9 @@ CURRENT_ORIGIN_URL=$(git remote get-url origin)
 #   block_unresolved_conflict "$CURRENT_BRANCH..$CURRENT_ORIGIN_BRANCH"
 # fi
 
-# Check if current origin contains coze-dev/coze-studio
-if [[ "$CURRENT_ORIGIN_URL" == *"coze-dev/coze-studio"* ]]; then
-  # Block push to main branch for coze-dev/coze-studio repository
+# Check if current origin contains newcoze/newcoze
+if [[ "$CURRENT_ORIGIN_URL" == *"newcoze/newcoze"* ]]; then
+  # Block push to main branch for newcoze/newcoze repository
   if [ "$CURRENT_BRANCH" = "main" ] && [ "$CURRENT_USER" != "ci_flow@bytedance.com" ]; then
     echo "${RED}Do not push to main branch manually!!!${NC}"
     exit 1

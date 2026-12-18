@@ -16,7 +16,7 @@
 
 import { type PropsWithChildren } from 'react';
 
-import { PublicScopeProvider } from '@coze-workflow/variable';
+import { PublicScopeProvider } from '@newcoze-workflow/variable';
 
 import { Header } from './header';
 

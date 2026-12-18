@@ -16,7 +16,7 @@
 
 /** This file contains table utils */
 import { get } from 'lodash-es';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { type TableSettings } from '../types';
 import { FrequencyDay, TableSettingFormFields } from '../constants';

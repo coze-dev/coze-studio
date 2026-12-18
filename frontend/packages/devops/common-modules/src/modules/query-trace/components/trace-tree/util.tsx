@@ -17,16 +17,16 @@
 import { type ReactNode } from 'react';
 
 import classNames from 'classnames';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozFocus } from '@coze-arch/coze-design/icons';
 import { Button } from '@coze-arch/coze-design';
-import { Tooltip } from '@coze-arch/bot-semi';
-import { IconpanNodeDamaged } from '@coze-arch/bot-icons';
+import { Tooltip } from '@newcoze-arch/bot-semi';
+import { IconpanNodeDamaged } from '@newcoze-arch/bot-icons';
 import {
   SpanCategory,
   SpanStatus,
   SpanType,
-} from '@coze-arch/bot-api/ob_query_api';
+} from '@newcoze-arch/bot-api/ob_query_api';
 
 import { type TreeNode, type TreeNodeExtra } from '../tree';
 import {
@@ -62,8 +62,8 @@ const genTitleRender = ({
     const { status, latency, category = SpanCategory.Unknown } = span;
     const title = getSpanTitle(span, spanTypeConfigMap);
 
-    const isCozeWorkflow =
-      spanInfoMap?.[span.id]?.isCozeWorkflowNode &&
+    const isNewcozeWorkflow =
+      spanInfoMap?.[span.id]?.isNewcozeWorkflowNode &&
       Boolean(getSpanProp(span, 'workflow_id')) &&
       spaceId;
     const workflowID = getSpanProp(span, 'workflow_id') as string;
@@ -132,7 +132,7 @@ const genTitleRender = ({
               <span className={styles.title}>{title}</span>
             </div>
           </Tooltip>
-          {isCozeWorkflow &&
+          {isNewcozeWorkflow &&
           workflowID !== undefined &&
           workflowVersion !== undefined ? (
             <Tooltip position="top" content={I18n.t('view_workflow_details')}>
@@ -202,14 +202,14 @@ export const getSpanInfoMap = (root: SpanNode) => {
   const spanInfoMap: Record<string, SpanDetail | undefined> = {};
 
   const bfs = (node: SpanNode) => {
-    // Coze workflow settings isCozeWorkflowNode
+    // Newcoze workflow settings isNewcozeWorkflowNode
     if (
       node.type === SpanType.Workflow &&
       getSpanProp(node, 'workflow_schema_type') === 1
     ) {
       const parentLevel = spanInfoMap[node.parent_id]?.workflowLevel || 0;
       spanInfoMap[node.id] = {
-        isCozeWorkflowNode: true,
+        isNewcozeWorkflowNode: true,
         workflowLevel: parentLevel + 1,
         workflowVersion:
           parentLevel <= 1
@@ -218,13 +218,13 @@ export const getSpanInfoMap = (root: SpanNode) => {
             : undefined,
       };
     } else {
-      // Coze workflow sub-node settings isCozeWorkflowNode
-      const { isCozeWorkflowNode, workflowLevel = 0 } =
+      // Newcoze workflow sub-node settings isNewcozeWorkflowNode
+      const { isNewcozeWorkflowNode, workflowLevel = 0 } =
         spanInfoMap[node.parent_id] || {};
 
-      if (isCozeWorkflowNode) {
+      if (isNewcozeWorkflowNode) {
         spanInfoMap[node.id] = {
-          isCozeWorkflowNode: true,
+          isNewcozeWorkflowNode: true,
           workflowLevel: workflowLevel + 1,
           workflowVersion:
             workflowLevel <= 1

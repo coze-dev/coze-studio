@@ -21,7 +21,7 @@ import {
   OrderBy,
   PublishStatus,
   type GetDraftBotListRequest,
-} from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-api/developer_api';
 
 type TParams = Pick<
   GetDraftBotListRequest,

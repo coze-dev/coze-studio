@@ -19,15 +19,15 @@ import classNames from 'classnames';
 import {
   UploadStatus,
   EntityStatus,
-} from '@coze-data/knowledge-resource-processor-core';
-import { KnowledgeE2e } from '@coze-data/e2e';
-import { I18n } from '@coze-arch/i18n';
-import { Tooltip, Progress, Spin } from '@coze-arch/bot-semi';
+} from '@newcoze-data/knowledge-resource-processor-core';
+import { KnowledgeE2e } from '@newcoze-data/e2e';
+import { I18n } from '@newcoze-arch/i18n';
+import { Tooltip, Progress, Spin } from '@newcoze-arch/bot-semi';
 import {
   IconUploadFileSuccess,
   IconUploadFileFail,
-} from '@coze-arch/bot-icons';
-import { WebStatus } from '@coze-arch/bot-api/knowledge';
+} from '@newcoze-arch/bot-icons';
+import { WebStatus } from '@newcoze-arch/bot-api/knowledge';
 
 import { type UploadStateProps } from '../../types';
 

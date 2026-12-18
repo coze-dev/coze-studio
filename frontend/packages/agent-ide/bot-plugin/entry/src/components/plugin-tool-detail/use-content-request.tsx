@@ -16,17 +16,17 @@
 
 import { useState } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
-import { IconEdit } from '@coze-arch/bot-icons';
+import { I18n } from '@newcoze-arch/i18n';
+import { IconEdit } from '@newcoze-arch/bot-icons';
 import {
   PluginType,
   type UpdateAPIResponse,
   type GetPluginInfoResponse,
   type PluginAPIInfo,
-} from '@coze-arch/bot-api/plugin_develop';
-import { useRequestParams } from '@coze-agent-ide/bot-plugin-tools/useRequestParams';
-import { type RenderEnhancedComponentProps } from '@coze-agent-ide/bot-plugin-tools/pluginModal/types';
-import { RESPONSENODE } from '@coze-agent-ide/bot-plugin-tools/pluginModal/config';
+} from '@newcoze-arch/bot-api/plugin_develop';
+import { useRequestParams } from '@newcoze-agent-ide/bot-plugin-tools/useRequestParams';
+import { type RenderEnhancedComponentProps } from '@newcoze-agent-ide/bot-plugin-tools/pluginModal/types';
+import { RESPONSENODE } from '@newcoze-agent-ide/bot-plugin-tools/pluginModal/config';
 import { Button } from '@coze-arch/coze-design';
 
 import { SecurityCheckFailed } from '@/components/check_failed';

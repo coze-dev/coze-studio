@@ -403,7 +403,7 @@ export default class MultimediaApiService<T> {
     const data = {
       name: _req['name'],
       desc: _req['desc'],
-      coze_account_id: _req['coze_account_id'],
+      newcoze_account_id: _req['newcoze_account_id'],
     };
     return this.request({ url, method, data }, options);
   }
@@ -510,7 +510,7 @@ export default class MultimediaApiService<T> {
       name: _req['name'],
       user_id: _req['user_id'],
       group_id: _req['group_id'],
-      coze_account_id: _req['coze_account_id'],
+      newcoze_account_id: _req['newcoze_account_id'],
     };
     return this.request({ url, method, params }, options);
   }
@@ -531,7 +531,7 @@ export default class MultimediaApiService<T> {
     const method = 'POST';
     const data = {
       number: _req['number'],
-      coze_account_id: _req['coze_account_id'],
+      newcoze_account_id: _req['newcoze_account_id'],
     };
     return this.request({ url, method, data }, options);
   }

@@ -22,7 +22,7 @@ import { useCallback, useEffect } from 'react';
 
 import { ReactEditor } from 'slate-react';
 import { Range, type Selection, Transforms } from 'slate';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 
 import type {
   ExpressionEditorEventParams,

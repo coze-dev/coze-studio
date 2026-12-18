@@ -17,8 +17,8 @@
 import { type FC, useRef, type RefObject } from 'react';
 
 import classNames from 'classnames';
-import { type PopoverProps } from '@coze-arch/bot-semi/Popover';
-import { Popover, Tree } from '@coze-arch/bot-semi';
+import { type PopoverProps } from '@newcoze-arch/bot-semi/Popover';
+import { Popover, Tree } from '@newcoze-arch/bot-semi';
 import type { SelectorBoxConfigEntity } from '@flowgram-adapter/free-layout-editor';
 import type { PlaygroundConfigEntity } from '@flowgram-adapter/free-layout-editor';
 

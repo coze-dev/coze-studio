@@ -20,9 +20,9 @@ import {
   useCurrentEntity,
   useService,
 } from '@flowgram-adapter/free-layout-editor';
-import { WorkflowVariableFacadeService } from '@coze-workflow/variable';
-import { useNodeTestId } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+import { WorkflowVariableFacadeService } from '@newcoze-workflow/variable';
+import { useNodeTestId } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozInfoCircle } from '@coze-arch/coze-design/icons';
 import { Tooltip, Input, Typography } from '@coze-arch/coze-design';
 

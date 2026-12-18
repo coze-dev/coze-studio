@@ -20,23 +20,23 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/conversation/common"
-	conventity "github.com/coze-dev/coze-studio/backend/domain/conversation/conversation/entity"
+	"github.com/newcoze/newcoze/backend/api/model/conversation/common"
+	conventity "github.com/newcoze/newcoze/backend/domain/conversation/conversation/entity"
 
-	workflowModel "github.com/coze-dev/coze-studio/backend/crossdomain/workflow/model"
-	"github.com/coze-dev/coze-studio/backend/pkg/taskgroup"
+	workflowModel "github.com/newcoze/newcoze/backend/crossdomain/workflow/model"
+	"github.com/newcoze/newcoze/backend/pkg/taskgroup"
 
-	workflow2 "github.com/coze-dev/coze-studio/backend/api/model/workflow"
-	crossconversation "github.com/coze-dev/coze-studio/backend/crossdomain/conversation"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/entity/vo"
-	"github.com/coze-dev/coze-studio/backend/pkg/errorx"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/slices"
-	"github.com/coze-dev/coze-studio/backend/pkg/sonic"
-	"github.com/coze-dev/coze-studio/backend/types/consts"
-	"github.com/coze-dev/coze-studio/backend/types/errno"
+	workflow2 "github.com/newcoze/newcoze/backend/api/model/workflow"
+	crossconversation "github.com/newcoze/newcoze/backend/crossdomain/conversation"
+	"github.com/newcoze/newcoze/backend/domain/workflow"
+	"github.com/newcoze/newcoze/backend/domain/workflow/entity"
+	"github.com/newcoze/newcoze/backend/domain/workflow/entity/vo"
+	"github.com/newcoze/newcoze/backend/pkg/errorx"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/pkg/lang/slices"
+	"github.com/newcoze/newcoze/backend/pkg/sonic"
+	"github.com/newcoze/newcoze/backend/types/consts"
+	"github.com/newcoze/newcoze/backend/types/errno"
 )
 
 type conversationImpl struct {
@@ -69,7 +69,7 @@ func (c *conversationImpl) CreateDraftConversationTemplate(ctx context.Context, 
 }
 
 func (c *conversationImpl) IsDraftConversationNameExist(ctx context.Context, appID int64, userID int64, name string) (bool, error) {
-	_, existed, err := c.repo.GetDynamicConversationByName(ctx, vo.Draft, appID, consts.CozeConnectorID, userID, name)
+	_, existed, err := c.repo.GetDynamicConversationByName(ctx, vo.Draft, appID, consts.NewcozeConnectorID, userID, name)
 	if err != nil {
 		return false, err
 	}

@@ -16,11 +16,11 @@
 
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 
-import { DataNamespace, dataReporter } from '@coze-data/reporter';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { I18n } from '@coze-arch/i18n';
-import { Card, Tag, Tooltip } from '@coze-arch/bot-semi';
-import { DocumentSource, FormatType } from '@coze-arch/bot-api/knowledge';
+import { DataNamespace, dataReporter } from '@newcoze-data/reporter';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { I18n } from '@newcoze-arch/i18n';
+import { Card, Tag, Tooltip } from '@newcoze-arch/bot-semi';
+import { DocumentSource, FormatType } from '@newcoze-arch/bot-api/knowledge';
 
 import { ReactComponent as LinkToKnowledgeIcon } from '../../assets/link-to-knowledge.svg';
 import { filterUnnecessaryContentFromSlice } from './helpers/filter-unnecessary-content-from-slice';

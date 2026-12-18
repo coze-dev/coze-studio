@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type FileMessageContent } from '@coze-common/chat-core';
+import { type FileMessageContent } from '@newcoze-common/chat-core';
 
 export type IFileInfo = FileMessageContent['file_list'][0] & {
   upload_status?: number;

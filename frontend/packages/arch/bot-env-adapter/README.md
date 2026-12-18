@@ -1,10 +1,10 @@
-# @coze-studio/bot-env-adapter
+# @newcoze/bot-env-adapter
 
 > Environment configuration adapter for bot applications with multi-region support
 
 ## Project Overview
 
-The `@coze-studio/bot-env-adapter` package provides a centralized environment configuration management system for bot applications. It consolidates environment variables, feature flags, and business configurations into a type-safe, region-aware adapter that supports different deployment environments (CN, SG, VA) and build types (local, online, offline, test).
+The `@newcoze/bot-env-adapter` package provides a centralized environment configuration management system for bot applications. It consolidates environment variables, feature flags, and business configurations into a type-safe, region-aware adapter that supports different deployment environments (CN, SG, VA) and build types (local, online, offline, test).
 
 This package was originally extracted from `apps/bot/env` to provide reusable environment configuration management across the bot ecosystem.
 
@@ -25,7 +25,7 @@ Install the package in your workspace:
 
 ```bash
 # Add to your package.json dependencies
-"@coze-studio/bot-env-adapter": "workspace:*"
+"@newcoze/bot-env-adapter": "workspace:*"
 
 # Run rush update to install
 rush update
@@ -34,7 +34,7 @@ rush update
 ### Basic Usage
 
 ```typescript
-import { GLOBAL_ENVS } from '@coze-studio/bot-env-adapter';
+import { GLOBAL_ENVS } from '@newcoze/bot-env-adapter';
 
 // Access environment variables
 console.log(GLOBAL_ENVS.REGION); // 'cn' | 'sg' | 'va'
@@ -54,7 +54,7 @@ const cdnUrl = GLOBAL_ENVS.CDN;
 ### Runtime Environment
 
 ```typescript
-import { runtimeEnv } from '@coze-studio/bot-env-adapter/runtime';
+import { runtimeEnv } from '@newcoze/bot-env-adapter/runtime';
 
 // Access runtime environment information
 console.log(runtimeEnv.isPPE); // Production environment check
@@ -63,7 +63,7 @@ console.log(runtimeEnv.isPPE); // Production environment check
 ### Type Definitions
 
 ```typescript
-import type { TConfigEnv } from '@coze-studio/bot-env-adapter/typings';
+import type { TConfigEnv } from '@newcoze/bot-env-adapter/typings';
 
 // Use predefined types for configuration
 const myConfig: TConfigEnv<string> = {
@@ -90,7 +90,7 @@ const myConfig: TConfigEnv<string> = {
 The main export containing all environment variables, feature flags, and configurations.
 
 ```typescript
-import { GLOBAL_ENVS } from '@coze-studio/bot-env-adapter';
+import { GLOBAL_ENVS } from '@newcoze/bot-env-adapter';
 
 // Base environment variables
 GLOBAL_ENVS.BUILD_TYPE    // Build environment type
@@ -113,7 +113,7 @@ GLOBAL_ENVS.GOOGLE_CLIENT_ID            // Google OAuth client ID
 Utility function to extract environment-specific values based on current region and build type.
 
 ```typescript
-import { extractEnvValue } from '@coze-studio/bot-env-adapter';
+import { extractEnvValue } from '@newcoze/bot-env-adapter';
 
 const apiUrl = extractEnvValue<string>({
   cn: {
@@ -248,9 +248,9 @@ npm run lint        # Run linting
 This package has no runtime dependencies, making it lightweight and suitable for both client and server environments.
 
 ### Development Dependencies
-- **@coze-arch/eslint-config**: Workspace ESLint configuration
-- **@coze-arch/ts-config**: Workspace TypeScript configuration
-- **@coze-arch/vitest-config**: Workspace Vitest configuration
+- **@newcoze-arch/eslint-config**: Workspace ESLint configuration
+- **@newcoze-arch/ts-config**: Workspace TypeScript configuration
+- **@newcoze-arch/vitest-config**: Workspace Vitest configuration
 - **ts-morph**: TypeScript AST manipulation for type generation
 - **sucrase**: Fast TypeScript compiler for build scripts
 

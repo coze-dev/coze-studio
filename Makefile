@@ -19,7 +19,7 @@ env:
 # Build the backend and frontend images locally from source and start the
 # single-instance quick-start stack (PostgreSQL + Redis + Gotenberg + server + web).
 web: env
-	@echo "Building local images and starting Coze Studio..."
+	@echo "Building local images and starting Newcoze..."
 	@docker compose -f $(COMPOSE_FILE) --env-file $(ENV_FILE) up -d --build
 
 down_web:

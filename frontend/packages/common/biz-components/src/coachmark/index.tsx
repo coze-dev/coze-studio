@@ -22,8 +22,8 @@ import Joyride, {
 } from 'react-joyride';
 import React, { useState, useEffect, useCallback } from 'react';
 
-import { typeSafeJSONParse } from '@coze-arch/bot-utils';
-import { localStorageService } from '@coze-foundation/local-storage';
+import { typeSafeJSONParse } from '@newcoze-arch/bot-utils';
+import { localStorageService } from '@newcoze-foundation/local-storage';
 
 import { Tooltip, type IExtraAction } from './tooltip';
 import { StepCard } from './step-card';
@@ -137,7 +137,7 @@ export default function Coachmark({
       styles={{
         options: {
           zIndex: 100,
-          primaryColor: '#4E40E5',
+          primaryColor: '#234BF2',
         },
         buttonClose: {
           display: 'none',

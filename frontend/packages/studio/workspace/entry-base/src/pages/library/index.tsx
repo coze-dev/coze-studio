@@ -18,7 +18,7 @@ import { forwardRef, useImperativeHandle } from 'react';
 
 import classNames from 'classnames';
 import { useInfiniteScroll } from 'ahooks';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   Table,
   Select,
@@ -27,14 +27,14 @@ import {
   Cascader,
   Space,
 } from '@coze-arch/coze-design';
-import { renderHtmlTitle } from '@coze-arch/bot-utils';
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
+import { renderHtmlTitle } from '@newcoze-arch/bot-utils';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
 import {
   type ResType,
   type LibraryResourceListRequest,
   type ResourceInfo,
-} from '@coze-arch/bot-api/plugin_develop';
-import { PluginDevelopApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/plugin_develop';
+import { PluginDevelopApi } from '@newcoze-arch/bot-api';
 
 import { highlightFilterStyle } from '@/constants/filter-style';
 import { WorkspaceEmpty } from '@/components/workspace-empty';
@@ -65,7 +65,7 @@ export const BaseLibraryPage = forwardRef<
   { reloadList: () => void },
   BaseLibraryPageProps
 >(
-  // eslint-disable-next-line @coze-arch/max-line-per-function
+  // eslint-disable-next-line @newcoze-arch/max-line-per-function
   ({ spaceId, isPersonalSpace = true, entityConfigs }, ref) => {
     const { params, setParams, resetParams, hasFilter, ready } =
       useCachedQueryParams({

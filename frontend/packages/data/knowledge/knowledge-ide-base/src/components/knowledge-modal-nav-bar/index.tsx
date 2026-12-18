@@ -20,14 +20,14 @@ import classNames from 'classnames';
 import {
   useKnowledgeParams,
   useKnowledgeStore,
-} from '@coze-data/knowledge-stores';
-import { UnitType } from '@coze-data/knowledge-resource-processor-core';
-import { KnowledgeE2e } from '@coze-data/e2e';
+} from '@newcoze-data/knowledge-stores';
+import { UnitType } from '@newcoze-data/knowledge-resource-processor-core';
+import { KnowledgeE2e } from '@newcoze-data/e2e';
 import {
   FormatType,
   type Dataset,
   type DocumentInfo,
-} from '@coze-arch/bot-api/knowledge';
+} from '@newcoze-arch/bot-api/knowledge';
 import { IconCozCross } from '@coze-arch/coze-design/icons';
 import { IconButton, Avatar, Space } from '@coze-arch/coze-design';
 

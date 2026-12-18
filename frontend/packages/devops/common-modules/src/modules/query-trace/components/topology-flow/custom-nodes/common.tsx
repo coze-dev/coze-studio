@@ -23,8 +23,8 @@ import {
 
 import classNames from 'classnames';
 import { useUpdateEffect } from 'ahooks';
-import { Typography } from '@coze-arch/bot-semi';
-import { SpanCategory } from '@coze-arch/bot-api/ob_query_api';
+import { Typography } from '@newcoze-arch/bot-semi';
+import { SpanCategory } from '@newcoze-arch/bot-api/ob_query_api';
 
 import { getTopologyItemStatus } from '../util';
 import { type NodeData } from '../typing';

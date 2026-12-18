@@ -16,7 +16,7 @@
 
 import { isObject } from 'lodash-es';
 import { type SetterComponentProps } from '@flowgram-adapter/free-layout-editor';
-import { reporter } from '@coze-workflow/base';
+import { reporter } from '@newcoze-workflow/base';
 
 // import { expressionEditorValidator } from './validator';
 import { ExpressionEditorContainer } from './container';

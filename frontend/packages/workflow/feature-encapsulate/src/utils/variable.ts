@@ -15,8 +15,8 @@
  */
 
 import { isObject, get, has, isArray } from 'lodash-es';
-import { type WorkflowVariable } from '@coze-workflow/variable';
-import { type DTODefine } from '@coze-workflow/base';
+import { type WorkflowVariable } from '@newcoze-workflow/variable';
+import { type DTODefine } from '@newcoze-workflow/base';
 
 /**
  * Traverse variable references in DTO JSON

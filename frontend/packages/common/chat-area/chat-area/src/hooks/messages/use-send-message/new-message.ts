@@ -15,14 +15,14 @@
  */
 
 import { isError, merge } from 'lodash-es';
-import websocketManager from '@coze-common/websocket-manager-adapter';
+import websocketManager from '@newcoze-common/websocket-manager-adapter';
 import {
   type ContentType,
   type ChatCore,
   type SendMessageOptions,
   ApiError,
-} from '@coze-common/chat-core';
-import { APIErrorEvent, emitAPIErrorEvent } from '@coze-arch/bot-http';
+} from '@newcoze-common/chat-core';
+import { APIErrorEvent, emitAPIErrorEvent } from '@newcoze-arch/bot-http';
 import { Toast } from '@coze-arch/coze-design';
 
 import { getStopRespondingImplement } from '../use-stop-responding';
@@ -46,7 +46,7 @@ import type {
 import { type UpdateMessage } from '../../../store/messages';
 import { type FileAction } from '../../../store/file';
 import {
-  CozeTokenInsufficient,
+  NewcozeTokenInsufficient,
   isChatCoreError,
   parseErrorInfoFromErrorMessage,
   isToastErrorMessage,
@@ -188,11 +188,11 @@ const getSendMessageAndAutoUpdateImplement =
         if (
           errorData?.code &&
           [
-            CozeTokenInsufficient.COZE_TOKEN_INSUFFICIENT,
-            CozeTokenInsufficient.COZE_TOKEN_INSUFFICIENT_WORKFLOW,
+            NewcozeTokenInsufficient.NEWCOZE_TOKEN_INSUFFICIENT,
+            NewcozeTokenInsufficient.NEWCOZE_TOKEN_INSUFFICIENT_WORKFLOW,
           ].includes(errorData?.code)
         ) {
-          emitAPIErrorEvent(APIErrorEvent.COZE_TOKEN_INSUFFICIENT);
+          emitAPIErrorEvent(APIErrorEvent.NEWCOZE_TOKEN_INSUFFICIENT);
         }
       }
     } finally {
@@ -336,13 +336,13 @@ export const getSendNewMessageImplement =
         if (error instanceof ApiError) {
           if (
             error.code ===
-            String(CozeTokenInsufficient.COZE_TOKEN_INSUFFICIENT_VOICE)
+            String(NewcozeTokenInsufficient.NEWCOZE_TOKEN_INSUFFICIENT_VOICE)
           ) {
             return 'TOKEN_INSUFFICIENT_VOICE';
           }
           if (
             error.code ===
-            String(CozeTokenInsufficient.COZE_PRO_TOKEN_INSUFFICIENT_VOICE)
+            String(NewcozeTokenInsufficient.NEWCOZE_PRO_TOKEN_INSUFFICIENT_VOICE)
           ) {
             return 'PRO_TOKEN_INSUFFICIENT_VOICE';
           }

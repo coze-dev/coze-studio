@@ -17,7 +17,7 @@
 import { type ReactNode } from 'react';
 
 import classNames from 'classnames';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconButton,
   Tag,
@@ -25,11 +25,11 @@ import {
   Space,
   Avatar,
 } from '@coze-arch/coze-design';
-import { IconCardSearchOutlined, IconEdit } from '@coze-arch/bot-icons';
+import { IconCardSearchOutlined, IconEdit } from '@newcoze-arch/bot-icons';
 import {
   CreationMethod,
   type GetPluginInfoResponse,
-} from '@coze-arch/bot-api/plugin_develop';
+} from '@newcoze-arch/bot-api/plugin_develop';
 import { IconTickCircle, IconClock } from '@douyinfe/semi-icons';
 
 import { OauthHeaderAction } from '../../components/oauth-action';

@@ -17,11 +17,11 @@
 import { useState } from 'react';
 
 import { useRequest } from 'ahooks';
-import { useCreateAgent } from '@coze-studio/entity-adapter';
-import { type RenderAutoGenerateParams } from '@coze-common/biz-components/picture-upload';
-import { type DraftProjectCreateRequest } from '@coze-arch/idl/intelligence_api';
-import { I18n } from '@coze-arch/i18n';
-import { intelligenceApi } from '@coze-arch/bot-api';
+import { useCreateAgent } from '@newcoze/entity-adapter';
+import { type RenderAutoGenerateParams } from '@newcoze-common/biz-components/picture-upload';
+import { type DraftProjectCreateRequest } from '@newcoze-arch/idl/intelligence_api';
+import { I18n } from '@newcoze-arch/i18n';
+import { intelligenceApi } from '@newcoze-arch/bot-api';
 
 import { commonProjectFormValid } from '../utils/common-project-form-valid';
 import { ProjectTemplateModal } from '../components/project-template-modal';
@@ -66,7 +66,7 @@ export interface CreateProjectHookProps
   extraGuideButtonConfigs?: GuideModalProps['extraButtonConfigs'];
 }
 
-// eslint-disable-next-line @coze-arch/max-line-per-function
+// eslint-disable-next-line @newcoze-arch/max-line-per-function
 export const useCreateProjectModalBase = ({
   selectSpace,
   onBeforeCreateBot,

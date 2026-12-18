@@ -18,7 +18,7 @@ import * as React from 'react';
 
 import { injectable, type interfaces, unmanaged } from 'inversify';
 import { Emitter } from '@flowgram-adapter/common';
-import { type URI } from '@coze-project-ide/core';
+import { type URI } from '@newcoze-project-ide/core';
 
 import { type Widget } from '../lumino/widgets';
 import { AbstractWidget } from './base-widget';

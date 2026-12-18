@@ -20,7 +20,7 @@ import { VariableEngine } from '@flowgram-adapter/free-layout-editor';
 import { FlowNodeFormData } from '@flowgram-adapter/free-layout-editor';
 import { useRefresh, useService } from '@flowgram-adapter/free-layout-editor';
 import { Tag, Tree } from '@douyinfe/semi-ui';
-import { ViewVariableType } from '@coze-workflow/base/types';
+import { ViewVariableType } from '@newcoze-workflow/base/types';
 
 import { getViewVariableTypeByAST } from '../../core/utils/parse-ast';
 import { type WorkflowVariableField } from '../../core/types';

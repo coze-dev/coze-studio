@@ -19,12 +19,12 @@ package template
 import (
 	"context"
 
-	productAPI "github.com/coze-dev/coze-studio/backend/api/model/marketplace/product_public_api"
-	"github.com/coze-dev/coze-studio/backend/domain/template/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/template/repository"
-	"github.com/coze-dev/coze-studio/backend/infra/storage"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
-	"github.com/coze-dev/coze-studio/backend/types/consts"
+	productAPI "github.com/newcoze/newcoze/backend/api/model/marketplace/product_public_api"
+	"github.com/newcoze/newcoze/backend/domain/template/entity"
+	"github.com/newcoze/newcoze/backend/domain/template/repository"
+	"github.com/newcoze/newcoze/backend/infra/storage"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/types/consts"
 )
 
 type ApplicationService struct {
@@ -59,7 +59,7 @@ func (t *ApplicationService) PublicGetProductList(ctx context.Context, req *prod
 			}
 		}
 
-		avatarURL, uRrr := t.storage.GetObjectUrl(ctx, "default_icon/connector-coze.png")
+		avatarURL, uRrr := t.storage.GetObjectUrl(ctx, "default_icon/connector-newcoze.png")
 		if uRrr == nil {
 			if meta.Seller != nil {
 				meta.Seller.AvatarURL = avatarURL

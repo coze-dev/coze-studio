@@ -27,7 +27,7 @@ import {
   type ReactWidget,
   LayoutPanelType,
   ViewRenderer,
-} from '@coze-project-ide/client';
+} from '@newcoze-project-ide/client';
 
 import { type ProjectIDEWidget } from '@/widgets/project-ide-widget';
 import { type WidgetContext } from '@/context';
@@ -228,7 +228,7 @@ export class ViewService {
 
   /**
    * Enable full screen mode
-   * In CozeProject IDE, full-screen mode hides the sidebar and top navigation bar
+   * In NewcozeProject IDE, full-screen mode hides the sidebar and top navigation bar
    */
   enableFullScreenMode() {
     if (this.isFullScreenMode) {

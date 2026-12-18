@@ -17,12 +17,12 @@
 import { useMemo, useRef, useState } from 'react';
 
 import classnames from 'classnames';
-import { useKnowledgeStore } from '@coze-data/knowledge-stores';
-import { type TableViewMethods } from '@coze-common/table-view';
-import { I18n } from '@coze-arch/i18n';
+import { useKnowledgeStore } from '@newcoze-data/knowledge-stores';
+import { type TableViewMethods } from '@newcoze-common/table-view';
+import { I18n } from '@newcoze-arch/i18n';
 import { EmptyState, Spin, Layout } from '@coze-arch/coze-design';
-import { IconSegmentEmpty } from '@coze-arch/bot-icons';
-import { type DocumentInfo } from '@coze-arch/bot-api/knowledge';
+import { IconSegmentEmpty } from '@newcoze-arch/bot-icons';
+import { type DocumentInfo } from '@newcoze-arch/bot-api/knowledge';
 
 import styles from '../styles/index.module.less';
 import { useGetSliceListData } from '../hooks/inner/use-get-slice-list-data';

@@ -46,7 +46,7 @@ export const PluginNodeCard: FC<NodesContainerProps> = props => {
       <NodeIconOutlined
         size={20}
         icon={icon}
-        borderRadius="var(--coze-4)"
+        borderRadius="var(--newcoze-4)"
         outlineColor="var(--coz-stroke-plus)"
       />
       <Typography.Text

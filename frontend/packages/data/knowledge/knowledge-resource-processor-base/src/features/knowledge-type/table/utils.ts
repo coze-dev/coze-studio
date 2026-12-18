@@ -15,31 +15,31 @@
  */
 
 import { get } from 'lodash-es';
-import { isFeishuOrLarkDocumentSource } from '@coze-data/utils';
+import { isFeishuOrLarkDocumentSource } from '@newcoze-data/utils';
 import {
   FooterBtnStatus,
   UploadStatus,
-} from '@coze-data/knowledge-resource-processor-core';
+} from '@newcoze-data/knowledge-resource-processor-core';
 import type {
   UnitItem,
   OptType,
   ProgressItem,
-} from '@coze-data/knowledge-resource-processor-core';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-data/knowledge-resource-processor-core';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   type GetDocumentTableInfoResponse,
   type DocumentTaskInfo,
   type DocTableColumn,
   ColumnType,
-} from '@coze-arch/bot-api/memory';
+} from '@newcoze-arch/bot-api/memory';
 import {
   TableDataType,
   DocumentSource,
   type DocumentBase,
   type TableColumn,
   type UpdateRule,
-} from '@coze-arch/bot-api/knowledge';
-import { FormatType } from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-api/knowledge';
+import { FormatType } from '@newcoze-arch/bot-api/developer_api';
 
 import {
   useDocIdFromQuery,

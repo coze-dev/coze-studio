@@ -16,8 +16,8 @@
 
 import { useMemo, type FC } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
-import { IconSvgUploadCompletedIcon } from '@coze-arch/bot-icons';
+import { I18n } from '@newcoze-arch/i18n';
+import { IconSvgUploadCompletedIcon } from '@newcoze-arch/bot-icons';
 
 import { useStepStore } from '../../store/step';
 import { useInitialConfigStore } from '../../store/initial-config';

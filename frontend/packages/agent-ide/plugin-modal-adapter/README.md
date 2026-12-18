@@ -1,4 +1,4 @@
-# @coze-agent-ide/plugin-modal-adapter
+# @newcoze-agent-ide/plugin-modal-adapter
 
 > Project template for react component with storybook.
 

@@ -21,22 +21,22 @@ import { type ReactNode, useEffect, useRef } from 'react';
 import { useShallow } from 'zustand/react/shallow';
 import { cloneDeep } from 'lodash-es';
 import cx from 'classnames';
-import { useUpdateAgent } from '@coze-studio/entity-adapter';
-import { usePageRuntimeStore } from '@coze-studio/bot-detail-store/page-runtime';
-import { useDiffTaskStore } from '@coze-studio/bot-detail-store/diff-task';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
-import { useBotDetailIsReadonly } from '@coze-studio/bot-detail-store';
-import { BackButton } from '@coze-foundation/layout';
-import { type SenderInfo, useBotInfo } from '@coze-common/chat-area';
-import { I18n } from '@coze-arch/i18n';
-import { renderHtmlTitle } from '@coze-arch/bot-utils';
-import { BotPageFromEnum } from '@coze-arch/bot-typings/common';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { type DraftBot } from '@coze-arch/bot-api/developer_api';
+import { useUpdateAgent } from '@newcoze/entity-adapter';
+import { usePageRuntimeStore } from '@newcoze/bot-detail-store/page-runtime';
+import { useDiffTaskStore } from '@newcoze/bot-detail-store/diff-task';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
+import { useBotDetailIsReadonly } from '@newcoze/bot-detail-store';
+import { BackButton } from '@newcoze-foundation/layout';
+import { type SenderInfo, useBotInfo } from '@newcoze-common/chat-area';
+import { I18n } from '@newcoze-arch/i18n';
+import { renderHtmlTitle } from '@newcoze-arch/bot-utils';
+import { BotPageFromEnum } from '@newcoze-arch/bot-typings/common';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { type DraftBot } from '@newcoze-arch/bot-api/developer_api';
 import {
   ModeSelect,
   type ModeSelectProps,
-} from '@coze-agent-ide/space-bot/component';
+} from '@newcoze-agent-ide/space-bot/component';
 
 import { BotInfoCard } from './bot-info-card';
 

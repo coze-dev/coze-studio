@@ -22,7 +22,7 @@
 export type Int64 = string;
 
 export enum ConnectorID {
-  Coze = 10000010,
+  Newcoze = 10000010,
   Feishu = 10000011,
   Discord = 10000028,
   BotStore = 10000122,

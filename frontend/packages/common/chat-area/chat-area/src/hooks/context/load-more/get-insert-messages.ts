@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type GetHistoryMessageResponse } from '@coze-common/chat-core';
+import { type GetHistoryMessageResponse } from '@newcoze-common/chat-core';
 
 import type { StoreSet } from '../../../context/chat-area-context/type';
 import { type ChatAreaEventCallback } from '../../../context/chat-area-context/chat-area-callback';

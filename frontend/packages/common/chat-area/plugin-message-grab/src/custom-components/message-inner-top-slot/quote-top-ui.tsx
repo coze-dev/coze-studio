@@ -17,7 +17,7 @@
 import { type FC, type PropsWithChildren } from 'react';
 
 import classNames from 'classnames';
-import { useShowBackGround } from '@coze-common/chat-area';
+import { useShowBackGround } from '@newcoze-common/chat-area';
 import { IconCozQuotation } from '@coze-arch/coze-design/icons';
 
 import { typeSafeQuoteNodeColorVariants } from '../variants';

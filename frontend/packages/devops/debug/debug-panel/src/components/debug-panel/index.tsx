@@ -16,7 +16,7 @@
 
 import { useEffect } from 'react';
 
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
 
 import { useDebugPanelStore } from '../../store';
 import { SideDebugPanel } from './side-panel';

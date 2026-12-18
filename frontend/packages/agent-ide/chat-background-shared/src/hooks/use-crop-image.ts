@@ -18,11 +18,11 @@ import { type ReactCropperElement } from 'react-cropper';
 import { type RefObject, useState, useEffect, useRef } from 'react';
 
 import { ceil, floor } from 'lodash-es';
-import { MODE_CONFIG } from '@coze-common/chat-uikit';
+import { MODE_CONFIG } from '@newcoze-common/chat-uikit';
 import {
   type BackgroundImageDetail,
   type GradientPosition,
-} from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-api/developer_api';
 
 import { computePosition, getImageThemeColor } from '../utils';
 

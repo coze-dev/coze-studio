@@ -17,9 +17,9 @@
 import React, { type PropsWithChildren, useRef } from 'react';
 
 import cls from 'classnames';
-import { I18n } from '@coze-arch/i18n';
-import { type PopoverProps } from '@coze-arch/bot-semi/Popover';
-import { Tooltip, Popover, Row, Col } from '@coze-arch/bot-semi';
+import { I18n } from '@newcoze-arch/i18n';
+import { type PopoverProps } from '@newcoze-arch/bot-semi/Popover';
+import { Tooltip, Popover, Row, Col } from '@newcoze-arch/bot-semi';
 
 import s from './index.module.less';
 

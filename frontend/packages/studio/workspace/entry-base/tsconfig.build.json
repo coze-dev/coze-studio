@@ -1,6 +1,6 @@
 {
   "$schema": "https://json.schemastore.org/tsconfig",
-  "extends": "@coze-arch/ts-config/tsconfig.web.json",
+  "extends": "@newcoze-arch/ts-config/tsconfig.web.json",
   "compilerOptions": {
     "paths": {
       "@/*": ["./src/*"]
@@ -75,7 +75,7 @@
       "path": "..\\..\\..\\common\\chat-area\\utils\\tsconfig.build.json"
     },
     {
-      "path": "..\\..\\..\\common\\coze-mitt\\tsconfig.build.json"
+      "path": "..\\..\\..\\common\\newcoze-mitt\\tsconfig.build.json"
     },
     {
       "path": "..\\..\\..\\common\\prompt-kit\\adapter\\tsconfig.build.json"

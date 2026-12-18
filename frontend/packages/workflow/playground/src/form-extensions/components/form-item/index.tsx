@@ -22,10 +22,10 @@ import React, {
 } from 'react';
 
 import classNames from 'classnames';
-import { type WithCustomStyle } from '@coze-workflow/base/types';
+import { type WithCustomStyle } from '@newcoze-workflow/base/types';
 import { IconCozInfoCircle } from '@coze-arch/coze-design/icons';
 import { Row, Col } from '@coze-arch/coze-design';
-import { type ColProps } from '@coze-arch/bot-semi/Grid';
+import { type ColProps } from '@newcoze-arch/bot-semi/Grid';
 
 import {
   FormItemFeedback,

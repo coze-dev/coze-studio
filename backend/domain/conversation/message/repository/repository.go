@@ -21,10 +21,10 @@ import (
 
 	"gorm.io/gorm"
 
-	message "github.com/coze-dev/coze-studio/backend/crossdomain/message/model"
-	"github.com/coze-dev/coze-studio/backend/domain/conversation/message/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/conversation/message/internal/dal"
-	"github.com/coze-dev/coze-studio/backend/infra/idgen"
+	message "github.com/newcoze/newcoze/backend/crossdomain/message/model"
+	"github.com/newcoze/newcoze/backend/domain/conversation/message/entity"
+	"github.com/newcoze/newcoze/backend/domain/conversation/message/internal/dal"
+	"github.com/newcoze/newcoze/backend/infra/idgen"
 )
 
 func NewMessageRepo(db *gorm.DB, idGen idgen.IDGenerator) MessageRepo {

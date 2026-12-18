@@ -17,7 +17,7 @@
 /* eslint-disable complexity */
 import { type FC } from 'react';
 
-import { BuilderChat } from '@coze-studio/open-chat';
+import { BuilderChat } from '@newcoze/open-chat';
 
 import { type ChatContentProps } from '@/types/chat';
 import { useGlobalStore } from '@/store';

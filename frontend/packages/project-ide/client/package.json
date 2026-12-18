@@ -1,5 +1,5 @@
 {
-  "name": "@coze-project-ide/client",
+  "name": "@newcoze-project-ide/client",
   "version": "0.0.1",
   "author": "chenjiawei.inizio@bytedance.com",
   "main": "./src/index.ts",
@@ -13,14 +13,14 @@
     "watch": "npm run build:fast -- --dts-resolve --watch --ignore-watch dist"
   },
   "dependencies": {
-    "@coze-project-ide/core": "workspace:*",
-    "@coze-project-ide/view": "workspace:*",
+    "@newcoze-project-ide/core": "workspace:*",
+    "@newcoze-project-ide/view": "workspace:*",
     "@flowgram-adapter/common": "workspace:*",
     "inversify": "^6.2.2"
   },
   "devDependencies": {
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
     "@testing-library/react": "^14.3.1",
     "@types/react": "18.3.33",
     "@types/react-dom": "18.3.7",

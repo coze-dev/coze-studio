@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
-import { STARTNODE } from '@coze-agent-ide/bot-plugin-tools/pluginModal/config';
-import { PluginDocs } from '@coze-agent-ide/bot-plugin-export/pluginDocs';
+import { I18n } from '@newcoze-arch/i18n';
+import { STARTNODE } from '@newcoze-agent-ide/bot-plugin-tools/pluginModal/config';
+import { PluginDocs } from '@newcoze-agent-ide/bot-plugin-export/pluginDocs';
 
 import s from './index.module.less';
 

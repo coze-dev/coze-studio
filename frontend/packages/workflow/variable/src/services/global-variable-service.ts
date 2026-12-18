@@ -29,8 +29,8 @@ import {
   VariableChannel,
   VariableConnector,
   type Variable as GlobalVariableType,
-} from '@coze-arch/bot-api/memory';
-import { MemoryApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/memory';
+import { MemoryApi } from '@newcoze-arch/bot-api';
 
 import { safeJSONParse } from '../utils/json';
 import {

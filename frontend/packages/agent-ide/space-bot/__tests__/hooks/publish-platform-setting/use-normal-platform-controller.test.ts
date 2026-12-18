@@ -15,11 +15,11 @@
  */
 
 import { renderHook } from '@testing-library/react-hooks';
-import { AuthStatus } from '@coze-arch/idl/developer_api';
+import { AuthStatus } from '@newcoze-arch/idl/developer_api';
 
 import { useNormalPlatformController } from '@/hook/publish-platform-setting/use-normal-platform-controller';
 
-vi.mock('@coze-studio/user-store', () => ({
+vi.mock('@newcoze/user-store', () => ({
   userStoreService: {
     useUserAuthInfo: vi.fn().mockReturnValue([
       {

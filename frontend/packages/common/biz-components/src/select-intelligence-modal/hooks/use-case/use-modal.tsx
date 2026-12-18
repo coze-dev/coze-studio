@@ -16,7 +16,7 @@
 
 import { useState } from 'react';
 
-import { type IntelligenceData } from '@coze-arch/idl/intelligence_api';
+import { type IntelligenceData } from '@newcoze-arch/idl/intelligence_api';
 
 import { SelectIntelligenceModal } from '../../components';
 

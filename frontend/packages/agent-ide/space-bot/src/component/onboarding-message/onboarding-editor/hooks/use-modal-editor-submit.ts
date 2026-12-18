@@ -16,7 +16,7 @@
 
 import { useState, type MutableRefObject, type RefObject } from 'react';
 
-import { reporter } from '@coze-arch/logger';
+import { reporter } from '@newcoze-arch/logger';
 
 import type { OnboardingEditorAction } from '../index';
 
@@ -32,7 +32,7 @@ export const useModalEditorSubmit = (
     try {
       setIsModalEditorSubmitting(true);
       const { checkAndGetMarkdown } = await import(
-        '@coze-common/md-editor-adapter'
+        '@newcoze-common/md-editor-adapter'
       );
       const obj = await checkAndGetMarkdown({
         editor: modalEditor.current.getEditor(),

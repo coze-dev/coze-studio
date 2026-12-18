@@ -16,14 +16,14 @@
 
 import { useState } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   Tooltip,
   Button,
   Typography,
   type PopoverProps,
 } from '@coze-arch/coze-design';
-import { localStorageService } from '@coze-foundation/local-storage';
+import { localStorageService } from '@newcoze-foundation/local-storage';
 
 import img from './onboarding.png';
 

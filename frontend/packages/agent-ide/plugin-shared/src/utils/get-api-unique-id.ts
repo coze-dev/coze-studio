@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type PluginApi } from '@coze-arch/bot-api/developer_api';
+import { type PluginApi } from '@newcoze-arch/bot-api/developer_api';
 
 export const getApiUniqueId = ({
   apiInfo,

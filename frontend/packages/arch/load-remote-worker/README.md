@@ -1,10 +1,10 @@
-# @coze-arch/load-remote-worker
+# @newcoze-arch/load-remote-worker
 
 load remote worker inspire by https://github.com/jantimon/remote-web-worker/
 
 ## Overview
 
-This package is part of the Coze Studio monorepo and provides architecture functionality. It includes api.
+This package is part of the Newcoze monorepo and provides architecture functionality. It includes api.
 
 ## Getting Started
 
@@ -15,7 +15,7 @@ Add this package to your `package.json`:
 ```json
 {
   "dependencies": {
-    "@coze-arch/load-remote-worker": "workspace:*"
+    "@newcoze-arch/load-remote-worker": "workspace:*"
   }
 }
 ```
@@ -29,7 +29,7 @@ rush update
 ### Usage
 
 ```typescript
-import { /* exported functions/components */ } from '@coze-arch/load-remote-worker';
+import { /* exported functions/components */ } from '@newcoze-arch/load-remote-worker';
 
 // Example usage
 // TODO: Add specific usage examples
@@ -54,7 +54,7 @@ This package is built with:
 
 ## Contributing
 
-This package is part of the Coze Studio monorepo. Please follow the monorepo contribution guidelines.
+This package is part of the Newcoze monorepo. Please follow the monorepo contribution guidelines.
 
 ## License
 

@@ -1,4 +1,4 @@
-# @coze-data/knowledge-data-set-for-agent
+# @newcoze-data/knowledge-data-set-for-agent
 
 > Project template for react component with storybook.
 

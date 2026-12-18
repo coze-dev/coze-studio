@@ -15,15 +15,15 @@
  */
 
 /* eslint-disable max-lines */
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 /* eslint-disable max-lines-per-function -- columns */
 import { type ReactNode, type MouseEvent } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
 import classNames from 'classnames';
-import { I18n } from '@coze-arch/i18n';
-import { formatDate, formatNumber } from '@coze-arch/bot-utils';
-import { type ColumnProps } from '@coze-arch/bot-semi/Table';
+import { I18n } from '@newcoze-arch/i18n';
+import { formatDate, formatNumber } from '@newcoze-arch/bot-utils';
+import { type ColumnProps } from '@newcoze-arch/bot-semi/Table';
 import {
   UIIconButton,
   UITag,
@@ -34,8 +34,8 @@ import {
   Popconfirm,
   Switch,
   OverflowList,
-} from '@coze-arch/bot-semi';
-import { useFlags } from '@coze-arch/bot-flags';
+} from '@newcoze-arch/bot-semi';
+import { useFlags } from '@newcoze-arch/bot-flags';
 import {
   type PluginAPIInfo,
   APIDebugStatus,
@@ -44,18 +44,18 @@ import {
   type GetUpdatedAPIsResponse,
   DebugExampleStatus,
   PluginType,
-} from '@coze-arch/bot-api/plugin_develop';
-import { PluginDevelopApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/plugin_develop';
+import { PluginDevelopApi } from '@newcoze-arch/bot-api';
 import {
   InitialAction,
   PLUGIN_API_TYPE_MAP,
   PLUGIN_SERVICE_MAP,
   type PluginInfoProps,
-} from '@coze-studio/plugin-shared';
+} from '@newcoze/plugin-shared';
 import {
   usePluginNavigate,
   usePluginStore,
-} from '@coze-studio/bot-plugin-store';
+} from '@newcoze/bot-plugin-store';
 import {
   IconPlayRoundOutlined,
   IconEditKnowledge,
@@ -63,7 +63,7 @@ import {
   IconExampleInvalid,
   IconExampleNone,
   IconExampleNormal,
-} from '@coze-arch/bot-icons';
+} from '@newcoze-arch/bot-icons';
 
 import s from './index.module.less';
 

@@ -17,7 +17,7 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 /* eslint-disable complexity */
 /**
- * Adapt coze graph 2.0 node test form
+ * Adapt newcoze graph 2.0 node test form
  */
 
 import { useState, useEffect, useRef, useCallback } from 'react';
@@ -25,17 +25,17 @@ import { useState, useEffect, useRef, useCallback } from 'react';
 import cls from 'classnames';
 import { type FlowNodeEntity } from '@flowgram-adapter/free-layout-editor';
 import { useService } from '@flowgram-adapter/free-layout-editor';
-import { TestFormFieldName } from '@coze-workflow/test-run-next';
-import { ResizablePanel } from '@coze-workflow/test-run';
-import { useValidationService } from '@coze-workflow/base/services';
-import { NodeExeStatus } from '@coze-workflow/base/api';
-import { CONVERSATION_NAME } from '@coze-workflow/base';
+import { TestFormFieldName } from '@newcoze-workflow/test-run-next';
+import { ResizablePanel } from '@newcoze-workflow/test-run';
+import { useValidationService } from '@newcoze-workflow/base/services';
+import { NodeExeStatus } from '@newcoze-workflow/base/api';
+import { CONVERSATION_NAME } from '@newcoze-workflow/base';
 import {
   PremiumPaywallBanner,
   PremiumPaywallBannerScene,
-} from '@coze-studio/premium-components-adapter';
-import { IntelligenceType } from '@coze-arch/idl/intelligence_api';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze/premium-components-adapter';
+import { IntelligenceType } from '@newcoze-arch/idl/intelligence_api';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozCross } from '@coze-arch/coze-design/icons';
 import { IconButton, Toast, Typography } from '@coze-arch/coze-design';
 

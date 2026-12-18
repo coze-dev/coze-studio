@@ -18,11 +18,11 @@ import { useState, useEffect } from 'react';
 
 import classNames from 'classnames';
 import { useRequest } from 'ahooks';
-import { type TableSettings } from '@coze-data/knowledge-resource-processor-base/types';
-import { TableSettingBar } from '@coze-data/knowledge-resource-processor-base/components/table-format';
-import { FIELD_TYPE_OPTIONS } from '@coze-data/database-v2-base/constants';
-import { DatabaseFieldTitle } from '@coze-data/database-v2-base/components/database-field-title';
-import { I18n } from '@coze-arch/i18n';
+import { type TableSettings } from '@newcoze-data/knowledge-resource-processor-base/types';
+import { TableSettingBar } from '@newcoze-data/knowledge-resource-processor-base/components/table-format';
+import { FIELD_TYPE_OPTIONS } from '@newcoze-data/database-v2-base/constants';
+import { DatabaseFieldTitle } from '@newcoze-data/database-v2-base/components/database-field-title';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   type TableType,
   type TableSheet,
@@ -30,8 +30,8 @@ import {
   type GetDocumentTableInfoResponse,
   ColumnType,
   FieldItemType,
-} from '@coze-arch/bot-api/memory';
-import { MemoryApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/memory';
+import { MemoryApi } from '@newcoze-arch/bot-api';
 import { type ColumnProps, Spin, Table } from '@coze-arch/coze-design';
 
 import { type TableFieldData } from '../../database-table-data/type';

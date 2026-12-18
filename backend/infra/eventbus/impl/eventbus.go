@@ -20,9 +20,9 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/coze-dev/coze-studio/backend/infra/eventbus"
-	eventbuspostgres "github.com/coze-dev/coze-studio/backend/infra/eventbus/impl/postgres"
-	"github.com/coze-dev/coze-studio/backend/types/consts"
+	"github.com/newcoze/newcoze/backend/infra/eventbus"
+	eventbuspostgres "github.com/newcoze/newcoze/backend/infra/eventbus/impl/postgres"
+	"github.com/newcoze/newcoze/backend/types/consts"
 )
 
 type (
@@ -43,7 +43,7 @@ func DefaultSVC() ConsumerService {
 	return eventbus.GetDefaultSVC()
 }
 
-// eventBusBackend validates COZE_MQ_TYPE. PostgreSQL is the only supported
+// eventBusBackend validates NEWCOZE_MQ_TYPE. PostgreSQL is the only supported
 // event bus backend; an empty value defaults to postgres.
 func eventBusBackend() error {
 	tp := os.Getenv(consts.MQTypeKey)

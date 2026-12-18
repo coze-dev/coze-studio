@@ -17,7 +17,7 @@
 /* eslint-disable complexity -- no need to fix */
 /* eslint-disable @typescript-eslint/no-namespace -- no need to fix */
 import { customAlphabet } from 'nanoid';
-import { traverse, type TraverseContext } from '@coze-workflow/base';
+import { traverse, type TraverseContext } from '@newcoze-workflow/base';
 
 import type { WorkflowClipboardJSON, WorkflowClipboardNodeJSON } from '../type';
 

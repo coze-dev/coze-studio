@@ -16,9 +16,9 @@
 
 import { useMemo } from 'react';
 
-import { useKnowledgeStore } from '@coze-data/knowledge-stores';
-import { UnitType } from '@coze-data/knowledge-resource-processor-core';
-import { FormatType } from '@coze-arch/bot-api/knowledge';
+import { useKnowledgeStore } from '@newcoze-data/knowledge-stores';
+import { UnitType } from '@newcoze-data/knowledge-resource-processor-core';
+import { FormatType } from '@newcoze-arch/bot-api/knowledge';
 
 import { getUnitType } from '@/utils';
 

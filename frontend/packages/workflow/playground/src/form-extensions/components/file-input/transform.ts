@@ -15,7 +15,7 @@
  */
 
 import { nanoid } from 'nanoid';
-import { type LiteralExpression } from '@coze-workflow/base';
+import { type LiteralExpression } from '@newcoze-workflow/base';
 
 import { type FileItem } from '../../../hooks/use-upload';
 

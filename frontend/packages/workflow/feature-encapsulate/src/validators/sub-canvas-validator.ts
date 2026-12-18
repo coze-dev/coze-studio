@@ -15,7 +15,7 @@
  */
 
 import { injectable } from 'inversify';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { type WorkflowNodeEntity } from '@flowgram-adapter/free-layout-editor';
 
 import { getSubCanvasParent, isSubCanvasNode } from '@/utils/subcanvas';

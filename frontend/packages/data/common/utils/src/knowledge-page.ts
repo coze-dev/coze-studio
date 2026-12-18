@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { UnitType } from '@coze-data/knowledge-resource-processor-core';
-import { FormatType } from '@coze-arch/bot-api/knowledge';
+import { UnitType } from '@newcoze-data/knowledge-resource-processor-core';
+import { FormatType } from '@newcoze-arch/bot-api/knowledge';
 
 export const getFormatTypeFromUnitType = (type: UnitType) => {
   switch (type) {

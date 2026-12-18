@@ -112,17 +112,17 @@ type ExecutableMeta struct {
 
 	// UseDatabase indicates the node REQUIRES a DataBase to work,
 	// and MUST have the non-empty config value of vo.Node.Data.Inputs.DatabaseInfoList in Canvas.
-	// Coze-Studio will copy/move the specified Database when copying/moving workflows.
+	// Newcoze will copy/move the specified Database when copying/moving workflows.
 	UseDatabase bool `json:"use_database,omitempty"`
 
 	// UseKnowledge indicates the node REQUIRES a Knowledge dataset to work,
 	// and MUST have non-empty config value of vo.Node.Data.Inputs.DatasetParam[0].
-	// Coze-Studio will copy/move the specified Knowledge Dataset when copying/moving workflows.
+	// Newcoze will copy/move the specified Knowledge Dataset when copying/moving workflows.
 	UseKnowledge bool `json:"use_knowledge,omitempty"`
 
 	// UsePlugin indicates the node REQUIRES a Plugin to work,
 	// and MUST have non-empty config value of vo.Node.Data.Inputs.PluginAPIParam.
-	// Coze-Studio will copy/move the specified Plugin when copying/moving workflows.
+	// Newcoze will copy/move the specified Plugin when copying/moving workflows.
 	UsePlugin bool `json:"use_plugin,omitempty"`
 }
 
@@ -929,9 +929,9 @@ var NodeTypeMetas = map[NodeType]*NodeTypeMeta{
 			// PostFillNil decides whether to post-fill nil value for any missing fields in output.
 			PostFillNil: true,
 		},
-		// EnUSName is the name in EN_US, will be displayed on Canvas if language of Coze-Studio is set to EnUS.
+		// EnUSName is the name in EN_US, will be displayed on Canvas if language of Newcoze is set to EnUS.
 		EnUSName: "JSON serialization",
-		// EnUSDescription is the description in EN_US, will be displayed on Canvas if language of Coze-Studio is set to EnUS.
+		// EnUSDescription is the description in EN_US, will be displayed on Canvas if language of Newcoze is set to EnUS.
 		EnUSDescription: "Convert variable to JSON string",
 	},
 	NodeTypeJsonDeserialization: {

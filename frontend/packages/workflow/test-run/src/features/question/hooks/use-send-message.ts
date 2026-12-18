@@ -16,7 +16,7 @@
 
 import { nanoid } from 'nanoid';
 import { useMemoizedFn } from 'ahooks';
-import { workflowApi } from '@coze-workflow/base/api';
+import { workflowApi } from '@newcoze-workflow/base/api';
 
 import { type ReceivedMessage } from '../types';
 import { useQuestionFormStore } from '../hooks/use-question-form-store';

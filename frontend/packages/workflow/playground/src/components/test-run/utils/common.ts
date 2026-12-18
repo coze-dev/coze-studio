@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { ViewVariableType } from '@coze-workflow/base';
+import { ViewVariableType } from '@newcoze-workflow/base';
 
 export const genFileTypeByViewVarType = type => {
   if ([ViewVariableType.Voice].includes(type)) {

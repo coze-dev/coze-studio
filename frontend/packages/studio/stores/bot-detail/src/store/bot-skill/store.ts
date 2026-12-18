@@ -18,19 +18,19 @@ import { devtools, subscribeWithSelector } from 'zustand/middleware';
 import { create } from 'zustand';
 import { isFunction } from 'lodash-es';
 import { produce } from 'immer';
-import { type ShortCutStruct } from '@coze-agent-ide/tool-config';
+import { type ShortCutStruct } from '@newcoze-agent-ide/tool-config';
 import {
   type HookInfo,
   type LayoutInfo,
   type BackgroundImageInfo,
   type GetDraftBotInfoAgwData,
-} from '@coze-arch/bot-api/playground_api';
+} from '@newcoze-arch/bot-api/playground_api';
 import {
   type DefaultUserInputType,
   FileboxInfoMode,
   type PluginApi,
-} from '@coze-arch/bot-api/developer_api';
-import { botInputLengthService } from '@coze-agent-ide/bot-input-length-limit';
+} from '@newcoze-arch/bot-api/developer_api';
+import { botInputLengthService } from '@newcoze-agent-ide/bot-input-length-limit';
 
 import {
   type SetterAction,

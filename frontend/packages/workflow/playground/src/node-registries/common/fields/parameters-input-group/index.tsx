@@ -18,7 +18,7 @@ import {
   ValueExpressionType,
   ViewVariableType,
   type InputTypeValueVO,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import { useReadonly } from '@/nodes-v2/hooks/use-readonly';
 import type { Column } from '@/form-extensions/components/columns-title';

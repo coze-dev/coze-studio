@@ -29,11 +29,11 @@ import {
   type TestsetSelectProps,
   type TestsetSelectAPI,
   useTestsetManageStore,
-} from '@coze-workflow/test-run';
-import { PUBLIC_SPACE_ID } from '@coze-workflow/base';
-import { type CaseDataDetail } from '@coze-arch/idl/debugger_api';
-import { I18n } from '@coze-arch/i18n';
-import { debuggerApi } from '@coze-arch/bot-api';
+} from '@newcoze-workflow/test-run';
+import { PUBLIC_SPACE_ID } from '@newcoze-workflow/base';
+import { type CaseDataDetail } from '@newcoze-arch/idl/debugger_api';
+import { I18n } from '@newcoze-arch/i18n';
+import { debuggerApi } from '@newcoze-arch/bot-api';
 import { IconCozInfoCircle } from '@coze-arch/coze-design/icons';
 import { Divider, Tooltip } from '@coze-arch/coze-design';
 

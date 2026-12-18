@@ -20,7 +20,7 @@ import {
   LayoutPanelType,
   withLazyLoad,
   type WidgetRegistry,
-} from '@coze-project-ide/framework';
+} from '@newcoze-project-ide/framework';
 import { IconCozPlugin } from '@coze-arch/coze-design/icons';
 
 export const PluginWidgetRegistry: WidgetRegistry = {
@@ -28,7 +28,7 @@ export const PluginWidgetRegistry: WidgetRegistry = {
   area: LayoutPanelType.MAIN_PANEL,
   renderContent() {
     const Component = withLazyLoad(
-      () => import('@coze-project-ide/biz-plugin/main'),
+      () => import('@newcoze-project-ide/biz-plugin/main'),
     );
     return <Component />;
   },

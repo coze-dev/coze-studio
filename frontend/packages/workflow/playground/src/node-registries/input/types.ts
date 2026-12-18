@@ -17,7 +17,7 @@
 import {
   type ViewVariableMeta,
   type NodeDataDTO as BaseNodeDataDTO,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 export type FormData = {
   outputs: ViewVariableMeta[];
 } & Pick<BaseNodeDataDTO, 'nodeMeta'>;

@@ -21,7 +21,7 @@ import {
   useMessageBoxContext,
   useChatAreaStoreSet,
   getIsTextMessage,
-} from '@coze-common/chat-area';
+} from '@newcoze-common/chat-area';
 
 export const useMessageFooterInfo = () => {
   const { groupId } = useMessageBoxContext();

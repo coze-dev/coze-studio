@@ -21,7 +21,7 @@ import {
   StandardNodeType,
   workflowApi,
   type WorkflowDetailInfoData,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import {
   type TriggerFormMeta,

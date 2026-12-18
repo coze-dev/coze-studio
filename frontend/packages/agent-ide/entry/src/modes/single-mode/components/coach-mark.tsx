@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
-import Coachmark, { StepCard } from '@coze-common/biz-components/coachmark';
+import { I18n } from '@newcoze-arch/i18n';
+import Coachmark, { StepCard } from '@newcoze-common/biz-components/coachmark';
 
 import promptDiffGuideI18NPNG from '../../../assets/coachmark/prompt-diff-guide.i18n.png';
 import promptDiffGuideCNPNG from '../../../assets/coachmark/prompt-diff-guide.cn.png';

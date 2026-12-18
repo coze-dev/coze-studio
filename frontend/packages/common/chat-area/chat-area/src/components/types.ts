@@ -25,8 +25,8 @@ import {
   type GetBotInfo,
   type IEventCallbacks,
   type Layout,
-} from '@coze-common/chat-uikit-shared';
-import { type SuggestedQuestionsShowMode } from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-common/chat-uikit-shared';
+import { type SuggestedQuestionsShowMode } from '@newcoze-arch/bot-api/developer_api';
 
 import {
   type MessageMeta,

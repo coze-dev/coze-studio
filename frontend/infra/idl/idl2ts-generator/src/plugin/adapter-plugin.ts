@@ -22,7 +22,7 @@ import {
   type Program,
   before,
   after,
-} from '@coze-arch/idl2ts-plugin';
+} from '@newcoze-arch/idl2ts-plugin';
 import {
   type IParseEntryCtx,
   isStructDefinition,
@@ -39,7 +39,7 @@ import {
   removeFileExt,
   parseFile,
   genAst,
-} from '@coze-arch/idl2ts-helper';
+} from '@newcoze-arch/idl2ts-helper';
 import * as t from '@babel/types';
 
 import { type Options } from '../types';

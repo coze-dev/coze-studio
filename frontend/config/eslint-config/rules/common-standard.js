@@ -1,3 +1,19 @@
+/*
+ * Copyright 2025 coze-dev Authors
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *     http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
 const path = require('path');
 const fs = require('fs');
 
@@ -61,12 +77,12 @@ module.exports = [
   },
   {
     plugins: {
-      '@coze-arch': require('@coze-arch/eslint-plugin'),
-      '@coze-arch/zustand': require('@coze-arch/eslint-plugin/zustand'),
+      '@newcoze-arch': require('@newcoze-arch/eslint-plugin'),
+      '@newcoze-arch/zustand': require('@newcoze-arch/eslint-plugin/zustand'),
     },
   },
-  ...require('@coze-arch/eslint-plugin').configs.recommended,
-  require('@coze-arch/eslint-plugin/zustand').configs.recommended,
+  ...require('@newcoze-arch/eslint-plugin').configs.recommended,
+  require('@newcoze-arch/eslint-plugin/zustand').configs.recommended,
   {
     files: ['**/*.?(m|c)?(j|t)s?(x)'], // Exclusion rules take effect for package.json
     plugins: {
@@ -79,7 +95,7 @@ module.exports = [
       'eslint-comments': require('eslint-plugin-eslint-comments'),
     },
     rules: {
-      '@coze-arch/package-disallow-deps': ['error', readBlockList()],
+      '@newcoze-arch/package-disallow-deps': ['error', readBlockList()],
       'no-restricted-syntax': noRestrictedSyntaxRule,
       'prettier/prettier': [
         'warn',

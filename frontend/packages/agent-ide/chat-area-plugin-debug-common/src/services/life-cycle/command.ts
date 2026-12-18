@@ -14,16 +14,16 @@
  * limitations under the License.
  */
 
-import { useMultiAgentStore } from '@coze-studio/bot-detail-store/multi-agent';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
+import { useMultiAgentStore } from '@newcoze/bot-detail-store/multi-agent';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
 import {
   getBotState,
   type WriteableCommandLifeCycleServiceGenerator,
-} from '@coze-common/chat-area';
+} from '@newcoze-common/chat-area';
 import {
   BotMode,
   MultiAgentSessionType,
-} from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-api/developer_api';
 
 import { type PluginBizContext } from '../../types/biz-context';
 

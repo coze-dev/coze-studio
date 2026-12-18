@@ -32,7 +32,7 @@ export enum ActionType {
  NEXT ID: 3 */
 export enum BizType {
   Default = 0,
-  CozeBot = 1,
+  NewcozeBot = 1,
   FornaxSlot = 2,
   FornaxPrompt = 3,
 }

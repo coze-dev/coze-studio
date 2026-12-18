@@ -16,7 +16,7 @@
 
 /* eslint-disable @typescript-eslint/no-namespace */
 /* eslint-disable @typescript-eslint/no-magic-numbers */
-import { ViewVariableType } from '@coze-workflow/base/types';
+import { ViewVariableType } from '@newcoze-workflow/base/types';
 
 import type {
   ExpressionEditorTreeNode,

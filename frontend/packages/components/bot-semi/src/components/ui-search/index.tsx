@@ -17,7 +17,7 @@
 import React, { forwardRef, useEffect, useState } from 'react';
 
 import classNames from 'classnames';
-import { IconSearchInput } from '@coze-arch/bot-icons';
+import { IconSearchInput } from '@newcoze-arch/bot-icons';
 import { InputProps } from '@douyinfe/semi-ui/lib/es/input';
 
 import { UISearchInput } from '../ui-search-input';

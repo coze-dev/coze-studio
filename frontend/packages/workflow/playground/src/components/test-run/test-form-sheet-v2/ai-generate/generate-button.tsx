@@ -18,7 +18,7 @@
 import { useState } from 'react';
 
 import { get, omit } from 'lodash-es';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozStopCircle } from '@coze-arch/coze-design/icons';
 import { AIButton } from '@coze-arch/coze-design';
 

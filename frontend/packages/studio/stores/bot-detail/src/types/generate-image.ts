@@ -18,7 +18,7 @@ import {
   type TaskNotice,
   type PicTask,
   type GeneratePicPrompt,
-} from '@coze-arch/idl/playground_api';
+} from '@newcoze-arch/idl/playground_api';
 
 export enum GenerateType {
   Static = 'static',

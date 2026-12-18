@@ -17,10 +17,10 @@
 import { useState } from 'react';
 
 import classNames from 'classnames';
-import { Space, UIIconButton } from '@coze-arch/bot-semi';
-import { IconEditNew } from '@coze-arch/bot-icons';
-import { type infra, type MockSet } from '@coze-arch/bot-api/debugger_api';
-import { MockSetEditModal } from '@coze-studio/mockset-edit-modal-adapter';
+import { Space, UIIconButton } from '@newcoze-arch/bot-semi';
+import { IconEditNew } from '@newcoze-arch/bot-icons';
+import { type infra, type MockSet } from '@newcoze-arch/bot-api/debugger_api';
+import { MockSetEditModal } from '@newcoze/mockset-edit-modal-adapter';
 
 import { LongTextWithTooltip } from './long-text-with-tooltip';
 

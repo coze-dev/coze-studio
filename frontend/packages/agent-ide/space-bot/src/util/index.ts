@@ -14,18 +14,18 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
-import { UIModal } from '@coze-arch/bot-semi';
-import { type DiffDisplayNode } from '@coze-arch/bot-api/dp_manage_api';
+import { I18n } from '@newcoze-arch/i18n';
+import { UIModal } from '@newcoze-arch/bot-semi';
+import { type DiffDisplayNode } from '@newcoze-arch/bot-api/dp_manage_api';
 import {
   PublishResultStatus,
   type ConnectorBindResult,
   type PublishConnectorInfo,
-} from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-api/developer_api';
 
 import { type ConnectResultInfo } from '../type';
 
-export { skillKeyToApiStatusKeyTransformer } from '@coze-arch/bot-utils';
+export { skillKeyToApiStatusKeyTransformer } from '@newcoze-arch/bot-utils';
 
 export {
   checkAuthInfoValid,

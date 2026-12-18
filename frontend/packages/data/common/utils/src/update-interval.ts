@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
-import { FormatType } from '@coze-arch/bot-api/memory';
-import { type DocumentSource } from '@coze-arch/bot-api/knowledge';
+import { I18n } from '@newcoze-arch/i18n';
+import { FormatType } from '@newcoze-arch/bot-api/memory';
+import { type DocumentSource } from '@newcoze-arch/bot-api/knowledge';
 
 import { isFeishuOrLarkDocumentSource } from './feishu-lark';
 

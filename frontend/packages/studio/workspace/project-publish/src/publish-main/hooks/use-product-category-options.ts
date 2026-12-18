@@ -15,8 +15,8 @@
  */
 
 import { useRequest } from 'ahooks';
-import { type ProductEntityType } from '@coze-arch/bot-api/product_api';
-import { ProductApi } from '@coze-arch/bot-api';
+import { type ProductEntityType } from '@newcoze-arch/bot-api/product_api';
+import { ProductApi } from '@newcoze-arch/bot-api';
 
 export interface CategoryOptions {
   label: string;

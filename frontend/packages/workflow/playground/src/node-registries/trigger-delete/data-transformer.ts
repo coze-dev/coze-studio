@@ -15,12 +15,12 @@
  */
 
 import { omit } from 'lodash-es';
-import { nodeUtils } from '@coze-workflow/nodes';
+import { nodeUtils } from '@newcoze-workflow/nodes';
 import {
   type ValueExpression,
   type NodeDataDTO,
   ValueExpressionType,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import { getInputIsEmpty } from '../trigger-upsert/utils';
 import { type FormData } from './types';

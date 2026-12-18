@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { PluginType } from '@coze-arch/bot-api/plugin_develop';
-import { PluginDevelopApi } from '@coze-arch/bot-api';
+import { PluginType } from '@newcoze-arch/bot-api/plugin_develop';
+import { PluginDevelopApi } from '@newcoze-arch/bot-api';
 /**
  * Get the version number of the workflow according to the pluginId of the workflow.
  */

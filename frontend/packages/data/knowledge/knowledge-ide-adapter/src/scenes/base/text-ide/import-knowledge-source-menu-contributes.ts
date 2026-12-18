@@ -14,12 +14,12 @@
  * limitations under the License.
  */
 
-import { TextLocalModule } from '@coze-data/knowledge-ide-base/features/import-knowledge-sources/menu/text-local';
-import { TextCustomModule } from '@coze-data/knowledge-ide-base/features/import-knowledge-sources/menu/text-custom';
+import { TextLocalModule } from '@newcoze-data/knowledge-ide-base/features/import-knowledge-sources/menu/text-local';
+import { TextCustomModule } from '@newcoze-data/knowledge-ide-base/features/import-knowledge-sources/menu/text-custom';
 import {
   createImportKnowledgeMenuSourceFeatureRegistry,
   type ImportKnowledgeMenuSourceRegistry,
-} from '@coze-data/knowledge-ide-base/features/import-knowledge-sources/menu';
+} from '@newcoze-data/knowledge-ide-base/features/import-knowledge-sources/menu';
 export const importKnowledgeSourceMenuContributes: ImportKnowledgeMenuSourceRegistry =
   (() => {
     const importKnowledgeMenuSourceFeatureRegistry =

@@ -28,8 +28,8 @@ import {
   type PaddingSchema,
   type PositionSchema,
 } from '@flowgram-adapter/common';
-import type { WorkflowNodeJSON } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+import type { WorkflowNodeJSON } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { BatchFunctionSize } from '../constants';
 import { getBatchID } from './relation';

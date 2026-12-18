@@ -54,10 +54,10 @@ export enum BenefitEntityType {
   Workflow = 16,
   /** 火山语音通话实例 */
   VolcVoiceDurationInstance = 17,
-  /** CozeUserID */
-  CozeUserID = 18,
-  /** CozeRole */
-  CozeRole = 19,
+  /** NewcozeUserID */
+  NewcozeUserID = 18,
+  /** NewcozeRole */
+  NewcozeRole = 19,
   /** LongTermMemory */
   LongTermMemory = 20,
   /** 企业配置类
@@ -89,7 +89,7 @@ export enum BenefitHistoryType {
   WorkflowConsume = 6,
   /** 智能语音 */
   IntelligentVoice = 11,
-  /** 扣子罗盘消耗 */
+  /** 纽扣罗盘消耗 */
   Fornax = 12,
   EvaluateConsume = 41,
   EvaluateModelConsume = 42,
@@ -107,7 +107,7 @@ export enum BenefitRootHistoryType {
   ProjectConsume = 3,
   /** 智能语音 */
   IntelligentVoiceConsume = 4,
-  /** 扣子罗盘消耗 */
+  /** 纽扣罗盘消耗 */
   FornaxConsume = 5,
   /** 模型评测消耗 */
   EvaluateModelConsume = 6,
@@ -342,8 +342,8 @@ export enum ChargeResourceSubTypePlugin {
   ThirdPartyPlugin = 3,
   /** 万有三方插件 */
   WanYouThirdPartyPlugin = 4,
-  /** coze 自营插件【二方插件】 */
-  CozeSecondPartyPlugin = 5,
+  /** newcoze 自营插件【二方插件】 */
+  NewcozeSecondPartyPlugin = 5,
 }
 
 /** Type为RTC(4)的子类型SubType */
@@ -466,7 +466,7 @@ export enum CostUserType {
   User = 2,
 }
 
-export enum CozeAccountType {
+export enum NewcozeAccountType {
   /** 未知 */
   Unknown = 0,
   /** 组织账号 */
@@ -476,7 +476,7 @@ export enum CozeAccountType {
 }
 
 /** 用户权益套餐状态 */
-export enum CozeInstanceStaus {
+export enum NewcozeInstanceStaus {
   /** 运行中 */
   Running = 1,
   /** 退订 */

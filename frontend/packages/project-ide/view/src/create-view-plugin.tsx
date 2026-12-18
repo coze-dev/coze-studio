@@ -33,7 +33,7 @@ import {
   EventService,
   Command,
   domEditable,
-} from '@coze-project-ide/core';
+} from '@newcoze-project-ide/core';
 
 import { WidgetManager } from './widget-manager';
 import { WidgetOpenHandler } from './widget/widget-open-handler';

@@ -19,8 +19,8 @@ import { type MouseEvent } from 'react';
 import {
   type IEventCallbacks,
   type IOnLinkClickParams,
-} from '@coze-common/chat-uikit-shared';
-import { type MessageBoxTheme } from '@coze-common/chat-uikit';
+} from '@newcoze-common/chat-uikit-shared';
+import { type MessageBoxTheme } from '@newcoze-common/chat-uikit';
 import {
   type ClearMessageContextParams,
   type SendMessageOptions,
@@ -28,7 +28,7 @@ import {
   type Message,
   type ChatCoreError,
   type GetHistoryMessageResponse,
-} from '@coze-common/chat-core';
+} from '@newcoze-common/chat-core';
 
 import {
   type Message as BuiltInMessage,

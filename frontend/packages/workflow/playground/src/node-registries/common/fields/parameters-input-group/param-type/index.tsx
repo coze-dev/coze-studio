@@ -20,8 +20,8 @@ import {
   VARIABLE_TYPE_ALIAS_MAP,
   type ViewVariableType,
   useNodeTestId,
-} from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 import { Cascader, Tooltip } from '@coze-arch/coze-design';
 
 import { useReadonly } from '@/nodes-v2/hooks/use-readonly';

@@ -15,23 +15,23 @@
  */
 
 import { useShallow } from 'zustand/react/shallow';
-import { ToolItem, ToolItemAction, ToolItemList } from '@coze-agent-ide/tool';
-import { useBotSkillStore } from '@coze-studio/bot-detail-store/bot-skill';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
+import { ToolItem, ToolItemAction, ToolItemList } from '@newcoze-agent-ide/tool';
+import { useBotSkillStore } from '@newcoze/bot-detail-store/bot-skill';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
 import {
   saveTableMemory,
   useBotDetailIsReadonly,
   type DatabaseInfo,
-} from '@coze-studio/bot-detail-store';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze/bot-detail-store';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozMinusCircle, IconCozEdit } from '@coze-arch/coze-design/icons';
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
-import { Popconfirm, Toast } from '@coze-arch/bot-semi';
-import { IconWarningSize24 } from '@coze-arch/bot-icons';
-import { type BindDatabaseToBotResponse } from '@coze-arch/bot-api/memory';
-import { MemoryApi } from '@coze-arch/bot-api';
-import { DataNamespace, dataReporter } from '@coze-data/reporter';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
+import { Popconfirm, Toast } from '@newcoze-arch/bot-semi';
+import { IconWarningSize24 } from '@newcoze-arch/bot-icons';
+import { type BindDatabaseToBotResponse } from '@newcoze-arch/bot-api/memory';
+import { MemoryApi } from '@newcoze-arch/bot-api';
+import { DataNamespace, dataReporter } from '@newcoze-data/reporter';
 
 import { reloadDatabaseList } from '../helpers/reload-database-list';
 import DatabaseIcon from '../../../assets/image/database.svg';

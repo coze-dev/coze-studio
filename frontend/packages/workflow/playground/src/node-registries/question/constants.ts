@@ -15,8 +15,8 @@
  */
 
 import { nanoid } from '@flowgram-adapter/free-layout-editor';
-import { ViewVariableType } from '@coze-workflow/nodes';
-import { I18n } from '@coze-arch/i18n';
+import { ViewVariableType } from '@newcoze-workflow/nodes';
+import { I18n } from '@newcoze-arch/i18n';
 
 export const DEFAULT_USER_RESPONSE_PARAM_NAME = 'USER_RESPONSE';
 export const DEFAULT_OPTION_ID_NAME = 'optionId';

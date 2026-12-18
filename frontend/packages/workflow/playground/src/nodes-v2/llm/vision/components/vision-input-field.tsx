@@ -20,7 +20,7 @@ import {
   type FieldRenderProps,
   type FieldArrayRenderProps,
 } from '@flowgram-adapter/free-layout-editor';
-import { type InputValueVO, type ViewVariableType } from '@coze-workflow/base';
+import { type InputValueVO, type ViewVariableType } from '@newcoze-workflow/base';
 import { IconCozMinus } from '@coze-arch/coze-design/icons';
 import { IconButton } from '@coze-arch/coze-design';
 

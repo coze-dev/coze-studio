@@ -14,10 +14,10 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
-import { BotMode } from '@coze-arch/bot-api/playground_api';
-import { useGetSingleAgentCurrentModel } from '@coze-agent-ide/model-manager';
-import { DialogueConfigView } from '@coze-agent-ide/bot-config-area';
+import { I18n } from '@newcoze-arch/i18n';
+import { BotMode } from '@newcoze-arch/bot-api/playground_api';
+import { useGetSingleAgentCurrentModel } from '@newcoze-agent-ide/model-manager';
+import { DialogueConfigView } from '@newcoze-agent-ide/bot-config-area';
 
 import { SingleAgentModelView } from './single-agent-model-view';
 

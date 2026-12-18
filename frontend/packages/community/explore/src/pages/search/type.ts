@@ -21,7 +21,7 @@ import {
   type FilterType,
   type FilterInfo,
   type ProductCategory,
-} from '@coze-arch/bot-api/product_api';
+} from '@newcoze-arch/bot-api/product_api';
 
 export interface SearchFilter {
   // NOTE project 与 agent 混排，但是这里只能有一个 entityType 值，project 复用 agent 的值

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { FooterBtnStatus } from '@coze-data/knowledge-resource-processor-core';
+import { FooterBtnStatus } from '@newcoze-data/knowledge-resource-processor-core';
 
 import { SegmentMode, SeperatorType, type CustomSegmentRule } from '@/types';
 

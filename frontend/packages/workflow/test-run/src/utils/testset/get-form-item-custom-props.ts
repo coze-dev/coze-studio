@@ -15,7 +15,7 @@
  */
 
 import Ajv from 'ajv';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { type FormItemSchema } from '../../types';
 import { FormItemSchemaType } from '../../constants';
@@ -52,7 +52,7 @@ function validateByJsonSchema(val: any, jsonSchema: any) {
     const valid = validate(JSON.parse(val));
 
     return valid;
-    // eslint-disable-next-line @coze-arch/use-error-in-catch -- no-catch
+    // eslint-disable-next-line @newcoze-arch/use-error-in-catch -- no-catch
   } catch {
     return false;
   }

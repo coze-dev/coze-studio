@@ -16,10 +16,10 @@
 
 import { type FC, useState } from 'react';
 
-// import { useArraySetterItemContext } from '@coze-workflow/setters';
+// import { useArraySetterItemContext } from '@newcoze-workflow/setters';
 import classnames from 'classnames';
 import { type SetterOrDecoratorContext } from '@flowgram-adapter/free-layout-editor';
-import { concatTestId } from '@coze-workflow/base';
+import { concatTestId } from '@newcoze-workflow/base';
 import { Popover } from '@coze-arch/coze-design';
 // import { type SetterComponentProps } from '@flowgram-adapter/free-layout-editor';
 

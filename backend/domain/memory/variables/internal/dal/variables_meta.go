@@ -23,12 +23,12 @@ import (
 	"gorm.io/gen"
 	"gorm.io/gorm"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/data/variable/project_memory"
-	"github.com/coze-dev/coze-studio/backend/domain/memory/variables/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/memory/variables/internal/dal/model"
-	"github.com/coze-dev/coze-studio/backend/domain/memory/variables/internal/dal/query"
-	"github.com/coze-dev/coze-studio/backend/pkg/errorx"
-	"github.com/coze-dev/coze-studio/backend/types/errno"
+	"github.com/newcoze/newcoze/backend/api/model/data/variable/project_memory"
+	"github.com/newcoze/newcoze/backend/domain/memory/variables/entity"
+	"github.com/newcoze/newcoze/backend/domain/memory/variables/internal/dal/model"
+	"github.com/newcoze/newcoze/backend/domain/memory/variables/internal/dal/query"
+	"github.com/newcoze/newcoze/backend/pkg/errorx"
+	"github.com/newcoze/newcoze/backend/types/errno"
 )
 
 func (m *VariablesDAO) GetProjectVariable(ctx context.Context, projectID, version string) (*entity.VariablesMeta, error) {

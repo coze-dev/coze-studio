@@ -16,8 +16,8 @@
 
 /* eslint-disable max-params */
 /* eslint-disable no-empty */
-/* eslint-disable @coze-arch/no-empty-catch */
-/* eslint-disable @coze-arch/use-error-in-catch */
+/* eslint-disable @newcoze-arch/no-empty-catch */
+/* eslint-disable @newcoze-arch/use-error-in-catch */
 /* eslint-disable @typescript-eslint/no-non-null-assertion */
 
 /* eslint-disable @typescript-eslint/no-explicit-any */

@@ -17,21 +17,21 @@
 import React, { Suspense, lazy } from 'react';
 
 import { isEmpty } from 'lodash-es';
-import { userStoreService } from '@coze-studio/user-store';
-import { type IWorkflow, type IProject } from '@coze-studio/open-chat';
-import { IntelligenceType } from '@coze-arch/idl/intelligence_api';
-import { I18n } from '@coze-arch/i18n';
+import { userStoreService } from '@newcoze/user-store';
+import { type IWorkflow, type IProject } from '@newcoze/open-chat';
+import { IntelligenceType } from '@newcoze-arch/idl/intelligence_api';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozIllusAdd } from '@coze-arch/coze-design/illustrations';
 import { EmptyState } from '@coze-arch/coze-design';
 import {
   type ProjectConversation,
   CreateEnv,
-} from '@coze-arch/bot-api/workflow_api';
+} from '@newcoze-arch/bot-api/workflow_api';
 
 import { useSkeleton } from './use-skeleton';
 
 const LazyBuilderChat = lazy(async () => {
-  const { BuilderChat } = await import('@coze-studio/open-chat');
+  const { BuilderChat } = await import('@newcoze/open-chat');
   return { default: BuilderChat };
 });
 export interface ProjectOrBotInfoType {

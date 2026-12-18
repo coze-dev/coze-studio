@@ -21,13 +21,13 @@ import {
   type ValueExpression,
   ValueExpressionType,
   ViewVariableType,
-} from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozTrashCan } from '@coze-arch/coze-design/icons';
 import { IconButton, Select } from '@coze-arch/coze-design';
-import type { TreeNodeData } from '@coze-arch/bot-semi/Tree';
-import type { SelectProps } from '@coze-arch/bot-semi/Select';
-import { useSelectVoiceModal } from '@coze-workflow/resources-adapter';
+import type { TreeNodeData } from '@newcoze-arch/bot-semi/Tree';
+import type { SelectProps } from '@newcoze-arch/bot-semi/Select';
+import { useSelectVoiceModal } from '@newcoze-workflow/resources-adapter';
 
 import { useGlobalState } from '@/hooks';
 import { type InputType } from '@/form-extensions/components/literal-value-input';

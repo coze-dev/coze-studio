@@ -16,8 +16,8 @@
 
 import { useEffect, useMemo, useRef } from 'react';
 
-import type { Reporter } from '@coze-arch/logger';
-import { DeveloperApi } from '@coze-arch/bot-api';
+import type { Reporter } from '@newcoze-arch/logger';
+import { DeveloperApi } from '@newcoze-arch/bot-api';
 
 import { useChatAreaStoreSet } from '../use-chat-area-context';
 import { LoadMoreEnvTools } from '../../../service/load-more/load-more-env-tools';

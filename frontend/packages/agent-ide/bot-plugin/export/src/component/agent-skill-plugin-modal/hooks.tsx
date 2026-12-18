@@ -17,20 +17,20 @@
 import { useState } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
-import { userStoreService } from '@coze-studio/user-store';
-import { useCollaborationStore } from '@coze-studio/bot-detail-store/collaboration';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
+import { userStoreService } from '@newcoze/user-store';
+import { useCollaborationStore } from '@newcoze/bot-detail-store/collaboration';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
 import {
   PluginType,
   ProductEntityType,
   SortType,
-} from '@coze-arch/bot-api/product_api';
+} from '@newcoze-arch/bot-api/product_api';
 import {
   OrderBy,
   SpaceType,
   type PluginApi,
-} from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-api/developer_api';
 import {
   DEFAULT_PAGE,
   MineActiveEnum,
@@ -38,8 +38,8 @@ import {
   type PluginQuery,
   type PluginModalModeProps,
   From,
-} from '@coze-agent-ide/plugin-shared';
-import { PluginModalFilter } from '@coze-agent-ide/plugin-modal-adapter';
+} from '@newcoze-agent-ide/plugin-shared';
+import { PluginModalFilter } from '@newcoze-agent-ide/plugin-modal-adapter';
 
 import { PluginModalSider } from './sider';
 import { PluginModalContent } from './content';

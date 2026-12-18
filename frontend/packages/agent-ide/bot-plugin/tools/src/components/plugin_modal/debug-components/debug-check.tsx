@@ -17,9 +17,9 @@
 import { useState, type PropsWithChildren, type FC } from 'react';
 
 import classNames from 'classnames';
-import { I18n } from '@coze-arch/i18n';
-import { Banner, Space } from '@coze-arch/bot-semi';
-import { IconPullDown } from '@coze-arch/bot-icons';
+import { I18n } from '@newcoze-arch/i18n';
+import { Banner, Space } from '@newcoze-arch/bot-semi';
+import { IconPullDown } from '@newcoze-arch/bot-icons';
 
 import { type CheckParamsProps } from '../types';
 import { DiyMdBox, HeadingType } from './diy-mdbox';

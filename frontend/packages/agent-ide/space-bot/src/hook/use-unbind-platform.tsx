@@ -18,11 +18,11 @@ import { useRequest } from 'ahooks';
 import {
   createReportEvent,
   REPORT_EVENTS as ReportEventNames,
-} from '@coze-arch/report-events';
-import { I18n } from '@coze-arch/i18n';
-import { SpaceApi } from '@coze-arch/bot-space-api';
-import { useUIModal, Typography } from '@coze-arch/bot-semi';
-import { type PublishConnectorInfo } from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/report-events';
+import { I18n } from '@newcoze-arch/i18n';
+import { SpaceApi } from '@newcoze-arch/bot-space-api';
+import { useUIModal, Typography } from '@newcoze-arch/bot-semi';
+import { type PublishConnectorInfo } from '@newcoze-arch/bot-api/developer_api';
 import { IconAlertTriangle } from '@douyinfe/semi-icons';
 
 import styles from '../pages/publish/index.module.less';

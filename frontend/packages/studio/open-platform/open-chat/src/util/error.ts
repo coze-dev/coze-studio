@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 
 // 业务代码内部错误码，用于标识业务内的错误。
 export enum SDKErrorCode {
@@ -81,7 +81,7 @@ export const getServerError = (
   }
 };
 
-// coze api中接口返回的错误码
+// newcoze api中接口返回的错误码
 export enum OpenApiError {
   ERROR_FORBIDDEN = 401,
   ERROR_INVALID_TOKEN = 4100,

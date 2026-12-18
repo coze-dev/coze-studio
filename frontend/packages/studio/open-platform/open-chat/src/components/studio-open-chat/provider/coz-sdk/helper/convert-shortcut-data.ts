@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type ShortCutCommand } from '@coze-common/chat-area-plugins-chat-shortcuts';
-import { SendType, ToolType, InputType } from '@coze-arch/idl/playground_api';
+import { type ShortCutCommand } from '@newcoze-common/chat-area-plugins-chat-shortcuts';
+import { SendType, ToolType, InputType } from '@newcoze-arch/idl/playground_api';
 
 const refInputTypeMap = {
   text: InputType.TextInput,

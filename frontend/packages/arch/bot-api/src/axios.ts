@@ -14,12 +14,12 @@
  * limitations under the License.
  */
 
-import { Toast } from '@coze-arch/bot-semi';
+import { Toast } from '@newcoze-arch/bot-semi';
 import {
   axiosInstance,
   isApiError,
   type AxiosRequestConfig,
-} from '@coze-arch/bot-http';
+} from '@newcoze-arch/bot-http';
 
 // Toast display 80px from the top
 Toast.config({

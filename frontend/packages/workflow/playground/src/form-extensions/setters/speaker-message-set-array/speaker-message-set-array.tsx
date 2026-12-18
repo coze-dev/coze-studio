@@ -19,9 +19,9 @@ import { type Ref, useRef } from 'react';
 import classnames from 'classnames';
 import { type SetterComponentProps } from '@flowgram-adapter/free-layout-editor';
 import { useCurrentEntity } from '@flowgram-adapter/free-layout-editor';
-import { concatTestId, useNodeTestId } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
-import { IconNo, IconAdd } from '@coze-arch/bot-icons';
+import { concatTestId, useNodeTestId } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
+import { IconNo, IconAdd } from '@newcoze-arch/bot-icons';
 import { Button, IconButton } from '@coze-arch/coze-design';
 
 import { withValidation } from '@/form-extensions/components/validation';

@@ -26,9 +26,9 @@ export type Int64 = string | number;
 export interface PublicCommSetConfBenefitRequest {
   /** 不传仅返回用户信息 */
   benefit_type?: common.BenefitType;
-  /** 必填。这里指的是Coze的AccountID */
-  coze_account_id?: string;
-  coze_account_type?: common.CozeAccountType;
+  /** 必填。这里指的是Newcoze的AccountID */
+  newcoze_account_id?: string;
+  newcoze_account_type?: common.NewcozeAccountType;
   enterprise_id?: string;
   counter?: common.CommonCounter;
 }

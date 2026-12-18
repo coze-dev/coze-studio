@@ -14,17 +14,17 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { useParams } from 'react-router-dom';
 import { useEffect, useRef, useState } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
-import { type DynamicParams } from '@coze-arch/bot-typings/teamspace';
+import { I18n } from '@newcoze-arch/i18n';
+import { type DynamicParams } from '@newcoze-arch/bot-typings/teamspace';
 import {
   type PluginMockSetCommonParams,
   type PluginMockDataGenerateMode,
-} from '@coze-arch/bot-tea';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
+} from '@newcoze-arch/bot-tea';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
 import {
   Space,
   Toast,
@@ -32,19 +32,19 @@ import {
   UIModal,
   Typography,
   Divider,
-} from '@coze-arch/bot-semi';
-import { SpaceType } from '@coze-arch/bot-api/playground_api';
-import { type mockset, type infra } from '@coze-arch/bot-api/debugger_api';
+} from '@newcoze-arch/bot-semi';
+import { SpaceType } from '@newcoze-arch/bot-api/playground_api';
+import { type mockset, type infra } from '@newcoze-arch/bot-api/debugger_api';
 import {
   calcStringSize,
   type MockDataInfo,
   MAX_SUBMIT_LENGTH,
   getEnvironment,
-} from '@coze-studio/mockset-shared';
+} from '@newcoze/mockset-shared';
 import {
   MocksetEditor,
   type EditorAreaActions,
-} from '@coze-studio/mockset-editor-adapter';
+} from '@newcoze/mockset-editor-adapter';
 
 import {
   PRE_DEFINED_NO_EMPTY_KEY,

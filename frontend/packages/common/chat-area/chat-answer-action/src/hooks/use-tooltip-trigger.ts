@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { useChatAreaLayout } from '@coze-common/chat-area/hooks/public/common';
-import { Layout } from '@coze-common/chat-uikit-shared';
+import { useChatAreaLayout } from '@newcoze-common/chat-area/hooks/public/common';
+import { Layout } from '@newcoze-common/chat-uikit-shared';
 
 export const useTooltipTrigger = (
   defaultTrigger: 'hover' | 'click' | 'focus' | 'contextMenu',

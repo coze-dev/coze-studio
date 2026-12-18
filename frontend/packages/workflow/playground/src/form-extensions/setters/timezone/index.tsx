@@ -22,10 +22,10 @@ import {
   type SetterComponentProps,
   type SetterExtension,
 } from '@flowgram-adapter/free-layout-editor';
-import { type LiteralExpression } from '@coze-workflow/base';
-import { ValueExpressionType } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
+import { type LiteralExpression } from '@newcoze-workflow/base';
+import { ValueExpressionType } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
 import {
   Cascader,
   Highlight,
@@ -150,7 +150,7 @@ export const TimezoneCascader: FC<TimezoneCascaderProps> = props => {
             sourceString={labelString}
             searchWords={[inputValue]}
             highlightStyle={{
-              color: 'var(--light-usage-primary-color-primary, #4d53e8)',
+              color: 'var(--light-usage-primary-color-primary, #2b5cff)',
               backgroundColor: 'transparent',
             }}
           />

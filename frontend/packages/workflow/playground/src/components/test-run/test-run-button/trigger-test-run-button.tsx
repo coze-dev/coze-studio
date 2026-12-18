@@ -19,8 +19,8 @@
  */
 import { useMemo, useState } from 'react';
 
-import { getTriggerId } from '@coze-workflow/nodes';
-import { I18n } from '@coze-arch/i18n';
+import { getTriggerId } from '@newcoze-workflow/nodes';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozPlayCircle,
   IconCozStopCircle,

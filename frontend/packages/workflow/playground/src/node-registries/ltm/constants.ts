@@ -15,8 +15,8 @@
  */
 
 import { nanoid } from 'nanoid';
-import { ViewVariableType } from '@coze-workflow/variable';
-import { I18n } from '@coze-arch/i18n';
+import { ViewVariableType } from '@newcoze-workflow/variable';
+import { I18n } from '@newcoze-arch/i18n';
 
 // Imported parameter path, practice running and other functions rely on this path to extract parameters
 export const INPUT_PATH = 'inputs.inputParameters';

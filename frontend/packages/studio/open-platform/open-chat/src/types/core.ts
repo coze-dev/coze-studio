@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type EventPayloadMaps as BaseEventPayloadMap } from '@coze-common/chat-core';
-import type { MixInitResponse } from '@coze-common/chat-area';
+import { type EventPayloadMaps as BaseEventPayloadMap } from '@newcoze-common/chat-core';
+import type { MixInitResponse } from '@newcoze-common/chat-area';
 
 export type EventPayloadMap = BaseEventPayloadMap & {
   ready: boolean;

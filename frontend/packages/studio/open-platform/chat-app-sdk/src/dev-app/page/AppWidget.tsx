@@ -17,13 +17,13 @@
 import { type FC, useState } from 'react';
 
 import { nanoid } from 'nanoid';
-import { OpenApiSource } from '@coze-studio/open-chat/types';
-import { WebSdkChat } from '@coze-studio/open-chat';
+import { OpenApiSource } from '@newcoze/open-chat/types';
+import { WebSdkChat } from '@newcoze/open-chat';
 
 const uid = nanoid();
 
 const botConfig = {
-  bot_id: process.env.CHAT_APP_INDEX_COZE_BOT_ID || '',
+  bot_id: process.env.CHAT_APP_INDEX_NEWCOZE_BOT_ID || '',
   user: uid,
   conversation_id: uid,
   source: OpenApiSource.WebSdk,

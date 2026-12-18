@@ -25,19 +25,19 @@ import {
   useProjectId,
   useSpaceId,
   useCommitVersion,
-} from '@coze-project-ide/framework';
-import { usePrimarySidebarStore } from '@coze-project-ide/biz-components';
-import { KnowledgeParamsStoreProvider } from '@coze-data/knowledge-stores';
+} from '@newcoze-project-ide/framework';
+import { usePrimarySidebarStore } from '@newcoze-project-ide/biz-components';
+import { KnowledgeParamsStoreProvider } from '@newcoze-data/knowledge-stores';
 import {
   UnitType,
   OptType,
-} from '@coze-data/knowledge-resource-processor-core';
+} from '@newcoze-data/knowledge-resource-processor-core';
 import {
   getUploadConfig,
   KnowledgeResourceProcessor,
-} from '@coze-data/knowledge-resource-processor-adapter';
-import { type ActionType } from '@coze-data/knowledge-ide-base/types';
-import { BizProjectKnowledgeIDE } from '@coze-data/knowledge-ide-adapter';
+} from '@newcoze-data/knowledge-resource-processor-adapter';
+import { type ActionType } from '@newcoze-data/knowledge-ide-base/types';
+import { BizProjectKnowledgeIDE } from '@newcoze-data/knowledge-ide-adapter';
 
 const Main = () => {
   const spaceID = useSpaceId();

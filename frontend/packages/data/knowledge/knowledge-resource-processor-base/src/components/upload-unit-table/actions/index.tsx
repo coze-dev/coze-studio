@@ -14,10 +14,10 @@
  * limitations under the License.
  */
 
-import { type UnitItem } from '@coze-data/knowledge-resource-processor-core';
-import { useEditUnitNameModal } from '@coze-data/knowledge-modal-base';
-import { KnowledgeE2e } from '@coze-data/e2e';
-import { I18n } from '@coze-arch/i18n';
+import { type UnitItem } from '@newcoze-data/knowledge-resource-processor-core';
+import { useEditUnitNameModal } from '@newcoze-data/knowledge-modal-base';
+import { KnowledgeE2e } from '@newcoze-data/e2e';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozEdit,
   IconCozRefresh,

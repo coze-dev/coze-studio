@@ -14,10 +14,10 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
-import { useUrlParams } from '@coze-arch/hooks';
-import { renderHtmlTitle } from '@coze-arch/bot-utils';
-import { UILayout } from '@coze-arch/bot-semi';
+import { I18n } from '@newcoze-arch/i18n';
+import { useUrlParams } from '@newcoze-arch/hooks';
+import { renderHtmlTitle } from '@newcoze-arch/bot-utils';
+import { UILayout } from '@newcoze-arch/bot-semi';
 
 import { ConfirmCard } from './confirm-card';
 

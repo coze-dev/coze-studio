@@ -37,7 +37,7 @@ export enum OrderType {
 export enum PlatformType {
   /** 废弃 */
   Fornax = 0,
-  Coze = 1,
+  Newcoze = 1,
   PSM = 2,
   Doubao = 3,
   Prompt = 4,
@@ -46,11 +46,11 @@ export enum PlatformType {
   SaasFornax = 7,
   SaasPrompt = 8,
   SaasEvaluator = 9,
-  CozeProject = 10,
-  CozeBot = 11,
+  NewcozeProject = 10,
+  NewcozeBot = 11,
   SaasEvalTarget = 12,
   SaasAll = 13,
-  CozeWorkflow = 14,
+  NewcozeWorkflow = 14,
 }
 
 export enum QueryOfflineType {

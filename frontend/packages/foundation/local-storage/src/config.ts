@@ -24,15 +24,15 @@ export const LOCAL_STORAGE_CACHE_KEYS = [
   'workspace-develop-filters',
   'workspace-library-filters',
   'workspace-ocean-project-filters',
-  'coze-home-session-area-hidden-key',
+  'newcoze-home-session-area-hidden-key',
   'template-purchase-agreement-checked',
-  'coze-promptkit-recommend-pannel-hidden-key',
+  'newcoze-promptkit-recommend-pannel-hidden-key',
   'workflow-toolbar-role-onboarding-hidden',
-  'coze-project-entity-hidden-key',
+  'newcoze-project-entity-hidden-key',
   'enterpriseId',
   'resourceCopyTaskIds',
-  'coze-create-enterprise-success',
-  'coze-show-product-matrix-tips',
+  'newcoze-create-enterprise-success',
+  'newcoze-show-product-matrix-tips',
 ] as const satisfies readonly string[];
 
 export type LocalStorageCacheKey = (typeof LOCAL_STORAGE_CACHE_KEYS)[number];

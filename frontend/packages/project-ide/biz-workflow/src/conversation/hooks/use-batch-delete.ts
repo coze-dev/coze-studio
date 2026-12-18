@@ -14,14 +14,14 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Toast } from '@coze-arch/coze-design';
 import {
   CreateEnv,
   type ProjectConversation,
-} from '@coze-arch/bot-api/workflow_api';
-import { workflowApi } from '@coze-arch/bot-api';
-import { useIDEGlobalStore } from '@coze-project-ide/framework';
+} from '@newcoze-arch/bot-api/workflow_api';
+import { workflowApi } from '@newcoze-arch/bot-api';
+import { useIDEGlobalStore } from '@newcoze-project-ide/framework';
 
 interface UseBatchDeleteOptions {
   connectorId: string;

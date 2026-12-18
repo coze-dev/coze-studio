@@ -23,7 +23,7 @@ import {
   IconCozRefresh,
 } from '@coze-arch/coze-design/icons';
 import { IconButton, Typography } from '@coze-arch/coze-design';
-import { Layout } from '@coze-common/chat-uikit-shared';
+import { Layout } from '@newcoze-common/chat-uikit-shared';
 
 import { UIKitTooltip } from '../../../../common/tooltips';
 import { getFileExtensionAndName } from '../../../../../utils/file-name';
@@ -42,7 +42,7 @@ import {
 
 import './file-card.less';
 
-// eslint-disable-next-line @coze-arch/max-line-per-function
+// eslint-disable-next-line @newcoze-arch/max-line-per-function
 const FileCard: FC<IFileCardProps> = props => {
   const {
     file,

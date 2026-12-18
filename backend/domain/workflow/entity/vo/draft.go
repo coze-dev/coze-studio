@@ -19,7 +19,7 @@ package vo
 import (
 	"time"
 
-	"github.com/coze-dev/coze-studio/backend/pkg/sonic"
+	"github.com/newcoze/newcoze/backend/pkg/sonic"
 )
 
 type DraftInfo struct {

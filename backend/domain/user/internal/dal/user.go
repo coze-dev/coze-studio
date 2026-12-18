@@ -24,8 +24,8 @@ import (
 
 	"gorm.io/gorm"
 
-	"github.com/coze-dev/coze-studio/backend/domain/user/internal/dal/model"
-	"github.com/coze-dev/coze-studio/backend/domain/user/internal/dal/query"
+	"github.com/newcoze/newcoze/backend/domain/user/internal/dal/model"
+	"github.com/newcoze/newcoze/backend/domain/user/internal/dal/query"
 )
 
 func NewUserDAO(db *gorm.DB) *UserDAO {

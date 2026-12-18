@@ -16,16 +16,16 @@
 
 import React from 'react';
 
-import { AvatarBackgroundNoticeDot } from '@coze-studio/components';
-import { I18n } from '@coze-arch/i18n';
+import { AvatarBackgroundNoticeDot } from '@newcoze/components';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozImage } from '@coze-arch/coze-design/icons';
 import { Button, Popconfirm } from '@coze-arch/coze-design';
-import { IconEdit, IconNo } from '@coze-arch/bot-icons';
-import { type BackgroundImageInfo } from '@coze-arch/bot-api/developer_api';
+import { IconEdit, IconNo } from '@newcoze-arch/bot-icons';
+import { type BackgroundImageInfo } from '@newcoze-arch/bot-api/developer_api';
 import {
   getOriginImageFromBackgroundInfo,
   useBackgroundContent,
-} from '@coze-agent-ide/chat-background-shared';
+} from '@newcoze-agent-ide/chat-background-shared';
 
 import s from './index.module.less';
 

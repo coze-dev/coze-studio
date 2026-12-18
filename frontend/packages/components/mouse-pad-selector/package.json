@@ -1,5 +1,5 @@
 {
-  "name": "@coze-common/mouse-pad-selector",
+  "name": "@newcoze-common/mouse-pad-selector",
   "version": "0.0.1",
   "description": "通用的画布模式切换组件，支持画布模式切换成鼠标或者触摸板模式",
   "license": "Apache-2.0",
@@ -14,20 +14,20 @@
     "test:cov": "npm run test -- --coverage"
   },
   "dependencies": {
-    "@coze-arch/bot-semi": "workspace:*",
+    "@newcoze-arch/bot-semi": "workspace:*",
     "@coze-arch/coze-design": "0.0.7",
-    "@coze-arch/i18n": "workspace:*",
+    "@newcoze-arch/i18n": "workspace:*",
     "classnames": "^2.5.1",
     "lodash-es": "^4.18.1",
     "react": "~18.3.1",
     "react-dom": "~18.3.1"
   },
   "devDependencies": {
-    "@coze-arch/bot-typings": "workspace:*",
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/stylelint-config": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
-    "@coze-arch/vitest-config": "workspace:*",
+    "@newcoze-arch/bot-typings": "workspace:*",
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/stylelint-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/vitest-config": "workspace:*",
     "@storybook/addon-essentials": "^7.6.24",
     "@storybook/addon-interactions": "^7.6.24",
     "@storybook/addon-links": "^7.6.24",

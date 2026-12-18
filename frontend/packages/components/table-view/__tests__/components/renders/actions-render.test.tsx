@@ -28,7 +28,7 @@ vi.mock('@coze-arch/coze-design/icons', () => ({
   IconCozTrashCan: () => <div data-testid="delete-icon" />,
 }));
 
-vi.mock('@coze-arch/i18n', () => ({
+vi.mock('@newcoze-arch/i18n', () => ({
   I18n: {
     t: (key: string) => key,
   },

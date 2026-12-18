@@ -17,7 +17,7 @@
 import { useMemo } from 'react';
 
 import { useQuery } from '@tanstack/react-query';
-import { type NodeResult, workflowApi } from '@coze-workflow/base/api';
+import { type NodeResult, workflowApi } from '@newcoze-workflow/base/api';
 
 import { typeSafeJSONParse } from '../../../utils';
 

@@ -1,4 +1,4 @@
-# @coze-agent-ide/debug-tool-list
+# @newcoze-agent-ide/debug-tool-list
 
 > Project template for react component with storybook.
 

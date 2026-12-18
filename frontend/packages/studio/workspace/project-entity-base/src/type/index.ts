@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type UploadValue } from '@coze-common/biz-components';
+import { type UploadValue } from '@newcoze-common/biz-components';
 
 export type ModifyUploadValueType<T extends { icon_uri?: string }> = Omit<
   T,

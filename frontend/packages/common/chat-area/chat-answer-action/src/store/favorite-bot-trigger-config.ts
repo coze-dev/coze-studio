@@ -17,7 +17,7 @@
 import { devtools } from 'zustand/middleware';
 import { create } from 'zustand';
 import { produce } from 'immer';
-import { type BotParticipantInfo } from '@coze-arch/bot-api/developer_api';
+import { type BotParticipantInfo } from '@newcoze-arch/bot-api/developer_api';
 
 type BotId = string;
 

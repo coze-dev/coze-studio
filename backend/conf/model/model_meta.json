@@ -102,7 +102,7 @@
                     {
                         "name": "sp_current_time",
                         "label": "Current time",
-                        "desc": "The current accurate time will be appended to each user query after enabled. [GuideDoc](https://www.coze.com/open/docs/guides/llm#3a97d6f3)",
+                        "desc": "The current accurate time will be appended to each user query after enabled. [GuideDoc](https://www.newcoze.com/open/docs/guides/llm#3a97d6f3)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -119,7 +119,7 @@
                     {
                         "name": "sp_anti_leak",
                         "label": "Prompt leakage prevention",
-                        "desc": "The system prompt will be reinforced after enabled, which can significantly reduce the probability of system prompt leakage. [GuideDoc](https://www.coze.com/open/docs/guides/llm#3a97d6f3)",
+                        "desc": "The system prompt will be reinforced after enabled, which can significantly reduce the probability of system prompt leakage. [GuideDoc](https://www.newcoze.com/open/docs/guides/llm#3a97d6f3)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -187,7 +187,7 @@
                     {
                         "name": "sp_current_time",
                         "label": "Current time",
-                        "desc": "The current accurate time will be appended to each user query after enabled. [GuideDoc](https://www.coze.com/open/docs/guides/llm#3a97d6f3)",
+                        "desc": "The current accurate time will be appended to each user query after enabled. [GuideDoc](https://www.newcoze.com/open/docs/guides/llm#3a97d6f3)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -204,7 +204,7 @@
                     {
                         "name": "sp_anti_leak",
                         "label": "Prompt leakage prevention",
-                        "desc": "The system prompt will be reinforced after enabled, which can significantly reduce the probability of system prompt leakage. [GuideDoc](https://www.coze.com/open/docs/guides/llm#3a97d6f3)",
+                        "desc": "The system prompt will be reinforced after enabled, which can significantly reduce the probability of system prompt leakage. [GuideDoc](https://www.newcoze.com/open/docs/guides/llm#3a97d6f3)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -275,7 +275,7 @@
                     {
                         "name": "sp_current_time",
                         "label": "Current time",
-                        "desc": "The current accurate time will be appended to each user query after enabled. [GuideDoc](https://www.coze.com/open/docs/guides/llm#3a97d6f3)",
+                        "desc": "The current accurate time will be appended to each user query after enabled. [GuideDoc](https://www.newcoze.com/open/docs/guides/llm#3a97d6f3)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -292,7 +292,7 @@
                     {
                         "name": "sp_anti_leak",
                         "label": "Prompt leakage prevention",
-                        "desc": "The system prompt will be reinforced after enabled, which can significantly reduce the probability of system prompt leakage. [GuideDoc](https://www.coze.com/open/docs/guides/llm#3a97d6f3)",
+                        "desc": "The system prompt will be reinforced after enabled, which can significantly reduce the probability of system prompt leakage. [GuideDoc](https://www.newcoze.com/open/docs/guides/llm#3a97d6f3)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -360,7 +360,7 @@
                     {
                         "name": "sp_current_time",
                         "label": "Current time",
-                        "desc": "The current accurate time will be appended to each user query after enabled. [GuideDoc](https://www.coze.com/open/docs/guides/llm#3a97d6f3)",
+                        "desc": "The current accurate time will be appended to each user query after enabled. [GuideDoc](https://www.newcoze.com/open/docs/guides/llm#3a97d6f3)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -377,7 +377,7 @@
                     {
                         "name": "sp_anti_leak",
                         "label": "Prompt leakage prevention",
-                        "desc": "The system prompt will be reinforced after enabled, which can significantly reduce the probability of system prompt leakage. [GuideDoc](https://www.coze.com/open/docs/guides/llm#3a97d6f3)",
+                        "desc": "The system prompt will be reinforced after enabled, which can significantly reduce the probability of system prompt leakage. [GuideDoc](https://www.newcoze.com/open/docs/guides/llm#3a97d6f3)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -529,7 +529,7 @@
                     {
                         "name": "sp_current_time",
                         "label": "Current time",
-                        "desc": "The current accurate time will be appended to each user query after enabled. [GuideDoc](https://www.coze.com/open/docs/guides/llm#3a97d6f3)",
+                        "desc": "The current accurate time will be appended to each user query after enabled. [GuideDoc](https://www.newcoze.com/open/docs/guides/llm#3a97d6f3)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -546,7 +546,7 @@
                     {
                         "name": "sp_anti_leak",
                         "label": "Prompt leakage prevention",
-                        "desc": "The system prompt will be reinforced after enabled, which can significantly reduce the probability of system prompt leakage. [GuideDoc](https://www.coze.com/open/docs/guides/llm#3a97d6f3)",
+                        "desc": "The system prompt will be reinforced after enabled, which can significantly reduce the probability of system prompt leakage. [GuideDoc](https://www.newcoze.com/open/docs/guides/llm#3a97d6f3)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -614,7 +614,7 @@
                     {
                         "name": "sp_current_time",
                         "label": "Current time",
-                        "desc": "The current accurate time will be appended to each user query after enabled. [GuideDoc](https://www.coze.com/open/docs/guides/llm#3a97d6f3)",
+                        "desc": "The current accurate time will be appended to each user query after enabled. [GuideDoc](https://www.newcoze.com/open/docs/guides/llm#3a97d6f3)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -631,7 +631,7 @@
                     {
                         "name": "sp_anti_leak",
                         "label": "Prompt leakage prevention",
-                        "desc": "The system prompt will be reinforced after enabled, which can significantly reduce the probability of system prompt leakage. [GuideDoc](https://www.coze.com/open/docs/guides/llm#3a97d6f3)",
+                        "desc": "The system prompt will be reinforced after enabled, which can significantly reduce the probability of system prompt leakage. [GuideDoc](https://www.newcoze.com/open/docs/guides/llm#3a97d6f3)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -699,7 +699,7 @@
                     {
                         "name": "sp_current_time",
                         "label": "Current time",
-                        "desc": "The current accurate time will be appended to each user query after enabled. [GuideDoc](https://www.coze.com/open/docs/guides/llm#3a97d6f3)",
+                        "desc": "The current accurate time will be appended to each user query after enabled. [GuideDoc](https://www.newcoze.com/open/docs/guides/llm#3a97d6f3)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -716,7 +716,7 @@
                     {
                         "name": "sp_anti_leak",
                         "label": "Prompt leakage prevention",
-                        "desc": "The system prompt will be reinforced after enabled, which can significantly reduce the probability of system prompt leakage. [GuideDoc](https://www.coze.com/open/docs/guides/llm#3a97d6f3)",
+                        "desc": "The system prompt will be reinforced after enabled, which can significantly reduce the probability of system prompt leakage. [GuideDoc](https://www.newcoze.com/open/docs/guides/llm#3a97d6f3)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -938,7 +938,7 @@
                     {
                         "name": "sp_current_time",
                         "label": "Current time",
-                        "desc": "The current accurate time will be appended to each user query after enabled. [GuideDoc](https://www.coze.com/open/docs/guides/llm#3a97d6f3)",
+                        "desc": "The current accurate time will be appended to each user query after enabled. [GuideDoc](https://www.newcoze.com/open/docs/guides/llm#3a97d6f3)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -955,7 +955,7 @@
                     {
                         "name": "sp_anti_leak",
                         "label": "Prompt leakage prevention",
-                        "desc": "The system prompt will be reinforced after enabled, which can significantly reduce the probability of system prompt leakage. [GuideDoc](https://www.coze.com/open/docs/guides/llm#3a97d6f3)",
+                        "desc": "The system prompt will be reinforced after enabled, which can significantly reduce the probability of system prompt leakage. [GuideDoc](https://www.newcoze.com/open/docs/guides/llm#3a97d6f3)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -1119,7 +1119,7 @@
                     {
                         "name": "sp_current_time",
                         "label": "Current time",
-                        "desc": "The current accurate time will be appended to each user query after enabled. [GuideDoc](https://www.coze.com/open/docs/guides/llm#3a97d6f3)",
+                        "desc": "The current accurate time will be appended to each user query after enabled. [GuideDoc](https://www.newcoze.com/open/docs/guides/llm#3a97d6f3)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -1136,7 +1136,7 @@
                     {
                         "name": "sp_anti_leak",
                         "label": "Prompt leakage prevention",
-                        "desc": "The system prompt will be reinforced after enabled, which can significantly reduce the probability of system prompt leakage. [GuideDoc](https://www.coze.com/open/docs/guides/llm#3a97d6f3)",
+                        "desc": "The system prompt will be reinforced after enabled, which can significantly reduce the probability of system prompt leakage. [GuideDoc](https://www.newcoze.com/open/docs/guides/llm#3a97d6f3)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -1300,7 +1300,7 @@
                     {
                         "name": "sp_current_time",
                         "label": "Current time",
-                        "desc": "The current accurate time will be appended to each user query after enabled. [GuideDoc](https://www.coze.com/open/docs/guides/llm#3a97d6f3)",
+                        "desc": "The current accurate time will be appended to each user query after enabled. [GuideDoc](https://www.newcoze.com/open/docs/guides/llm#3a97d6f3)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -1317,7 +1317,7 @@
                     {
                         "name": "sp_anti_leak",
                         "label": "Prompt leakage prevention",
-                        "desc": "The system prompt will be reinforced after enabled, which can significantly reduce the probability of system prompt leakage. [GuideDoc](https://www.coze.com/open/docs/guides/llm#3a97d6f3)",
+                        "desc": "The system prompt will be reinforced after enabled, which can significantly reduce the probability of system prompt leakage. [GuideDoc](https://www.newcoze.com/open/docs/guides/llm#3a97d6f3)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -1481,7 +1481,7 @@
                     {
                         "name": "sp_current_time",
                         "label": "Current time",
-                        "desc": "The current accurate time will be appended to each user query after enabled. [GuideDoc](https://www.coze.com/open/docs/guides/llm#3a97d6f3)",
+                        "desc": "The current accurate time will be appended to each user query after enabled. [GuideDoc](https://www.newcoze.com/open/docs/guides/llm#3a97d6f3)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -1498,7 +1498,7 @@
                     {
                         "name": "sp_anti_leak",
                         "label": "Prompt leakage prevention",
-                        "desc": "The system prompt will be reinforced after enabled, which can significantly reduce the probability of system prompt leakage. [GuideDoc](https://www.coze.com/open/docs/guides/llm#3a97d6f3)",
+                        "desc": "The system prompt will be reinforced after enabled, which can significantly reduce the probability of system prompt leakage. [GuideDoc](https://www.newcoze.com/open/docs/guides/llm#3a97d6f3)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -1662,7 +1662,7 @@
                     {
                         "name": "sp_current_time",
                         "label": "Current time",
-                        "desc": "The current accurate time will be appended to each user query after enabled. [GuideDoc](https://www.coze.com/open/docs/guides/llm#3a97d6f3)",
+                        "desc": "The current accurate time will be appended to each user query after enabled. [GuideDoc](https://www.newcoze.com/open/docs/guides/llm#3a97d6f3)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -1679,7 +1679,7 @@
                     {
                         "name": "sp_anti_leak",
                         "label": "Prompt leakage prevention",
-                        "desc": "The system prompt will be reinforced after enabled, which can significantly reduce the probability of system prompt leakage. [GuideDoc](https://www.coze.com/open/docs/guides/llm#3a97d6f3)",
+                        "desc": "The system prompt will be reinforced after enabled, which can significantly reduce the probability of system prompt leakage. [GuideDoc](https://www.newcoze.com/open/docs/guides/llm#3a97d6f3)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -1755,7 +1755,7 @@
                     {
                         "name": "sp_current_time",
                         "label": "Current time",
-                        "desc": "The current accurate time will be appended to each user query after enabled. [GuideDoc](https://www.coze.com/open/docs/guides/llm#3a97d6f3)",
+                        "desc": "The current accurate time will be appended to each user query after enabled. [GuideDoc](https://www.newcoze.com/open/docs/guides/llm#3a97d6f3)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -1772,7 +1772,7 @@
                     {
                         "name": "sp_anti_leak",
                         "label": "Prompt leakage prevention",
-                        "desc": "The system prompt will be reinforced after enabled, which can significantly reduce the probability of system prompt leakage. [GuideDoc](https://www.coze.com/open/docs/guides/llm#3a97d6f3)",
+                        "desc": "The system prompt will be reinforced after enabled, which can significantly reduce the probability of system prompt leakage. [GuideDoc](https://www.newcoze.com/open/docs/guides/llm#3a97d6f3)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -1889,7 +1889,7 @@
                     {
                         "name": "sp_current_time",
                         "label": "Current time",
-                        "desc": "The current accurate time will be appended to each user query after enabled. [GuideDoc](https://www.coze.com/open/docs/guides/llm#3a97d6f3)",
+                        "desc": "The current accurate time will be appended to each user query after enabled. [GuideDoc](https://www.newcoze.com/open/docs/guides/llm#3a97d6f3)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -1906,7 +1906,7 @@
                     {
                         "name": "sp_anti_leak",
                         "label": "Prompt leakage prevention",
-                        "desc": "The system prompt will be reinforced after enabled, which can significantly reduce the probability of system prompt leakage. [GuideDoc](https://www.coze.com/open/docs/guides/llm#3a97d6f3)",
+                        "desc": "The system prompt will be reinforced after enabled, which can significantly reduce the probability of system prompt leakage. [GuideDoc](https://www.newcoze.com/open/docs/guides/llm#3a97d6f3)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -2026,7 +2026,7 @@
                     {
                         "name": "sp_current_time",
                         "label": "Current time",
-                        "desc": "The current accurate time will be appended to each user query after enabled. [GuideDoc](https://www.coze.com/open/docs/guides/llm#3a97d6f3)",
+                        "desc": "The current accurate time will be appended to each user query after enabled. [GuideDoc](https://www.newcoze.com/open/docs/guides/llm#3a97d6f3)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -2043,7 +2043,7 @@
                     {
                         "name": "sp_anti_leak",
                         "label": "Prompt leakage prevention",
-                        "desc": "The system prompt will be reinforced after enabled, which can significantly reduce the probability of system prompt leakage. [GuideDoc](https://www.coze.com/open/docs/guides/llm#3a97d6f3)",
+                        "desc": "The system prompt will be reinforced after enabled, which can significantly reduce the probability of system prompt leakage. [GuideDoc](https://www.newcoze.com/open/docs/guides/llm#3a97d6f3)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -2456,7 +2456,7 @@
                     {
                         "name": "sp_current_time",
                         "label": "当前时间",
-                        "desc": "开启后，会在用户的每次query中拼上当前准确时间。[指引文档](http://coze.cn/open/docs/guides/llm#79e75604)",
+                        "desc": "开启后，会在用户的每次query中拼上当前准确时间。[指引文档](http://newcoze.com/open/docs/guides/llm#79e75604)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -2473,7 +2473,7 @@
                     {
                         "name": "sp_anti_leak",
                         "label": "SP防泄漏指令",
-                        "desc": "开启后将会加固提示词，显著降低提示词泄露情况的出现概率。[指引文档](http://coze.cn/open/docs/guides/llm#79e75604)",
+                        "desc": "开启后将会加固提示词，显著降低提示词泄露情况的出现概率。[指引文档](http://newcoze.com/open/docs/guides/llm#79e75604)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -2593,7 +2593,7 @@
                     {
                         "name": "sp_current_time",
                         "label": "当前时间",
-                        "desc": "开启后，会在用户的每次query中拼上当前准确时间。[指引文档](http://coze.cn/open/docs/guides/llm#79e75604)",
+                        "desc": "开启后，会在用户的每次query中拼上当前准确时间。[指引文档](http://newcoze.com/open/docs/guides/llm#79e75604)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -2610,7 +2610,7 @@
                     {
                         "name": "sp_anti_leak",
                         "label": "SP防泄漏指令",
-                        "desc": "开启后将会加固提示词，显著降低提示词泄露情况的出现概率。[指引文档](http://coze.cn/open/docs/guides/llm#79e75604)",
+                        "desc": "开启后将会加固提示词，显著降低提示词泄露情况的出现概率。[指引文档](http://newcoze.com/open/docs/guides/llm#79e75604)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -2627,7 +2627,7 @@
                     {
                         "name": "prefix_cache",
                         "label": "前缀缓存",
-                        "desc": "使用前缀缓存可以提高模型应用的效率并降低成本。[指引文档](http://coze.cn/open/docs/guides/llm#8b3b9036)",
+                        "desc": "使用前缀缓存可以提高模型应用的效率并降低成本。[指引文档](http://newcoze.com/open/docs/guides/llm#8b3b9036)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -2701,7 +2701,7 @@
                     {
                         "name": "sp_current_time",
                         "label": "当前时间",
-                        "desc": "开启后，会在用户的每次query中拼上当前准确时间。[指引文档](http://coze.cn/open/docs/guides/llm#79e75604)",
+                        "desc": "开启后，会在用户的每次query中拼上当前准确时间。[指引文档](http://newcoze.com/open/docs/guides/llm#79e75604)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -2718,7 +2718,7 @@
                     {
                         "name": "sp_anti_leak",
                         "label": "SP防泄漏指令",
-                        "desc": "开启后将会加固提示词，显著降低提示词泄露情况的出现概率。[指引文档](http://coze.cn/open/docs/guides/llm#79e75604)",
+                        "desc": "开启后将会加固提示词，显著降低提示词泄露情况的出现概率。[指引文档](http://newcoze.com/open/docs/guides/llm#79e75604)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -2793,7 +2793,7 @@
                     {
                         "name": "sp_current_time",
                         "label": "当前时间",
-                        "desc": "开启后，会在用户的每次query中拼上当前准确时间。[指引文档](http://coze.cn/open/docs/guides/llm#79e75604)",
+                        "desc": "开启后，会在用户的每次query中拼上当前准确时间。[指引文档](http://newcoze.com/open/docs/guides/llm#79e75604)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -2810,7 +2810,7 @@
                     {
                         "name": "sp_anti_leak",
                         "label": "SP防泄漏指令",
-                        "desc": "开启后将会加固提示词，显著降低提示词泄露情况的出现概率。[指引文档](http://coze.cn/open/docs/guides/llm#79e75604)",
+                        "desc": "开启后将会加固提示词，显著降低提示词泄露情况的出现概率。[指引文档](http://newcoze.com/open/docs/guides/llm#79e75604)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -2827,7 +2827,7 @@
                     {
                         "name": "prefix_cache",
                         "label": "前缀缓存",
-                        "desc": "使用前缀缓存可以提高模型应用的效率并降低成本。[指引文档](http://coze.cn/open/docs/guides/llm#8b3b9036)",
+                        "desc": "使用前缀缓存可以提高模型应用的效率并降低成本。[指引文档](http://newcoze.com/open/docs/guides/llm#8b3b9036)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -2902,7 +2902,7 @@
                     {
                         "name": "sp_current_time",
                         "label": "当前时间",
-                        "desc": "开启后，会在用户的每次query中拼上当前准确时间。[指引文档](http://coze.cn/open/docs/guides/llm#79e75604)",
+                        "desc": "开启后，会在用户的每次query中拼上当前准确时间。[指引文档](http://newcoze.com/open/docs/guides/llm#79e75604)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -2919,7 +2919,7 @@
                     {
                         "name": "sp_anti_leak",
                         "label": "SP防泄漏指令",
-                        "desc": "开启后将会加固提示词，显著降低提示词泄露情况的出现概率。[指引文档](http://coze.cn/open/docs/guides/llm#79e75604)",
+                        "desc": "开启后将会加固提示词，显著降低提示词泄露情况的出现概率。[指引文档](http://newcoze.com/open/docs/guides/llm#79e75604)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -2993,7 +2993,7 @@
                     {
                         "name": "sp_current_time",
                         "label": "当前时间",
-                        "desc": "开启后，会在用户的每次query中拼上当前准确时间。[指引文档](http://coze.cn/open/docs/guides/llm#79e75604)",
+                        "desc": "开启后，会在用户的每次query中拼上当前准确时间。[指引文档](http://newcoze.com/open/docs/guides/llm#79e75604)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -3010,7 +3010,7 @@
                     {
                         "name": "sp_anti_leak",
                         "label": "SP防泄漏指令",
-                        "desc": "开启后将会加固提示词，显著降低提示词泄露情况的出现概率。[指引文档](http://coze.cn/open/docs/guides/llm#79e75604)",
+                        "desc": "开启后将会加固提示词，显著降低提示词泄露情况的出现概率。[指引文档](http://newcoze.com/open/docs/guides/llm#79e75604)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -3027,7 +3027,7 @@
                     {
                         "name": "prefix_cache",
                         "label": "前缀缓存",
-                        "desc": "使用前缀缓存可以提高模型应用的效率并降低成本。[指引文档](http://coze.cn/open/docs/guides/llm#8b3b9036)",
+                        "desc": "使用前缀缓存可以提高模型应用的效率并降低成本。[指引文档](http://newcoze.com/open/docs/guides/llm#8b3b9036)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -3138,7 +3138,7 @@
                     {
                         "name": "sp_current_time",
                         "label": "当前时间",
-                        "desc": "开启后，会在用户的每次query中拼上当前准确时间。[指引文档](http://coze.cn/open/docs/guides/llm#79e75604)",
+                        "desc": "开启后，会在用户的每次query中拼上当前准确时间。[指引文档](http://newcoze.com/open/docs/guides/llm#79e75604)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -3155,7 +3155,7 @@
                     {
                         "name": "sp_anti_leak",
                         "label": "SP防泄漏指令",
-                        "desc": "开启后将会加固提示词，显著降低提示词泄露情况的出现概率。[指引文档](http://coze.cn/open/docs/guides/llm#79e75604)",
+                        "desc": "开启后将会加固提示词，显著降低提示词泄露情况的出现概率。[指引文档](http://newcoze.com/open/docs/guides/llm#79e75604)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -3264,7 +3264,7 @@
                     {
                         "name": "sp_current_time",
                         "label": "当前时间",
-                        "desc": "开启后，会在用户的每次query中拼上当前准确时间。[指引文档](http://coze.cn/open/docs/guides/llm#79e75604)",
+                        "desc": "开启后，会在用户的每次query中拼上当前准确时间。[指引文档](http://newcoze.com/open/docs/guides/llm#79e75604)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -3281,7 +3281,7 @@
                     {
                         "name": "sp_anti_leak",
                         "label": "SP防泄漏指令",
-                        "desc": "开启后将会加固提示词，显著降低提示词泄露情况的出现概率。[指引文档](http://coze.cn/open/docs/guides/llm#79e75604)",
+                        "desc": "开启后将会加固提示词，显著降低提示词泄露情况的出现概率。[指引文档](http://newcoze.com/open/docs/guides/llm#79e75604)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -3390,7 +3390,7 @@
                     {
                         "name": "sp_current_time",
                         "label": "当前时间",
-                        "desc": "开启后，会在用户的每次query中拼上当前准确时间。[指引文档](http://coze.cn/open/docs/guides/llm#79e75604)",
+                        "desc": "开启后，会在用户的每次query中拼上当前准确时间。[指引文档](http://newcoze.com/open/docs/guides/llm#79e75604)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -3407,7 +3407,7 @@
                     {
                         "name": "sp_anti_leak",
                         "label": "SP防泄漏指令",
-                        "desc": "开启后将会加固提示词，显著降低提示词泄露情况的出现概率。[指引文档](http://coze.cn/open/docs/guides/llm#79e75604)",
+                        "desc": "开启后将会加固提示词，显著降低提示词泄露情况的出现概率。[指引文档](http://newcoze.com/open/docs/guides/llm#79e75604)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -3666,7 +3666,7 @@
                     {
                         "name": "sp_current_time",
                         "label": "当前时间",
-                        "desc": "开启后，会在用户的每次query中拼上当前准确时间。[指引文档](http://coze.cn/open/docs/guides/llm#79e75604)",
+                        "desc": "开启后，会在用户的每次query中拼上当前准确时间。[指引文档](http://newcoze.com/open/docs/guides/llm#79e75604)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -3683,7 +3683,7 @@
                     {
                         "name": "sp_anti_leak",
                         "label": "SP防泄漏指令",
-                        "desc": "开启后将会加固提示词，显著降低提示词泄露情况的出现概率。[指引文档](http://coze.cn/open/docs/guides/llm#79e75604)",
+                        "desc": "开启后将会加固提示词，显著降低提示词泄露情况的出现概率。[指引文档](http://newcoze.com/open/docs/guides/llm#79e75604)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -3818,7 +3818,7 @@
                     {
                         "name": "sp_current_time",
                         "label": "当前时间",
-                        "desc": "开启后，会在用户的每次query中拼上当前准确时间。[指引文档](http://coze.cn/open/docs/guides/llm#79e75604)",
+                        "desc": "开启后，会在用户的每次query中拼上当前准确时间。[指引文档](http://newcoze.com/open/docs/guides/llm#79e75604)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -3835,7 +3835,7 @@
                     {
                         "name": "sp_anti_leak",
                         "label": "SP防泄漏指令",
-                        "desc": "开启后将会加固提示词，显著降低提示词泄露情况的出现概率。[指引文档](http://coze.cn/open/docs/guides/llm#79e75604)",
+                        "desc": "开启后将会加固提示词，显著降低提示词泄露情况的出现概率。[指引文档](http://newcoze.com/open/docs/guides/llm#79e75604)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -3980,7 +3980,7 @@
                     {
                         "name": "sp_current_time",
                         "label": "当前时间",
-                        "desc": "开启后，会在用户的每次query中拼上当前准确时间。[指引文档](http://coze.cn/open/docs/guides/llm#79e75604)",
+                        "desc": "开启后，会在用户的每次query中拼上当前准确时间。[指引文档](http://newcoze.com/open/docs/guides/llm#79e75604)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -3997,7 +3997,7 @@
                     {
                         "name": "sp_anti_leak",
                         "label": "SP防泄漏指令",
-                        "desc": "开启后将会加固提示词，显著降低提示词泄露情况的出现概率。[指引文档](http://coze.cn/open/docs/guides/llm#79e75604)",
+                        "desc": "开启后将会加固提示词，显著降低提示词泄露情况的出现概率。[指引文档](http://newcoze.com/open/docs/guides/llm#79e75604)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -4138,7 +4138,7 @@
                     {
                         "name": "sp_current_time",
                         "label": "当前时间",
-                        "desc": "开启后，会在用户的每次query中拼上当前准确时间。[指引文档](http://coze.cn/open/docs/guides/llm#79e75604)",
+                        "desc": "开启后，会在用户的每次query中拼上当前准确时间。[指引文档](http://newcoze.com/open/docs/guides/llm#79e75604)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -4155,7 +4155,7 @@
                     {
                         "name": "sp_anti_leak",
                         "label": "SP防泄漏指令",
-                        "desc": "开启后将会加固提示词，显著降低提示词泄露情况的出现概率。[指引文档](http://coze.cn/open/docs/guides/llm#79e75604)",
+                        "desc": "开启后将会加固提示词，显著降低提示词泄露情况的出现概率。[指引文档](http://newcoze.com/open/docs/guides/llm#79e75604)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -4287,7 +4287,7 @@
                     {
                         "name": "sp_current_time",
                         "label": "当前时间",
-                        "desc": "开启后，会在用户的每次query中拼上当前准确时间。[指引文档](http://coze.cn/open/docs/guides/llm#79e75604)",
+                        "desc": "开启后，会在用户的每次query中拼上当前准确时间。[指引文档](http://newcoze.com/open/docs/guides/llm#79e75604)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -4304,7 +4304,7 @@
                     {
                         "name": "sp_anti_leak",
                         "label": "SP防泄漏指令",
-                        "desc": "开启后将会加固提示词，显著降低提示词泄露情况的出现概率。[指引文档](http://coze.cn/open/docs/guides/llm#79e75604)",
+                        "desc": "开启后将会加固提示词，显著降低提示词泄露情况的出现概率。[指引文档](http://newcoze.com/open/docs/guides/llm#79e75604)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -4466,7 +4466,7 @@
                     {
                         "name": "sp_current_time",
                         "label": "当前时间",
-                        "desc": "开启后，会在用户的每次query中拼上当前准确时间。[指引文档](http://coze.cn/open/docs/guides/llm#79e75604)",
+                        "desc": "开启后，会在用户的每次query中拼上当前准确时间。[指引文档](http://newcoze.com/open/docs/guides/llm#79e75604)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -4483,7 +4483,7 @@
                     {
                         "name": "sp_anti_leak",
                         "label": "SP防泄漏指令",
-                        "desc": "开启后将会加固提示词，显著降低提示词泄露情况的出现概率。[指引文档](http://coze.cn/open/docs/guides/llm#79e75604)",
+                        "desc": "开启后将会加固提示词，显著降低提示词泄露情况的出现概率。[指引文档](http://newcoze.com/open/docs/guides/llm#79e75604)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -4621,7 +4621,7 @@
                     {
                         "name": "sp_current_time",
                         "label": "当前时间",
-                        "desc": "开启后，会在用户的每次query中拼上当前准确时间。[指引文档](http://coze.cn/open/docs/guides/llm#79e75604)",
+                        "desc": "开启后，会在用户的每次query中拼上当前准确时间。[指引文档](http://newcoze.com/open/docs/guides/llm#79e75604)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -4638,7 +4638,7 @@
                     {
                         "name": "sp_anti_leak",
                         "label": "SP防泄漏指令",
-                        "desc": "开启后将会加固提示词，显著降低提示词泄露情况的出现概率。[指引文档](http://coze.cn/open/docs/guides/llm#79e75604)",
+                        "desc": "开启后将会加固提示词，显著降低提示词泄露情况的出现概率。[指引文档](http://newcoze.com/open/docs/guides/llm#79e75604)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -4770,7 +4770,7 @@
                     {
                         "name": "sp_current_time",
                         "label": "当前时间",
-                        "desc": "开启后，会在用户的每次query中拼上当前准确时间。[指引文档](http://coze.cn/open/docs/guides/llm#79e75604)",
+                        "desc": "开启后，会在用户的每次query中拼上当前准确时间。[指引文档](http://newcoze.com/open/docs/guides/llm#79e75604)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -4787,7 +4787,7 @@
                     {
                         "name": "sp_anti_leak",
                         "label": "SP防泄漏指令",
-                        "desc": "开启后将会加固提示词，显著降低提示词泄露情况的出现概率。[指引文档](http://coze.cn/open/docs/guides/llm#79e75604)",
+                        "desc": "开启后将会加固提示词，显著降低提示词泄露情况的出现概率。[指引文档](http://newcoze.com/open/docs/guides/llm#79e75604)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -4904,7 +4904,7 @@
                     {
                         "name": "sp_current_time",
                         "label": "当前时间",
-                        "desc": "开启后，会在用户的每次query中拼上当前准确时间。[指引文档](http://coze.cn/open/docs/guides/llm#79e75604)",
+                        "desc": "开启后，会在用户的每次query中拼上当前准确时间。[指引文档](http://newcoze.com/open/docs/guides/llm#79e75604)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -4921,7 +4921,7 @@
                     {
                         "name": "sp_anti_leak",
                         "label": "SP防泄漏指令",
-                        "desc": "开启后将会加固提示词，显著降低提示词泄露情况的出现概率。[指引文档](http://coze.cn/open/docs/guides/llm#79e75604)",
+                        "desc": "开启后将会加固提示词，显著降低提示词泄露情况的出现概率。[指引文档](http://newcoze.com/open/docs/guides/llm#79e75604)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -5036,7 +5036,7 @@
                     {
                         "name": "sp_current_time",
                         "label": "当前时间",
-                        "desc": "开启后，会在用户的每次query中拼上当前准确时间。[指引文档](http://coze.cn/open/docs/guides/llm#79e75604)",
+                        "desc": "开启后，会在用户的每次query中拼上当前准确时间。[指引文档](http://newcoze.com/open/docs/guides/llm#79e75604)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -5053,7 +5053,7 @@
                     {
                         "name": "sp_anti_leak",
                         "label": "SP防泄漏指令",
-                        "desc": "开启后将会加固提示词，显著降低提示词泄露情况的出现概率。[指引文档](http://coze.cn/open/docs/guides/llm#79e75604)",
+                        "desc": "开启后将会加固提示词，显著降低提示词泄露情况的出现概率。[指引文档](http://newcoze.com/open/docs/guides/llm#79e75604)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -5173,7 +5173,7 @@
                     {
                         "name": "sp_current_time",
                         "label": "当前时间",
-                        "desc": "开启后，会在用户的每次query中拼上当前准确时间。[指引文档](http://coze.cn/open/docs/guides/llm#79e75604)",
+                        "desc": "开启后，会在用户的每次query中拼上当前准确时间。[指引文档](http://newcoze.com/open/docs/guides/llm#79e75604)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -5190,7 +5190,7 @@
                     {
                         "name": "sp_anti_leak",
                         "label": "SP防泄漏指令",
-                        "desc": "开启后将会加固提示词，显著降低提示词泄露情况的出现概率。[指引文档](http://coze.cn/open/docs/guides/llm#79e75604)",
+                        "desc": "开启后将会加固提示词，显著降低提示词泄露情况的出现概率。[指引文档](http://newcoze.com/open/docs/guides/llm#79e75604)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -5318,8 +5318,8 @@
                 "display_info": {
                     "name": "DeepSeek-R1·工具调用",
                     "description": {
-                        "zh_cn": "R1 functionCall 版本，支持在Single-Agent模式下调用各类扣子工具（插件、工作流、知识库等）。",
-                        "en_us": "DeepSeek-R1 functionCall version, which supports calling various Coze tools (plugins, workflows, knowledge bases, etc.) in Single-Agent mode."
+                        "zh_cn": "R1 functionCall 版本，支持在Single-Agent模式下调用各类纽扣工具（插件、工作流、知识库等）。",
+                        "en_us": "DeepSeek-R1 functionCall version, which supports calling various Newcoze tools (plugins, workflows, knowledge bases, etc.) in Single-Agent mode."
                     },
                     "output_tokens": 4096,
                     "max_tokens": 8192
@@ -5372,7 +5372,7 @@
                     {
                         "name": "sp_current_time",
                         "label": "当前时间",
-                        "desc": "开启后，会在用户的每次query中拼上当前准确时间。[指引文档](http://coze.cn/open/docs/guides/llm#79e75604)",
+                        "desc": "开启后，会在用户的每次query中拼上当前准确时间。[指引文档](http://newcoze.com/open/docs/guides/llm#79e75604)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -5389,7 +5389,7 @@
                     {
                         "name": "sp_anti_leak",
                         "label": "SP防泄漏指令",
-                        "desc": "开启后将会加固提示词，显著降低提示词泄露情况的出现概率。[指引文档](http://coze.cn/open/docs/guides/llm#79e75604)",
+                        "desc": "开启后将会加固提示词，显著降低提示词泄露情况的出现概率。[指引文档](http://newcoze.com/open/docs/guides/llm#79e75604)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -5409,8 +5409,8 @@
                 "display_info": {
                     "name": "DeepSeek-V3·工具调用",
                     "description": {
-                        "zh_cn": "V3 functionCall 版本，支持在Single-Agent模式下调用各类扣子工具（插件、工作流、知识库等）。",
-                        "en_us": "DeepSeek-V3 functionCall version, which supports calling various Coze tools (plugins, workflows, knowledge bases, etc.) in Single-Agent mode."
+                        "zh_cn": "V3 functionCall 版本，支持在Single-Agent模式下调用各类纽扣工具（插件、工作流、知识库等）。",
+                        "en_us": "DeepSeek-V3 functionCall version, which supports calling various Newcoze tools (plugins, workflows, knowledge bases, etc.) in Single-Agent mode."
                     },
                     "output_tokens": 4096,
                     "max_tokens": 65536
@@ -5463,7 +5463,7 @@
                     {
                         "name": "sp_current_time",
                         "label": "当前时间",
-                        "desc": "开启后，会在用户的每次query中拼上当前准确时间。[指引文档](http://coze.cn/open/docs/guides/llm#79e75604)",
+                        "desc": "开启后，会在用户的每次query中拼上当前准确时间。[指引文档](http://newcoze.com/open/docs/guides/llm#79e75604)",
                         "type": 3,
                         "min": "",
                         "max": "",
@@ -5480,7 +5480,7 @@
                     {
                         "name": "sp_anti_leak",
                         "label": "SP防泄漏指令",
-                        "desc": "开启后将会加固提示词，显著降低提示词泄露情况的出现概率。[指引文档](http://coze.cn/open/docs/guides/llm#79e75604)",
+                        "desc": "开启后将会加固提示词，显著降低提示词泄露情况的出现概率。[指引文档](http://newcoze.com/open/docs/guides/llm#79e75604)",
                         "type": 3,
                         "min": "",
                         "max": "",

@@ -1,6 +1,6 @@
 {
   "$schema": "https://json.schemastore.org/tsconfig",
-  "extends": "@coze-arch/ts-config/tsconfig.node.json",
+  "extends": "@newcoze-arch/ts-config/tsconfig.node.json",
   "compilerOptions": {
     "jsx": "preserve",
     "useUnknownInCatchVariables": false,

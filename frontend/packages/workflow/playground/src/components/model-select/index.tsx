@@ -22,12 +22,12 @@ import {
   useEntityFromContext,
 } from '@flowgram-adapter/free-layout-editor';
 import { type WorkflowNodeEntity } from '@flowgram-adapter/free-layout-editor';
-import { GenerationDiversity, useNodeTestId } from '@coze-workflow/base';
-import { JsonViewer } from '@coze-common/json-viewer';
+import { GenerationDiversity, useNodeTestId } from '@newcoze-workflow/base';
+import { JsonViewer } from '@newcoze-common/json-viewer';
 import { IconCozSetting } from '@coze-arch/coze-design/icons';
 import { IconButton, type PopoverProps } from '@coze-arch/coze-design';
-import { type OptionItem } from '@coze-arch/bot-semi/Radio';
-import { Popover } from '@coze-arch/bot-semi';
+import { type OptionItem } from '@newcoze-arch/bot-semi/Radio';
+import { Popover } from '@newcoze-arch/bot-semi';
 
 import type { IModelValue, ComponentProps } from '@/typing';
 import { WorkflowModelsService } from '@/services';

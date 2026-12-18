@@ -20,8 +20,8 @@ import {
   useField,
   observer,
   type ObjectField,
-} from '@coze-workflow/test-run/formily';
-import { type BackgroundImageInfo } from '@coze-arch/bot-api/workflow_api';
+} from '@newcoze-workflow/test-run/formily';
+import { type BackgroundImageInfo } from '@newcoze-arch/bot-api/workflow_api';
 import { IconCozPlus } from '@coze-arch/coze-design/icons';
 import { IconButton } from '@coze-arch/coze-design';
 

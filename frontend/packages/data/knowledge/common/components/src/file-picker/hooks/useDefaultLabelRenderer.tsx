@@ -15,11 +15,11 @@
  */
 
 /* eslint-disable complexity */
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import React, { useState } from 'react';
 
-import type { RenderFullLabelProps } from '@coze-arch/bot-semi/Tree';
-import { Checkbox, Radio, Spin, Typography } from '@coze-arch/bot-semi';
+import type { RenderFullLabelProps } from '@newcoze-arch/bot-semi/Tree';
+import { Checkbox, Radio, Spin, Typography } from '@newcoze-arch/bot-semi';
 
 import { ReactComponent as Text } from '@/assets/text-file.svg';
 import { ReactComponent as Sheet } from '@/assets/sheet-file.svg';

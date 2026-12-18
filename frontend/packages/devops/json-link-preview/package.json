@@ -1,5 +1,5 @@
 {
-  "name": "@coze-devops/json-link-preview",
+  "name": "@newcoze-devops/json-link-preview",
   "version": "0.0.1",
   "description": "预览json里面的链接",
   "license": "Apache-2.0",
@@ -20,20 +20,20 @@
     "test:cov": "npm run test --coverage"
   },
   "dependencies": {
-    "@coze-arch/bot-tea": "workspace:*",
+    "@newcoze-arch/bot-tea": "workspace:*",
     "@coze-arch/coze-design": "0.0.7",
-    "@coze-arch/i18n": "workspace:*",
-    "@coze-arch/logger": "workspace:*",
-    "@coze-arch/pdfjs-shadow": "workspace:*",
+    "@newcoze-arch/i18n": "workspace:*",
+    "@newcoze-arch/logger": "workspace:*",
+    "@newcoze-arch/pdfjs-shadow": "workspace:*",
     "@uiw/react-json-view": "~2.0.0-alpha.26",
     "classnames": "^2.5.1",
     "lodash-es": "^4.18.1"
   },
   "devDependencies": {
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/stylelint-config": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
-    "@coze-arch/vitest-config": "workspace:*",
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/stylelint-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/vitest-config": "workspace:*",
     "@swc/core": "^1.16.31",
     "@swc/helpers": "^0.4.37",
     "@testing-library/jest-dom": "^6.10.0",

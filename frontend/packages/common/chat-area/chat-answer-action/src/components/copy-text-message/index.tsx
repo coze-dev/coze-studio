@@ -18,13 +18,13 @@ import { type ComponentProps, useState, type PropsWithChildren } from 'react';
 
 import copy from 'copy-to-clipboard';
 import classNames from 'classnames';
-import { getReportError } from '@coze-common/chat-area-utils';
+import { getReportError } from '@newcoze-common/chat-area-utils';
 import {
   getIsTextMessage,
   useChatArea,
   useMessageBoxContext,
-} from '@coze-common/chat-area';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-common/chat-area';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozCheckMark, IconCozCopy } from '@coze-arch/coze-design/icons';
 import { IconButton, Toast, Tooltip } from '@coze-arch/coze-design';
 

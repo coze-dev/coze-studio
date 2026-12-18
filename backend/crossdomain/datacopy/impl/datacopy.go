@@ -21,10 +21,10 @@ import (
 
 	"gorm.io/gorm"
 
-	"github.com/coze-dev/coze-studio/backend/application/base/appinfra"
-	crossdatacopy "github.com/coze-dev/coze-studio/backend/crossdomain/datacopy"
-	"github.com/coze-dev/coze-studio/backend/domain/datacopy"
-	"github.com/coze-dev/coze-studio/backend/domain/datacopy/service"
+	"github.com/newcoze/newcoze/backend/application/base/appinfra"
+	crossdatacopy "github.com/newcoze/newcoze/backend/crossdomain/datacopy"
+	"github.com/newcoze/newcoze/backend/domain/datacopy"
+	"github.com/newcoze/newcoze/backend/domain/datacopy/service"
 )
 
 var defaultSVC crossdatacopy.DataCopy

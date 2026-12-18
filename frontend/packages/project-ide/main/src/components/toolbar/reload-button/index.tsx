@@ -16,14 +16,14 @@
 
 import React, { useState, useMemo } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozRefresh } from '@coze-arch/coze-design/icons';
 import { IconButton, Tooltip } from '@coze-arch/coze-design';
 import {
   CustomCommand,
   useShortcuts,
   type ProjectIDEWidget,
-} from '@coze-project-ide/framework';
+} from '@newcoze-project-ide/framework';
 
 import s from '../full-screen-button/styles.module.less';
 

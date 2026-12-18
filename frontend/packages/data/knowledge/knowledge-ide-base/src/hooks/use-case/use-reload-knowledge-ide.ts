@@ -20,7 +20,7 @@ import { useShallow } from 'zustand/react/shallow';
 import {
   useKnowledgeParams,
   useKnowledgeStore,
-} from '@coze-data/knowledge-stores';
+} from '@newcoze-data/knowledge-stores';
 
 import { useListDocumentReq } from '@/service/document';
 import { useDataSetDetailReq } from '@/service/dataset';

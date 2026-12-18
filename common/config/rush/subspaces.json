@@ -24,7 +24,6 @@
     // but let's include it for clarity
     "default",
 
-    "e2e", // 👈👈👈 Our secondary subspace name
-    "e2e-opencoze"
+    "e2e" // 👈👈👈 Our secondary subspace name
   ]
 }

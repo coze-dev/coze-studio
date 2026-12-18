@@ -16,7 +16,7 @@
 
 import { useState } from 'react';
 
-import { Toast } from '@coze-arch/bot-semi';
+import { Toast } from '@newcoze-arch/bot-semi';
 
 import { type SDKInitError } from '@/util/error';
 import { catchParse } from '@/util';

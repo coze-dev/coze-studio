@@ -18,9 +18,9 @@ package model
 import (
 	"context"
 
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
-	"github.com/coze-dev/coze-studio/backend/pkg/sonic"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/pkg/sonic"
 )
 
 func (p PluginInfo) GetToolExample(ctx context.Context, toolName string) *ToolExample {

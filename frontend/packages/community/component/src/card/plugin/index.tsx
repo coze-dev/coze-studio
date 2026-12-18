@@ -17,8 +17,8 @@
 import { type FC } from 'react';
 
 import cls from 'classnames';
-import { type explore } from '@coze-studio/api-schema';
-import { I18n } from '@coze-arch/i18n';
+import { type explore } from '@newcoze/api-schema';
+import { I18n } from '@newcoze-arch/i18n';
 import { Avatar, Space, Tag, Toast, Tooltip } from '@coze-arch/coze-design';
 
 import { PluginAuthMode, type AuthMode } from '../type';

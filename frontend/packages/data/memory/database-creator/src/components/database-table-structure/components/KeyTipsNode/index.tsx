@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { PopoverContent } from '@coze-studio/components';
-import { I18n } from '@coze-arch/i18n';
+import { PopoverContent } from '@newcoze/components';
+import { I18n } from '@newcoze-arch/i18n';
 
 import s from './index.module.less';
 

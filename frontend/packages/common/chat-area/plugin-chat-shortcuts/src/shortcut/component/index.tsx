@@ -16,11 +16,11 @@
 
 import React, { type FC, type PropsWithChildren, useState } from 'react';
 
-import type { ShortCutCommand } from '@coze-agent-ide/tool-config';
-import { useChatAreaLayout } from '@coze-common/chat-area';
+import type { ShortCutCommand } from '@newcoze-agent-ide/tool-config';
+import { useChatAreaLayout } from '@newcoze-common/chat-area';
 import { Tooltip } from '@coze-arch/coze-design';
-import { Typography } from '@coze-arch/bot-semi';
-import { Layout } from '@coze-common/chat-uikit-shared';
+import { Typography } from '@newcoze-arch/bot-semi';
+import { Layout } from '@newcoze-common/chat-uikit-shared';
 
 const { Paragraph, Text } = Typography;
 

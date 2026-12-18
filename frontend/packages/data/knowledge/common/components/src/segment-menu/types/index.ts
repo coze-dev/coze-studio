@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type ILevelSegment } from '@coze-data/knowledge-stores';
+import { type ILevelSegment } from '@newcoze-data/knowledge-stores';
 
 export type LevelDocumentTree = Omit<
   ILevelSegment,

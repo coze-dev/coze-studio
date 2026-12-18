@@ -15,8 +15,8 @@
  */
 
 import classNames from 'classnames';
-import { DotStatus } from '@coze-studio/bot-detail-store';
-import { I18n } from '@coze-arch/i18n';
+import { DotStatus } from '@newcoze/bot-detail-store';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozCheckMarkCircleFillPalette,
   IconCozLoading,

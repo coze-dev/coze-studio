@@ -15,7 +15,7 @@
  */
 
 import { useService } from '@flowgram-adapter/free-layout-editor';
-import { HistoryService, WorkflowHistoryConfig } from '@coze-workflow/history';
+import { HistoryService, WorkflowHistoryConfig } from '@newcoze-workflow/history';
 
 export const useRedoUndo = () => {
   const historyService = useService<HistoryService>(HistoryService);

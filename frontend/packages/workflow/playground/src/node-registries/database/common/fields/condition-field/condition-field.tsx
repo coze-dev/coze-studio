@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type DatabaseCondition, ConditionLogic } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+import { type DatabaseCondition, ConditionLogic } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 
 import {
   type FieldProps,

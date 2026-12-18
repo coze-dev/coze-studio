@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type ViewVariableType } from '@coze-workflow/base';
+import { type ViewVariableType } from '@newcoze-workflow/base';
 
 import { MATCHED_VARIABLE_TYPES } from '../constants';
 

@@ -19,7 +19,7 @@
  */
 
 import { useEntity } from '@flowgram-adapter/free-layout-editor';
-import { WorkflowMode } from '@coze-workflow/base/api';
+import { WorkflowMode } from '@newcoze-workflow/base/api';
 
 import { WorkflowGlobalStateEntity } from '../typing';
 

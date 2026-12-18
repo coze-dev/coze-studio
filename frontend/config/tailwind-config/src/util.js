@@ -23,6 +23,12 @@ const darkModeVariables = require('./dark');
 function generateCssVariables(variables, theme) {
   return Object.entries(variables).reduce((acc, [key, value]) => {
     acc[`--${key}`] = theme ? theme(value) : value;
+    // Legacy alias: the external @coze-arch/coze-design package still consumes
+    // the old `--coze-*` custom properties, keep them pointing at the new
+    // `--newcoze-*` tokens so its prebuilt styles keep working.
+    if (key.startsWith('newcoze-')) {
+      acc[`--coze-${key.slice('newcoze-'.length)}`] = `var(--${key})`;
+    }
     return acc;
   }, {});
 }

@@ -24,11 +24,11 @@ import {
   settingOnErrorSave,
   isSettingOnError,
   isSettingOnErrorV2,
-} from '@coze-workflow/nodes';
+} from '@newcoze-workflow/nodes';
 import {
   type StandardNodeType,
   type WorkflowNodeRegistry,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import { settingOnErrorValidate } from '@/nodes-v2/materials/setting-on-error-validate';
 

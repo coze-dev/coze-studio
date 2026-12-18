@@ -16,8 +16,8 @@
 
 import { useState, useEffect } from 'react';
 
-import { useNodeTestId, type WorkflowDatabase } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+import { useNodeTestId, type WorkflowDatabase } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { useCurrentDatabaseQuery } from '@/hooks';
 import {

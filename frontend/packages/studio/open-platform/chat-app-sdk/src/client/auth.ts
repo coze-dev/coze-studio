@@ -14,13 +14,13 @@
  * limitations under the License.
  */
 
-import { AuthType } from '@coze-studio/open-chat/types';
+import { AuthType } from '@newcoze/open-chat/types';
 
-import { type CozeChatOptions } from '@/types/client';
+import { type NewcozeChatOptions } from '@/types/client';
 
 export class AuthClient {
-  readonly options: CozeChatOptions;
-  public constructor(options: CozeChatOptions) {
+  readonly options: NewcozeChatOptions;
+  public constructor(options: NewcozeChatOptions) {
     this.options = options;
   }
   public async initToken() {

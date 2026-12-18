@@ -20,7 +20,7 @@ import { useDebounceFn } from 'ahooks';
 import {
   UIKitEvents,
   useUiKitEventCenter,
-} from '@coze-common/chat-uikit-shared';
+} from '@newcoze-common/chat-uikit-shared';
 
 export const useObserveCardContainer = ({
   messageId,

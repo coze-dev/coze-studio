@@ -15,7 +15,7 @@
  */
 
 import { isError, isObject } from 'lodash-es';
-import { type ChatCoreError } from '@coze-common/chat-core';
+import { type ChatCoreError } from '@newcoze-common/chat-core';
 
 import { safeJSONParse } from '../../utils/safe-json-parse';
 
@@ -46,11 +46,11 @@ export enum ChatBusinessErrorCode {
   MENTION_BOT_NOT_FOUND = 700012053,
 }
 
-export enum CozeTokenInsufficient {
-  COZE_TOKEN_INSUFFICIENT = 702082020,
-  COZE_TOKEN_INSUFFICIENT_WORKFLOW = 702095072,
-  COZE_TOKEN_INSUFFICIENT_VOICE = 717995023,
-  COZE_PRO_TOKEN_INSUFFICIENT_VOICE = 717995024,
+export enum NewcozeTokenInsufficient {
+  NEWCOZE_TOKEN_INSUFFICIENT = 702082020,
+  NEWCOZE_TOKEN_INSUFFICIENT_WORKFLOW = 702095072,
+  NEWCOZE_TOKEN_INSUFFICIENT_VOICE = 717995023,
+  NEWCOZE_PRO_TOKEN_INSUFFICIENT_VOICE = 717995024,
 }
 
 const TOAST_ERROR_WHITE_LIST = [700012014, 700015002];

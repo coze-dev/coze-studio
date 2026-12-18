@@ -17,15 +17,15 @@
 import { type ReactNode } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
-import { usePageRuntimeStore } from '@coze-studio/bot-detail-store/page-runtime';
-import { I18n } from '@coze-arch/i18n';
+import { usePageRuntimeStore } from '@newcoze/bot-detail-store/page-runtime';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozLoading } from '@coze-arch/coze-design/icons';
 import { Tag } from '@coze-arch/coze-design';
-import { UIButton } from '@coze-arch/bot-semi';
+import { UIButton } from '@newcoze-arch/bot-semi';
 import {
   ConnectorDynamicStatus,
   type ConnectorInfo,
-} from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-api/developer_api';
 import { IconAlertCircle } from '@douyinfe/semi-icons';
 
 import s from './style.module.less';

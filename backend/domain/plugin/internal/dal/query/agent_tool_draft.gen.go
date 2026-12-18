@@ -32,7 +32,7 @@ import (
 
 	"gorm.io/plugin/dbresolver"
 
-	"github.com/coze-dev/coze-studio/backend/domain/plugin/internal/dal/model"
+	"github.com/newcoze/newcoze/backend/domain/plugin/internal/dal/model"
 )
 
 func newAgentToolDraft(db *gorm.DB, opts ...gen.DOOption) agentToolDraft {
@@ -75,7 +75,7 @@ type agentToolDraft struct {
 	ToolName    field.String // Tool Name
 	ToolVersion field.String // Tool Version, e.g. v1.0.0
 	Operation   field.Field  // Tool Openapi Operation Schema
-	Source      field.Int32  // tool source 1 coze saas 0 default
+	Source      field.Int32  // tool source 1 newcoze saas 0 default
 
 	fieldMap map[string]field.Expr
 }

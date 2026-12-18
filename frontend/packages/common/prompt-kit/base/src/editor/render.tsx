@@ -22,9 +22,9 @@ import { Renderer, Placeholder, useEditor } from '@coze-editor/editor/react';
 import promptPreset, {
   type EditorAPI,
 } from '@coze-editor/editor/preset-prompt';
-import { ThemeExtension } from '@coze-common/editor-plugins/theme';
-import { SyntaxHighlight } from '@coze-common/editor-plugins/syntax-highlight';
-import { LanguageSupport } from '@coze-common/editor-plugins/language-support';
+import { ThemeExtension } from '@newcoze-common/editor-plugins/theme';
+import { SyntaxHighlight } from '@newcoze-common/editor-plugins/syntax-highlight';
+import { LanguageSupport } from '@newcoze-common/editor-plugins/language-support';
 
 import { defaultTheme } from '@/theme/default';
 

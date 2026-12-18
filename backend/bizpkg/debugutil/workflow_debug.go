@@ -22,8 +22,8 @@ import (
 	"net/url"
 	"strconv"
 
-	"github.com/coze-dev/coze-studio/backend/bizpkg/config"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/bizpkg/config"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
 )
 
 func GetWorkflowDebugURL(ctx context.Context, workflowID, spaceID, executeID int64) string {

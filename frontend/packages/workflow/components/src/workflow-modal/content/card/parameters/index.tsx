@@ -20,12 +20,12 @@ import classNames from 'classnames';
 import {
   PARAM_TYPE_LABEL_MAP,
   STRING_ASSIST_TYPE_LABEL_MAP,
-} from '@coze-workflow/base/types';
-import { InputType, PluginParamTypeFormat } from '@coze-workflow/base/api';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/base/types';
+import { InputType, PluginParamTypeFormat } from '@newcoze-workflow/base/api';
+import { I18n } from '@newcoze-arch/i18n';
 import { Tag, Typography } from '@coze-arch/coze-design';
-import { type OverflowListProps } from '@coze-arch/bot-semi/OverflowList';
-import { Popover, OverflowList } from '@coze-arch/bot-semi';
+import { type OverflowListProps } from '@newcoze-arch/bot-semi/OverflowList';
+import { Popover, OverflowList } from '@newcoze-arch/bot-semi';
 
 import WorkflowModalContext from '../../../workflow-modal-context';
 import {

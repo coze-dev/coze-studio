@@ -14,10 +14,10 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/no-deep-relative-import */
+/* eslint-disable @newcoze-arch/no-deep-relative-import */
 import React from 'react';
 
-import { useNodeTestId } from '@coze-workflow/base';
+import { useNodeTestId } from '@newcoze-workflow/base';
 import { Checkbox as UICheckbox } from '@coze-arch/coze-design';
 
 import { type TreeNodeCustomData } from '../../type';

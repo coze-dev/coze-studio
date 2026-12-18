@@ -14,24 +14,24 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function -- not easy to dismantle */
+/* eslint-disable @newcoze-arch/max-line-per-function -- not easy to dismantle */
 import React, { useCallback, useState } from 'react';
 
 import { size } from 'lodash-es';
 import classNames from 'classnames';
 import { useBoolean, useRequest } from 'ahooks';
-import { withSlardarIdButton } from '@coze-studio/bot-utils';
-import { I18n } from '@coze-arch/i18n';
+import { withSlardarIdButton } from '@newcoze/bot-utils';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozCross } from '@coze-arch/coze-design/icons';
 import { Button, Modal, Toast } from '@coze-arch/coze-design';
-import { useSpaceList } from '@coze-arch/bot-studio-store';
-import { MoveAction } from '@coze-arch/bot-api/playground_api';
+import { useSpaceList } from '@newcoze-arch/bot-studio-store';
+import { MoveAction } from '@newcoze-arch/bot-api/playground_api';
 import {
   DraftBotStatus,
   type DraftBot,
   SpaceType,
-} from '@coze-arch/bot-api/developer_api';
-import { PlaygroundApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/developer_api';
+import { PlaygroundApi } from '@newcoze-arch/bot-api';
 
 import { ItemGridView } from './components/item-grid-view';
 

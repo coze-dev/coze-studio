@@ -15,8 +15,8 @@
  */
 
 import { useShallow } from 'zustand/react/shallow';
-import { useKnowledgeStore } from '@coze-data/knowledge-stores';
-import { DocumentStatus } from '@coze-arch/bot-api/knowledge';
+import { useKnowledgeStore } from '@newcoze-data/knowledge-stores';
+import { DocumentStatus } from '@newcoze-arch/bot-api/knowledge';
 
 import { type ProgressMap } from '@/types';
 

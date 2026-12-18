@@ -17,16 +17,16 @@
 import { type UseBoundStore, type StoreApi } from 'zustand';
 import { merge } from 'lodash-es';
 import { useRequest } from 'ahooks';
-import { useKnowledgeParams } from '@coze-data/knowledge-stores';
-import { DataNamespace, dataReporter } from '@coze-data/reporter';
+import { useKnowledgeParams } from '@newcoze-data/knowledge-stores';
+import { DataNamespace, dataReporter } from '@newcoze-data/reporter';
 import {
   type ProgressItem,
   CreateUnitStatus,
-} from '@coze-data/knowledge-resource-processor-core';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { I18n } from '@coze-arch/i18n';
-import { CustomError } from '@coze-arch/bot-error';
-import { KnowledgeApi } from '@coze-arch/bot-api';
+} from '@newcoze-data/knowledge-resource-processor-core';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { I18n } from '@newcoze-arch/i18n';
+import { CustomError } from '@newcoze-arch/bot-error';
+import { KnowledgeApi } from '@newcoze-arch/bot-api';
 import { Toast } from '@coze-arch/coze-design';
 
 import { convertFilterStrategyToParams } from '@/utils/convert-filter-strategy-to-params';

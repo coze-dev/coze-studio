@@ -15,8 +15,8 @@
  */
 
 import { inject, injectable } from 'inversify';
-import { userStoreService } from '@coze-studio/user-store';
-import { type ProjectFormValues } from '@coze-studio/project-entity-adapter';
+import { userStoreService } from '@newcoze/user-store';
+import { type ProjectFormValues } from '@newcoze/project-entity-adapter';
 import {
   Emitter,
   type Event,
@@ -24,22 +24,22 @@ import {
   OptionsService,
   ModalType,
   ErrorService,
-} from '@coze-project-ide/framework';
+} from '@newcoze-project-ide/framework';
 import {
   IntelligenceType,
   type IntelligenceBasicInfo,
   type IntelligencePublishInfo,
   type User,
-} from '@coze-arch/idl/intelligence_api';
+} from '@newcoze-arch/idl/intelligence_api';
 import {
   BehaviorType,
   SpaceResourceType,
-} from '@coze-arch/bot-api/playground_api';
+} from '@newcoze-arch/bot-api/playground_api';
 import {
   PlaygroundApi,
   PluginDevelopApi,
   intelligenceApi,
-} from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api';
 
 @injectable()
 export class ProjectInfoService {

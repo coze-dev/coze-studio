@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import {
   forwardRef,
   type ReactNode,
@@ -25,17 +25,17 @@ import {
 
 import classNames from 'classnames';
 import { useQuery } from '@tanstack/react-query';
-import { WorkflowMode } from '@coze-workflow/base/api';
-import { workflowApi, isGeneralWorkflow } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+import { WorkflowMode } from '@newcoze-workflow/base/api';
+import { workflowApi, isGeneralWorkflow } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozAllFill,
   IconCozFireFill,
   IconCozKnowledgeFill,
 } from '@coze-arch/coze-design/icons';
-import { useFlags } from '@coze-arch/bot-flags';
-import { ProductEntityType } from '@coze-arch/bot-api/product_api';
-import { ProductApi } from '@coze-arch/bot-api';
+import { useFlags } from '@newcoze-arch/bot-flags';
+import { ProductEntityType } from '@newcoze-arch/bot-api/product_api';
+import { ProductApi } from '@newcoze-arch/bot-api';
 
 import WorkflowModalContext from '../workflow-modal-context';
 import {

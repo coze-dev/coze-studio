@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type Program, after, before } from '@coze-arch/idl2ts-plugin';
-import { isStructDefinition } from '@coze-arch/idl2ts-helper';
+import { type Program, after, before } from '@newcoze-arch/idl2ts-plugin';
+import { isStructDefinition } from '@newcoze-arch/idl2ts-helper';
 
 import { type Contexts, HOOK } from '../context';
 

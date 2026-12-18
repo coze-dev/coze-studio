@@ -26,16 +26,16 @@ import React, {
 import { useShallow } from 'zustand/react/shallow';
 import cls from 'classnames';
 import { useRequest } from 'ahooks';
-import { type ShortCutCommand } from '@coze-agent-ide/tool-config';
-import { useMultiAgentStore } from '@coze-studio/bot-detail-store/multi-agent';
-import { useBotSkillStore } from '@coze-studio/bot-detail-store/bot-skill';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
-import { I18n } from '@coze-arch/i18n';
+import { type ShortCutCommand } from '@newcoze-agent-ide/tool-config';
+import { useMultiAgentStore } from '@newcoze/bot-detail-store/multi-agent';
+import { useBotSkillStore } from '@newcoze/bot-detail-store/bot-skill';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
+import { I18n } from '@newcoze-arch/i18n';
 import { Button } from '@coze-arch/coze-design';
-import { Form, UIModal, type UIModalProps } from '@coze-arch/bot-semi';
-import { PluginStatus } from '@coze-arch/bot-api/plugin_develop';
-import { ToolType, BotMode } from '@coze-arch/bot-api/playground_api';
-import { PluginDevelopApi } from '@coze-arch/bot-api';
+import { Form, UIModal, type UIModalProps } from '@newcoze-arch/bot-semi';
+import { PluginStatus } from '@newcoze-arch/bot-api/plugin_develop';
+import { ToolType, BotMode } from '@newcoze-arch/bot-api/playground_api';
+import { PluginDevelopApi } from '@newcoze-arch/bot-api';
 
 import { type ShortcutEditFormValues, type SkillsModalProps } from '../types';
 import {
@@ -67,7 +67,7 @@ export interface ShortcutEditModalProps
   onClose: () => void;
 }
 
-// eslint-disable-next-line @coze-arch/max-line-per-function
+// eslint-disable-next-line @newcoze-arch/max-line-per-function
 export const ShortcutEditModal: FC<ShortcutEditModalProps> = props => {
   const {
     errorMessage,
@@ -146,7 +146,7 @@ export const ShortcutEditModal: FC<ShortcutEditModalProps> = props => {
       await formRef.current?.formApi.validate();
 
       return actionSwitchAreaRef.current?.validate();
-      // eslint-disable-next-line @coze-arch/use-error-in-catch -- normal form validation does not require processing e
+      // eslint-disable-next-line @newcoze-arch/use-error-in-catch -- normal form validation does not require processing e
     } catch (e) {
       return false;
     }

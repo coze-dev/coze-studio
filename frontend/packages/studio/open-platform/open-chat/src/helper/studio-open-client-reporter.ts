@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-import { createMinimalBrowserClient } from '@coze-studio/slardar-adapter';
-import { getSlardarEnv } from '@coze-common/chat-core';
-import { Reporter } from '@coze-arch/logger';
+import { createMinimalBrowserClient } from '@newcoze/slardar-adapter';
+import { getSlardarEnv } from '@newcoze-common/chat-core';
+import { Reporter } from '@newcoze-arch/logger';
 
 import { ChatSdkError, SDKErrorCode } from '@/util/error';
 import { eventMeta } from '@/util/env';

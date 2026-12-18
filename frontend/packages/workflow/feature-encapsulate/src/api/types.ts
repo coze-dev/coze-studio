@@ -17,7 +17,7 @@
 import {
   type ValidateErrorData,
   type WorkflowMode,
-} from '@coze-workflow/base/';
+} from '@newcoze-workflow/base/';
 import { type WorkflowJSON } from '@flowgram-adapter/free-layout-editor';
 
 export interface EncapsulateWorkflowParams {

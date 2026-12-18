@@ -14,14 +14,14 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import classNames from 'classnames';
-import { I18n } from '@coze-arch/i18n';
-import { type TreeNodeData } from '@coze-arch/bot-semi/Tree';
-import { Space, Tree, UIIconButton } from '@coze-arch/bot-semi';
-import { IconEditNew, IconDeleteOutline } from '@coze-arch/bot-icons';
-import { type infra, type MockRule } from '@coze-arch/bot-api/debugger_api';
-import { ROOT_KEY } from '@coze-studio/mockset-shared';
+import { I18n } from '@newcoze-arch/i18n';
+import { type TreeNodeData } from '@newcoze-arch/bot-semi/Tree';
+import { Space, Tree, UIIconButton } from '@newcoze-arch/bot-semi';
+import { IconEditNew, IconDeleteOutline } from '@newcoze-arch/bot-icons';
+import { type infra, type MockRule } from '@newcoze-arch/bot-api/debugger_api';
+import { ROOT_KEY } from '@newcoze/mockset-shared';
 
 import { transUpperCase } from '../../util/utils';
 import {

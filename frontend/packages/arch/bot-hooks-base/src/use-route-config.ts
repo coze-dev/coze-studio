@@ -17,7 +17,7 @@
 import { useMatches, type NavigateFunction } from 'react-router-dom';
 import { type FC, useMemo } from 'react';
 
-import { type ScreenRange } from '@coze-arch/responsive-kit';
+import { type ScreenRange } from '@newcoze-arch/responsive-kit';
 
 export interface TRouteConfigGlobal {
   /**

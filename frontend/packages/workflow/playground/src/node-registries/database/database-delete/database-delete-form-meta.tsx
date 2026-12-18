@@ -15,7 +15,7 @@
  */
 
 import { ValidateTrigger } from '@flowgram-adapter/free-layout-editor';
-import { type WorkflowNodeRegistry } from '@coze-workflow/nodes';
+import { type WorkflowNodeRegistry } from '@newcoze-workflow/nodes';
 
 import { DatabaseNodeService } from '@/services';
 import { provideNodeOutputVariablesEffect } from '@/nodes-v2/materials/provide-node-output-variables';

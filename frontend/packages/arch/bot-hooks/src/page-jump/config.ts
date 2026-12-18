@@ -17,7 +17,7 @@
 import {
   type WorkflowMode,
   type WorkFlowListStatus,
-} from '@coze-arch/bot-api/workflow_api';
+} from '@newcoze-arch/bot-api/workflow_api';
 
 import type { PageJumpExecFunc } from '.';
 

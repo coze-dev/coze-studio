@@ -16,10 +16,10 @@
 
 import React, { type FC } from 'react';
 
-import type { InputProps } from '@coze-arch/bot-semi/Input';
-import { type CommonFieldProps } from '@coze-arch/bot-semi/Form';
-import { UIInput, withField } from '@coze-arch/bot-semi';
-import { InputType } from '@coze-arch/bot-api/playground_api';
+import type { InputProps } from '@newcoze-arch/bot-semi/Input';
+import { type CommonFieldProps } from '@newcoze-arch/bot-semi/Form';
+import { UIInput, withField } from '@newcoze-arch/bot-semi';
+import { InputType } from '@newcoze-arch/bot-api/playground_api';
 
 type InputWithInputTypeProps = {
   value?: { type: InputType; value: string };

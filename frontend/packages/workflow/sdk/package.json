@@ -1,5 +1,5 @@
 {
-  "name": "@coze-workflow/sdk",
+  "name": "@newcoze-workflow/sdk",
   "version": "0.0.1",
   "description": "workflow对外sdk",
   "license": "Apache-2.0",
@@ -20,14 +20,14 @@
     "test:cov": "npm run test -- --coverage"
   },
   "dependencies": {
-    "@coze-workflow/base": "workspace:*",
-    "@coze-workflow/components": "workspace:*"
+    "@newcoze-workflow/base": "workspace:*",
+    "@newcoze-workflow/components": "workspace:*"
   },
   "devDependencies": {
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/stylelint-config": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
-    "@coze-arch/vitest-config": "workspace:*",
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/stylelint-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/vitest-config": "workspace:*",
     "@testing-library/jest-dom": "^6.10.0",
     "@testing-library/react": "^14.3.1",
     "@testing-library/react-hooks": "^8.0.1",

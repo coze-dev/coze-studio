@@ -15,7 +15,7 @@
  */
 
 import { get, isEmpty } from 'lodash-es';
-import { VariableTypeDTO } from '@coze-workflow/base';
+import { VariableTypeDTO } from '@newcoze-workflow/base';
 
 interface ListRefSchema {
   type: 'list';

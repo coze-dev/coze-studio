@@ -17,7 +17,7 @@
 import {
   type PicType,
   type GetPicTaskData,
-} from '@coze-arch/idl/playground_api';
+} from '@newcoze-arch/idl/playground_api';
 
 import { DotStatus } from '../types/generate-image';
 

@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-// eslint-disable-next-line @coze-arch/no-pkg-dir-import
-import { type AgentModalTabKey } from '@coze-agent-ide/tool-config/src/types';
+// eslint-disable-next-line @newcoze-arch/no-pkg-dir-import
+import { type AgentModalTabKey } from '@newcoze-agent-ide/tool-config/src/types';
 
 import { useEvent } from '../../event/use-event';
 import { EventCenterEventName } from '../../../typings/scoped-events';

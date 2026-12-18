@@ -1,10 +1,10 @@
-# @coze-studio/tea-adapter
+# @newcoze/tea-adapter
 
 get default tea init class
 
 ## Overview
 
-This package is part of the Coze Studio monorepo and provides architecture functionality. It includes sdk.
+This package is part of the Newcoze monorepo and provides architecture functionality. It includes sdk.
 
 ## Getting Started
 
@@ -15,7 +15,7 @@ Add this package to your `package.json`:
 ```json
 {
   "dependencies": {
-    "@coze-studio/tea-adapter": "workspace:*"
+    "@newcoze/tea-adapter": "workspace:*"
   }
 }
 ```
@@ -29,7 +29,7 @@ rush update
 ### Usage
 
 ```typescript
-import { /* exported functions/components */ } from '@coze-studio/tea-adapter';
+import { /* exported functions/components */ } from '@newcoze/tea-adapter';
 
 // Example usage
 // TODO: Add specific usage examples
@@ -59,7 +59,7 @@ This package is built with:
 
 ## Contributing
 
-This package is part of the Coze Studio monorepo. Please follow the monorepo contribution guidelines.
+This package is part of the Newcoze monorepo. Please follow the monorepo contribution guidelines.
 
 ## License
 

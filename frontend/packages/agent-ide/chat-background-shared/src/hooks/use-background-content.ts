@@ -16,15 +16,15 @@
 
 import { useShallow } from 'zustand/react/shallow';
 import { useRequest } from 'ahooks';
-import { GenerateType } from '@coze-studio/components';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
+import { GenerateType } from '@newcoze/components';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
 import {
   DotStatus,
   useGenerateImageStore,
-} from '@coze-studio/bot-detail-store';
-import { PicType } from '@coze-arch/bot-api/playground_api';
-import { type BackgroundImageInfo } from '@coze-arch/bot-api/developer_api';
-import { PlaygroundApi } from '@coze-arch/bot-api';
+} from '@newcoze/bot-detail-store';
+import { PicType } from '@newcoze-arch/bot-api/playground_api';
+import { type BackgroundImageInfo } from '@newcoze-arch/bot-api/developer_api';
+import { PlaygroundApi } from '@newcoze-arch/bot-api';
 
 export interface UseBackgroundContentProps {
   openConfig?: () => void;

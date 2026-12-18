@@ -1,4 +1,4 @@
-# @coze-studio/plugin-publish-ui-adapter
+# @newcoze/plugin-publish-ui-adapter
 
 > Project template for react component with storybook.
 

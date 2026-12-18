@@ -17,10 +17,10 @@
 import { type FC, useState } from 'react';
 
 import cls from 'classnames';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozWarningCircle } from '@coze-arch/coze-design/icons';
-import { Skeleton } from '@coze-arch/bot-semi';
-import { type FileInfo } from '@coze-arch/bot-api/playground_api';
+import { Skeleton } from '@newcoze-arch/bot-semi';
+import { type FileInfo } from '@newcoze-arch/bot-api/playground_api';
 
 import { Icon } from './icon';
 

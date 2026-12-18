@@ -15,7 +15,7 @@
  */
 
 import { expect } from 'vitest';
-import { Branch } from '@coze-arch/idl/developer_api';
+import { Branch } from '@newcoze-arch/idl/developer_api';
 
 import { useBotDetailStoreSet } from '../../src/store/index';
 import { useCollaborationStore } from '../../src/store/collaboration';

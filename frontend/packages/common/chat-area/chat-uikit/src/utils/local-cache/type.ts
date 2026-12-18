@@ -15,9 +15,9 @@
  */
 
 export interface StoreStruct {
-  coze_home_mention_tip_showed: boolean;
-  coze_home_favorite_list_display: boolean;
-  coze_home_favorite_list_filter: 'all' | 'byMe';
+  newcoze_home_mention_tip_showed: boolean;
+  newcoze_home_favorite_list_display: boolean;
+  newcoze_home_favorite_list_filter: 'all' | 'byMe';
 }
 
 export type LocalCacheKey = keyof StoreStruct;

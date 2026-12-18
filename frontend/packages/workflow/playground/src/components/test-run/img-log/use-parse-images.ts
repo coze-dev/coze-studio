@@ -17,7 +17,7 @@
 import { useEffect, useState } from 'react';
 
 import { isEqual } from 'lodash-es';
-import { parseImagesFromOutputData } from '@coze-workflow/base';
+import { parseImagesFromOutputData } from '@newcoze-workflow/base';
 import { useService } from '@flowgram-adapter/free-layout-editor';
 import { WorkflowDocument } from '@flowgram-adapter/free-layout-editor';
 

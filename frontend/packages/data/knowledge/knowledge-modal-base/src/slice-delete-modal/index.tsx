@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { useDataModalWithCoze } from '@coze-data/utils';
-import { I18n } from '@coze-arch/i18n';
+import { useDataModalWithNewcoze } from '@newcoze-data/utils';
+import { I18n } from '@newcoze-arch/i18n';
 import { type ButtonColor } from '@coze-arch/coze-design/types';
 
 export interface IDeleteModalProps {
@@ -23,7 +23,7 @@ export interface IDeleteModalProps {
 }
 
 export const useSliceDeleteModal = ({ onDel }: IDeleteModalProps) => {
-  const { modal, open, close } = useDataModalWithCoze({
+  const { modal, open, close } = useDataModalWithNewcoze({
     title: I18n.t('delete_title'),
     cancelText: I18n.t('Cancel'),
     okText: I18n.t('Delete'),

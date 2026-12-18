@@ -21,8 +21,8 @@ import {
   EnumImageModel,
   Number,
   String,
-} from '@coze-workflow/setters';
-import { SizeSelect } from '@coze-workflow/components';
+} from '@newcoze-workflow/setters';
+import { SizeSelect } from '@newcoze-workflow/components';
 
 import { viewVariableSelect } from './view-variable-select';
 import { variableSelect } from './variable-select';

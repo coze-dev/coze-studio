@@ -17,9 +17,9 @@
 import { type FC, useEffect, useState } from 'react';
 
 import cls from 'classnames';
-import { type CommonFieldProps } from '@coze-arch/bot-semi/Form';
-import { Popover, withField } from '@coze-arch/bot-semi';
-import { type FileInfo } from '@coze-arch/bot-api/playground_api';
+import { type CommonFieldProps } from '@newcoze-arch/bot-semi/Form';
+import { Popover, withField } from '@newcoze-arch/bot-semi';
+import { type FileInfo } from '@newcoze-arch/bot-api/playground_api';
 
 import DefaultIcon from '../../../../assets/shortcut-icon-default.svg';
 import { useGetIconList } from './use-get-icon-list';

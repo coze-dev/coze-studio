@@ -19,7 +19,7 @@ import {
   PluginName,
   WriteableChatAreaPlugin,
   createWriteableLifeCycleServices,
-} from '@coze-common/chat-area';
+} from '@newcoze-common/chat-area';
 
 import { type PluginBizContext } from './types/biz-context';
 import { bizLifeCycleServiceGenerator } from './services/life-cycle';

@@ -1,4 +1,4 @@
-# @coze-data/utils
+# @newcoze-data/utils
 
 > Project template for react component with storybook and supports publish independently.
 

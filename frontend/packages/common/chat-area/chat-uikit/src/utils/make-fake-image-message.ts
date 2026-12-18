@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { ContentType, type Message } from '@coze-common/chat-core';
+import { ContentType, type Message } from '@newcoze-common/chat-core';
 
 export const makeFakeImageMessage = ({
   originMessage,

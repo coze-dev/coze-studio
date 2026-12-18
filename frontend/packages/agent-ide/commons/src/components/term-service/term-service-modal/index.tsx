@@ -16,7 +16,7 @@
 
 import { useState } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   List,
   UIButton,
@@ -24,7 +24,7 @@ import {
   Image,
   Typography,
   Space,
-} from '@coze-arch/bot-semi';
+} from '@newcoze-arch/bot-semi';
 
 import styles from './index.module.less';
 

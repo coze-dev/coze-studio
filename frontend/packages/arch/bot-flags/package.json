@@ -1,5 +1,5 @@
 {
-  "name": "@coze-arch/bot-flags",
+  "name": "@newcoze-arch/bot-flags",
   "version": "0.0.1",
   "description": "feature gating for bot studio ",
   "license": "Apache-2.0",
@@ -33,14 +33,14 @@
     "test:cov": "npm run test -- --coverage"
   },
   "dependencies": {
-    "@coze-arch/logger": "workspace:*",
+    "@newcoze-arch/logger": "workspace:*",
     "eventemitter3": "^5.0.4"
   },
   "devDependencies": {
-    "@coze-arch/bot-typings": "workspace:*",
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
-    "@coze-arch/vitest-config": "workspace:*",
+    "@newcoze-arch/bot-typings": "workspace:*",
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/vitest-config": "workspace:*",
     "@testing-library/react-hooks": "^8.0.1",
     "@types/node": "^18.19.130",
     "@types/react": "18.3.33",

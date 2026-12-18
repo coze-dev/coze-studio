@@ -15,7 +15,7 @@
  */
 
 import { Tooltip, Typography } from '@coze-arch/coze-design';
-import { IconInfo } from '@coze-arch/bot-icons';
+import { IconInfo } from '@newcoze-arch/bot-icons';
 
 export const LabelWithTooltip = ({
   label,

@@ -1,5 +1,5 @@
 import { nanoid } from 'nanoid';
-import { ViewVariableType } from '@coze-workflow/variable';
+import { ViewVariableType } from '@newcoze-workflow/variable';
 
 // 入参路径，试运行等功能依赖该路径提取参数
 export const INPUT_PATH = 'inputs.inputParameters';

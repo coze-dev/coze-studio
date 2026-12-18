@@ -1,4 +1,4 @@
-# @coze-arch/responsive-kit
+# @newcoze-arch/responsive-kit
 
 > Project template for react component with storybook.
 

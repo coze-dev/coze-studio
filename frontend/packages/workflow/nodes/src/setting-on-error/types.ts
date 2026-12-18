@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type ViewVariableTreeNode } from '@coze-workflow/base';
+import { type ViewVariableTreeNode } from '@newcoze-workflow/base';
 
 /**
  * exception handling type

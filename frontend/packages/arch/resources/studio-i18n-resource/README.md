@@ -1,8 +1,8 @@
-# @coze-studio/studio-i18n-resource-adapter
+# @newcoze/studio-i18n-resource-adapter
 
-> Comprehensive internationalization (i18n) resource adapter for Coze Studio applications
+> Comprehensive internationalization (i18n) resource adapter for Newcoze applications
 
-This package provides a centralized internationalization resource adapter containing localized strings and type definitions for Coze Studio applications. It supports multiple languages and provides type-safe access to translation keys with parameter interpolation.
+This package provides a centralized internationalization resource adapter containing localized strings and type definitions for Newcoze applications. It supports multiple languages and provides type-safe access to translation keys with parameter interpolation.
 
 ## Features
 
@@ -11,19 +11,19 @@ This package provides a centralized internationalization resource adapter contai
 - 📦 **Auto-generated**: Resources are automatically generated using the `dl-i18n` command
 - ⚡ **React Integration**: Built-in support for React components with `ReactNode` parameter types
 - 🎯 **Parameter Interpolation**: Support for dynamic content insertion with type-safe parameters
-- 📝 **Extensive Coverage**: Over 13,000+ translation strings covering the entire Coze Studio ecosystem
+- 📝 **Extensive Coverage**: Over 13,000+ translation strings covering the entire Newcoze ecosystem
 
 ## Get Started
 
 ### Installation
 
-This package is part of the Coze Studio monorepo and should be installed via Rush:
+This package is part of the Newcoze monorepo and should be installed via Rush:
 
 ```bash
 # Add to your package.json dependencies
 {
   "dependencies": {
-    "@coze-studio/studio-i18n-resource-adapter": "workspace:*"
+    "@newcoze/studio-i18n-resource-adapter": "workspace:*"
   }
 }
 
@@ -40,7 +40,7 @@ import {
   defaultConfig,
   type I18nKeysHasOptionsType,
   type I18nKeysNoOptionsType 
-} from '@coze-studio/studio-i18n-resource-adapter';
+} from '@newcoze/studio-i18n-resource-adapter';
 
 // Use individual locale data
 console.log(localeEn.AddSuccessToast); // Access English translation
@@ -54,7 +54,7 @@ const translations = defaultConfig[currentLocale].i18n;
 ### With i18n Libraries
 
 ```typescript
-import { defaultConfig } from '@coze-studio/studio-i18n-resource-adapter';
+import { defaultConfig } from '@newcoze/studio-i18n-resource-adapter';
 import i18n from 'i18next';
 
 // Initialize with react-i18next
@@ -77,7 +77,7 @@ i18n.init({
 English locale data object containing all translation strings.
 
 ```typescript
-import { localeEn } from '@coze-studio/studio-i18n-resource-adapter';
+import { localeEn } from '@newcoze/studio-i18n-resource-adapter';
 
 // Simple string access
 const message = localeEn.account_login_success;
@@ -87,7 +87,7 @@ const message = localeEn.account_login_success;
 Simplified Chinese locale data object containing all translation strings.
 
 ```typescript
-import { localeZhCN } from '@coze-studio/studio-i18n-resource-adapter';
+import { localeZhCN } from '@newcoze/studio-i18n-resource-adapter';
 
 // Simple string access
 const message = localeZhCN.account_login_success;
@@ -97,7 +97,7 @@ const message = localeZhCN.account_login_success;
 Pre-configured object structure ready for use with i18n libraries.
 
 ```typescript
-import { defaultConfig } from '@coze-studio/studio-i18n-resource-adapter';
+import { defaultConfig } from '@newcoze/studio-i18n-resource-adapter';
 
 // Structure: { [locale]: { i18n: translations } }
 const config = defaultConfig;
@@ -111,11 +111,11 @@ const config = defaultConfig;
 Union type of all translation keys that require parameters for interpolation.
 
 ```typescript
-import { type I18nKeysHasOptionsType } from '@coze-studio/studio-i18n-resource-adapter';
+import { type I18nKeysHasOptionsType } from '@newcoze/studio-i18n-resource-adapter';
 
 // Example keys that require parameters:
 // - 'AddSuccessToast' (requires: { name: ReactNode })
-// - 'Coze_token_body' (requires: { num: number })
+// - 'Newcoze_token_body' (requires: { num: number })
 // - 'account_merge_oauth_success2' (requires: { phone_number: string })
 ```
 
@@ -123,7 +123,7 @@ import { type I18nKeysHasOptionsType } from '@coze-studio/studio-i18n-resource-a
 Union type of all translation keys that don't require parameters.
 
 ```typescript
-import { type I18nKeysNoOptionsType } from '@coze-studio/studio-i18n-resource-adapter';
+import { type I18nKeysNoOptionsType } from '@newcoze/studio-i18n-resource-adapter';
 
 // Example keys without parameters:
 // - 'account_login_success'
@@ -135,18 +135,18 @@ import { type I18nKeysNoOptionsType } from '@coze-studio/studio-i18n-resource-ad
 Interface mapping each parameterized translation key to its required parameters.
 
 ```typescript
-import { type I18nOptionsMap } from '@coze-studio/studio-i18n-resource-adapter';
+import { type I18nOptionsMap } from '@newcoze/studio-i18n-resource-adapter';
 
 // Type-safe parameter access
 type AddSuccessParams = I18nOptionsMap['AddSuccessToast']; // { name: ReactNode }
-type TokenBodyParams = I18nOptionsMap['Coze_token_body']; // { num: ReactNode }
+type TokenBodyParams = I18nOptionsMap['Newcoze_token_body']; // { num: ReactNode }
 ```
 
 #### `LocaleData`
 Type definition for the structure of locale data objects.
 
 ```typescript
-import { type LocaleData } from '@coze-studio/studio-i18n-resource-adapter';
+import { type LocaleData } from '@newcoze/studio-i18n-resource-adapter';
 
 // Use for typing custom locale objects
 const customLocale: LocaleData = {
@@ -157,7 +157,7 @@ const customLocale: LocaleData = {
 ### Parameter Interpolation Examples
 
 ```typescript
-import { localeEn, type I18nOptionsMap } from '@coze-studio/studio-i18n-resource-adapter';
+import { localeEn, type I18nOptionsMap } from '@newcoze/studio-i18n-resource-adapter';
 
 // With react-i18next
 import { useTranslation } from 'react-i18next';
@@ -170,9 +170,9 @@ function MyComponent() {
     name: 'My Bot' 
   } satisfies I18nOptionsMap['AddSuccessToast']);
   
-  const tokenMessage = t('Coze_token_body', { 
+  const tokenMessage = t('Newcoze_token_body', { 
     num: 100 
-  } satisfies I18nOptionsMap['Coze_token_body']);
+  } satisfies I18nOptionsMap['Newcoze_token_body']);
   
   return <div>{successMessage}</div>;
 }
@@ -225,14 +225,14 @@ src/
 - `react-dom` ~18.2.0 - React DOM integration
 
 ### Development Dependencies
-- `@coze-arch/eslint-config` - Linting configuration
-- `@coze-arch/ts-config` - TypeScript configuration
-- `@coze-arch/vitest-config` - Testing configuration
+- `@newcoze-arch/eslint-config` - Linting configuration
+- `@newcoze-arch/ts-config` - TypeScript configuration
+- `@newcoze-arch/vitest-config` - Testing configuration
 - `@types/node` ^18 - Node.js type definitions
 
 ## License
 
-This package is part of the Coze Studio monorepo and follows the same licensing terms as the main project.
+This package is part of the Newcoze monorepo and follows the same licensing terms as the main project.
 
 ---
 

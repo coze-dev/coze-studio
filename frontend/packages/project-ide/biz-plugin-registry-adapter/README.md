@@ -1,4 +1,4 @@
-# @coze-project-ide/biz-plugin-registry
+# @newcoze-project-ide/biz-plugin-registry
 
 > Project template for react component with storybook.
 

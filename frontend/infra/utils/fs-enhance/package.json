@@ -1,5 +1,5 @@
 {
-  "name": "@coze-arch/fs-enhance",
+  "name": "@newcoze-arch/fs-enhance",
   "version": "0.0.1",
   "description": "Utils to enhance fs dx",
   "license": "Apache-2.0",
@@ -17,9 +17,9 @@
     "yaml": "^2.9.1"
   },
   "devDependencies": {
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
-    "@coze-arch/vitest-config": "workspace:*",
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/vitest-config": "workspace:*",
     "@types/node": "^18.19.130",
     "@vitest/coverage-v8": "~3.2.7",
     "sucrase": "^3.35.1",

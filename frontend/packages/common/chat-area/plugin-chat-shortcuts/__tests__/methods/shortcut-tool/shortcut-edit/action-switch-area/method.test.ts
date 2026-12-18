@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { InputType } from '@coze-arch/bot-api/playground_api';
+import { InputType } from '@newcoze-arch/bot-api/playground_api';
 
 import { type ShortcutEditFormValues } from '../../../../../src/shortcut-tool/types';
 import {

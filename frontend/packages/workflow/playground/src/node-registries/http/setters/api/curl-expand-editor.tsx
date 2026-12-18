@@ -18,8 +18,8 @@ import { type FC, useCallback, useState } from 'react';
 
 import classNames from 'classnames';
 import { EditorProvider } from '@coze-editor/editor/react';
-import { I18n } from '@coze-arch/i18n';
-import { IconWarningInfo } from '@coze-arch/bot-icons';
+import { I18n } from '@newcoze-arch/i18n';
+import { IconWarningInfo } from '@newcoze-arch/bot-icons';
 import {
   IconCozImport,
   IconCozMoon,

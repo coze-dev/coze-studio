@@ -17,13 +17,13 @@
 import { type FC } from 'react';
 
 import classNames from 'classnames';
-import { cozeMitt } from '@coze-common/coze-mitt';
-import { reporter } from '@coze-arch/logger';
+import { newcozeMitt } from '@newcoze-common/newcoze-mitt';
+import { reporter } from '@newcoze-arch/logger';
 import {
   type IntelligenceData,
   IntelligenceType,
-} from '@coze-arch/idl/intelligence_api';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-arch/idl/intelligence_api';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozMore } from '@coze-arch/coze-design/icons';
 import {
   Space,
@@ -32,13 +32,13 @@ import {
   Popover,
   Button,
 } from '@coze-arch/coze-design';
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
-import { CustomError } from '@coze-arch/bot-error';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
+import { CustomError } from '@newcoze-arch/bot-error';
 import {
   ProductEntityType,
   type FavoriteProductResponse,
-} from '@coze-arch/bot-api/product_api';
-import { ProductApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/product_api';
+import { ProductApi } from '@newcoze-arch/bot-api';
 
 const getSubPath = (type: IntelligenceType | undefined) => {
   if (type === IntelligenceType.Project) {
@@ -77,7 +77,7 @@ export const FavoritesListItem: FC<IntelligenceData> = ({
         });
       if (res.code === 0) {
         // Cancel the collection successfully, refresh the collection list
-        cozeMitt.emit('refreshFavList', {
+        newcozeMitt.emit('refreshFavList', {
           id,
           numDelta: -1,
           emitPosition: 'favorites-list-item',
@@ -106,7 +106,7 @@ export const FavoritesListItem: FC<IntelligenceData> = ({
         if (!space_id || !id) {
           return;
         }
-        sendTeaEvent(EVENT_NAMES.coze_space_sidenavi_ck, {
+        sendTeaEvent(EVENT_NAMES.newcoze_space_sidenavi_ck, {
           item: id,
           category: 'space_favourite',
           navi_type: 'second',

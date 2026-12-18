@@ -17,9 +17,9 @@
 import { useMemo, type FC } from 'react';
 
 import { useNodeRender } from '@flowgram-adapter/free-layout-editor';
-import { WorkflowNodeData } from '@coze-workflow/nodes';
-import { useNodeTestId } from '@coze-workflow/base';
-import { IconInfo } from '@coze-arch/bot-icons';
+import { WorkflowNodeData } from '@newcoze-workflow/nodes';
+import { useNodeTestId } from '@newcoze-workflow/base';
+import { IconInfo } from '@newcoze-arch/bot-icons';
 
 import AutoSizeTooltip from '@/ui-components/auto-size-tooltip';
 import { getBgColor } from '@/form-extensions/components/node-header/utils/get-bg-color';

@@ -19,10 +19,10 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/admin/config"
-	"github.com/coze-dev/coze-studio/backend/infra/document/searchstore"
-	storepgvector "github.com/coze-dev/coze-studio/backend/infra/document/searchstore/impl/pgvector"
-	"github.com/coze-dev/coze-studio/backend/infra/embedding/impl"
+	"github.com/newcoze/newcoze/backend/api/model/admin/config"
+	"github.com/newcoze/newcoze/backend/infra/document/searchstore"
+	storepgvector "github.com/newcoze/newcoze/backend/infra/document/searchstore/impl/pgvector"
+	"github.com/newcoze/newcoze/backend/infra/embedding/impl"
 )
 
 type Manager = searchstore.Manager

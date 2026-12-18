@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type ChatCoreError } from '@coze-common/chat-core';
-import { type WriteableMessageLifeCycleServiceGenerator } from '@coze-common/chat-area';
+import { type ChatCoreError } from '@newcoze-common/chat-core';
+import { type WriteableMessageLifeCycleServiceGenerator } from '@newcoze-common/chat-area';
 
 import { isAuthError } from '@/util/error';
 

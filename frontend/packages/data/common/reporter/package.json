@@ -1,7 +1,7 @@
 {
-  "name": "@coze-data/reporter",
+  "name": "@newcoze-data/reporter",
   "version": "0.0.1",
-  "description": "coze knowledge reporter",
+  "description": "newcoze knowledge reporter",
   "license": "Apache-2.0",
   "author": "rosefang.123@bytedance.com",
   "maintainers": [],
@@ -21,16 +21,16 @@
     "test:cov": "npm run test -- --coverage"
   },
   "dependencies": {
-    "@coze-arch/i18n": "workspace:*",
-    "@coze-arch/logger": "workspace:*",
+    "@newcoze-arch/i18n": "workspace:*",
+    "@newcoze-arch/logger": "workspace:*",
     "@douyinfe/semi-illustrations": "^2.105.2",
     "lodash-es": "^4.18.1"
   },
   "devDependencies": {
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/stylelint-config": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
-    "@coze-arch/vitest-config": "workspace:*",
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/stylelint-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/vitest-config": "workspace:*",
     "@storybook/addon-essentials": "^7.6.24",
     "@storybook/addon-interactions": "^7.6.24",
     "@storybook/addon-links": "^7.6.24",

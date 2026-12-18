@@ -19,14 +19,14 @@ import {
   type IntelligenceBasicInfo,
   IntelligenceStatus,
   TaskAction,
-} from '@coze-arch/idl/intelligence_api';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-arch/idl/intelligence_api';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozLoading,
   IconCozWarningCircleFillPalette,
 } from '@coze-arch/coze-design/icons';
 import { Button, Space } from '@coze-arch/coze-design';
-import { intelligenceApi } from '@coze-arch/bot-api';
+import { intelligenceApi } from '@newcoze-arch/bot-api';
 
 export interface CopyProcessMaskProps {
   intelligenceBasicInfo: IntelligenceBasicInfo;

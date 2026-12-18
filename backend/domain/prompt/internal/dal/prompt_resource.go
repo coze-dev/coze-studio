@@ -24,12 +24,12 @@ import (
 	"gorm.io/gen"
 	"gorm.io/gorm"
 
-	"github.com/coze-dev/coze-studio/backend/domain/prompt/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/prompt/internal/dal/model"
-	"github.com/coze-dev/coze-studio/backend/domain/prompt/internal/dal/query"
-	"github.com/coze-dev/coze-studio/backend/infra/idgen"
-	"github.com/coze-dev/coze-studio/backend/pkg/errorx"
-	"github.com/coze-dev/coze-studio/backend/types/errno"
+	"github.com/newcoze/newcoze/backend/domain/prompt/entity"
+	"github.com/newcoze/newcoze/backend/domain/prompt/internal/dal/model"
+	"github.com/newcoze/newcoze/backend/domain/prompt/internal/dal/query"
+	"github.com/newcoze/newcoze/backend/infra/idgen"
+	"github.com/newcoze/newcoze/backend/pkg/errorx"
+	"github.com/newcoze/newcoze/backend/types/errno"
 )
 
 type PromptDAO struct {

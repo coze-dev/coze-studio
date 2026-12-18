@@ -1,10 +1,10 @@
-# @coze-arch/bot-icons
+# @newcoze-arch/bot-icons
 
 Wrapper components for semi
 
 ## Overview
 
-This package is part of the Coze Studio monorepo and provides ui component functionality. It serves as a core component in the Coze ecosystem.
+This package is part of the Newcoze monorepo and provides ui component functionality. It serves as a core component in the Newcoze ecosystem.
 
 ## Getting Started
 
@@ -15,7 +15,7 @@ Add this package to your `package.json`:
 ```json
 {
   "dependencies": {
-    "@coze-arch/bot-icons": "workspace:*"
+    "@newcoze-arch/bot-icons": "workspace:*"
   }
 }
 ```
@@ -29,7 +29,7 @@ rush update
 ### Usage
 
 ```typescript
-import { /* exported functions/components */ } from '@coze-arch/bot-icons';
+import { /* exported functions/components */ } from '@newcoze-arch/bot-icons';
 
 // Example usage
 // TODO: Add specific usage examples
@@ -37,7 +37,7 @@ import { /* exported functions/components */ } from '@coze-arch/bot-icons';
 
 ## Features
 
-- Core functionality for Coze Studio
+- Core functionality for Newcoze
 - TypeScript support
 - Modern ES modules
 
@@ -56,7 +56,7 @@ This package is built with:
 
 ## Contributing
 
-This package is part of the Coze Studio monorepo. Please follow the monorepo contribution guidelines.
+This package is part of the Newcoze monorepo. Please follow the monorepo contribution guidelines.
 
 ## License
 

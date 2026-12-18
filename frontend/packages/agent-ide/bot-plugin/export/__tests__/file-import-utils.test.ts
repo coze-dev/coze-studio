@@ -20,7 +20,7 @@ import {
   isValidURL,
 } from '../src/component/file-import/utils';
 
-vi.mock('@coze-arch/logger', () => ({
+vi.mock('@newcoze-arch/logger', () => ({
   logger: {
     info: vi.fn(),
     persist: {
@@ -29,11 +29,11 @@ vi.mock('@coze-arch/logger', () => ({
   },
 }));
 
-vi.mock('@coze-arch/bot-error', () => ({
+vi.mock('@newcoze-arch/bot-error', () => ({
   CustomError: vi.fn(),
 }));
 
-vi.mock('@coze-arch/bot-utils', () => ({
+vi.mock('@newcoze-arch/bot-utils', () => ({
   safeJSONParse: JSON.parse,
 }));
 
@@ -56,7 +56,7 @@ describe('isValidURL', () => {
   });
 
   it('is valid url', () => {
-    const res = isValidURL('https://www.coze.com/hello');
+    const res = isValidURL('https://www.newcoze.com/hello');
     expect(res).toEqual(true);
   });
 });

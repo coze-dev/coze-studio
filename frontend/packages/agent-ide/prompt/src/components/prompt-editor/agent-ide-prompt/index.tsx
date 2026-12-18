@@ -16,23 +16,23 @@
 
 import { useShallow } from 'zustand/react/shallow';
 import cls from 'classnames';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
-import { useBotDetailIsReadonly } from '@coze-studio/bot-detail-store';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
+import { useBotDetailIsReadonly } from '@newcoze/bot-detail-store';
 import {
   type EditorAPI,
   PromptEditorRender,
   useEditor,
   type PromptEditorRenderProps,
-} from '@coze-common/prompt-kit-base/editor';
-import { RecommendPannel } from '@coze-common/prompt-kit/prompt-recommend';
+} from '@newcoze-common/prompt-kit-base/editor';
+import { RecommendPannel } from '@newcoze-common/prompt-kit/prompt-recommend';
 import {
   LibraryBlockWidget,
   LibrarySearchPopover,
-} from '@coze-common/editor-plugins/library-insert';
-import { InputSlotWidget } from '@coze-common/editor-plugins/input-slot';
-import { SpaceType } from '@coze-arch/idl/developer_api';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { BusinessType } from '@coze-arch/bot-api/playground_api';
+} from '@newcoze-common/editor-plugins/library-insert';
+import { InputSlotWidget } from '@newcoze-common/editor-plugins/input-slot';
+import { SpaceType } from '@newcoze-arch/idl/developer_api';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { BusinessType } from '@newcoze-arch/bot-api/playground_api';
 
 import { useGetLibrarysData } from '../../../hooks/use-prompt/use-get-library-data';
 import { useAddLibrary } from '../../../hooks/use-prompt/use-add-library';

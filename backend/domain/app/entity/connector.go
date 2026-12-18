@@ -17,8 +17,8 @@
 package entity
 
 import (
-	"github.com/coze-dev/coze-studio/backend/crossdomain/app/model"
-	"github.com/coze-dev/coze-studio/backend/types/consts"
+	"github.com/newcoze/newcoze/backend/crossdomain/app/model"
+	"github.com/newcoze/newcoze/backend/types/consts"
 )
 
 var ConnectorIDWhiteList = []int64{

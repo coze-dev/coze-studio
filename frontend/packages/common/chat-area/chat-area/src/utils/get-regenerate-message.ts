@@ -16,7 +16,7 @@
 
 import { nanoid } from 'nanoid';
 import { cloneDeep } from 'lodash-es';
-import { type Reporter } from '@coze-arch/logger';
+import { type Reporter } from '@newcoze-arch/logger';
 
 import { type Message } from '../store/types';
 import { ReportEventNames } from '../report-events/report-event-names';

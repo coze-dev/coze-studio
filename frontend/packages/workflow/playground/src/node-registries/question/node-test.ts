@@ -15,7 +15,7 @@
  */
 
 import { FlowNodeFormData } from '@flowgram-adapter/free-layout-editor';
-import { type IFormSchema } from '@coze-workflow/test-run-next';
+import { type IFormSchema } from '@newcoze-workflow/test-run-next';
 
 import { generateParametersToProperties } from '@/test-run-kit';
 import { type NodeTestMeta } from '@/test-run-kit';

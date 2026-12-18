@@ -1,10 +1,10 @@
-# @coze-workflow/base
+# @newcoze-workflow/base
 
 workflow 基础包
 
 ## Overview
 
-This package is part of the Coze Studio monorepo and provides workflow functionality. It includes hook, store, api.
+This package is part of the Newcoze monorepo and provides workflow functionality. It includes hook, store, api.
 
 ## Getting Started
 
@@ -15,7 +15,7 @@ Add this package to your `package.json`:
 ```json
 {
   "dependencies": {
-    "@coze-workflow/base": "workspace:*"
+    "@newcoze-workflow/base": "workspace:*"
   }
 }
 ```
@@ -29,7 +29,7 @@ rush update
 ### Usage
 
 ```typescript
-import { /* exported functions/components */ } from '@coze-workflow/base';
+import { /* exported functions/components */ } from '@newcoze-workflow/base';
 
 // Example usage
 // TODO: Add specific usage examples
@@ -68,7 +68,7 @@ This package is built with:
 
 ## Contributing
 
-This package is part of the Coze Studio monorepo. Please follow the monorepo contribution guidelines.
+This package is part of the Newcoze monorepo. Please follow the monorepo contribution guidelines.
 
 ## License
 

@@ -1,6 +1,6 @@
-# @coze-arch/bot-typings
+# @newcoze-arch/bot-typings
 
-A comprehensive TypeScript type definitions package extracted from the bot application, providing essential type declarations for the Coze bot platform. This package centralizes common type definitions, interfaces, and module declarations to ensure type safety across the bot ecosystem.
+A comprehensive TypeScript type definitions package extracted from the bot application, providing essential type declarations for the Newcoze bot platform. This package centralizes common type definitions, interfaces, and module declarations to ensure type safety across the bot ecosystem.
 
 ## Features
 
@@ -19,7 +19,7 @@ Install the package in your Rush.js monorepo:
 
 ```bash
 # Add to your package.json
-"@coze-arch/bot-typings": "workspace:*"
+"@newcoze-arch/bot-typings": "workspace:*"
 
 # Run Rush update to install
 rush update
@@ -31,11 +31,11 @@ Import the main type definitions:
 
 ```typescript
 // Import the main type definitions
-import "@coze-arch/bot-typings";
+import "@newcoze-arch/bot-typings";
 
 // Import specific modules
-import { BotPageFromEnum, Obj, Expand, PartialRequired } from "@coze-arch/bot-typings/common";
-import { DynamicParams } from "@coze-arch/bot-typings/teamspace";
+import { BotPageFromEnum, Obj, Expand, PartialRequired } from "@newcoze-arch/bot-typings/common";
+import { DynamicParams } from "@newcoze-arch/bot-typings/teamspace";
 ```
 
 ## API Reference
@@ -160,8 +160,8 @@ window.editorDispose?.();
 // Mini-program integration
 window.tt?.miniProgram.postMessage({ data: {...} });
 
-// Coze app integration
-window.__cozeapp__?.setLoading?.(true);
+// Newcoze app integration
+window.__newcozeapp__?.setLoading?.(true);
 ```
 
 **Navigator Extensions:**
@@ -215,9 +215,9 @@ Remember to update the `exports` field in `package.json` for new modules.
 None - this package contains only TypeScript type definitions.
 
 ### Development Dependencies
-- **@coze-arch/bot-env**: Workspace package providing environment-specific typings
-- **@coze-arch/eslint-config**: Shared ESLint configuration
-- **@coze-arch/ts-config**: Shared TypeScript configuration
+- **@newcoze-arch/bot-env**: Workspace package providing environment-specific typings
+- **@newcoze-arch/eslint-config**: Shared ESLint configuration
+- **@newcoze-arch/ts-config**: Shared TypeScript configuration
 - **TypeScript 5.8.2**: Core TypeScript compiler
 - **React Types**: For component and SVG type definitions
 
@@ -229,4 +229,4 @@ Apache-2.0
 
 **Author**: fanwenjie.fe@bytedance.com
 
-This package is part of the Coze bot platform architecture and provides essential type safety for bot development workflows.
+This package is part of the Newcoze bot platform architecture and provides essential type safety for bot development workflows.

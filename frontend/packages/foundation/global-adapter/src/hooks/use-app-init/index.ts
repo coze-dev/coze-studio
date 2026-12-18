@@ -16,15 +16,15 @@
 
 import { useEffect } from 'react';
 
-import { reporter, logger } from '@coze-arch/logger';
-import { useRouteConfig } from '@coze-arch/bot-hooks';
-import { useErrorCatch } from '@coze-arch/bot-error';
-import slardar from '@coze-studio/default-slardar';
-import { useAlertOnLogout } from '@coze-foundation/global/use-app-init';
+import { reporter, logger } from '@newcoze-arch/logger';
+import { useRouteConfig } from '@newcoze-arch/bot-hooks';
+import { useErrorCatch } from '@newcoze-arch/bot-error';
+import slardar from '@newcoze/default-slardar';
+import { useAlertOnLogout } from '@newcoze-foundation/global/use-app-init';
 import {
   useSyncLocalStorageUid,
   useCheckLogin,
-} from '@coze-foundation/account-adapter';
+} from '@newcoze-foundation/account-adapter';
 
 import { useSetResponsiveBodyStyle } from './use-responsive-body-style';
 import { useResetStoreOnLogout } from './use-reset-store-on-logout';

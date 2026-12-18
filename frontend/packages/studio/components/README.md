@@ -1,4 +1,4 @@
-# @coze-studio/components
+# @newcoze/components
 
 > Project template for react component with storybook.
 

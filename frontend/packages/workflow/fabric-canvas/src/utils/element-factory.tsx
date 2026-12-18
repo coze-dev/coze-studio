@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 /* eslint-disable complexity */
 /**
  * Hosting all graphics creation, empowering business transformation
@@ -36,7 +36,7 @@ import {
   FabricObject,
   type ObjectEvents,
 } from 'fabric';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 
 import {
   Mode,

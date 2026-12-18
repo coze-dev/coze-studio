@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { TerminatePlan } from './types';
 // Imported parameter path, practice running and other functions rely on this path to extract parameters

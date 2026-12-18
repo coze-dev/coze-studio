@@ -20,7 +20,7 @@ import {
   type DatabaseCondition,
   ViewVariableType,
   useNodeTestId,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import { useDatabaseNodeService } from '@/hooks';
 import { IconRemove, withField, useField, useForm } from '@/form';

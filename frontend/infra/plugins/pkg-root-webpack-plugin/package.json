@@ -1,5 +1,5 @@
 {
-  "name": "@coze-arch/pkg-root-webpack-plugin",
+  "name": "@newcoze-arch/pkg-root-webpack-plugin",
   "version": "1.0.0",
   "description": "> 用于支持 `@` 根目录引用的插件",
   "keywords": [],
@@ -20,9 +20,9 @@
   },
   "devDependencies": {
     "@babel/core": "^7.29.20",
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
-    "@coze-arch/vitest-config": "workspace:*",
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/vitest-config": "workspace:*",
     "@types/micromatch": "^4.0.10",
     "@types/node": "^18.19.130",
     "@vitest/coverage-v8": "~3.2.7",

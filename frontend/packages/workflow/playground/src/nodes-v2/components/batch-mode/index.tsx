@@ -25,8 +25,8 @@ import {
   useEntityFromContext,
   usePlayground,
 } from '@flowgram-adapter/free-layout-editor';
-import { SettingOnErrorProcessType } from '@coze-workflow/nodes';
-import { I18n } from '@coze-arch/i18n';
+import { SettingOnErrorProcessType } from '@newcoze-workflow/nodes';
+import { I18n } from '@newcoze-arch/i18n';
 import { Tooltip } from '@coze-arch/coze-design';
 
 import { type ComponentProps } from '@/nodes-v2/components/types';

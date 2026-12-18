@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type ReadonlyAppLifeCycleServiceGenerator } from '@coze-common/chat-area';
+import { type ReadonlyAppLifeCycleServiceGenerator } from '@newcoze-common/chat-area';
 
 import {
   ChatBackgroundEventName,

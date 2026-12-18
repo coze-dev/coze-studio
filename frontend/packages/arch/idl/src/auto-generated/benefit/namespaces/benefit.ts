@@ -203,10 +203,10 @@ export interface PublicCreateBenefitLimitationResponse {
 export interface PublicGetUserBenefitRequest {
   /** 不传仅返回用户信息 */
   benefit_types?: Array<benefit_common.BenefitType>;
-  /** 必填。这里指的是Coze的AccountID */
-  coze_account_id?: string;
-  /** 这里指的是Coze的AccountType */
-  coze_account_type?: benefit_common.CozeAccountType;
+  /** 必填。这里指的是Newcoze的AccountID */
+  newcoze_account_id?: string;
+  /** 这里指的是Newcoze的AccountType */
+  newcoze_account_type?: benefit_common.NewcozeAccountType;
 }
 
 export interface PublicGetUserBenefitResponse {
@@ -248,9 +248,9 @@ export interface PublicUpdateBenefitLimitationResponse {
 }
 
 export interface PublicUpdateSubscriptionRenewalInfoRequest {
-  /** 这里指的是Coze的AccountID */
-  coze_account_id?: string;
-  coze_account_type?: benefit_common.CozeAccountType;
+  /** 这里指的是Newcoze的AccountID */
+  newcoze_account_id?: string;
+  newcoze_account_type?: benefit_common.NewcozeAccountType;
   /** 续费类型 */
   renewal_type?: SubscriptionRenewalType;
   renewal_period_times?: Int64;

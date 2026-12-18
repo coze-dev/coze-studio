@@ -18,13 +18,13 @@ import { useEffect, useRef } from 'react';
 
 import { nanoid } from 'nanoid';
 import axios, { type Canceler } from 'axios';
-import { logger } from '@coze-arch/logger';
+import { logger } from '@newcoze-arch/logger';
 import {
   type BizCtx,
   type MockSet,
   type MockSetBinding,
-} from '@coze-arch/bot-api/debugger_api';
-import { debuggerApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/debugger_api';
+import { debuggerApi } from '@newcoze-arch/bot-api';
 
 import { MockTrafficEnabled } from '../../util/get-mock-set-options';
 import { isSameScene } from '../../util';

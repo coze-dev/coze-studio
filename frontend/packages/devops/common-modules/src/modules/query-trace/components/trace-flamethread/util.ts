@@ -15,7 +15,7 @@
  */
 
 import { sortBy } from 'lodash-es';
-import { SpanCategory } from '@coze-arch/bot-api/ob_query_api';
+import { SpanCategory } from '@newcoze-arch/bot-api/ob_query_api';
 
 import { type RectNode, type RectStyle } from '../flamethread';
 import {

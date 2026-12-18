@@ -28,12 +28,12 @@ export const enum PluginName {
   ChatPlayground = 'ChatPlayground',
   PremiumPlans = 'PremiumPlans',
   TemplateMessageSelector = 'TemplateMessageSelector',
-  WebsdkChatCozeSdkPlugin = 'WebsdkChatCozeSdkPlugin', // WebSdk go openApi plugin
+  WebsdkChatNewcozeSdkPlugin = 'WebsdkChatNewcozeSdkPlugin', // WebSdk go openApi plugin
   WebsdkDefaultChatPlugin = 'WebsdkDefaultChatPlugin', // Default plugin for WebSdk
   WebsdkChatCommonPlugin = 'WebsdkChatCommonPlugin', // WebSdk public plugin
   UIBuilderChatUIPlugin = 'UIBuilderChatUIPlugin', // UIBuilderChatPlugin
   UIBuilderEventcallbackPlugin = 'UIBuilderEventcallbackPlugin', // UIBuilderEventcallbackPlugin
   AgentTemplateSubScene = 'AgentTemplateSubScene',
   Reasoning = 'Reasoning',
-  CozeDev = 'CozeDev',
+  NewcozeDev = 'NewcozeDev',
 }

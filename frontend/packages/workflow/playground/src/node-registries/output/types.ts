@@ -19,7 +19,7 @@ import {
   type InputValueDTO,
   type ValueExpressionDTO,
   type NodeDataDTO as BaseNodeDataDTO,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 export type FormData = {
   inputs: {

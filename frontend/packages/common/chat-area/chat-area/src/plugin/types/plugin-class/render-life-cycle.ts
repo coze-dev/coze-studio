@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type ContentType } from '@coze-common/chat-core';
-import { type InsertedElementItem } from '@coze-arch/bot-md-box-adapter';
+import { type ContentType } from '@newcoze-common/chat-core';
+import { type InsertedElementItem } from '@newcoze-arch/bot-md-box-adapter';
 
 import { type CustomComponent } from '../plugin-component';
 import { type MessageMeta, type Message } from '../../../store/types';

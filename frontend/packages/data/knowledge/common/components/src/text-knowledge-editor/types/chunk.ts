@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type SliceStatus } from '@coze-arch/bot-api/knowledge';
+import { type SliceStatus } from '@newcoze-arch/bot-api/knowledge';
 
 export interface Chunk {
   text_knowledge_editor_chunk_uuid: string;

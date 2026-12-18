@@ -21,9 +21,9 @@ import {
 } from '../src/constant/model-form-component';
 import modelParams from './model-params.json';
 
-vi.mock('@coze-studio/bot-detail-store/multi-agent', () => ({}));
-vi.mock('@coze-studio/bot-detail-store/model', () => ({}));
-vi.mock('@coze-studio/bot-detail-store/bot-info', () => ({}));
+vi.mock('@newcoze/bot-detail-store/multi-agent', () => ({}));
+vi.mock('@newcoze/bot-detail-store/model', () => ({}));
+vi.mock('@newcoze/bot-detail-store/bot-info', () => ({}));
 
 describe('convert-model-params-to-schema', () => {
   it('should convert correctly', () => {

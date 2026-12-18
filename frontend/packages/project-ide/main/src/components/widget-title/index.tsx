@@ -27,7 +27,7 @@ import {
   DISABLE_HANDLE_EVENT,
   Command,
   type ProjectIDEWidget,
-} from '@coze-project-ide/framework';
+} from '@newcoze-project-ide/framework';
 
 import styles from './styles.module.less';
 

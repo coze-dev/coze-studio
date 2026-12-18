@@ -17,7 +17,7 @@
 import { type FC, useState } from 'react';
 
 import { useUpdateEffect } from 'ahooks';
-import { UIInput } from '@coze-arch/bot-semi';
+import { UIInput } from '@newcoze-arch/bot-semi';
 import { IconSearch } from '@douyinfe/semi-icons';
 
 import styles from './index.module.less';

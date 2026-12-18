@@ -18,7 +18,7 @@ import React, { type ReactNode, useCallback, useMemo, useState } from 'react';
 
 import classnames from 'classnames';
 import { Divider, List } from '@coze-arch/coze-design';
-import type { TreeNodeData } from '@coze-arch/bot-semi/Tree';
+import type { TreeNodeData } from '@newcoze-arch/bot-semi/Tree';
 
 import { sortTreeDataByGroup } from './utils';
 import type { ITreeNodeData, SelectType } from './types';
@@ -154,7 +154,7 @@ const CompositeSelectTreePanel = React.forwardRef(
           maxHeight: treeListWrapperMaxHeight,
         }}
       >
-        {/* The Search component of coze-design will cause an error in the popover positioning. Please note for the time being. */}
+        {/* The Search component of newcoze-design will cause an error in the popover positioning. Please note for the time being. */}
         {/* <Search className="mb-1" value={query} onChange={setQuery} /> */}
         {renderContent()}
       </div>

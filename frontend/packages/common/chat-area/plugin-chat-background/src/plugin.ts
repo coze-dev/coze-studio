@@ -21,7 +21,7 @@ import {
   createCustomComponents,
   createReadonlyLifeCycleServices,
   type ReadonlyLifeCycleServiceGenerator,
-} from '@coze-common/chat-area';
+} from '@newcoze-common/chat-area';
 
 import { type BackgroundPluginBizContext } from './types/biz-context';
 import { bizAppLifeCycleService } from './services/life-cycle/app';

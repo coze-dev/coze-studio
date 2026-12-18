@@ -17,9 +17,9 @@
 import React, { type FC } from 'react';
 
 import classNames from 'classnames';
-import { BindBizType, WorkflowMode } from '@coze-workflow/base/api';
-import { I18n } from '@coze-arch/i18n';
-import { UICompositionModal } from '@coze-arch/bot-semi';
+import { BindBizType, WorkflowMode } from '@newcoze-workflow/base/api';
+import { I18n } from '@newcoze-arch/i18n';
+import { UICompositionModal } from '@newcoze-arch/bot-semi';
 
 import {
   DataSourceType,

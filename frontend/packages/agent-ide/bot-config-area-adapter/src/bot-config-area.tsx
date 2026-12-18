@@ -16,15 +16,15 @@
 
 import { type FC } from 'react';
 
-import { ToolMenu } from '@coze-agent-ide/tool';
-import { useRiskWarningStore } from '@coze-agent-ide/space-bot/store';
-import { CollapsibleIconButtonGroup } from '@coze-studio/components/collapsible-icon-button';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
-import { useBotDetailIsReadonly } from '@coze-studio/bot-detail-store';
-import { BotPageFromEnum } from '@coze-arch/bot-typings/common';
-import { BotMode, RiskAlertType } from '@coze-arch/bot-api/playground_api';
-import { PlaygroundApi } from '@coze-arch/bot-api';
-import { MonetizeConfigButton } from '@coze-agent-ide/bot-config-area';
+import { ToolMenu } from '@newcoze-agent-ide/tool';
+import { useRiskWarningStore } from '@newcoze-agent-ide/space-bot/store';
+import { CollapsibleIconButtonGroup } from '@newcoze/components/collapsible-icon-button';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
+import { useBotDetailIsReadonly } from '@newcoze/bot-detail-store';
+import { BotPageFromEnum } from '@newcoze-arch/bot-typings/common';
+import { BotMode, RiskAlertType } from '@newcoze-arch/bot-api/playground_api';
+import { PlaygroundApi } from '@newcoze-arch/bot-api';
+import { MonetizeConfigButton } from '@newcoze-agent-ide/bot-config-area';
 
 import { ModelConfigView } from './model-config-view';
 

@@ -18,13 +18,13 @@ import {
   SpanCategory,
   SpanStatus,
   SpanType,
-} from '@coze-arch/bot-api/ob_query_api';
+} from '@newcoze-arch/bot-api/ob_query_api';
 import {
   SpanCategoryConfigMap,
   SpanStatusConfigMap,
   SpanTypeConfigMap,
 } from '../typings/config';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { StreamingOutputStatus } from '../typings/cspan';
 
 export const spanTypeConfigMap: SpanTypeConfigMap = {

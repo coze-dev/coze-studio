@@ -15,11 +15,11 @@
  */
 
 import mitt, { type Emitter } from 'mitt';
-import { EVENT_NAMES } from '@coze-arch/bot-tea';
+import { EVENT_NAMES } from '@newcoze-arch/bot-tea';
 import {
   type NLPromptModalPosition,
   type NLPromptModalAction,
-} from '@coze-agent-ide/bot-editor-context-store';
+} from '@newcoze-agent-ide/bot-editor-context-store';
 
 import { type NLPromptModalVisibilityProps } from './type';
 

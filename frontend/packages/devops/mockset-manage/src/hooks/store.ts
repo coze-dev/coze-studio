@@ -20,7 +20,7 @@ import {
   type BizCtx,
   type MockSet,
   type MockSetBinding,
-} from '@coze-arch/bot-api/debugger_api';
+} from '@newcoze-arch/bot-api/debugger_api';
 
 import { isCurrent } from '../utils';
 import { type BasicMockSetInfo } from '../interface';

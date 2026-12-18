@@ -19,13 +19,13 @@ import { useEffect, useState } from 'react';
 import classNames from 'classnames';
 import { useReactive } from 'ahooks';
 import { IconAlertCircle } from '@douyinfe/semi-icons';
-import { useBotSkillStore } from '@coze-studio/bot-detail-store/bot-skill';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
-import { dataReporter, DataNamespace } from '@coze-data/reporter';
-import { BotE2e } from '@coze-data/e2e';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { I18n } from '@coze-arch/i18n';
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
+import { useBotSkillStore } from '@newcoze/bot-detail-store/bot-skill';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
+import { dataReporter, DataNamespace } from '@newcoze-data/reporter';
+import { BotE2e } from '@newcoze-data/e2e';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { I18n } from '@newcoze-arch/i18n';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
 import {
   Modal,
   Spin,
@@ -34,10 +34,10 @@ import {
   Typography,
   UIButton,
   UIInput,
-} from '@coze-arch/bot-semi';
-import { CustomError } from '@coze-arch/bot-error';
-import type { KVItem } from '@coze-arch/bot-api/memory';
-import { MemoryApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-semi';
+import { CustomError } from '@newcoze-arch/bot-error';
+import type { KVItem } from '@newcoze-arch/bot-api/memory';
+import { MemoryApi } from '@newcoze-arch/bot-api';
 
 import { formatDate } from '../../utils';
 

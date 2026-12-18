@@ -14,5 +14,5 @@
  * limitations under the License.
  */
 
-export * from '@coze-arch/idl/incentive';
-export { default as default } from '@coze-arch/idl/incentive';
+export * from '@newcoze-arch/idl/incentive';
+export { default as default } from '@newcoze-arch/idl/incentive';

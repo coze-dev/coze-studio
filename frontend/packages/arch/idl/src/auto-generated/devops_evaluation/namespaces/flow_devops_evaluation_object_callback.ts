@@ -30,7 +30,7 @@ export enum AsyncStatus {
   Failure = 3,
 }
 
-export enum CozeBotInfoType {
+export enum NewcozeBotInfoType {
   /** 草稿 bot */
   DraftBot = 1,
   /** 商店 bot */

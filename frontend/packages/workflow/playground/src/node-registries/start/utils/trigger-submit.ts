@@ -19,9 +19,9 @@ import { debounce, isUndefined } from 'lodash-es';
 import {
   type LiteralExpression,
   type OutputValueVO,
-} from '@coze-workflow/base/types';
-import { workflowApi } from '@coze-workflow/base';
-import { TriggerStatus } from '@coze-arch/idl/workflow_api';
+} from '@newcoze-workflow/base/types';
+import { workflowApi } from '@newcoze-workflow/base';
+import { TriggerStatus } from '@newcoze-arch/idl/workflow_api';
 
 import { TriggerForm } from '@/node-registries/trigger-upsert/types';
 

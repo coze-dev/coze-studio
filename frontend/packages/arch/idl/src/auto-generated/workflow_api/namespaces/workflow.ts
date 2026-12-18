@@ -192,7 +192,7 @@ export enum CreateMethod {
 }
 
 export enum DatasetType {
-  Coze = 0,
+  Newcoze = 0,
   Volcano = 1,
 }
 
@@ -1139,7 +1139,7 @@ export interface ChatFlowRunRequest {
   version?: string;
   /** 渠道ID，比如ui builder、template、商店等 */
   connector_id?: string;
-  /** 需要关联的扣子应用 ID */
+  /** 需要关联的纽扣应用 ID */
   app_id?: string;
   /** 对话流对应的会话 ID */
   conversation_id?: string;
@@ -1308,7 +1308,7 @@ export interface CopyWorkflowV2Response {
   BaseResp: base.BaseResp;
 }
 
-export interface CozeProCopyWorkFlowData {
+export interface NewcozeProCopyWorkFlowData {
   WorkflowID?: Int64;
   SpaceID?: Int64;
   UserID?: Int64;
@@ -1462,7 +1462,7 @@ export interface DatasetDetail {
   icon_url?: string;
   name?: string;
   format_type?: Int64;
-  /** 0=coze知识库 1=火山知识库 */
+  /** 0=newcoze知识库 1=火山知识库 */
   dataset_type?: DatasetType;
   /** 火山侧知识服务详情页 */
   volcano_service_link?: string;
@@ -3576,7 +3576,7 @@ export interface ProductAvailability {
 export interface ProjectConversation {
   unique_id?: string;
   conversation_name?: string;
-  /** 对于自己在 coze 渠道的 conversationid */
+  /** 对于自己在 newcoze 渠道的 conversationid */
   conversation_id?: string;
   release_conversation_name?: string;
 }
@@ -4072,7 +4072,7 @@ export interface SubWorkflow {
 
 /** suggest */
 export interface SuggestReplyInfo {
-  /** 对应 Coze Auto-Suggestion
+  /** 对应 Newcoze Auto-Suggestion
 建议问题模型 */
   suggest_reply_mode?: SuggestReplyInfoMode;
   /** 用户自定义建议问题 */
@@ -4591,7 +4591,7 @@ export interface WorkflowExecuteHistory {
   bot_id?: Int64;
   /** 智能体的发布渠道 ID，默认仅显示 Agent as API 渠道，渠道 ID 为 1024。 */
   connector_id?: Int64;
-  /** 用户 ID，执行工作流时通过 ext 字段指定的 user_id。如果未指定，则返回 Token 申请人的扣子 ID。 */
+  /** 用户 ID，执行工作流时通过 ext 字段指定的 user_id。如果未指定，则返回 Token 申请人的纽扣 ID。 */
   connector_uid?: string;
   /** 工作流的运行方式：0：同步运行。1：流式运行。2：异步运行。 */
   run_mode?: WorkflowRunMode;

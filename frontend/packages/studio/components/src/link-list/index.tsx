@@ -17,7 +17,7 @@
 import React, { type ReactNode, type CSSProperties } from 'react';
 
 import classNames from 'classnames';
-import { Space } from '@coze-arch/bot-semi';
+import { Space } from '@newcoze-arch/bot-semi';
 
 import s from './index.module.less';
 

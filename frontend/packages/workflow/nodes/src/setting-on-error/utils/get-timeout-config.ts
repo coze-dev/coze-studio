@@ -15,7 +15,7 @@
  */
 
 import { get } from 'lodash-es';
-import { PluginType, StandardNodeType } from '@coze-workflow/base';
+import { PluginType, StandardNodeType } from '@newcoze-workflow/base';
 import { type WorkflowNodeEntity } from '@flowgram-adapter/free-layout-editor';
 
 import {

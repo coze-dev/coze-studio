@@ -19,9 +19,9 @@ import React, { useCallback } from 'react';
 import { useMemoizedFn } from 'ahooks';
 import type { FlowNodeEntity } from '@flowgram-adapter/free-layout-editor';
 import { usePlayground } from '@flowgram-adapter/free-layout-editor';
-import { ProblemPanel as ProblemPanelCore } from '@coze-workflow/test-run';
-import { type ValidateError } from '@coze-workflow/base/services';
-import { I18n } from '@coze-arch/i18n';
+import { ProblemPanel as ProblemPanelCore } from '@newcoze-workflow/test-run';
+import { type ValidateError } from '@newcoze-workflow/base/services';
+import { I18n } from '@newcoze-arch/i18n';
 import { Toast } from '@coze-arch/coze-design';
 
 import { useWatchValidateWorkflow } from '@/hooks/use-validate-workflow';

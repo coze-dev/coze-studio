@@ -19,7 +19,7 @@ import {
   type WorkflowJSON,
   type WorkflowDocument,
 } from '@flowgram-adapter/free-layout-editor';
-import { type WorkflowNodeRegistry } from '@coze-workflow/base';
+import { type WorkflowNodeRegistry } from '@newcoze-workflow/base';
 
 /**
  * Get the large model id according to the getLLMModelIdsByNodeJSON method defined in node meta

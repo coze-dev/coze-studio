@@ -1,4 +1,4 @@
-# @coze-data/e2e
+# @newcoze-data/e2e
 
 > Project template for react component with storybook.
 

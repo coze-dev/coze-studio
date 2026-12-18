@@ -17,11 +17,11 @@
 import {
   TableLocalModule,
   TableCustomModule,
-} from '@coze-data/knowledge-ide-base/features/import-knowledge-sources/menu';
+} from '@newcoze-data/knowledge-ide-base/features/import-knowledge-sources/menu';
 import {
   createImportKnowledgeMenuSourceFeatureRegistry,
   type ImportKnowledgeMenuSourceRegistry,
-} from '@coze-data/knowledge-ide-base/features/import-knowledge-sources/menu';
+} from '@newcoze-data/knowledge-ide-base/features/import-knowledge-sources/menu';
 
 export const importKnowledgeSourceMenuContributes: ImportKnowledgeMenuSourceRegistry =
   (() => {

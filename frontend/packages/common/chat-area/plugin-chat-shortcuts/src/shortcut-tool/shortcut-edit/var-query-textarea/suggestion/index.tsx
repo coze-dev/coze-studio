@@ -33,10 +33,10 @@ import {
   type PlaygroundConfigEntity,
   type ExpressionEditorModel,
   type ExpressionEditorTreeNode,
-} from '@coze-workflow/sdk';
-import { type TreeProps } from '@coze-arch/bot-semi/Tree';
-import { type PopoverProps } from '@coze-arch/bot-semi/Popover';
-import { Popover, Tree } from '@coze-arch/bot-semi';
+} from '@newcoze-workflow/sdk';
+import { type TreeProps } from '@newcoze-arch/bot-semi/Tree';
+import { type PopoverProps } from '@newcoze-arch/bot-semi/Popover';
+import { Popover, Tree } from '@newcoze-arch/bot-semi';
 
 import { VarListItem, InputTypeTag } from '../var-list';
 import { componentTypeOptionMap } from '../util';

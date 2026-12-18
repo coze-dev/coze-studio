@@ -16,9 +16,9 @@
 
 import { type FC, useRef } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Tag } from '@coze-arch/coze-design';
-import { Form, ArrayField, UIButton, Typography } from '@coze-arch/bot-semi';
+import { Form, ArrayField, UIButton, Typography } from '@newcoze-arch/bot-semi';
 import { IconPlay } from '@douyinfe/semi-icons';
 
 import { type MessageFormValue } from './types';

@@ -30,10 +30,10 @@ import {
   useService,
 } from '@flowgram-adapter/free-layout-editor';
 import { type WorkflowNodeJSON } from '@flowgram-adapter/free-layout-editor';
-import { WorkflowNodesService } from '@coze-workflow/nodes';
-import { StandardNodeType } from '@coze-workflow/base';
-import { reporter } from '@coze-arch/logger';
-import { handlePluginRiskWarning } from '@coze-agent-ide/plugin-risk-warning';
+import { WorkflowNodesService } from '@newcoze-workflow/nodes';
+import { StandardNodeType } from '@newcoze-workflow/base';
+import { reporter } from '@newcoze-arch/logger';
+import { handlePluginRiskWarning } from '@newcoze-agent-ide/plugin-risk-warning';
 import { Popover } from '@coze-arch/coze-design';
 
 import { WorkflowPlaygroundContext } from '@/workflow-playground-context';
@@ -103,27 +103,43 @@ export const NodePanel: FC<NodePanelRenderProps> = props => {
   const templateState = useTemplateService();
   const dependencyEntity = useDependencyEntity();
 
-  const adaptiveHeight = useMemo(() => {
-    const docHeight = document.body.clientHeight;
-    let targetHeight: number;
+  const { adaptiveHeight, panelPosition } = useMemo(() => {
     const MAXMIUM_HEIGHT = 580;
+    // Never collapse the panel, otherwise it looks like the panel flashed and disappeared
+    const MINIMUM_HEIGHT = 280;
+    // Keep a small gap from the viewport edge so the panel is never cut off
+    const VIEWPORT_PADDING = 16;
     const ADD_NODE_BTN_TOP = 32 + 24 + 8;
+    // Use the viewport height instead of document.body.clientHeight:
+    // the body box can be taller / shorter than the visible area, which used to
+    // push the panel out of the screen when there was little room below the node
+    const viewportHeight = window.innerHeight || document.body.clientHeight;
+
     if (panelProps.fromAddNodeBtn) {
-      targetHeight = Math.min(MAXMIUM_HEIGHT, docHeight - ADD_NODE_BTN_TOP);
-    } else {
-      const positionRelToWindow = playground.config.toFixedPos(position);
-      const topHeight = positionRelToWindow.y;
-      const bottomHeight = document.body.clientHeight - topHeight;
-      targetHeight = Math.min(
-        MAXMIUM_HEIGHT,
-        Math.max(topHeight, bottomHeight),
-      );
+      return {
+        adaptiveHeight: Math.max(
+          MINIMUM_HEIGHT,
+          Math.min(MAXMIUM_HEIGHT, viewportHeight - ADD_NODE_BTN_TOP),
+        ),
+        panelPosition: 'bottomLeft' as const,
+      };
     }
-    // When the maximum height is met, the height is not specified, and it is automatically stretched by the element
-    if (targetHeight === MAXMIUM_HEIGHT) {
-      return MAXMIUM_HEIGHT;
-    }
-    return targetHeight;
+
+    const positionRelToWindow = playground.config.toFixedPos(position);
+    const top = positionRelToWindow.y;
+    const spaceBelow = viewportHeight - top - VIEWPORT_PADDING;
+    const spaceAbove = top - VIEWPORT_PADDING;
+    // Open downward by default, only flip upward when there is clearly more room above
+    const openUpward = spaceBelow < MINIMUM_HEIGHT && spaceAbove > spaceBelow;
+    const available = openUpward ? spaceAbove : spaceBelow;
+
+    return {
+      adaptiveHeight: Math.max(
+        MINIMUM_HEIGHT,
+        Math.min(MAXMIUM_HEIGHT, available),
+      ),
+      panelPosition: openUpward ? ('topLeft' as const) : ('bottomLeft' as const),
+    };
   }, [position, playground, panelProps.fromAddNodeBtn]);
 
   const nodeListRef = useRef<NodeListRefType>();
@@ -265,7 +281,7 @@ export const NodePanel: FC<NodePanelRenderProps> = props => {
       visible={true}
       showArrow={false}
       trigger="custom"
-      position="bottomLeft"
+      position={panelPosition}
       motion={false}
       onClickOutSide={e => {
         const isClickAnchor = panelProps.anchorElement
@@ -279,9 +295,9 @@ export const NodePanel: FC<NodePanelRenderProps> = props => {
       }}
       onEscKeyDown={handleClose}
       style={{
-        borderRadius: 'var(--coze-12)',
+        borderRadius: 'var(--newcoze-12)',
         boxShadow:
-          '0 2px 6px 0 rgba(var(--coze-shadow-0),.04),0 4px 12px 0 rgba(var(--coze-shadow-0),.02)',
+          '0 2px 6px 0 rgba(var(--newcoze-shadow-0),.04),0 4px 12px 0 rgba(var(--newcoze-shadow-0),.02)',
         border: '1px solid var(--coz-stroke-primary)',
         padding: 0,
         background: 'var(--coz-bg-plus)',

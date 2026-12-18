@@ -25,8 +25,8 @@ import (
 	"github.com/cloudwego/eino/compose"
 	"github.com/cloudwego/eino/schema"
 
-	"github.com/coze-dev/coze-studio/backend/bizpkg/llm/modelbuilder"
-	"github.com/coze-dev/coze-studio/backend/infra/document/messages2query"
+	"github.com/newcoze/newcoze/backend/bizpkg/llm/modelbuilder"
+	"github.com/newcoze/newcoze/backend/infra/document/messages2query"
 )
 
 func NewMessagesToQuery(_ context.Context, model modelbuilder.BaseChatModel, template prompt.ChatTemplate) (messages2query.MessagesToQuery, error) {

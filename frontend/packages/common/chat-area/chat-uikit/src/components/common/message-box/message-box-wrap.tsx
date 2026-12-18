@@ -28,9 +28,9 @@ import {
   Layout,
   UIKitEvents,
   useUiKitEventCenter,
-} from '@coze-common/chat-uikit-shared';
-import { useEventCallback } from '@coze-common/chat-hooks';
-import { ErrorBoundary } from '@coze-arch/logger';
+} from '@newcoze-common/chat-uikit-shared';
+import { useEventCallback } from '@newcoze-common/chat-hooks';
+import { ErrorBoundary } from '@newcoze-arch/logger';
 import { Avatar, Typography } from '@coze-arch/coze-design';
 
 import { UserLabel, UserName } from '../user-label';
@@ -52,7 +52,7 @@ import './message-box.less';
 
 export const MessageBoxWrap: FC<
   PropsWithChildren<MessageBoxWrapProps>
-  // eslint-disable-next-line @coze-arch/max-line-per-function
+  // eslint-disable-next-line @newcoze-arch/max-line-per-function
 > = props => {
   const {
     children,

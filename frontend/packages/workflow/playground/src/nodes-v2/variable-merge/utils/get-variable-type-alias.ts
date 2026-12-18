@@ -15,11 +15,11 @@
  */
 
 import { type WorkflowNodeEntity } from '@flowgram-adapter/free-layout-editor';
-import { type WorkflowVariableService } from '@coze-workflow/variable';
+import { type WorkflowVariableService } from '@newcoze-workflow/variable';
 import {
   type ValueExpression,
   VARIABLE_TYPE_ALIAS_MAP,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import { getVariableViewType } from './get-variable-view-type';
 

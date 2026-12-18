@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { IntelligenceType } from '@coze-arch/idl/intelligence_api';
+import { IntelligenceType } from '@newcoze-arch/idl/intelligence_api';
 
 import { DevelopCustomPublishStatus, DevelopCustomTypeStatus } from '../type';
 

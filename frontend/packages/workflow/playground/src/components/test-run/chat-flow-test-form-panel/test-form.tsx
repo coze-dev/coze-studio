@@ -17,19 +17,19 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import { useRef } from 'react';
 
-import { TestFormFieldName } from '@coze-workflow/test-run-next';
+import { TestFormFieldName } from '@newcoze-workflow/test-run-next';
 import {
   ResizablePanel,
   TestsetEditPanel,
   TestsetManageProvider,
   FormItemSchemaType,
-} from '@coze-workflow/test-run';
-import { userStoreService } from '@coze-studio/user-store';
+} from '@newcoze-workflow/test-run';
+import { userStoreService } from '@newcoze/user-store';
 import {
   PremiumPaywallBanner,
   PremiumPaywallBannerScene,
-} from '@coze-studio/premium-components-adapter';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze/premium-components-adapter';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozPlayFill } from '@coze-arch/coze-design/icons';
 import { Button, Toast, Typography } from '@coze-arch/coze-design';
 

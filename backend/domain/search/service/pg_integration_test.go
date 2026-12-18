@@ -24,13 +24,13 @@ import (
 	"github.com/bytedance/sonic"
 	"gorm.io/gorm"
 
-	appcommon "github.com/coze-dev/coze-studio/backend/api/model/app/intelligence/common"
-	resourcecommon "github.com/coze-dev/coze-studio/backend/api/model/resource/common"
-	"github.com/coze-dev/coze-studio/backend/domain/search/entity"
-	searchstorepgvector "github.com/coze-dev/coze-studio/backend/infra/document/searchstore/impl/pgvector"
-	"github.com/coze-dev/coze-studio/backend/infra/eventbus"
-	ormpostgres "github.com/coze-dev/coze-studio/backend/infra/orm/impl/postgres"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
+	appcommon "github.com/newcoze/newcoze/backend/api/model/app/intelligence/common"
+	resourcecommon "github.com/newcoze/newcoze/backend/api/model/resource/common"
+	"github.com/newcoze/newcoze/backend/domain/search/entity"
+	searchstorepgvector "github.com/newcoze/newcoze/backend/infra/document/searchstore/impl/pgvector"
+	"github.com/newcoze/newcoze/backend/infra/eventbus"
+	ormpostgres "github.com/newcoze/newcoze/backend/infra/orm/impl/postgres"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
 )
 
 const (
@@ -51,7 +51,7 @@ func openSearchServiceTestDB(t *testing.T) *gorm.DB {
 	searchstorepgvector.SetDefaultDB(db)
 	cleanup := func() {
 		db.Exec("DELETE FROM project_draft WHERE space_id IN (?, ?)", pgSearchProjectSpaceID, pgSearchResourceSpaceID)
-		db.Exec("DELETE FROM coze_resource WHERE space_id IN (?, ?, ?)", pgSearchResourceSpaceID, pgSearchResourceAppID, pgSearchProjectSpaceID)
+		db.Exec("DELETE FROM newcoze_resource WHERE space_id IN (?, ?, ?)", pgSearchResourceSpaceID, pgSearchResourceAppID, pgSearchProjectSpaceID)
 	}
 	cleanup()
 	t.Cleanup(cleanup)

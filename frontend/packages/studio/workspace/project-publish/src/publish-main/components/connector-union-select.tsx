@@ -15,9 +15,9 @@
  */
 
 import { useShallow } from 'zustand/react/shallow';
-import { type PublishConnectorInfo } from '@coze-arch/idl/intelligence_api';
+import { type PublishConnectorInfo } from '@newcoze-arch/idl/intelligence_api';
 import { FormSelect } from '@coze-arch/coze-design';
-import { IconCozArrowDown } from '@coze-arch/bot-icons';
+import { IconCozArrowDown } from '@newcoze-arch/bot-icons';
 
 import { useProjectPublishStore } from '@/store';
 

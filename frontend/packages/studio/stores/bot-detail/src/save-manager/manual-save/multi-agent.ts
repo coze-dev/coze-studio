@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { type MultiAgentConnectorType } from '@coze-arch/bot-api/playground_api';
-import { PlaygroundApi } from '@coze-arch/bot-api';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { type MultiAgentConnectorType } from '@newcoze-arch/bot-api/playground_api';
+import { PlaygroundApi } from '@newcoze-arch/bot-api';
 import { type LineType } from '@flowgram-adapter/free-layout-editor';
 
 import { storage } from '@/utils/storage';

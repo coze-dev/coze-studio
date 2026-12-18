@@ -25,16 +25,16 @@ import {
   WorkflowLinesManager,
 } from '@flowgram-adapter/free-layout-editor';
 import { Emitter } from '@flowgram-adapter/common';
-import { workflowApi } from '@coze-workflow/base/api';
+import { workflowApi } from '@newcoze-workflow/base/api';
 import {
   type GetWorkFlowProcessData,
   NodeExeStatus,
   type NodeResult,
   WorkflowExeStatus,
-} from '@coze-workflow/base/api';
-import { reporter } from '@coze-arch/logger';
-import { sleep } from '@coze-arch/bot-utils';
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
+} from '@newcoze-workflow/base/api';
+import { reporter } from '@newcoze-arch/logger';
+import { sleep } from '@newcoze-arch/bot-utils';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
 
 import {
   WorkflowExecStateEntity,

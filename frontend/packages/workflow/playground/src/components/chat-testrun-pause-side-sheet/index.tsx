@@ -17,11 +17,11 @@
 import { useState, useEffect } from 'react';
 
 // import { useMutation } from '@tanstack/react-query';
-import { EventType, workflowApi } from '@coze-workflow/base/api';
-import { I18n } from '@coze-arch/i18n';
+import { EventType, workflowApi } from '@newcoze-workflow/base/api';
+import { I18n } from '@newcoze-arch/i18n';
 import { SideSheet } from '@coze-arch/coze-design';
-import { typeSafeJSONParse } from '@coze-arch/bot-utils';
-import { UIIconButton } from '@coze-arch/bot-semi';
+import { typeSafeJSONParse } from '@newcoze-arch/bot-utils';
+import { UIIconButton } from '@newcoze-arch/bot-semi';
 import { useService } from '@flowgram-adapter/free-layout-editor';
 import { IconClose } from '@douyinfe/semi-icons';
 

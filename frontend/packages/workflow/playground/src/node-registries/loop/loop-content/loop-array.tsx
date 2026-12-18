@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { useWorkflowNode } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+import { useWorkflowNode } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { VariableTagList } from '@/components/node-render/node-render-new/fields/variable-tag-list';
 import { useInputParametersVariableTags } from '@/components/node-render/node-render-new/fields/use-input-parameters-variable-tags';

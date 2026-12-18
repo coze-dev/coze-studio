@@ -16,7 +16,7 @@
 
 import { useCallback } from 'react';
 
-import { TraceIconButton } from '@coze-workflow/test-run';
+import { TraceIconButton } from '@newcoze-workflow/test-run';
 
 import { useOpenTraceListPanel } from '@/hooks';
 

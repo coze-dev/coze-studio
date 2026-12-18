@@ -19,8 +19,8 @@ import React from 'react';
 import classNames from 'classnames';
 import { IconCozArrowDown } from '@coze-arch/coze-design/icons';
 import { Tooltip } from '@coze-arch/coze-design';
-import { UIButton } from '@coze-arch/bot-semi';
-import { useFlags } from '@coze-arch/bot-flags';
+import { UIButton } from '@newcoze-arch/bot-semi';
+import { useFlags } from '@newcoze-arch/bot-flags';
 
 import { type ModeOption } from './mode-change-view';
 

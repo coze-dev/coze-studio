@@ -14,18 +14,18 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { useEffect } from 'react';
 
 import { nanoid } from 'nanoid';
 import { isEmpty } from 'lodash-es';
 import { IllustrationNoResult } from '@douyinfe/semi-illustrations';
-import { type ContentProps } from '@coze-data/knowledge-resource-processor-core';
-import { KnowledgeE2e } from '@coze-data/e2e';
-import { I18n } from '@coze-arch/i18n';
-import { UIEmpty } from '@coze-arch/bot-semi';
-import { IconAdd } from '@coze-arch/bot-icons';
-import { TableDataType } from '@coze-arch/bot-api/memory';
+import { type ContentProps } from '@newcoze-data/knowledge-resource-processor-core';
+import { KnowledgeE2e } from '@newcoze-data/e2e';
+import { I18n } from '@newcoze-arch/i18n';
+import { UIEmpty } from '@newcoze-arch/bot-semi';
+import { IconAdd } from '@newcoze-arch/bot-icons';
+import { TableDataType } from '@newcoze-arch/bot-api/memory';
 import { Button, Tooltip } from '@coze-arch/coze-design';
 
 import { useOptFromQuery } from '@/utils';

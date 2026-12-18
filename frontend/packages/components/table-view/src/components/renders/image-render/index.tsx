@@ -16,8 +16,8 @@
 
 import React, { useEffect, useState } from 'react';
 
-import { Image } from '@coze-arch/bot-semi';
-import { IconImageFailOutlined } from '@coze-arch/bot-icons';
+import { Image } from '@newcoze-arch/bot-semi';
+import { IconImageFailOutlined } from '@newcoze-arch/bot-icons';
 
 import styles from '../index.module.less';
 import { useImagePreview } from './use-image-preview';

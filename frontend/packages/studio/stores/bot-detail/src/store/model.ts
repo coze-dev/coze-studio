@@ -21,13 +21,13 @@ import {
   type BotInfoForUpdate,
   type ContextMode,
   type GetDraftBotInfoAgwData,
-} from '@coze-arch/idl/playground_api';
+} from '@newcoze-arch/idl/playground_api';
 import {
   ContextContentType,
   type Model,
   type ModelInfo,
   type ModelInfo as ModelInfoConfig,
-} from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-api/developer_api';
 
 import {
   type SetterAction,

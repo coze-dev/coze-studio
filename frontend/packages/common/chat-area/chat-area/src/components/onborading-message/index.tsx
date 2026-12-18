@@ -20,14 +20,14 @@ import { useShallow } from 'zustand/react/shallow';
 import { nanoid } from 'nanoid';
 import classNames from 'classnames';
 import {
-  CozeLink,
-  CozeImage,
+  NewcozeLink,
+  NewcozeImage,
   MessageBox,
   NO_MESSAGE_ID_MARK,
-} from '@coze-common/chat-uikit';
-import { exhaustiveCheckSimple } from '@coze-common/chat-area-utils';
-import { Checkbox } from '@coze-arch/bot-semi';
-import { MdBoxLazy } from '@coze-arch/bot-md-box-adapter/lazy';
+} from '@newcoze-common/chat-uikit';
+import { exhaustiveCheckSimple } from '@newcoze-common/chat-area-utils';
+import { Checkbox } from '@newcoze-arch/bot-semi';
+import { MdBoxLazy } from '@newcoze-arch/bot-md-box-adapter/lazy';
 
 import { usePluginCustomComponents } from '../../plugin/hooks/use-plugin-custom-components';
 import { useUIKitMessageImageAutoSizeConfig } from '../../hooks/uikit/use-ui-kit-message-image-auto-size-config';
@@ -156,8 +156,8 @@ export const OnboardingMessage: FC<IProps> = props => {
             markDown={prologue}
             autoFixSyntax={{ autoFixEnding: false }}
             slots={{
-              Image: enableImageAutoSize ? CozeImage : undefined,
-              Link: CozeLink,
+              Image: enableImageAutoSize ? NewcozeImage : undefined,
+              Link: NewcozeLink,
             }}
           ></MdBoxLazy>
         </div>

@@ -30,15 +30,15 @@ import { nanoid } from 'nanoid';
 import cloneDeep from 'lodash-es/cloneDeep';
 import classNames from 'classnames';
 import { useLatest } from 'ahooks';
-import { WorkflowBatchService } from '@coze-workflow/variable';
+import { WorkflowBatchService } from '@newcoze-workflow/variable';
 import {
   ResponseFormat,
   ViewVariableType,
   type ViewVariableTreeNode,
-} from '@coze-workflow/base';
-import { useNodeTestId } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
-import { type TreeNodeData, type TreeProps } from '@coze-arch/bot-semi/Tree';
+} from '@newcoze-workflow/base';
+import { useNodeTestId } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
+import { type TreeNodeData, type TreeProps } from '@newcoze-arch/bot-semi/Tree';
 import { Toast, Tree } from '@coze-arch/coze-design';
 
 import { FormCard } from '../form-card';

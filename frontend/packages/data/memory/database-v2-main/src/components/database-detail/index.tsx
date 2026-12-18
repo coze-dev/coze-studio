@@ -18,21 +18,21 @@ import React, { useState, useEffect, useMemo } from 'react';
 
 import { pick } from 'lodash-es';
 import classNames from 'classnames';
-import { userStoreService } from '@coze-studio/user-store';
-import { type DatabaseInfo as DatabaseInitInfo } from '@coze-studio/bot-detail-store';
-import { type WidgetUIState } from '@coze-data/knowledge-stores';
-import { BotE2e } from '@coze-data/e2e';
-import { DatabaseTabs } from '@coze-data/database-v2-base/types';
-import { DismissibleBanner } from '@coze-data/database-v2-base/components/dismissible-banner';
+import { userStoreService } from '@newcoze/user-store';
+import { type DatabaseInfo as DatabaseInitInfo } from '@newcoze/bot-detail-store';
+import { type WidgetUIState } from '@newcoze-data/knowledge-stores';
+import { BotE2e } from '@newcoze-data/e2e';
+import { DatabaseTabs } from '@newcoze-data/database-v2-base/types';
+import { DismissibleBanner } from '@newcoze-data/database-v2-base/components/dismissible-banner';
 import {
   type FormData,
   ModalMode,
-} from '@coze-data/database-v2-base/components/base-info-modal';
-import { DatabaseModeSelect } from '@coze-data/database-v2-adapter/components/database-mode-select';
-import { DatabaseCreateTableModal } from '@coze-data/database-v2-adapter/components/create-table-modal';
-import { DatabaseBaseInfoModal } from '@coze-data/database-v2-adapter/components/base-info-modal';
-import { DatabaseDetailWaring } from '@coze-data/database-v2-adapter';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-data/database-v2-base/components/base-info-modal';
+import { DatabaseModeSelect } from '@newcoze-data/database-v2-adapter/components/database-mode-select';
+import { DatabaseCreateTableModal } from '@newcoze-data/database-v2-adapter/components/create-table-modal';
+import { DatabaseBaseInfoModal } from '@newcoze-data/database-v2-adapter/components/base-info-modal';
+import { DatabaseDetailWaring } from '@newcoze-data/database-v2-adapter';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozEdit,
   IconCozCross,
@@ -52,8 +52,8 @@ import {
   TableType,
   type DatabaseInfo,
   type UpdateDatabaseRequest,
-} from '@coze-arch/bot-api/memory';
-import { MemoryApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/memory';
+import { MemoryApi } from '@newcoze-arch/bot-api';
 
 import { DatabaseTableStructureReadonly } from '../database-table-structure-readonly';
 import { DatabaseTableData } from '../database-table-data';
@@ -77,7 +77,7 @@ export interface DatabaseDetailProps {
   onClickAddRemoveButton: (databaseId?: string) => void;
 }
 
-// eslint-disable-next-line @coze-arch/max-line-per-function, max-lines-per-function, complexity
+// eslint-disable-next-line @newcoze-arch/max-line-per-function, max-lines-per-function, complexity
 export const DatabaseDetail = ({
   version,
   enterFrom,
@@ -347,7 +347,7 @@ export const DatabaseDetail = ({
             >
               <DismissibleBanner
                 type="info"
-                persistentKey="_coze_database_draft_data_warning"
+                persistentKey="_newcoze_database_draft_data_warning"
               >
                 {I18n.t('db_optimize_010')}
               </DismissibleBanner>
@@ -368,7 +368,7 @@ export const DatabaseDetail = ({
             >
               <DismissibleBanner
                 type="info"
-                persistentKey="_coze_database_online_data_warning"
+                persistentKey="_newcoze_database_online_data_warning"
               >
                 {I18n.t('database_optimize_200')}
               </DismissibleBanner>

@@ -1,6 +1,6 @@
-# Coze Studio Frontend
+# Newcoze Frontend
 
-This is the frontend project of Coze Studio, an AI Agent development platform built with monorepo architecture, based on React 18 and modern frontend technology stack.
+This is the frontend project of Newcoze, an AI Agent development platform built with monorepo architecture, based on React 18 and modern frontend technology stack.
 
 ## 🏗️ Project Architecture
 
@@ -11,14 +11,14 @@ This is the frontend project of Coze Studio, an AI Agent development platform bu
 - **Routing**: React Router v6
 - **State Management**: Zustand
 - **UI Components**: @coze-arch/coze-design
-- **Internationalization**: @coze-arch/i18n
+- **Internationalization**: @newcoze-arch/i18n
 
 ### Directory Structure
 
 ```
 frontend/
 ├── apps/                    # Application layer
-│   └── coze-studio/        # Main application
+│   └── newcoze/        # Main application
 ├── packages/               # Core packages
 │   ├── agent-ide/         # AI Agent development environment
 │   ├── arch/              # Architecture infrastructure
@@ -62,7 +62,7 @@ rush update
 ### Development Mode
 ```bash
 # Start development server
-cd apps/coze-studio
+cd apps/newcoze
 npm run dev
 # or use rushx
 rushx dev
@@ -71,7 +71,7 @@ rushx dev
 ### Production Build
 ```bash
 # Build application
-cd apps/coze-studio
+cd apps/newcoze
 npm run build
 # or use rushx
 rushx build

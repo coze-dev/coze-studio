@@ -14,14 +14,14 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { useEffect, useState } from 'react';
 
 import cl from 'classnames';
-import { I18n } from '@coze-arch/i18n';
-import { UIInput, UISelect, Typography, Tooltip } from '@coze-arch/bot-semi';
-import { IconInfo } from '@coze-arch/bot-icons';
-import { ParameterType } from '@coze-arch/bot-api/plugin_develop';
+import { I18n } from '@newcoze-arch/i18n';
+import { UIInput, UISelect, Typography, Tooltip } from '@newcoze-arch/bot-semi';
+import { IconInfo } from '@newcoze-arch/bot-icons';
+import { ParameterType } from '@newcoze-arch/bot-api/plugin_develop';
 import { IconAlertCircle } from '@douyinfe/semi-icons';
 
 import { checkSameName } from '../utils';

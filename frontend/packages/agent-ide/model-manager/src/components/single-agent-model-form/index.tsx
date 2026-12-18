@@ -17,10 +17,10 @@
 import { type FC, useMemo, useState } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
-import { I18n } from '@coze-arch/i18n';
-import { useModelStore } from '@coze-studio/bot-detail-store/model';
-import { useBotDetailIsReadonly } from '@coze-studio/bot-detail-store';
-import { useBotEditor } from '@coze-agent-ide/bot-editor-context-store';
+import { I18n } from '@newcoze-arch/i18n';
+import { useModelStore } from '@newcoze/bot-detail-store/model';
+import { useBotDetailIsReadonly } from '@newcoze/bot-detail-store';
+import { useBotEditor } from '@newcoze-agent-ide/bot-editor-context-store';
 
 import { ModelForm } from '../model-form';
 import { useHandleModelForm } from '../../hooks/model-form/use-handle-model-form';

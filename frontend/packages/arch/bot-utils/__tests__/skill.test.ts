@@ -14,13 +14,13 @@
  * limitations under the License.
  */
 
-import { SkillKeyEnum } from '@coze-agent-ide/tool-config';
+import { SkillKeyEnum } from '@newcoze-agent-ide/tool-config';
 
 import { skillKeyToApiStatusKeyTransformer } from '../src/skill';
 
 vi.stubGlobal('IS_DEV_MODE', false);
 
-vi.mock('@coze-agent-ide/tool', () => ({
+vi.mock('@newcoze-agent-ide/tool', () => ({
   SkillKeyEnum: {
     TEXT_TO_SPEECH: 'tts',
   },

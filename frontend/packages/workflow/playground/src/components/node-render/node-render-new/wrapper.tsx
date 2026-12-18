@@ -16,7 +16,7 @@
 
 import { type PropsWithChildren, useCallback, useState } from 'react';
 
-import { ConfigProvider } from '@coze-arch/bot-semi';
+import { ConfigProvider } from '@newcoze-arch/bot-semi';
 import { useNodeRender } from '@flowgram-adapter/free-layout-editor';
 
 interface WrapperProps {

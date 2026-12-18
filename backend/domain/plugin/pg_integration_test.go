@@ -25,10 +25,10 @@ import (
 	"gorm.io/gorm"
 	"gorm.io/gorm/clause"
 
-	pluginModel "github.com/coze-dev/coze-studio/backend/crossdomain/plugin/model"
-	"github.com/coze-dev/coze-studio/backend/domain/plugin/internal/dal/model"
-	"github.com/coze-dev/coze-studio/backend/domain/plugin/internal/dal/query"
-	"github.com/coze-dev/coze-studio/backend/infra/orm/impl/postgres"
+	pluginModel "github.com/newcoze/newcoze/backend/crossdomain/plugin/model"
+	"github.com/newcoze/newcoze/backend/domain/plugin/internal/dal/model"
+	"github.com/newcoze/newcoze/backend/domain/plugin/internal/dal/query"
+	"github.com/newcoze/newcoze/backend/infra/orm/impl/postgres"
 )
 
 func openPG(t *testing.T) *gorm.DB {

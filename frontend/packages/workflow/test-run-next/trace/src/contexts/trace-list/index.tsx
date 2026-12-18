@@ -18,7 +18,7 @@ import { createContext, useMemo, useContext } from 'react';
 
 import { createWithEqualityFn } from 'zustand/traditional';
 import { shallow } from 'zustand/shallow';
-import { type Span } from '@coze-arch/bot-api/workflow_api';
+import { type Span } from '@newcoze-arch/bot-api/workflow_api';
 
 export interface TraceListState {
   spaceId: string;

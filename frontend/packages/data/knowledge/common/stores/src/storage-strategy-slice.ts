@@ -18,7 +18,7 @@ import { type StateCreator } from 'zustand';
 import {
   type OpenSearchConfig,
   StorageLocation,
-} from '@coze-arch/bot-api/knowledge';
+} from '@newcoze-arch/bot-api/knowledge';
 
 export interface IStorageStrategyState {
   enableStorageStrategy: boolean;

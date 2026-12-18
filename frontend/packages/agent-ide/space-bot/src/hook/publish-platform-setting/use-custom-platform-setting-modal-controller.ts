@@ -14,31 +14,31 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { useEffect, useMemo } from 'react';
 
 import copy from 'copy-to-clipboard';
 import { useMemoizedFn, useRequest } from 'ahooks';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { reporter } from '@coze-arch/logger';
-import { AppType } from '@coze-arch/idl/pat_permission_api';
-import { SpaceRoleType } from '@coze-arch/idl/developer_api';
-import { I18n } from '@coze-arch/i18n';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { reporter } from '@newcoze-arch/logger';
+import { AppType } from '@newcoze-arch/idl/pat_permission_api';
+import { SpaceRoleType } from '@newcoze-arch/idl/developer_api';
+import { I18n } from '@newcoze-arch/i18n';
 import { Toast } from '@coze-arch/coze-design';
 import {
   type UpdateConnectorRequest,
   type CreateConnectorRequest,
   type DeleteConnectorRequest,
-} from '@coze-arch/bot-api/connector_api';
+} from '@newcoze-arch/bot-api/connector_api';
 import {
   PlaygroundApi,
   connectorApi,
   patPermissionApi,
-} from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api';
 import {
   useIsCurrentPersonalEnterprise,
   useCurrentEnterpriseInfo,
-} from '@coze-foundation/enterprise-store-adapter';
+} from '@newcoze-foundation/enterprise-store-adapter';
 
 // eslint-disable-next-line max-lines-per-function
 const useCustomPlatformSettingModalController = (

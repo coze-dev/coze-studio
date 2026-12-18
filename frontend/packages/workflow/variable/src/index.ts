@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/no-batch-import-or-export */
+/* eslint-disable @newcoze-arch/no-batch-import-or-export */
 export { FlowNodeVariableData } from '@flowgram-adapter/free-layout-editor';
 export * from './hooks';
 // Old variable engine code, waiting to be replaced.........

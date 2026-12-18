@@ -16,13 +16,13 @@
 
 import { type InfiniteScrollOptions } from 'ahooks/lib/useInfiniteScroll/types';
 import { useInfiniteScroll } from 'ahooks';
-import { DataNamespace, dataReporter } from '@coze-data/reporter';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { type FileVO } from '@coze-arch/bot-api/filebox';
-import { fileboxApi } from '@coze-arch/bot-api';
+import { DataNamespace, dataReporter } from '@newcoze-data/reporter';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { type FileVO } from '@newcoze-arch/bot-api/filebox';
+import { fileboxApi } from '@newcoze-arch/bot-api';
 
 import { type FileBoxListType } from '../types';
-import { COZE_CONNECTOR_ID } from '../const';
+import { NEWCOZE_CONNECTOR_ID } from '../const';
 
 export interface UseFileListParams {
   botId: string;
@@ -59,7 +59,7 @@ export const useFileList = (
         bid: botId,
         file_name: searchValue,
         file_type: type,
-        connector_id: COZE_CONNECTOR_ID,
+        connector_id: NEWCOZE_CONNECTOR_ID,
       });
       result = {
         list: res.list || [],

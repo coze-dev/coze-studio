@@ -64,7 +64,7 @@ export {
   addGlobalRequestInterceptor,
   removeGlobalRequestInterceptor,
   addGlobalResponseInterceptor,
-} from '@coze-arch/bot-http';
+} from '@newcoze-arch/bot-http';
 export { AgentInstanceInfo, AgentInfo } from './idl/card';
 
 export { permissionOAuth2Api } from './permission-oauth2-api';
@@ -81,4 +81,4 @@ export { StoneEvaluationApi } from './stone-fornax-evaluation';
 export { fornaxObApi } from './fornax-ob-api';
 export { fornaxApi } from './fornax-api';
 export { evaluationApi } from './fornax-evaluation-api';
-export { cozeSpaceApi } from './coze-space-api';
+export { newcozeSpaceApi } from './newcoze-space-api';

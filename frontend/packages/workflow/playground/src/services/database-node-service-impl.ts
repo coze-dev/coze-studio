@@ -30,10 +30,10 @@ import {
   ConditionLogic,
   type ConditionOperator,
   workflowQueryClient,
-} from '@coze-workflow/base';
-import { type SingleDatabaseResponse } from '@coze-arch/idl/memory';
-import { I18n } from '@coze-arch/i18n';
-import { MemoryApi } from '@coze-arch/bot-api';
+} from '@newcoze-workflow/base';
+import { type SingleDatabaseResponse } from '@newcoze-arch/idl/memory';
+import { I18n } from '@newcoze-arch/i18n';
+import { MemoryApi } from '@newcoze-arch/bot-api';
 
 import { ValueExpressionService } from './value-expression-service';
 import { type DatabaseNodeService } from './database-node-service';

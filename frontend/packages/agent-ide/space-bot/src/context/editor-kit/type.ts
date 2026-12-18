@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type Editor } from '@coze-common/md-editor-adapter';
+import { type Editor } from '@newcoze-common/md-editor-adapter';
 
 export interface PromptEditorKitContextProps {
   promptEditor: Editor | undefined;

@@ -1,4 +1,4 @@
-# @coze-workflow/setters
+# @newcoze-workflow/setters
 
 > Project template for react component with storybook.
 

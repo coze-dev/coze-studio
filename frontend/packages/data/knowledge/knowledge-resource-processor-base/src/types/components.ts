@@ -18,8 +18,8 @@
  * types for src/components
  */
 
-import { type FileId } from '@coze-data/knowledge-common-components/file-picker';
-import { type FileNodeType } from '@coze-arch/bot-api/memory';
+import { type FileId } from '@newcoze-data/knowledge-common-components/file-picker';
+import { type FileNodeType } from '@newcoze-arch/bot-api/memory';
 
 export interface ViewOnlinePageDetailProps {
   id?: string;

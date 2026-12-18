@@ -20,16 +20,16 @@ import { useShallow } from 'zustand/react/shallow';
 import {
   useDataNavigate,
   useKnowledgeParams,
-} from '@coze-data/knowledge-stores';
-import { type ContentProps } from '@coze-data/knowledge-resource-processor-core';
-import { getKnowledgeIDEQuery } from '@coze-data/knowledge-common-services';
-import { KnowledgeE2e } from '@coze-data/e2e';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-data/knowledge-stores';
+import { type ContentProps } from '@newcoze-data/knowledge-resource-processor-core';
+import { getKnowledgeIDEQuery } from '@newcoze-data/knowledge-common-services';
+import { KnowledgeE2e } from '@newcoze-data/e2e';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   DocumentSource,
   FormatType,
   StorageLocation,
-} from '@coze-arch/bot-api/knowledge';
+} from '@newcoze-arch/bot-api/knowledge';
 
 import { getProcessingDescMsg } from '@/utils';
 import { useCreateDocument } from '@/hooks';

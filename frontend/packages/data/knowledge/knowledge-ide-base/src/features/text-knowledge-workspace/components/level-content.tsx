@@ -19,11 +19,11 @@ import { IllustrationNoResult } from '@douyinfe/semi-illustrations';
 import {
   useKnowledgeStore,
   type ILevelSegment,
-} from '@coze-data/knowledge-stores';
-import { LevelTextKnowledgeEditor } from '@coze-data/knowledge-common-components/text-knowledge-editor';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-data/knowledge-stores';
+import { LevelTextKnowledgeEditor } from '@newcoze-data/knowledge-common-components/text-knowledge-editor';
+import { I18n } from '@newcoze-arch/i18n';
 import { EmptyState } from '@coze-arch/coze-design';
-import { IconSegmentEmpty } from '@coze-arch/bot-icons';
+import { IconSegmentEmpty } from '@newcoze-arch/bot-icons';
 
 import { createLevelDocumentChunkByLevelSegment } from '../utils/document-utils';
 import styles from '../styles/index.module.less';

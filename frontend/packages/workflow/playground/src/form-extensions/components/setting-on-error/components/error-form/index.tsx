@@ -16,7 +16,7 @@
 
 import React, { useMemo } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { type ErrorFormPropsV2 } from '../../types';
 import { ErrorFormCard } from './card';
@@ -53,7 +53,7 @@ export const ErrorForm: React.FC<ErrorFormPropsV2> = ({
           };
         }
         return { rs: true };
-        // eslint-disable-next-line @coze-arch/use-error-in-catch
+        // eslint-disable-next-line @newcoze-arch/use-error-in-catch
       } catch (e) {
         return {
           rs: false,

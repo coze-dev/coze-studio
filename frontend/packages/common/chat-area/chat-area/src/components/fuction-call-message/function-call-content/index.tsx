@@ -14,15 +14,15 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { type RefObject, useRef, useState } from 'react';
 
 import classNames from 'classnames';
-import { VerboseMsgType } from '@coze-common/chat-core';
-import { exhaustiveCheckSimple } from '@coze-common/chat-area-utils';
-import { I18n } from '@coze-arch/i18n';
+import { VerboseMsgType } from '@newcoze-common/chat-core';
+import { exhaustiveCheckSimple } from '@newcoze-common/chat-area-utils';
+import { I18n } from '@newcoze-arch/i18n';
 import { Tag, Typography } from '@coze-arch/coze-design';
-import { MockHitStatus } from '@coze-arch/bot-api/debugger_api';
+import { MockHitStatus } from '@newcoze-arch/bot-api/debugger_api';
 
 import { isVerboseContent } from '../../../utils/verbose';
 import { safeJSONParse } from '../../../utils/safe-json-parse';

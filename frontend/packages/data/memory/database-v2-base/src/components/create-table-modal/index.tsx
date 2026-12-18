@@ -20,16 +20,16 @@ import type { ReactNode, RefObject } from 'react';
 import {
   type DatabaseInfo,
   type TableMemoryItem,
-} from '@coze-studio/bot-detail-store';
-import { BotE2e } from '@coze-data/e2e';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze/bot-detail-store';
+import { BotE2e } from '@newcoze-data/e2e';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozCross } from '@coze-arch/coze-design/icons';
 import { IconButton, Modal, Button } from '@coze-arch/coze-design';
 import {
   type BotTableRWMode,
   type AlterBotTableResponse,
   type InsertBotTableResponse,
-} from '@coze-arch/bot-api/memory';
+} from '@newcoze-arch/bot-api/memory';
 
 import { DismissibleBanner } from '../dismissible-banner';
 import {
@@ -139,7 +139,7 @@ export const useDatabaseCreateTableModal = ({
   };
 };
 
-// eslint-disable-next-line @coze-arch/max-line-per-function
+// eslint-disable-next-line @newcoze-arch/max-line-per-function
 export function DatabaseCreateTableModal({
   visible,
   onClose,
@@ -266,7 +266,7 @@ export function DatabaseCreateTableModal({
           {isModify ? (
             <DismissibleBanner
               type="warning"
-              persistentKey="_coze_database_edit_warning"
+              persistentKey="_newcoze_database_edit_warning"
               className="mx-[-24px]"
             >
               {I18n.t('db_edit_tips1')}

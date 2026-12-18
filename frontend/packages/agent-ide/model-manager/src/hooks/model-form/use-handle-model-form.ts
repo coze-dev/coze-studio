@@ -23,12 +23,12 @@ import {
   type ModelInfo,
   ModelStyle,
   type ModelParameter,
-} from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-api/developer_api';
 import {
   getModelById,
   type ModelAction,
   type ModelState,
-} from '@coze-agent-ide/bot-editor-context-store';
+} from '@newcoze-agent-ide/bot-editor-context-store';
 
 import { useGetSchema } from '../model/use-get-schema';
 import { getFixedModelFormValues } from '../../utils/model/get-fixed-model-form-values';
@@ -73,7 +73,7 @@ export interface UseHandleModelFormProps {
  * Every time I switch the model, the form is initialized. During the initialization process, I smooth out the inconsistencies between the top-level data source and the form data
  * And update the top-level data uniformly through the onChange of the form
  */
-// eslint-disable-next-line max-lines-per-function, @coze-arch/max-line-per-function -- q
+// eslint-disable-next-line max-lines-per-function, @newcoze-arch/max-line-per-function -- q
 export const useHandleModelForm = ({
   currentModelId,
   onValuesChange,

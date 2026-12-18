@@ -20,8 +20,8 @@ import {
   WorkflowPlayground,
   type WorkflowGlobalStateEntity,
   type WorkflowPlaygroundRef,
-} from '@coze-workflow/playground';
-import type { WsMessageProps } from '@coze-project-ide/framework/src/types';
+} from '@newcoze-workflow/playground';
+import type { WsMessageProps } from '@newcoze-project-ide/framework/src/types';
 import {
   useSpaceId,
   useProjectId,
@@ -30,12 +30,12 @@ import {
   useCurrentWidget,
   type ProjectIDEWidget,
   useWsListener,
-} from '@coze-project-ide/framework';
+} from '@newcoze-project-ide/framework';
 import {
   CustomResourceFolderShortcutService,
   usePrimarySidebarStore,
-} from '@coze-project-ide/biz-components';
-import { useFlags } from '@coze-arch/bot-flags';
+} from '@newcoze-project-ide/biz-components';
+import { useFlags } from '@newcoze-arch/bot-flags';
 
 import { useRefresh } from './hooks/use-refresh';
 import { useProjectApi, useListenWFMessageEvent } from './hooks';

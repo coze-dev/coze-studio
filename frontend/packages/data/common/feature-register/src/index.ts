@@ -18,7 +18,7 @@
 import type { SetRequired } from 'type-fest';
 import type { Draft } from 'immer';
 import { castDraft } from 'immer';
-import { logger } from '@coze-arch/logger';
+import { logger } from '@newcoze-arch/logger';
 
 import { featureRegistryManager } from './feature-registry-manager';
 import { ExternalStore } from './external-store';

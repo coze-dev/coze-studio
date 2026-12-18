@@ -16,11 +16,11 @@
 
 import { isFallbackErrorMessage } from '../../src/utils/message';
 
-vi.mock('@coze-common/chat-core', () => ({
+vi.mock('@newcoze-common/chat-core', () => ({
   ContentType: vi.fn(),
   VerboseMsgType: vi.fn(),
   Scene: {
-    CozeHome: 3,
+    NewcozeHome: 3,
   },
   messageSource: vi.fn(),
 }));

@@ -1,10 +1,10 @@
-# @coze-arch/fs-enhance
+# @newcoze-arch/fs-enhance
 
 > Enhanced file system utilities for improved developer experience
 
 ## Project Overview
 
-`@coze-arch/fs-enhance` is a lightweight TypeScript utility library that provides enhanced file system operations with modern async/await API. It offers convenient wrappers around Node.js file system operations with built-in support for JSON5 and YAML parsing, making it easier to work with configuration files and common file operations in your projects.
+`@newcoze-arch/fs-enhance` is a lightweight TypeScript utility library that provides enhanced file system operations with modern async/await API. It offers convenient wrappers around Node.js file system operations with built-in support for JSON5 and YAML parsing, making it easier to work with configuration files and common file operations in your projects.
 
 ## Features
 
@@ -25,7 +25,7 @@ Since this is a workspace package, install it using the workspace protocol:
 
 ```bash
 # Add to your package.json dependencies
-"@coze-arch/fs-enhance": "workspace:*"
+"@newcoze-arch/fs-enhance": "workspace:*"
 
 # Then run rush update
 rush update
@@ -42,7 +42,7 @@ import {
   writeJsonFile,
   ensureDir,
   readFileLineCount
-} from '@coze-arch/fs-enhance';
+} from '@newcoze-arch/fs-enhance';
 
 // Check if file exists
 const exists = await isFileExists('./config.json');
@@ -173,20 +173,20 @@ fs-enhance/
 
 ```bash
 # Run tests
-rush test --to @coze-arch/fs-enhance
+rush test --to @newcoze-arch/fs-enhance
 
 # Run tests with coverage
-rush test:cov --to @coze-arch/fs-enhance
+rush test:cov --to @newcoze-arch/fs-enhance
 ```
 
 ### Building
 
 ```bash
 # Type check
-rush build --to @coze-arch/fs-enhance
+rush build --to @newcoze-arch/fs-enhance
 
 # Lint code
-rush lint --to @coze-arch/fs-enhance
+rush lint --to @newcoze-arch/fs-enhance
 ```
 
 ## Dependencies
@@ -198,9 +198,9 @@ rush lint --to @coze-arch/fs-enhance
 
 ### Development Dependencies
 
-- **@coze-arch/eslint-config** - Shared ESLint configuration
-- **@coze-arch/ts-config** - Shared TypeScript configuration
-- **@coze-arch/vitest-config** - Shared Vitest testing configuration
+- **@newcoze-arch/eslint-config** - Shared ESLint configuration
+- **@newcoze-arch/ts-config** - Shared TypeScript configuration
+- **@newcoze-arch/vitest-config** - Shared Vitest testing configuration
 - **vitest** - Fast unit testing framework
 - **@types/node** - TypeScript definitions for Node.js
 

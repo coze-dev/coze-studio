@@ -18,8 +18,8 @@ import {
   type IFormSchema,
   TestFormFieldName,
   isFormSchemaPropertyEmpty,
-} from '@coze-workflow/test-run-next';
-import { PUBLIC_SPACE_ID } from '@coze-workflow/base';
+} from '@newcoze-workflow/test-run-next';
+import { PUBLIC_SPACE_ID } from '@newcoze-workflow/base';
 
 import { getTestsetField } from './generate-form-schema/testset-field';
 import type { WorkflowNodeEntity } from '../types';

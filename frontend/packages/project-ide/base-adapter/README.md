@@ -1,10 +1,10 @@
-# @coze-project-ide/base-adapter
+# @newcoze-project-ide/base-adapter
 
-Adapter of coze ProjectIDE
+Adapter of newcoze ProjectIDE
 
 ## Overview
 
-This package is part of the Coze Studio monorepo and provides ide features functionality. It includes hook, store, service.
+This package is part of the Newcoze monorepo and provides ide features functionality. It includes hook, store, service.
 
 ## Getting Started
 
@@ -15,7 +15,7 @@ Add this package to your `package.json`:
 ```json
 {
   "dependencies": {
-    "@coze-project-ide/base-adapter": "workspace:*"
+    "@newcoze-project-ide/base-adapter": "workspace:*"
   }
 }
 ```
@@ -29,7 +29,7 @@ rush update
 ### Usage
 
 ```typescript
-import { /* exported functions/components */ } from '@coze-project-ide/base-adapter';
+import { /* exported functions/components */ } from '@newcoze-project-ide/base-adapter';
 
 // Example usage
 // TODO: Add specific usage examples
@@ -65,7 +65,7 @@ This package is built with:
 
 ## Contributing
 
-This package is part of the Coze Studio monorepo. Please follow the monorepo contribution guidelines.
+This package is part of the Newcoze monorepo. Please follow the monorepo contribution guidelines.
 
 ## License
 

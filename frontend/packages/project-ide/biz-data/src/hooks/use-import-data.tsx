@@ -16,14 +16,14 @@
 
 import { useState } from 'react';
 
-import { useProjectId, useSpaceId } from '@coze-project-ide/framework';
-import { usePrimarySidebarStore } from '@coze-project-ide/biz-components';
-import { FilterKnowledgeType } from '@coze-data/knowledge-modal-base';
-import { useKnowledgeListModalContent } from '@coze-data/knowledge-modal-adapter';
-import { useSelectDatabaseModal } from '@coze-data/database-v2';
-import { I18n } from '@coze-arch/i18n';
-import { UITabsModal } from '@coze-arch/bot-semi';
-import { ResType, ResourceCopyScene } from '@coze-arch/bot-api/plugin_develop';
+import { useProjectId, useSpaceId } from '@newcoze-project-ide/framework';
+import { usePrimarySidebarStore } from '@newcoze-project-ide/biz-components';
+import { FilterKnowledgeType } from '@newcoze-data/knowledge-modal-base';
+import { useKnowledgeListModalContent } from '@newcoze-data/knowledge-modal-adapter';
+import { useSelectDatabaseModal } from '@newcoze-data/database-v2';
+import { I18n } from '@newcoze-arch/i18n';
+import { UITabsModal } from '@newcoze-arch/bot-semi';
+import { ResType, ResourceCopyScene } from '@newcoze-arch/bot-api/plugin_develop';
 
 import SiderCategory from '../components/sider-category';
 import { useResourceOperation } from './use-resource-operation';

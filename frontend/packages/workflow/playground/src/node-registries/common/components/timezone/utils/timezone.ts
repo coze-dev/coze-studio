@@ -21,9 +21,9 @@ import dayjsTimezone from 'dayjs/plugin/timezone';
 import quartersOfYear from 'dayjs/plugin/quarterOfYear';
 import isoWeek from 'dayjs/plugin/isoWeek';
 import dayjs from 'dayjs';
-import { logger } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
-import { type CascaderData } from '@coze-arch/bot-semi/Cascader';
+import { logger } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
+import { type CascaderData } from '@newcoze-arch/bot-semi/Cascader';
 
 import { DEFAULT_TIME_ZONE, DEFAULT_TIME_ZONE_OFFSET } from '../const';
 

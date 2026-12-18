@@ -18,7 +18,7 @@ import {
   type DocumentInfo,
   DocumentSource,
   FormatType,
-} from '@coze-arch/idl/knowledge';
+} from '@newcoze-arch/idl/knowledge';
 
 export const isLocalTextDocument = (document: DocumentInfo) =>
   document.format_type === FormatType.Text &&

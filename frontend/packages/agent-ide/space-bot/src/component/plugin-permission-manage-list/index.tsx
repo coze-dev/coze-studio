@@ -20,8 +20,8 @@ import { useSize } from 'ahooks';
 import {
   type OAuthPluginInfo,
   OAuthStatus,
-} from '@coze-arch/idl/plugin_develop';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-arch/idl/plugin_develop';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozInfoCircle } from '@coze-arch/coze-design/icons';
 import {
   Button,

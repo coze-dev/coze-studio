@@ -31,7 +31,7 @@ interface WorkflowTestFormState {
   frozen: string | null;
   autoGenerating: boolean;
 
-  /** Coze graph 2.0 Node panel */
+  /** Newcoze graph 2.0 Node panel */
   commonSheetKey: null | string;
   testNodeFormVisible: boolean;
 }

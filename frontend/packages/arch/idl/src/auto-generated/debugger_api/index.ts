@@ -20,7 +20,7 @@
 // @ts-nocheck
 
 import * as base from './namespaces/base';
-import * as flow_devops_debugger_coze from './namespaces/flow_devops_debugger_coze';
+import * as flow_devops_debugger_newcoze from './namespaces/flow_devops_debugger_newcoze';
 import * as flow_devops_debugger_ping from './namespaces/flow_devops_debugger_ping';
 import * as flow_devops_evaluation_callback_common from './namespaces/flow_devops_evaluation_callback_common';
 import * as flow_devops_evaluation_entity from './namespaces/flow_devops_evaluation_entity';
@@ -38,7 +38,7 @@ import * as testcase from './namespaces/testcase';
 
 export {
   base,
-  flow_devops_debugger_coze,
+  flow_devops_debugger_newcoze,
   flow_devops_debugger_ping,
   flow_devops_evaluation_callback_common,
   flow_devops_evaluation_entity,
@@ -55,7 +55,7 @@ export {
   testcase,
 };
 export * from './namespaces/base';
-export * from './namespaces/flow_devops_debugger_coze';
+export * from './namespaces/flow_devops_debugger_newcoze';
 export * from './namespaces/flow_devops_debugger_ping';
 export * from './namespaces/flow_devops_evaluation_callback_common';
 export * from './namespaces/flow_devops_evaluation_entity';
@@ -119,17 +119,17 @@ export default class DebuggerApiService<T> {
   }
 
   /**
-   * POST /api/devops/debugger/v1/coze/mockSetBindingInfos
+   * POST /api/devops/debugger/v1/newcoze/mockSetBindingInfos
    *
    * BindingInfo
    */
   BindMockSet(
-    req?: flow_devops_debugger_coze.BindMockSetRequest,
+    req?: flow_devops_debugger_newcoze.BindMockSetRequest,
     options?: T,
-  ): Promise<flow_devops_debugger_coze.BindMockSetResponse> {
+  ): Promise<flow_devops_debugger_newcoze.BindMockSetResponse> {
     const _req = req || {};
     const url = this.genBaseURL(
-      '/api/devops/debugger/v1/coze/mockSetBindingInfos',
+      '/api/devops/debugger/v1/newcoze/mockSetBindingInfos',
     );
     const method = 'POST';
     const data = {
@@ -141,14 +141,14 @@ export default class DebuggerApiService<T> {
     return this.request({ url, method, data }, options);
   }
 
-  /** POST /api/devops/debugger/v1/coze/mockSetBindingInfos/mget */
+  /** POST /api/devops/debugger/v1/newcoze/mockSetBindingInfos/mget */
   MGetMockSetBinding(
-    req?: flow_devops_debugger_coze.MGetMockSetBindingRequest,
+    req?: flow_devops_debugger_newcoze.MGetMockSetBindingRequest,
     options?: T,
-  ): Promise<flow_devops_debugger_coze.MGetMockSetBindingResponse> {
+  ): Promise<flow_devops_debugger_newcoze.MGetMockSetBindingResponse> {
     const _req = req || {};
     const url = this.genBaseURL(
-      '/api/devops/debugger/v1/coze/mockSetBindingInfos/mget',
+      '/api/devops/debugger/v1/newcoze/mockSetBindingInfos/mget',
     );
     const method = 'POST';
     const data = {
@@ -161,16 +161,16 @@ export default class DebuggerApiService<T> {
   }
 
   /**
-   * POST /api/devops/debugger/v1/coze/mockRules
+   * POST /api/devops/debugger/v1/newcoze/mockRules
    *
    * MockRule
    */
   SaveMockRule(
-    req?: flow_devops_debugger_coze.SaveMockRuleRequest,
+    req?: flow_devops_debugger_newcoze.SaveMockRuleRequest,
     options?: T,
-  ): Promise<flow_devops_debugger_coze.SaveMockRuleResponse> {
+  ): Promise<flow_devops_debugger_newcoze.SaveMockRuleResponse> {
     const _req = req || {};
-    const url = this.genBaseURL('/api/devops/debugger/v1/coze/mockRules');
+    const url = this.genBaseURL('/api/devops/debugger/v1/newcoze/mockRules');
     const method = 'POST';
     const data = {
       name: _req['name'],
@@ -186,13 +186,13 @@ export default class DebuggerApiService<T> {
     return this.request({ url, method, data }, options);
   }
 
-  /** POST /api/devops/debugger/v1/coze/mockRules/mget */
+  /** POST /api/devops/debugger/v1/newcoze/mockRules/mget */
   MGetMockRule(
-    req?: flow_devops_debugger_coze.MGetMockRuleRequest,
+    req?: flow_devops_debugger_newcoze.MGetMockRuleRequest,
     options?: T,
-  ): Promise<flow_devops_debugger_coze.MGetMockRuleResponse> {
+  ): Promise<flow_devops_debugger_newcoze.MGetMockRuleResponse> {
     const _req = req || {};
-    const url = this.genBaseURL('/api/devops/debugger/v1/coze/mockRules/mget');
+    const url = this.genBaseURL('/api/devops/debugger/v1/newcoze/mockRules/mget');
     const method = 'POST';
     const data = {
       bizCtx: _req['bizCtx'],
@@ -208,13 +208,13 @@ export default class DebuggerApiService<T> {
     return this.request({ url, method, data }, options);
   }
 
-  /** POST /api/devops/debugger/v1/coze/mockSets/mget */
+  /** POST /api/devops/debugger/v1/newcoze/mockSets/mget */
   MGetMockSet(
-    req?: flow_devops_debugger_coze.MGetMockSetRequest,
+    req?: flow_devops_debugger_newcoze.MGetMockSetRequest,
     options?: T,
-  ): Promise<flow_devops_debugger_coze.MGetMockSetResponse> {
+  ): Promise<flow_devops_debugger_newcoze.MGetMockSetResponse> {
     const _req = req || {};
-    const url = this.genBaseURL('/api/devops/debugger/v1/coze/mockSets/mget');
+    const url = this.genBaseURL('/api/devops/debugger/v1/newcoze/mockSets/mget');
     const method = 'POST';
     const data = {
       bizCtx: _req['bizCtx'],
@@ -230,14 +230,14 @@ export default class DebuggerApiService<T> {
     return this.request({ url, method, data }, options);
   }
 
-  /** POST /api/devops/debugger/v1/coze/mockSets/usage/get */
+  /** POST /api/devops/debugger/v1/newcoze/mockSets/usage/get */
   GetMockSetUsageInfo(
-    req?: flow_devops_debugger_coze.GetMockSetUsageInfoRequest,
+    req?: flow_devops_debugger_newcoze.GetMockSetUsageInfoRequest,
     options?: T,
-  ): Promise<flow_devops_debugger_coze.GetMockSetUsageInfoResponse> {
+  ): Promise<flow_devops_debugger_newcoze.GetMockSetUsageInfoResponse> {
     const _req = req || {};
     const url = this.genBaseURL(
-      '/api/devops/debugger/v1/coze/mockSets/usage/get',
+      '/api/devops/debugger/v1/newcoze/mockSets/usage/get',
     );
     const method = 'POST';
     const data = {
@@ -249,18 +249,18 @@ export default class DebuggerApiService<T> {
   }
 
   /**
-   * POST /api/devops/debugger/v1/coze/mockSets
+   * POST /api/devops/debugger/v1/newcoze/mockSets
    *
    * Manager
    *
    * MockSet
    */
   SaveMockSet(
-    req?: flow_devops_debugger_coze.SaveMockSetRequest,
+    req?: flow_devops_debugger_newcoze.SaveMockSetRequest,
     options?: T,
-  ): Promise<flow_devops_debugger_coze.SaveMockSetResponse> {
+  ): Promise<flow_devops_debugger_newcoze.SaveMockSetResponse> {
     const _req = req || {};
-    const url = this.genBaseURL('/api/devops/debugger/v1/coze/mockSets');
+    const url = this.genBaseURL('/api/devops/debugger/v1/newcoze/mockSets');
     const method = 'POST';
     const data = {
       name: _req['name'],
@@ -273,40 +273,40 @@ export default class DebuggerApiService<T> {
     return this.request({ url, method, data }, options);
   }
 
-  /** POST /api/devops/debugger/v1/coze/mockRules/delete */
+  /** POST /api/devops/debugger/v1/newcoze/mockRules/delete */
   DeleteMockRule(
-    req?: flow_devops_debugger_coze.DeleteMockRuleRequest,
+    req?: flow_devops_debugger_newcoze.DeleteMockRuleRequest,
     options?: T,
-  ): Promise<flow_devops_debugger_coze.DeleteMockRuleResponse> {
+  ): Promise<flow_devops_debugger_newcoze.DeleteMockRuleResponse> {
     const _req = req || {};
     const url = this.genBaseURL(
-      '/api/devops/debugger/v1/coze/mockRules/delete',
+      '/api/devops/debugger/v1/newcoze/mockRules/delete',
     );
     const method = 'POST';
     const data = { id: _req['id'], bizCtx: _req['bizCtx'], Base: _req['Base'] };
     return this.request({ url, method, data }, options);
   }
 
-  /** POST /api/devops/debugger/v1/coze/mockSets/delete */
+  /** POST /api/devops/debugger/v1/newcoze/mockSets/delete */
   DeleteMockSet(
-    req?: flow_devops_debugger_coze.DeleteMockSetRequest,
+    req?: flow_devops_debugger_newcoze.DeleteMockSetRequest,
     options?: T,
-  ): Promise<flow_devops_debugger_coze.DeleteMockSetResponse> {
+  ): Promise<flow_devops_debugger_newcoze.DeleteMockSetResponse> {
     const _req = req || {};
-    const url = this.genBaseURL('/api/devops/debugger/v1/coze/mockSets/delete');
+    const url = this.genBaseURL('/api/devops/debugger/v1/newcoze/mockSets/delete');
     const method = 'POST';
     const data = { id: _req['id'], bizCtx: _req['bizCtx'], Base: _req['Base'] };
     return this.request({ url, method, data }, options);
   }
 
-  /** POST /api/devops/debugger/v1/coze/testcase/casedata/delete */
+  /** POST /api/devops/debugger/v1/newcoze/testcase/casedata/delete */
   DeleteCaseData(
-    req?: flow_devops_debugger_coze.DeleteCaseDataReq,
+    req?: flow_devops_debugger_newcoze.DeleteCaseDataReq,
     options?: T,
-  ): Promise<flow_devops_debugger_coze.DeleteCaseDataResp> {
+  ): Promise<flow_devops_debugger_newcoze.DeleteCaseDataResp> {
     const _req = req || {};
     const url = this.genBaseURL(
-      '/api/devops/debugger/v1/coze/testcase/casedata/delete',
+      '/api/devops/debugger/v1/newcoze/testcase/casedata/delete',
     );
     const method = 'POST';
     const data = {
@@ -317,14 +317,14 @@ export default class DebuggerApiService<T> {
     return this.request({ url, method, data }, options);
   }
 
-  /** POST /api/devops/debugger/v1/coze/testcase/casedata/check */
+  /** POST /api/devops/debugger/v1/newcoze/testcase/casedata/check */
   CheckCaseDuplicate(
-    req?: flow_devops_debugger_coze.CheckCaseDuplicateReq,
+    req?: flow_devops_debugger_newcoze.CheckCaseDuplicateReq,
     options?: T,
-  ): Promise<flow_devops_debugger_coze.CheckCaseDuplicateResp> {
+  ): Promise<flow_devops_debugger_newcoze.CheckCaseDuplicateResp> {
     const _req = req || {};
     const url = this.genBaseURL(
-      '/api/devops/debugger/v1/coze/testcase/casedata/check',
+      '/api/devops/debugger/v1/newcoze/testcase/casedata/check',
     );
     const method = 'POST';
     const data = {
@@ -337,17 +337,17 @@ export default class DebuggerApiService<T> {
   }
 
   /**
-   * POST /api/devops/debugger/v1/coze/testcase/casedata/autogen
+   * POST /api/devops/debugger/v1/newcoze/testcase/casedata/autogen
    *
    * case generate
    */
   AutoGenerateCaseData(
-    req?: flow_devops_debugger_coze.AutoGenerateCaseDataReq,
+    req?: flow_devops_debugger_newcoze.AutoGenerateCaseDataReq,
     options?: T,
-  ): Promise<flow_devops_debugger_coze.AutoGenerateCaseDataResp> {
+  ): Promise<flow_devops_debugger_newcoze.AutoGenerateCaseDataResp> {
     const _req = req || {};
     const url = this.genBaseURL(
-      '/api/devops/debugger/v1/coze/testcase/casedata/autogen',
+      '/api/devops/debugger/v1/newcoze/testcase/casedata/autogen',
     );
     const method = 'POST';
     const data = {
@@ -360,19 +360,19 @@ export default class DebuggerApiService<T> {
   }
 
   /**
-   * POST /api/devops/debugger/v1/coze/testcase/casedata/save
+   * POST /api/devops/debugger/v1/newcoze/testcase/casedata/save
    *
    * ========================== Test Case ==============================
    *
    * case manage
    */
   SaveCaseData(
-    req?: flow_devops_debugger_coze.SaveCaseDataReq,
+    req?: flow_devops_debugger_newcoze.SaveCaseDataReq,
     options?: T,
-  ): Promise<flow_devops_debugger_coze.SaveCaseDataResp> {
+  ): Promise<flow_devops_debugger_newcoze.SaveCaseDataResp> {
     const _req = req || {};
     const url = this.genBaseURL(
-      '/api/devops/debugger/v1/coze/testcase/casedata/save',
+      '/api/devops/debugger/v1/newcoze/testcase/casedata/save',
     );
     const method = 'POST';
     const data = {
@@ -385,17 +385,17 @@ export default class DebuggerApiService<T> {
   }
 
   /**
-   * POST /api/devops/debugger/v1/coze/testcase/casedata/schema
+   * POST /api/devops/debugger/v1/newcoze/testcase/casedata/schema
    *
    * case schema
    */
   GetSchemaByID(
-    req?: flow_devops_debugger_coze.GetSchemaByIDReq,
+    req?: flow_devops_debugger_newcoze.GetSchemaByIDReq,
     options?: T,
-  ): Promise<flow_devops_debugger_coze.GetSchemaByIDResp> {
+  ): Promise<flow_devops_debugger_newcoze.GetSchemaByIDResp> {
     const _req = req || {};
     const url = this.genBaseURL(
-      '/api/devops/debugger/v1/coze/testcase/casedata/schema',
+      '/api/devops/debugger/v1/newcoze/testcase/casedata/schema',
     );
     const method = 'POST';
     const data = {
@@ -406,14 +406,14 @@ export default class DebuggerApiService<T> {
     return this.request({ url, method, data }, options);
   }
 
-  /** POST /api/devops/debugger/v1/coze/testcase/casedata/mget */
+  /** POST /api/devops/debugger/v1/newcoze/testcase/casedata/mget */
   MGetCaseData(
-    req?: flow_devops_debugger_coze.MGetCaseDataReq,
+    req?: flow_devops_debugger_newcoze.MGetCaseDataReq,
     options?: T,
-  ): Promise<flow_devops_debugger_coze.MGetCaseDataResp> {
+  ): Promise<flow_devops_debugger_newcoze.MGetCaseDataResp> {
     const _req = req || {};
     const url = this.genBaseURL(
-      '/api/devops/debugger/v1/coze/testcase/casedata/mget',
+      '/api/devops/debugger/v1/newcoze/testcase/casedata/mget',
     );
     const method = 'POST';
     const data = {
@@ -428,16 +428,16 @@ export default class DebuggerApiService<T> {
   }
 
   /**
-   * POST /api/devops/debugger/v1/coze/featureGates
+   * POST /api/devops/debugger/v1/newcoze/featureGates
    *
    * ========================== FeautureGates ==============================
    */
   MGetDevopsFeatureGates(
-    req?: flow_devops_debugger_coze.MGetDevopsFeatureGatesRequest,
+    req?: flow_devops_debugger_newcoze.MGetDevopsFeatureGatesRequest,
     options?: T,
-  ): Promise<flow_devops_debugger_coze.MGetDevopsFeatureGatesResponse> {
+  ): Promise<flow_devops_debugger_newcoze.MGetDevopsFeatureGatesResponse> {
     const _req = req || {};
-    const url = this.genBaseURL('/api/devops/debugger/v1/coze/featureGates');
+    const url = this.genBaseURL('/api/devops/debugger/v1/newcoze/featureGates');
     const method = 'POST';
     const data = {
       fgNames: _req['fgNames'],
@@ -449,14 +449,14 @@ export default class DebuggerApiService<T> {
     return this.request({ url, method, data }, options);
   }
 
-  /** POST /api/devops/debugger/v1/coze/autogenMockDataTask/cancel */
+  /** POST /api/devops/debugger/v1/newcoze/autogenMockDataTask/cancel */
   CancelMockDataAutoGenTask(
-    req?: flow_devops_debugger_coze.CancelMockDataAutoGenTaskRequest,
+    req?: flow_devops_debugger_newcoze.CancelMockDataAutoGenTaskRequest,
     options?: T,
-  ): Promise<flow_devops_debugger_coze.CancelMockDataAutoGenTaskResponse> {
+  ): Promise<flow_devops_debugger_newcoze.CancelMockDataAutoGenTaskResponse> {
     const _req = req || {};
     const url = this.genBaseURL(
-      '/api/devops/debugger/v1/coze/autogenMockDataTask/cancel',
+      '/api/devops/debugger/v1/newcoze/autogenMockDataTask/cancel',
     );
     const method = 'POST';
     const data = { taskID: _req['taskID'], Base: _req['Base'] };
@@ -464,17 +464,17 @@ export default class DebuggerApiService<T> {
   }
 
   /**
-   * POST /api/devops/debugger/v1/coze/autogenMockDataTask
+   * POST /api/devops/debugger/v1/newcoze/autogenMockDataTask
    *
    * AutoGen
    */
   CreateMockDataAutoGenTask(
-    req?: flow_devops_debugger_coze.CreateMockDataAutoGenTaskRequest,
+    req?: flow_devops_debugger_newcoze.CreateMockDataAutoGenTaskRequest,
     options?: T,
-  ): Promise<flow_devops_debugger_coze.CreateMockDataAutoGenTaskResponse> {
+  ): Promise<flow_devops_debugger_newcoze.CreateMockDataAutoGenTaskResponse> {
     const _req = req || {};
     const url = this.genBaseURL(
-      '/api/devops/debugger/v1/coze/autogenMockDataTask',
+      '/api/devops/debugger/v1/newcoze/autogenMockDataTask',
     );
     const method = 'POST';
     const data = {
@@ -486,28 +486,28 @@ export default class DebuggerApiService<T> {
     return this.request({ url, method, data }, options);
   }
 
-  /** POST /api/devops/debugger/v1/coze/autogenMockDataTask/get */
+  /** POST /api/devops/debugger/v1/newcoze/autogenMockDataTask/get */
   GetMockDataAutoGenTaskChoices(
-    req?: flow_devops_debugger_coze.GetMockDataAutoGenTaskChoicesRequest,
+    req?: flow_devops_debugger_newcoze.GetMockDataAutoGenTaskChoicesRequest,
     options?: T,
-  ): Promise<flow_devops_debugger_coze.GetMockDataAutoGenTaskChoicesResponse> {
+  ): Promise<flow_devops_debugger_newcoze.GetMockDataAutoGenTaskChoicesResponse> {
     const _req = req || {};
     const url = this.genBaseURL(
-      '/api/devops/debugger/v1/coze/autogenMockDataTask/get',
+      '/api/devops/debugger/v1/newcoze/autogenMockDataTask/get',
     );
     const method = 'POST';
     const data = { taskID: _req['taskID'], Base: _req['Base'] };
     return this.request({ url, method, data }, options);
   }
 
-  /** POST /api/devops/debugger/v1/coze/testcase/casedata/setDefault */
+  /** POST /api/devops/debugger/v1/newcoze/testcase/casedata/setDefault */
   SetDefaultTestCase(
-    req?: flow_devops_debugger_coze.SetDefaultTestCaseReq,
+    req?: flow_devops_debugger_newcoze.SetDefaultTestCaseReq,
     options?: T,
-  ): Promise<flow_devops_debugger_coze.SetDefaultTestCaseResp> {
+  ): Promise<flow_devops_debugger_newcoze.SetDefaultTestCaseResp> {
     const _req = req || {};
     const url = this.genBaseURL(
-      '/api/devops/debugger/v1/coze/testcase/casedata/setDefault',
+      '/api/devops/debugger/v1/newcoze/testcase/casedata/setDefault',
     );
     const method = 'POST';
     const data = {

@@ -33,7 +33,7 @@ export {
   isGrabImage,
   isGrabLink,
   isGrabTextNode,
-} from '@coze-common/text-grab';
+} from '@newcoze-common/text-grab';
 
 export type CustomFloatMenu = ComponentType<{
   grabBizContext: GrabPluginBizContext;

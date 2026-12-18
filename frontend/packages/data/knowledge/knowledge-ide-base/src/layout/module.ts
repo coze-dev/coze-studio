@@ -16,7 +16,7 @@
 
 import { type ReactNode } from 'react';
 
-import { type Dataset, type DocumentInfo } from '@coze-arch/bot-api/knowledge';
+import { type Dataset, type DocumentInfo } from '@newcoze-arch/bot-api/knowledge';
 
 import { type ProgressMap } from '@/types';
 

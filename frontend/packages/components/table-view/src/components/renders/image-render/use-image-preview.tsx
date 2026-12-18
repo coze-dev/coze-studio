@@ -16,8 +16,8 @@
 
 import { useState } from 'react';
 
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { I18n } from '@coze-arch/i18n';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozUpload } from '@coze-arch/coze-design/icons';
 import {
   Upload,
@@ -27,12 +27,12 @@ import {
   Spin,
   Toast,
 } from '@coze-arch/coze-design';
-import { type UploadProps } from '@coze-arch/bot-semi/Upload';
-import { IconImageFailOutlined } from '@coze-arch/bot-icons';
-import { CustomError } from '@coze-arch/bot-error';
-import { FileBizType } from '@coze-arch/bot-api/developer_api';
-import { DeveloperApi } from '@coze-arch/bot-api';
-import { useDataModalWithCoze } from '@coze-data/utils';
+import { type UploadProps } from '@newcoze-arch/bot-semi/Upload';
+import { IconImageFailOutlined } from '@newcoze-arch/bot-icons';
+import { CustomError } from '@newcoze-arch/bot-error';
+import { FileBizType } from '@newcoze-arch/bot-api/developer_api';
+import { DeveloperApi } from '@newcoze-arch/bot-api';
+import { useDataModalWithNewcoze } from '@newcoze-data/utils';
 
 import styles from '../index.module.less';
 import { getBase64, getFileExtension, isValidSize } from './utils';
@@ -51,7 +51,7 @@ export const useImagePreview = ({
 }: UseImagePreviewProps) => {
   const [tosKey, setTosKey] = useState('');
   const [uploading, setUploading] = useState(false);
-  const { open, close, modal } = useDataModalWithCoze({
+  const { open, close, modal } = useDataModalWithNewcoze({
     width: 640,
     title: I18n.t('knowledge_insert_img_004'),
     okText: I18n.t('Confirm'),

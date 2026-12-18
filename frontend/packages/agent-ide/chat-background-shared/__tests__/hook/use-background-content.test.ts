@@ -16,29 +16,29 @@
 
 import { describe, it, expect, vi, beforeEach, type Mock } from 'vitest';
 import { renderHook } from '@testing-library/react-hooks';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
 import {
   DotStatus,
   useGenerateImageStore,
-} from '@coze-studio/bot-detail-store';
+} from '@newcoze/bot-detail-store';
 
 import { useBackgroundContent } from '../../src/hooks/use-background-content';
 
-vi.mock('@coze-studio/bot-detail-store', () => ({
+vi.mock('@newcoze/bot-detail-store', () => ({
   useGenerateImageStore: vi.fn(),
   DotStatus: vi.fn(),
 }));
-vi.mock('@coze-studio/bot-detail-store', () => ({
+vi.mock('@newcoze/bot-detail-store', () => ({
   useGenerateImageStore: vi.fn(),
   DotStatus: vi.fn(),
 }));
-vi.mock('@coze-studio/components', () => ({
+vi.mock('@newcoze/components', () => ({
   GenerateType: vi.fn(),
 }));
-vi.mock('@coze-studio/bot-detail-store/bot-info', () => ({
+vi.mock('@newcoze/bot-detail-store/bot-info', () => ({
   useBotInfoStore: vi.fn(),
 }));
-vi.mock('@coze-arch/bot-api', () => ({
+vi.mock('@newcoze-arch/bot-api', () => ({
   PlaygroundApi: {
     CancelGenerateGif: vi.fn().mockResolvedValueOnce({
       code: 0,

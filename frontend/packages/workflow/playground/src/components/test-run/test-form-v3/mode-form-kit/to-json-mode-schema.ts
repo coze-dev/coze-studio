@@ -21,8 +21,8 @@ import {
   TestFormFieldName,
   generateFieldValidator,
   type IFormSchema,
-} from '@coze-workflow/test-run-next';
-import { ViewVariableType } from '@coze-workflow/base';
+} from '@newcoze-workflow/test-run-next';
+import { ViewVariableType } from '@newcoze-workflow/base';
 
 import { visitNodeLeaf } from './visit-node-leaf';
 import { getJsonModeFieldDefaultValue } from './get-json-mode-field-default-value';

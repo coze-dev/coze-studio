@@ -19,8 +19,8 @@ import {
   type EventPayloadMaps as BaseEventPayloadMap,
   type FileType,
   type UploadPluginInterface,
-} from '@coze-common/chat-core';
-import { type CozeUploader } from '@coze-studio/uploader-adapter';
+} from '@newcoze-common/chat-core';
+import { type NewcozeUploader } from '@newcoze/uploader-adapter';
 
 import { uploadFile } from '../utils/upload';
 
@@ -30,7 +30,7 @@ export type EventPayloadMap = BaseEventPayloadMap & {
 export class UploadPlugin implements UploadPluginInterface {
   file: File;
   fileType: FileType;
-  uploader?: CozeUploader;
+  uploader?: NewcozeUploader;
   eventBus = new EventEmitter();
   userId = '';
   abortController: AbortController;

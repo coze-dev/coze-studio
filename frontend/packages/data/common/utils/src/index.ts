@@ -41,11 +41,11 @@ export {
   getDataTypeText,
   getDataTypeOptions,
 } from './components/data-type-select';
-export { CozeInputWithCountField } from './components/input-with-count';
-export { CozeFormTextArea } from './components/text-area';
+export { NewcozeInputWithCountField } from './components/input-with-count';
+export { NewcozeFormTextArea } from './components/text-area';
 export { abortable, useUnmountSignal } from './abortable';
 export {
   useDataModal,
-  useDataModalWithCoze,
-  type UseModalParamsCoze,
+  useDataModalWithNewcoze,
+  type UseModalParamsNewcoze,
 } from './hooks/use-data-modal';

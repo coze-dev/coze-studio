@@ -16,7 +16,7 @@
 
 import { type FC, type PropsWithChildren } from 'react';
 
-// import { I18n } from '@coze-arch/i18n';
+// import { I18n } from '@newcoze-arch/i18n';
 import { IconCozDiamondFill } from '@coze-arch/coze-design/icons';
 import { AIButton, Popover, Space } from '@coze-arch/coze-design';
 
@@ -53,7 +53,7 @@ export const ActivatePopover: FC<PropsWithChildren<ActivatePopoverProps>> = ({
               hideIcon={true}
               onClick={() => {
                 window.open(
-                  `https://www.coze.cn/store/plugin/${id}?from=coze-studio-open`,
+                  `https://www.newcoze.com/store/plugin/${id}?from=newcoze-open`,
                   '_blank',
                 );
               }}

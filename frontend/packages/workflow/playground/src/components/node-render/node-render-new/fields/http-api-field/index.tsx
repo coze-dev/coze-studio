@@ -16,8 +16,8 @@
 
 import React from 'react';
 
-import { PublicScopeProvider } from '@coze-workflow/variable';
-import { useWorkflowNode } from '@coze-workflow/base';
+import { PublicScopeProvider } from '@newcoze-workflow/variable';
+import { useWorkflowNode } from '@newcoze-workflow/base';
 
 import { Field } from '../field';
 import { UrlContainer } from './url-container';

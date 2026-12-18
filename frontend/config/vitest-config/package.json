@@ -1,5 +1,5 @@
 {
-  "name": "@coze-arch/vitest-config",
+  "name": "@newcoze-arch/vitest-config",
   "version": "0.0.1",
   "author": "fanwenjie.fe@bytedance.com",
   "maintainers": [],
@@ -13,8 +13,8 @@
     "vite-tsconfig-paths": "^4.3.2"
   },
   "devDependencies": {
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
     "@types/node": "^18.19.130",
     "@vitejs/plugin-react": "^4.7.0",
     "@vitest/coverage-v8": "~3.2.7",

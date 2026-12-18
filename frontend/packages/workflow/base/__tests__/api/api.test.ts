@@ -15,11 +15,11 @@
  */
 
 import { describe, it, expect, vi, beforeEach } from 'vitest';
-import { workflowApi as archWorkflowApi } from '@coze-arch/bot-api';
+import { workflowApi as archWorkflowApi } from '@newcoze-arch/bot-api';
 
 import { workflowApi, workflowQueryClient } from '../../src/api';
 
-vi.mock('@coze-arch/bot-api', () => ({
+vi.mock('@newcoze-arch/bot-api', () => ({
   workflowApi: {
     GetHistorySchema: vi.fn(),
     GetWorkFlowProcess: vi.fn(),

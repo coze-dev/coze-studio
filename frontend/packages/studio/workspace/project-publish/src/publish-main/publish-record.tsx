@@ -19,10 +19,10 @@ import { type FC } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
 import classNames from 'classnames';
-import { IntelligenceType } from '@coze-arch/idl/intelligence_api';
-import { I18n } from '@coze-arch/i18n';
-import { useFlags } from '@coze-arch/bot-flags';
-import { useIsPublishRecordReady } from '@coze-studio/publish-manage-hooks';
+import { IntelligenceType } from '@newcoze-arch/idl/intelligence_api';
+import { I18n } from '@newcoze-arch/i18n';
+import { useFlags } from '@newcoze-arch/bot-flags';
+import { useIsPublishRecordReady } from '@newcoze/publish-manage-hooks';
 import { IconCozCheckMarkCircle } from '@coze-arch/coze-design/icons';
 
 import { useProjectPublishStore } from '../store';

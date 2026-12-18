@@ -25,9 +25,9 @@ import (
 
 	"github.com/cloudwego/eino/components/retriever"
 
-	"github.com/coze-dev/coze-studio/backend/infra/document/searchstore"
-	embeddinghttp "github.com/coze-dev/coze-studio/backend/infra/embedding/impl/http"
-	ormpostgres "github.com/coze-dev/coze-studio/backend/infra/orm/impl/postgres"
+	"github.com/newcoze/newcoze/backend/infra/document/searchstore"
+	embeddinghttp "github.com/newcoze/newcoze/backend/infra/embedding/impl/http"
+	ormpostgres "github.com/newcoze/newcoze/backend/infra/orm/impl/postgres"
 )
 
 func TestLiveE2EGBGEVectorRetrieve(t *testing.T) {
@@ -48,7 +48,7 @@ func TestLiveE2EGBGEVectorRetrieve(t *testing.T) {
 	if err != nil {
 		t.Fatalf("http embedder: %v", err)
 	}
-	collection := "opencoze_1000007"
+	collection := "newcoze_1000007"
 
 	cases := []struct {
 		name string

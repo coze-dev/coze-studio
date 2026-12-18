@@ -19,14 +19,14 @@ import React, { type ReactNode } from 'react';
 
 import { isString } from 'lodash-es';
 import classNames from 'classnames';
-import { SpaceAppEnum } from '@coze-arch/web-context';
-import { I18n, type I18nKeysNoOptionsType } from '@coze-arch/i18n';
+import { SpaceAppEnum } from '@newcoze-arch/web-context';
+import { I18n, type I18nKeysNoOptionsType } from '@newcoze-arch/i18n';
 import { Space, Badge } from '@coze-arch/coze-design';
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { getFlags } from '@coze-arch/bot-flags';
-import { KnowledgeE2e, BotE2e } from '@coze-data/e2e';
-import { useSpaceApp } from '@coze-foundation/space-store';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { getFlags } from '@newcoze-arch/bot-flags';
+import { KnowledgeE2e, BotE2e } from '@newcoze-data/e2e';
+import { useSpaceApp } from '@newcoze-foundation/space-store';
 
 import s from './index.module.less';
 

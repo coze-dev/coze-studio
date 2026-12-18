@@ -16,7 +16,7 @@
 
 import React from 'react';
 
-import { PublicScopeProvider } from '@coze-workflow/variable';
+import { PublicScopeProvider } from '@newcoze-workflow/variable';
 
 import { Outputs } from '../../fields';
 import Inputs from './inputs';

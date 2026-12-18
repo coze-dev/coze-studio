@@ -16,12 +16,12 @@
 
 import React, { type FC } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
-import { Avatar, Typography, UITable, useUIModal } from '@coze-arch/bot-semi';
+import { I18n } from '@newcoze-arch/i18n';
+import { Avatar, Typography, UITable, useUIModal } from '@newcoze-arch/bot-semi';
 import {
   type PluginPricingRule,
   PluginPricingStrategy,
-} from '@coze-arch/bot-api/plugin_develop';
+} from '@newcoze-arch/bot-api/plugin_develop';
 
 import styles from './index.module.less';
 
@@ -100,7 +100,7 @@ export const usePluginLimitModal = ({
               {
                 title: I18n.t('plugin_usage_limits_modal_table_header_price'),
                 dataIndex: 'price',
-                render: text => <span>{text} Coze tokens</span>,
+                render: text => <span>{text} Newcoze tokens</span>,
               },
             ],
             dataSource,

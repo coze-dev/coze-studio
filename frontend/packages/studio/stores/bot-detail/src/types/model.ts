@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import type { Model, ModelInfo } from '@coze-arch/bot-api/developer_api';
+import type { Model, ModelInfo } from '@newcoze-arch/bot-api/developer_api';
 
 /** Model Settings */
 export interface BotDetailModel {

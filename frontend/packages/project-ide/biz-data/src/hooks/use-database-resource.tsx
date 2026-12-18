@@ -22,19 +22,19 @@ import {
   useProjectId,
   useSpaceId,
   useIDENavigate,
-} from '@coze-project-ide/framework';
+} from '@newcoze-project-ide/framework';
 import {
   BizResourceContextMenuBtnType,
   type BizResourceType,
   BizResourceTypeEnum,
-  type ResourceFolderCozeProps,
+  type ResourceFolderNewcozeProps,
   // useOpenResource,
   usePrimarySidebarStore,
-} from '@coze-project-ide/biz-components';
-import { useLibraryCreateDatabaseModal } from '@coze-data/database-v2';
-import { I18n } from '@coze-arch/i18n';
-import { ResourceCopyScene } from '@coze-arch/bot-api/plugin_develop';
-import { MemoryApi } from '@coze-arch/bot-api';
+} from '@newcoze-project-ide/biz-components';
+import { useLibraryCreateDatabaseModal } from '@newcoze-data/database-v2';
+import { I18n } from '@newcoze-arch/i18n';
+import { ResourceCopyScene } from '@newcoze-arch/bot-api/plugin_develop';
+import { MemoryApi } from '@newcoze-arch/bot-api';
 import { Toast } from '@coze-arch/coze-design';
 
 import { useResourceOperation } from './use-resource-operation';
@@ -42,7 +42,7 @@ import { useResourceOperation } from './use-resource-operation';
 // import { useImportLibraryDatabase } from './use-import-library-database';
 
 type UseDatabaseResourceReturn = Pick<
-  ResourceFolderCozeProps,
+  ResourceFolderNewcozeProps,
   | 'onCustomCreate'
   | 'onDelete'
   | 'onChangeName'
@@ -73,7 +73,7 @@ const useDatabaseResource = (): UseDatabaseResourceReturn => {
     },
   });
 
-  const onCustomCreate: ResourceFolderCozeProps['onCustomCreate'] = (
+  const onCustomCreate: ResourceFolderNewcozeProps['onCustomCreate'] = (
     resourceType,
     subType,
   ) => {

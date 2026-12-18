@@ -17,13 +17,13 @@
 import { useEffect } from 'react';
 
 import { useMemoizedFn } from 'ahooks';
-import { FormPanelLayout } from '@coze-workflow/test-run';
-import { USER_INPUT } from '@coze-workflow/base';
-import { CreateEnv } from '@coze-arch/idl/workflow_api';
+import { FormPanelLayout } from '@newcoze-workflow/test-run';
+import { USER_INPUT } from '@newcoze-workflow/base';
+import { CreateEnv } from '@newcoze-arch/idl/workflow_api';
 import {
   IntelligenceType,
   type IntelligenceBasicInfo,
-} from '@coze-arch/idl/intelligence_api';
+} from '@newcoze-arch/idl/intelligence_api';
 
 import { type WorkflowNodeEntity } from '@/test-run-kit';
 import { useGlobalState, useWorkflowRunService } from '@/hooks';

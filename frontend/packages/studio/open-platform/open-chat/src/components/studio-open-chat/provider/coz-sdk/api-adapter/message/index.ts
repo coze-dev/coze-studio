@@ -14,6 +14,6 @@
  * limitations under the License.
  */
 
-export { messageConverterToCoze } from './message-convert-to-coze';
+export { messageConverterToNewcoze } from './message-convert-to-newcoze';
 export { messageConverterToSdk } from './message-convert-to-sdk';
 export { MessageParser } from './message-parser';

@@ -15,7 +15,7 @@
  */
 
 import { inject, injectable } from 'inversify';
-import { type OpenHandler, type URI } from '@coze-project-ide/core';
+import { type OpenHandler, type URI } from '@newcoze-project-ide/core';
 
 import { WidgetManager } from '../widget-manager';
 import { ViewRenderer } from '../view-renderer';

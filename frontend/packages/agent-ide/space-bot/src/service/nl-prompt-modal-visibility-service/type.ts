@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type sendTeaEvent } from '@coze-arch/bot-tea';
-import { type NLPromptModalAction } from '@coze-agent-ide/bot-editor-context-store';
+import { type sendTeaEvent } from '@newcoze-arch/bot-tea';
+import { type NLPromptModalAction } from '@newcoze-agent-ide/bot-editor-context-store';
 
 export interface NLPromptModalVisibilityProps {
   setVisible: NLPromptModalAction['setVisible'];

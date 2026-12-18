@@ -16,7 +16,7 @@
 
 import React, { useRef, useState } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozWarningCircleFill } from '@coze-arch/coze-design/icons';
 import { Modal } from '@coze-arch/coze-design';
 
@@ -51,7 +51,7 @@ export const BizEditor = (props: EditorProps) => {
     Modal.warning({
       icon: (
         <IconCozWarningCircleFill
-          style={{ color: 'rgba(var(--coze-yellow-5), 1)' }}
+          style={{ color: 'rgba(var(--newcoze-yellow-5), 1)' }}
         />
       ),
       title: I18n.t('code_node_switch_language'),

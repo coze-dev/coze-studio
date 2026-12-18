@@ -19,13 +19,13 @@ import { type WorkflowNodeEntity } from '@flowgram-adapter/free-layout-editor';
 import {
   generateInputJsonSchema,
   variableUtils,
-} from '@coze-workflow/variable';
-import { generateField } from '@coze-workflow/test-run-next';
+} from '@newcoze-workflow/variable';
+import { generateField } from '@newcoze-workflow/test-run-next';
 import {
   ValueExpressionType,
   type VariableMetaDTO,
   ViewVariableType,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 /**
  * Transform structured inputs into Fields

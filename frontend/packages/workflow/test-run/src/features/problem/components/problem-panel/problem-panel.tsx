@@ -16,7 +16,7 @@
 
 import React from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Spin } from '@coze-arch/coze-design';
 
 import { ProblemGroup } from '../problem-group';

@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-import { createAPI as apiFactory } from '@coze-arch/idl2ts-runtime';
-import { type IMeta } from '@coze-arch/idl2ts-runtime';
-import { axiosInstance } from '@coze-arch/bot-http';
+import { createAPI as apiFactory } from '@newcoze-arch/idl2ts-runtime';
+import { type IMeta } from '@newcoze-arch/idl2ts-runtime';
+import { axiosInstance } from '@newcoze-arch/bot-http';
 
 export function createAPI<
   T extends {},

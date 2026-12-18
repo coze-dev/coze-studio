@@ -18,8 +18,8 @@ import { useEffect, useState } from 'react';
 
 import dayjs from 'dayjs';
 import { useMemoizedFn } from 'ahooks';
-import { workflowApi } from '@coze-workflow/base';
-import { type TraceFrontendSpan } from '@coze-arch/bot-api/workflow_api';
+import { workflowApi } from '@newcoze-workflow/base';
+import { type TraceFrontendSpan } from '@newcoze-arch/bot-api/workflow_api';
 
 import { sortSpans } from '../../utils';
 import { useTraceListStore } from '../../contexts';

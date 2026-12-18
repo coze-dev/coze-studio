@@ -17,15 +17,15 @@
 import { useCallback, useRef, useState } from 'react';
 
 import { cloneDeep } from 'lodash-es';
-import { withSlardarIdButton } from '@coze-studio/bot-utils';
-import { I18n } from '@coze-arch/i18n';
-import { type OptionProps } from '@coze-arch/bot-semi/Select';
-import { Toast, UIButton, UIModal } from '@coze-arch/bot-semi';
-import { IconEdit } from '@coze-arch/bot-icons';
+import { withSlardarIdButton } from '@newcoze/bot-utils';
+import { I18n } from '@newcoze-arch/i18n';
+import { type OptionProps } from '@newcoze-arch/bot-semi/Select';
+import { Toast, UIButton, UIModal } from '@newcoze-arch/bot-semi';
+import { IconEdit } from '@newcoze-arch/bot-icons';
 import {
   ParameterType,
   type APIParameter,
-} from '@coze-arch/bot-api/plugin_develop';
+} from '@newcoze-arch/bot-api/plugin_develop';
 
 import {
   scrollToErrorElement,

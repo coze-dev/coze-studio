@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { FooterBtnStatus } from '@coze-data/knowledge-resource-processor-core';
-import { type StorageLocation } from '@coze-arch/idl/knowledge';
+import { FooterBtnStatus } from '@newcoze-data/knowledge-resource-processor-core';
+import { type StorageLocation } from '@newcoze-arch/idl/knowledge';
 
 import { type CustomSegmentRule, type SegmentMode } from '@/types';
 import { validateSegmentRules } from '@/features/knowledge-type/text/utils';

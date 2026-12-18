@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type ColumnProps } from '@coze-arch/bot-semi/Table';
+import { type ColumnProps } from '@newcoze-arch/bot-semi/Table';
 
 export type TableViewValue = string | number | undefined;
 export type TableViewRecord = {

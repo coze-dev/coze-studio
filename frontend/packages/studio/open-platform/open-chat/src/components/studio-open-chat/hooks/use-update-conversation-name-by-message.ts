@@ -18,7 +18,7 @@ import { useEffect, useRef } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
 import { isEqual } from 'lodash-es';
-import { useChatAreaStoreSet } from '@coze-common/chat-area';
+import { useChatAreaStoreSet } from '@newcoze-common/chat-area';
 
 import { useChatAppStore } from '../store';
 

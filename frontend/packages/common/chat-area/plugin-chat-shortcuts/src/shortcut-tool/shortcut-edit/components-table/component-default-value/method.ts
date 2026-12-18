@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { FileTypeEnum, getFileInfo } from '@coze-common/chat-core';
-import { shortcut_command } from '@coze-arch/bot-api/playground_api';
+import { FileTypeEnum, getFileInfo } from '@newcoze-common/chat-core';
+import { shortcut_command } from '@newcoze-arch/bot-api/playground_api';
 
 import { type UploadItemConfig } from '../types';
 import { acceptMap, type UploadItemType } from '../../../../utils/file-const';

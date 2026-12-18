@@ -1,4 +1,4 @@
-# @coze-common/chat-workflow-render
+# @newcoze-common/chat-workflow-render
 
 > Project template for react component with storybook.
 

@@ -22,8 +22,8 @@ import {
   type PublishRecordDetail,
   PublishRecordStatus,
   ResourceType,
-} from '@coze-arch/idl/intelligence_api';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-arch/idl/intelligence_api';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozPlugin, IconCozWorkflow } from '@coze-arch/coze-design/icons';
 import {
   type StepProps,
@@ -31,8 +31,8 @@ import {
   TagGroup,
   Typography,
 } from '@coze-arch/coze-design';
-import { type DynamicParams } from '@coze-arch/bot-typings/teamspace';
-import { type UITagProps } from '@coze-arch/bot-semi';
+import { type DynamicParams } from '@newcoze-arch/bot-typings/teamspace';
+import { type UITagProps } from '@newcoze-arch/bot-semi';
 
 import { useWebSdkGuideModal } from '@/web-sdk-guide';
 import { WEB_SDK_CONNECTOR_ID } from '@/utils/constants';
@@ -172,7 +172,7 @@ function PackStep(props: { record: PublishRecordDetail }) {
 }
 
 function toAuditStepProps(record: PublishRecordDetail): StepProps {
-  const title = I18n.t('project_release_coze_audit');
+  const title = I18n.t('project_release_newcoze_audit');
   if (typeof record.publish_status !== 'number') {
     return getDefaultStepProps(title);
   }

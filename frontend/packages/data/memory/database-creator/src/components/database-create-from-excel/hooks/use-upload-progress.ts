@@ -17,8 +17,8 @@
 import { useRef, useState, useEffect } from 'react';
 
 import { useLocalStorageState } from 'ahooks';
-import { DataNamespace, dataReporter } from '@coze-data/reporter';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
+import { DataNamespace, dataReporter } from '@newcoze-data/reporter';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
 
 import {
   ImportFileTaskStatus,

@@ -25,9 +25,9 @@ import * as flow_devops_ob_query_telemetry from './flow_devops_ob_query_telemetr
 
 export type Int64 = string | number;
 
-export enum CozeChannel {
-  /** 默认为Coze, 未来扩展到其他渠道 */
-  Coze = 0,
+export enum NewcozeChannel {
+  /** 默认为Newcoze, 未来扩展到其他渠道 */
+  Newcoze = 0,
 }
 
 export enum DebugScene {
@@ -57,7 +57,7 @@ export enum QueryScene {
   /** workflow debug 功能 */
   WORKFLOW_DEBUG = 2,
   /** Bots 运营后台 */
-  COZE_OP = 3,
+  NEWCOZE_OP = 3,
   /** fornax platform */
   FORNAX = 4,
 }
@@ -197,7 +197,7 @@ export interface MessageItem {
 }
 
 export interface SearchTraceRequest {
-  /** 租户: doubao/cici/fornax/coze */
+  /** 租户: doubao/cici/fornax/newcoze */
   tenant?: string;
   trace_id?: string;
   log_id?: string;

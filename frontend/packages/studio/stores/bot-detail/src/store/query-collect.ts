@@ -20,7 +20,7 @@ import {
   type BotInfoForUpdate,
   type GetDraftBotInfoAgwData,
   type UserQueryCollectConf,
-} from '@coze-arch/idl/playground_api';
+} from '@newcoze-arch/idl/playground_api';
 
 import {
   type SetterAction,

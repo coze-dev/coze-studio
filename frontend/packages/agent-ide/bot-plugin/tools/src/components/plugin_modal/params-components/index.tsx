@@ -14,13 +14,13 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function -- historical logic, dismantling one after another */
+/* eslint-disable @newcoze-arch/max-line-per-function -- historical logic, dismantling one after another */
 /* eslint-disable max-lines -- historical logic, dismantling one after another */
 
 import { cloneDeep, flow, get as ObjectGet, set as ObjectSet } from 'lodash-es';
-import { I18n } from '@coze-arch/i18n';
-import { ArrayUtil } from '@coze-arch/bot-utils';
-import { type ColumnProps } from '@coze-arch/bot-semi/Table';
+import { I18n } from '@newcoze-arch/i18n';
+import { ArrayUtil } from '@newcoze-arch/bot-utils';
+import { type ColumnProps } from '@newcoze-arch/bot-semi/Table';
 import {
   UIIconButton,
   UISelect,
@@ -29,12 +29,12 @@ import {
   Switch,
   Space,
   Checkbox,
-} from '@coze-arch/bot-semi';
-import { IconAddChildOutlined, IconDeleteOutline } from '@coze-arch/bot-icons';
+} from '@newcoze-arch/bot-semi';
+import { IconAddChildOutlined, IconDeleteOutline } from '@newcoze-arch/bot-icons';
 import {
   type APIParameter,
   ParameterType,
-} from '@coze-arch/bot-api/plugin_develop';
+} from '@newcoze-arch/bot-api/plugin_develop';
 
 import {
   defaultNode,

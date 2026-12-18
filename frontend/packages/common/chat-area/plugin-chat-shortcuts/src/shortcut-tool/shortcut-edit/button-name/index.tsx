@@ -17,9 +17,9 @@
 import React, { type FC, useState } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
-import { useToolStore } from '@coze-agent-ide/tool';
-import { I18n } from '@coze-arch/i18n';
-import { type ShortcutFileInfo } from '@coze-arch/bot-api/playground_api';
+import { useToolStore } from '@newcoze-agent-ide/tool';
+import { I18n } from '@newcoze-arch/i18n';
+import { type ShortcutFileInfo } from '@newcoze-arch/bot-api/playground_api';
 
 import { FormInputWithMaxCount } from '../components';
 import { type ShortcutEditFormValues } from '../../types';

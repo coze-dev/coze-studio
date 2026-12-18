@@ -16,10 +16,10 @@
 
 import { type FC } from 'react';
 
-import { ToolItemActionCopy } from '@coze-agent-ide/tool';
-import { type WorkFlowItemType } from '@coze-studio/bot-detail-store';
-import { I18n } from '@coze-arch/i18n';
-import { WorkFlowItemCozeDesign } from '@coze-agent-ide/workflow-item';
+import { ToolItemActionCopy } from '@newcoze-agent-ide/tool';
+import { type WorkFlowItemType } from '@newcoze/bot-detail-store';
+import { I18n } from '@newcoze-arch/i18n';
+import { WorkFlowItemNewcozeDesign } from '@newcoze-agent-ide/workflow-item';
 
 export interface WorkflowCardProps {
   botId: string;
@@ -33,7 +33,7 @@ export const WorkflowCard: FC<WorkflowCardProps> = ({
   onRemove,
   isReadonly,
 }) => (
-  <WorkFlowItemCozeDesign
+  <WorkFlowItemNewcozeDesign
     list={[workflow]}
     removeWorkFlow={onRemove}
     isReadonly={isReadonly}

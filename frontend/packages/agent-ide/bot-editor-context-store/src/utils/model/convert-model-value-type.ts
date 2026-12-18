@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { ModelParamType } from '@coze-arch/bot-api/developer_api';
+import { ModelParamType } from '@newcoze-arch/bot-api/developer_api';
 
 import { primitiveExhaustiveCheck } from '../exhaustive-check';
 

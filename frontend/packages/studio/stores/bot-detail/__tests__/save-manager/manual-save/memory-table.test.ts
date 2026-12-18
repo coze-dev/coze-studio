@@ -15,7 +15,7 @@
  */
 
 import { describe, it, expect, vi, beforeEach } from 'vitest';
-import { ItemType } from '@coze-arch/bot-api/developer_api';
+import { ItemType } from '@newcoze-arch/bot-api/developer_api';
 
 import { useBotSkillStore } from '../../../src/store/bot-skill';
 import {

@@ -14,10 +14,10 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { useEffect, useMemo } from 'react';
 
-import { type InputVariable } from '@coze-workflow/base/types';
+import { type InputVariable } from '@newcoze-workflow/base/types';
 
 import {
   REF_VARIABLE_ID_PREFIX,

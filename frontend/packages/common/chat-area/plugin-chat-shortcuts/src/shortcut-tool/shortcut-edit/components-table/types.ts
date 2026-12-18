@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type shortcut_command } from '@coze-arch/bot-api/playground_api';
+import { type shortcut_command } from '@newcoze-arch/bot-api/playground_api';
 
 import { type UploadItemType } from '../../../utils/file-const';
 import { type FileValue } from '../../../components/short-cut-panel/widgets/types';

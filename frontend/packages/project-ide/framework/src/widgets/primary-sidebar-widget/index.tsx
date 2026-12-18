@@ -15,7 +15,7 @@
  */
 
 import { injectable, type interfaces } from 'inversify';
-import { SplitWidget, type URI } from '@coze-project-ide/client';
+import { SplitWidget, type URI } from '@newcoze-project-ide/client';
 
 import { type WidgetContext } from '@/context';
 

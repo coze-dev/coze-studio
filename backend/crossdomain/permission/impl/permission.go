@@ -19,9 +19,9 @@ package crosspermission
 import (
 	"context"
 
-	crosspermission "github.com/coze-dev/coze-studio/backend/crossdomain/permission"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/permission/model"
-	"github.com/coze-dev/coze-studio/backend/domain/permission"
+	crosspermission "github.com/newcoze/newcoze/backend/crossdomain/permission"
+	"github.com/newcoze/newcoze/backend/crossdomain/permission/model"
+	"github.com/newcoze/newcoze/backend/domain/permission"
 )
 
 type impl struct {

@@ -14,12 +14,12 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { type MutableRefObject, useEffect, useMemo } from 'react';
 
 import dayjs from 'dayjs';
 import { useMemoizedFn, useSize } from 'ahooks';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozEdit,
   IconCozMore,
@@ -35,7 +35,7 @@ import {
   Table,
   Tooltip,
 } from '@coze-arch/coze-design';
-import { type ConnectorMetaInfo } from '@coze-arch/bot-api/connector_api';
+import { type ConnectorMetaInfo } from '@newcoze-arch/bot-api/connector_api';
 import { NavLink } from 'react-router-dom';
 import {
   IllustrationNoContent,
@@ -149,7 +149,7 @@ const CustomPlatform = ({
 
   const columns: ColumnProps<ConnectorMetaInfo>[] = [
     {
-      title: I18n.t('coze_custom_publish_platform_6'),
+      title: I18n.t('newcoze_custom_publish_platform_6'),
       dataIndex: 'name',
       width: 160,
       render: (name, record) => (
@@ -157,13 +157,13 @@ const CustomPlatform = ({
       ),
     },
     {
-      title: I18n.t('coze_custom_publish_platform_7'),
+      title: I18n.t('newcoze_custom_publish_platform_7'),
       dataIndex: 'id',
       width: 120,
       render: idString => <IdWithCopy id={idString} doCopy={doCopy} />,
     },
     {
-      title: I18n.t('coze_custom_publish_platform_8'),
+      title: I18n.t('newcoze_custom_publish_platform_8'),
       dataIndex: 'public_type',
       width: 100,
       render: publicType => (
@@ -171,7 +171,7 @@ const CustomPlatform = ({
       ),
     },
     {
-      title: I18n.t('coze_custom_publish_platform_9'),
+      title: I18n.t('newcoze_custom_publish_platform_9'),
       dataIndex: 'oauth_config',
       width: 126,
       render: (oauth, record) => (
@@ -180,7 +180,7 @@ const CustomPlatform = ({
             status={oauth ? EStatus.CONF : EStatus.NOT_CONF}
             prefix={'config'}
           />
-          <Tooltip content={I18n.t('coze_custom_publish_platform_41')}>
+          <Tooltip content={I18n.t('newcoze_custom_publish_platform_41')}>
             <IconButton
               color="secondary"
               icon={<IconCozEdit className="text-base" />}
@@ -192,14 +192,14 @@ const CustomPlatform = ({
       ),
     },
     {
-      title: I18n.t('coze_custom_publish_platform_10'),
+      title: I18n.t('newcoze_custom_publish_platform_10'),
       dataIndex: 'create_time',
       width: 126,
       render: createTime =>
         `${dayjs(Number(createTime) * 1000).format('YYYY-MM-DD HH:mm')}`,
     },
     {
-      title: I18n.t('coze_custom_publish_platform_11'),
+      title: I18n.t('newcoze_custom_publish_platform_11'),
       align: 'right',
       width: 70,
       render: (_, record) => (
@@ -218,7 +218,7 @@ const CustomPlatform = ({
                 className="w-[112px] h-[32px] rounded-[4px] justify-start"
                 onClick={() => doSetUpdatePayload(record)}
               >
-                {I18n.t('coze_custom_publish_platform_37')}
+                {I18n.t('newcoze_custom_publish_platform_37')}
               </Dropdown.Item>
               <Dropdown.Item
                 className="w-[112px] h-[32px] rounded-[4px] justify-start"
@@ -232,7 +232,7 @@ const CustomPlatform = ({
                   })
                 }
               >
-                {I18n.t('coze_custom_publish_platform_38')}
+                {I18n.t('newcoze_custom_publish_platform_38')}
               </Dropdown.Item>
             </div>
           }
@@ -281,16 +281,16 @@ const CustomPlatform = ({
           iconPosition="left"
           size="default"
         >
-          {I18n.t('coze_custom_publish_platform_3')}
+          {I18n.t('newcoze_custom_publish_platform_3')}
         </IconButton>
         <p className="text-[14px] leading-[20px] text-[var(--coz-fg-primary)] mb-[24px]">
-          {I18n.t('coze_custom_publish_platform_4')}{' '}
+          {I18n.t('newcoze_custom_publish_platform_4')}{' '}
           <NavLink
             className="text-[var(--coz-fg-hglt)] hover:underline cursor-pointer"
             to={CUSTOM_PLAT_APPLY_PUBLIC_PLAT_FORM_LINK}
             target="_blank"
           >
-            {I18n.t('coze_custom_publish_platform_5')}
+            {I18n.t('newcoze_custom_publish_platform_5')}
           </NavLink>
         </p>
         <Spin spinning={loading}>

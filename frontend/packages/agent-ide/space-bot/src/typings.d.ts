@@ -14,5 +14,5 @@
  * limitations under the License.
  */
 
-/// <reference types='@coze-arch/bot-typings' />
+/// <reference types='@newcoze-arch/bot-typings' />
 /// <reference types='utility-types' />

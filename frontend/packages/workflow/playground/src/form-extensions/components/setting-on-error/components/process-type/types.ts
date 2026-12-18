@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type SettingOnErrorProcessType } from '@coze-workflow/nodes';
+import { type SettingOnErrorProcessType } from '@newcoze-workflow/nodes';
 
 export interface Option {
   tooltip: string;

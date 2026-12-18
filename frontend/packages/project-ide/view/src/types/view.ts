@@ -17,7 +17,7 @@
 import { type FallbackProps } from 'react-error-boundary';
 import type React from 'react';
 
-import { type URI } from '@coze-project-ide/core';
+import { type URI } from '@newcoze-project-ide/core';
 
 import { type WidgetFactory } from '../widget/widget-factory';
 import { type ReactWidget } from '../widget/react-widget';

@@ -16,18 +16,18 @@
 
 import { type BasicTarget } from 'ahooks/lib/utils/domTarget';
 import { useInfiniteScroll, useRequest } from 'ahooks';
-import { DataNamespace, dataReporter } from '@coze-data/reporter';
+import { DataNamespace, dataReporter } from '@newcoze-data/reporter';
 import {
   REPORT_EVENTS,
   REPORT_EVENTS as ReportEventNames,
-} from '@coze-arch/report-events';
-import { I18n } from '@coze-arch/i18n';
-import { CustomError } from '@coze-arch/bot-error';
+} from '@newcoze-arch/report-events';
+import { I18n } from '@newcoze-arch/i18n';
+import { CustomError } from '@newcoze-arch/bot-error';
 import {
   type CreateSliceRequest,
   type ListSliceRequest,
-} from '@coze-arch/bot-api/knowledge';
-import { KnowledgeApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/knowledge';
+import { KnowledgeApi } from '@newcoze-arch/bot-api';
 import { Toast } from '@coze-arch/coze-design';
 
 import { type ISliceInfo } from '@/types/slice';

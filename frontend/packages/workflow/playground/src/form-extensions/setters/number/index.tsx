@@ -17,7 +17,7 @@
 import { type FC } from 'react';
 
 import { type SetterComponentProps } from '@flowgram-adapter/free-layout-editor';
-import { useNodeTestId } from '@coze-workflow/base';
+import { useNodeTestId } from '@newcoze-workflow/base';
 import { InputNumber as InputNumberUI } from '@coze-arch/coze-design';
 
 type InputNumberProps = SetterComponentProps;

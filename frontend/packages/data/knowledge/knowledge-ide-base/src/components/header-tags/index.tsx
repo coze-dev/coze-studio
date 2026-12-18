@@ -16,9 +16,9 @@
 
 import { useMemo } from 'react';
 
-import { KnowledgeE2e } from '@coze-data/e2e';
-import { I18n } from '@coze-arch/i18n';
-import { formatBytes } from '@coze-arch/bot-utils';
+import { KnowledgeE2e } from '@newcoze-data/e2e';
+import { I18n } from '@newcoze-arch/i18n';
+import { formatBytes } from '@newcoze-arch/bot-utils';
 import {
   FormatType,
   type Dataset,
@@ -26,7 +26,7 @@ import {
   DocumentSource,
   DocumentStatus,
   StorageLocation,
-} from '@coze-arch/bot-api/knowledge';
+} from '@newcoze-arch/bot-api/knowledge';
 import { Space, Tag } from '@coze-arch/coze-design';
 
 import { type ProgressMap } from '@/types';

@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type BackgroundImageInfo } from '@coze-arch/bot-api/developer_api';
-import { DebounceTime, type HostedObserverConfig } from '@coze-studio/autosave';
+import { type BackgroundImageInfo } from '@newcoze-arch/bot-api/developer_api';
+import { DebounceTime, type HostedObserverConfig } from '@newcoze/autosave';
 
 import type { BotSkillStore } from '@/store/bot-skill';
 import { ItemTypeExtra } from '@/save-manager/types';

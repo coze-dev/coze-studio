@@ -16,19 +16,19 @@
 
 import { nanoid } from 'nanoid';
 import { keyBy, set, sortBy, cloneDeep } from 'lodash-es';
-import { variableUtils } from '@coze-workflow/variable';
+import { variableUtils } from '@newcoze-workflow/variable';
 import {
   ERROR_BODY_NAME,
   IS_SUCCESS_NAME,
   type ApiNodeDetailDTO,
-} from '@coze-workflow/nodes';
+} from '@newcoze-workflow/nodes';
 import {
   BatchMode,
   BlockInput,
   ViewVariableType,
   type InputValueVO,
   type ViewVariableTreeNode,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import { type ApiNodeDTODataWhenOnInit } from '../types';
 

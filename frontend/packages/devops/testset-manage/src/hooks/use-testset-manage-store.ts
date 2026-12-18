@@ -17,7 +17,7 @@
 import { useContext } from 'react';
 
 import { useStore } from 'zustand';
-import { CustomError } from '@coze-arch/bot-error';
+import { CustomError } from '@newcoze-arch/bot-error';
 
 import { type TestsetManageProps } from '../store';
 import { TestsetManageContext } from '../context';

@@ -24,20 +24,20 @@ import {
 
 import classNames from 'classnames';
 import { useRequest } from 'ahooks';
-import { userStoreService } from '@coze-studio/user-store';
+import { userStoreService } from '@newcoze/user-store';
 import {
   passportApi,
   usernameRegExpValidate,
-} from '@coze-foundation/account-adapter';
-import { UpdateUserAvatar } from '@coze-common/biz-components';
-import { REPORT_EVENTS, createReportEvent } from '@coze-arch/report-events';
-import { I18n } from '@coze-arch/i18n';
-import { refreshUserInfo } from '@coze-arch/foundation-sdk';
+} from '@newcoze-foundation/account-adapter';
+import { UpdateUserAvatar } from '@newcoze-common/biz-components';
+import { REPORT_EVENTS, createReportEvent } from '@newcoze-arch/report-events';
+import { I18n } from '@newcoze-arch/i18n';
+import { refreshUserInfo } from '@newcoze-arch/foundation-sdk';
 import { IconCozWarningCircleFillPalette } from '@coze-arch/coze-design/icons';
 import { Input, Toast, Select } from '@coze-arch/coze-design';
-import { Form, type Upload } from '@coze-arch/bot-semi';
-import { isApiError } from '@coze-arch/bot-http';
-import { DeveloperApi } from '@coze-arch/bot-api';
+import { Form, type Upload } from '@newcoze-arch/bot-semi';
+import { isApiError } from '@newcoze-arch/bot-http';
+import { DeveloperApi } from '@newcoze-arch/bot-api';
 
 import { UsernameInput } from './username-input';
 import { UserInfoField, type UserInfoFieldProps } from './user-info-field';
@@ -140,7 +140,7 @@ const getUserName = (userInfo?: DataItem.UserInfo | null): string =>
       ''
     : userInfo?.app_user_info.user_unique_name ?? '';
 
-// eslint-disable-next-line @coze-arch/max-line-per-function
+// eslint-disable-next-line @newcoze-arch/max-line-per-function
 export const UserInfoPanel = () => {
   const userInfo = userStoreService.useUserInfo();
 

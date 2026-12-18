@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type Dataset, StorageLocation } from '@coze-arch/idl/knowledge';
+import { type Dataset, StorageLocation } from '@newcoze-arch/idl/knowledge';
 
 export function getStorageStrategyEnabled(dataset?: Dataset) {
   return (

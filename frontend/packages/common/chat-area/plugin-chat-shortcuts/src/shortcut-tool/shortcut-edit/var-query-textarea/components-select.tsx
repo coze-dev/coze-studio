@@ -26,9 +26,9 @@ import {
 } from 'react';
 
 import classNames from 'classnames';
-import { I18n } from '@coze-arch/i18n';
-import { Popover, Typography } from '@coze-arch/bot-semi';
-import { type shortcut_command } from '@coze-arch/bot-api/playground_api';
+import { I18n } from '@newcoze-arch/i18n';
+import { Popover, Typography } from '@newcoze-arch/bot-semi';
+import { type shortcut_command } from '@newcoze-arch/bot-api/playground_api';
 
 import { InputTypeTag } from './var-list';
 import { componentTypeOptionMap } from './util';

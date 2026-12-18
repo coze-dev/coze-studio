@@ -28,8 +28,8 @@ import {
   ExpressionEditorEvent,
   ExpressionEditorRender,
   type ExpressionEditorTreeNode,
-} from '@coze-workflow/sdk';
-import { type PopoverProps } from '@coze-arch/bot-semi/Popover';
+} from '@newcoze-workflow/sdk';
+import { type PopoverProps } from '@newcoze-arch/bot-semi/Popover';
 
 import { VarExpressionEditorSuggestion } from './suggestion';
 import { VarExpressionEditorModel } from './model';

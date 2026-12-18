@@ -17,8 +17,8 @@
 import { type PropsWithChildren, type ReactNode } from 'react';
 
 import cs from 'classnames';
-import { type TabsProps } from '@coze-arch/bot-semi/Tabs';
-import { Tabs } from '@coze-arch/bot-semi';
+import { type TabsProps } from '@newcoze-arch/bot-semi/Tabs';
+import { Tabs } from '@newcoze-arch/bot-semi';
 
 import s from './index.module.less';
 

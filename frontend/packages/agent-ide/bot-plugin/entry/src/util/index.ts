@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type PluginApi } from '@coze-arch/bot-api/developer_api';
-import { type PluginInfoProps } from '@coze-studio/plugin-shared';
+import { type PluginApi } from '@newcoze-arch/bot-api/developer_api';
+import { type PluginInfoProps } from '@newcoze/plugin-shared';
 
 export const getPluginApiKey = (api: Pick<PluginApi, 'plugin_id' | 'name'>) =>
   (api.plugin_id ?? '0') + (api.name ?? '');

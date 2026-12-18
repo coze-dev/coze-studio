@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type GetUploadTokenResponse } from '@coze-arch/bot-api/market_interaction_api';
-import { DeveloperApi } from '@coze-arch/bot-api';
+import { type GetUploadTokenResponse } from '@newcoze-arch/bot-api/market_interaction_api';
+import { DeveloperApi } from '@newcoze-arch/bot-api';
 
 const TIMEOUT = 60000;
 

@@ -25,7 +25,7 @@ import {
   type ViewVariableTreeNode,
   ViewVariableType,
   type ViewVariableMeta,
-} from '@coze-workflow/base/types';
+} from '@newcoze-workflow/base/types';
 
 import { ExtendASTKind, type WorkflowVariableField } from '../types';
 import { type ExtendBaseType } from '../extend-ast/extend-base-type';

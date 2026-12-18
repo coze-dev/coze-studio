@@ -16,7 +16,7 @@
 
 import { vi } from 'vitest';
 
-vi.mock('@coze-arch/logger', () => ({
+vi.mock('@newcoze-arch/logger', () => ({
   useErrorHandler: vi.fn().mockReturnValue(vi.fn()),
   logger: {
     error: vi.fn(),
@@ -29,7 +29,7 @@ vi.mock('@coze-arch/logger', () => ({
   },
 }));
 
-vi.mock('@coze-studio/bot-plugin-store', () => ({
+vi.mock('@newcoze/bot-plugin-store', () => ({
   usePluginStore: vi.fn().mockReturnValue({
     pluginInfo: {
       plugin_id: 'plugin_id',
@@ -38,13 +38,13 @@ vi.mock('@coze-studio/bot-plugin-store', () => ({
   }),
 }));
 
-vi.mock('@coze-arch/i18n', () => ({
+vi.mock('@newcoze-arch/i18n', () => ({
   I18n: {
     t: (key, params = {}) => `Translated: ${key} ${JSON.stringify(params)}`,
   },
 }));
 
-vi.mock('@coze-arch/bot-tea', () => ({
+vi.mock('@newcoze-arch/bot-tea', () => ({
   sendTeaEvent: vi.fn(),
   EVENT_NAMES: {
     use_mockset_front: 'use_mockset_front',
@@ -58,7 +58,7 @@ vi.mock('@coze-arch/bot-tea', () => ({
   },
 }));
 
-vi.mock('@coze-arch/bot-hooks', () => ({
+vi.mock('@newcoze-arch/bot-hooks', () => ({
   SceneType: {
     BOT__VIEW__WORKFLOW: 'botViewWorkflow',
     /** View the workflow on the bot details page, or create a new workflow but not published, click Return */
@@ -83,7 +83,7 @@ vi.mock('@coze-arch/bot-hooks', () => ({
   }),
 }));
 
-vi.mock('@coze-arch/bot-studio-store', () => ({
+vi.mock('@newcoze-arch/bot-studio-store', () => ({
   useSpaceStore: {
     getState: vi.fn().mockReturnValue({
       getSpaceId: vi.fn().mockReturnValue('spaceId'),
@@ -91,14 +91,14 @@ vi.mock('@coze-arch/bot-studio-store', () => ({
   },
 }));
 
-vi.mock('@coze-arch/report-events', () => ({
+vi.mock('@newcoze-arch/report-events', () => ({
   REPORT_EVENTS: {
     pluginIdeInitTrace: 'pluginIdeInitTrace',
     pluginIdeInit: 'pluginIdeInit',
   },
 }));
 
-vi.mock('@coze-arch/bot-error', () => ({
+vi.mock('@newcoze-arch/bot-error', () => ({
   CustomError: vi.fn(),
 }));
 

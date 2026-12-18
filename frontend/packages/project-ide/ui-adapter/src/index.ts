@@ -19,7 +19,7 @@ export {
   IDEGlobalProvider,
   useIDEGlobalContext,
   useIDEGlobalStore,
-} from '@coze-project-ide/base-interface';
+} from '@newcoze-project-ide/base-interface';
 export {
   ModeTab,
   LeftContentButtons,

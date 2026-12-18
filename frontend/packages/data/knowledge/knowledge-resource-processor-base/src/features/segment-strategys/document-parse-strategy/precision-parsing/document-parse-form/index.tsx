@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type ParsingStrategy } from '@coze-arch/idl/knowledge';
-import { I18n } from '@coze-arch/i18n';
+import { type ParsingStrategy } from '@newcoze-arch/idl/knowledge';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozInfoCircle } from '@coze-arch/coze-design/icons';
 import {
   type BaseFormProps,

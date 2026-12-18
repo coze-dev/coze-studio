@@ -20,9 +20,9 @@ import {
   type WorkflowMode,
   type ProductDraftStatus,
   type SchemaType,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 import { type TableActionProps } from '@coze-arch/coze-design';
-import { type ResourceInfo } from '@coze-arch/bot-api/plugin_develop';
+import { type ResourceInfo } from '@newcoze-arch/bot-api/plugin_develop';
 export { type ResourceInfo };
 
 export interface WorkflowResourceActionProps {

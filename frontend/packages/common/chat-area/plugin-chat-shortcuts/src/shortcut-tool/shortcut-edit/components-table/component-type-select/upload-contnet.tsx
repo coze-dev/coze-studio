@@ -15,9 +15,9 @@
  */
 
 import cls from 'classnames';
-import { I18n } from '@coze-arch/i18n';
-import { Form } from '@coze-arch/bot-semi';
-import { InputType } from '@coze-arch/bot-api/playground_api';
+import { I18n } from '@newcoze-arch/i18n';
+import { Form } from '@newcoze-arch/bot-semi';
+import { InputType } from '@newcoze-arch/bot-api/playground_api';
 
 import { type UploadComponentTypeItem } from '../types';
 import { ACCEPT_UPLOAD_TYPES } from '../../../../utils/file-const';

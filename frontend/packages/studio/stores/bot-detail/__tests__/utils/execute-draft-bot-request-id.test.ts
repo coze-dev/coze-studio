@@ -15,12 +15,12 @@
  */
 
 import { describe, it, expect, vi } from 'vitest';
-import { globalVars } from '@coze-arch/web-context';
+import { globalVars } from '@newcoze-arch/web-context';
 
 import { getExecuteDraftBotRequestId } from '../../src/utils/execute-draft-bot-request-id';
 
 // Simulate globalVars
-vi.mock('@coze-arch/web-context', () => ({
+vi.mock('@newcoze-arch/web-context', () => ({
   globalVars: {
     LAST_EXECUTE_ID: 'mock-execute-id',
   },

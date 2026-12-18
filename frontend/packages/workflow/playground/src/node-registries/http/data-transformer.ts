@@ -18,7 +18,7 @@
 import { nanoid } from 'nanoid';
 import { get, isEmpty, set } from 'lodash-es';
 import { type NodeFormContext } from '@flowgram-adapter/free-layout-editor';
-import { variableUtils } from '@coze-workflow/variable';
+import { variableUtils } from '@newcoze-workflow/variable';
 import {
   type NodeDataDTO,
   ViewVariableType,
@@ -28,7 +28,7 @@ import {
   type ValueExpressionDTO,
   type InputTypeValueVO,
   type ValueExpression,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import { type HeaderAndParamsDataDTO } from './types';
 import {

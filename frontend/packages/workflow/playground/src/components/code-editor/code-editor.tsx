@@ -21,8 +21,8 @@ import { json } from '@coze-editor/editor/language-json';
 import { mixLanguages } from '@coze-editor/editor';
 import { EditorView } from '@codemirror/view';
 
-import { cozeLight } from './themes/coze-light';
-import { cozeDark } from './themes/coze-dark';
+import { newcozeLight } from './themes/newcoze-light';
+import { newcozeDark } from './themes/newcoze-dark';
 
 // Registration language
 languages.register('json', {
@@ -36,8 +36,8 @@ languages.register('json', {
 languages.register('shell', shell);
 
 // Register a topic
-themes.register('coze-light', cozeLight);
-themes.register('coze-dark', cozeDark);
+themes.register('newcoze-light', newcozeLight);
+themes.register('newcoze-dark', newcozeDark);
 
 const minHeightOption = (value?: string | number) =>
   EditorView.theme({

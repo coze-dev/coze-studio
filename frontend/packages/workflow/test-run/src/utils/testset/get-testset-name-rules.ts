@@ -14,13 +14,13 @@
  * limitations under the License.
  */
 
-import { logger } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
+import { logger } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   type ComponentSubject,
   type BizCtx,
-} from '@coze-arch/bot-api/debugger_api';
-import { debuggerApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/debugger_api';
+import { debuggerApi } from '@newcoze-arch/bot-api';
 
 interface GetTestsetNameRulesProps {
   /** bizCtx */
@@ -109,7 +109,7 @@ export function getTestsetNameRules({
             return;
           }
           cb(I18n.t('workflow_testset_name_duplicated'));
-          // eslint-disable-next-line @coze-arch/use-error-in-catch -- no catch
+          // eslint-disable-next-line @newcoze-arch/use-error-in-catch -- no catch
         } catch {
           cb();
         }

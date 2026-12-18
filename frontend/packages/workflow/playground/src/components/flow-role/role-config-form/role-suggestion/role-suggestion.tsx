@@ -16,14 +16,14 @@
 
 import { useMemo } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   Checkbox,
   TextArea,
   Typography,
   type CheckboxProps,
 } from '@coze-arch/coze-design';
-import { SuggestReplyInfoMode } from '@coze-arch/bot-api/workflow_api';
+import { SuggestReplyInfoMode } from '@newcoze-arch/bot-api/workflow_api';
 
 import css from './role-suggestion.module.less';
 

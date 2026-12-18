@@ -20,7 +20,7 @@ import { cloneDeep } from 'lodash-es';
 import {
   type APIParameter,
   ParameterType,
-} from '@coze-arch/bot-api/plugin_develop';
+} from '@newcoze-arch/bot-api/plugin_develop';
 
 import { deleteAllChildNode } from '../../utils';
 import {

@@ -19,7 +19,7 @@ import React, { useState } from 'react';
 import { type StoreApi, type UseBoundStore, create } from 'zustand';
 import { expect, describe, test } from 'vitest';
 import { fireEvent, render, screen } from '@testing-library/react';
-import { Button } from '@coze-arch/bot-semi';
+import { Button } from '@newcoze-arch/bot-semi';
 
 import { type ProgressItem, type UnitItem } from '../src/types/common';
 import {

@@ -16,8 +16,8 @@
 
 import { useMemo, useState } from 'react';
 
-import { Tooltip, UIButton, UIInput } from '@coze-arch/bot-semi';
-import { IconDeleteOutline, IconToastError } from '@coze-arch/bot-icons';
+import { Tooltip, UIButton, UIInput } from '@newcoze-arch/bot-semi';
+import { IconDeleteOutline, IconToastError } from '@newcoze-arch/bot-icons';
 
 import { type ValidatorProps } from '../types';
 

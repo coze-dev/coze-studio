@@ -25,7 +25,7 @@ import {
   LayoutPanelType,
   withLazyLoad,
   type WidgetRegistry,
-} from '@coze-project-ide/framework';
+} from '@newcoze-project-ide/framework';
 
 export const KnowledgeWidgetRegistry: WidgetRegistry = {
   match: /\/knowledge\/.*/,

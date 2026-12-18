@@ -302,12 +302,12 @@ export interface AgentInstanceInfo {
   update_time?: Int64;
 }
 
-export interface AgentTriggerCozeAPIData {
+export interface AgentTriggerNewcozeAPIData {
   content?: string;
 }
 
-export interface AgentTriggerCozeAPIRequest {
-  /** 场景，用以获取对应的coze token */
+export interface AgentTriggerNewcozeAPIRequest {
+  /** 场景，用以获取对应的newcoze token */
   scene: string;
   /** 类型，需要调用哪个流式的api  // 目前只支持 workflow */
   api_type: AgentTriggerAPIType;
@@ -318,13 +318,13 @@ export interface AgentTriggerCozeAPIRequest {
   Base?: base.Base;
 }
 
-export interface AgentTriggerCozeAPIResponse {
-  data?: AgentTriggerCozeAPIData;
+export interface AgentTriggerNewcozeAPIResponse {
+  data?: AgentTriggerNewcozeAPIData;
   BaseResp?: base.BaseResp;
 }
 
 export interface AgentTriggerOpenAPIStreamRequest {
-  /** 场景，用以获取对应的coze token */
+  /** 场景，用以获取对应的newcoze token */
   scene: string;
   /** 类型，需要调用哪个流式的api */
   api_type: AgentTriggerAPIType;
@@ -353,8 +353,8 @@ export interface AgentUploadFileData {
   uri?: string;
   /** 缩略图 URI */
   thumbnail_uri?: string;
-  /** 上传到 Coze 侧的 URI */
-  coze_uri?: string;
+  /** 上传到 Newcoze 侧的 URI */
+  newcoze_uri?: string;
   tiny_uri?: string;
 }
 

@@ -30,25 +30,25 @@ import {
 import { useShallow } from 'zustand/react/shallow';
 import { isBoolean } from 'lodash-es';
 import classNames from 'classnames';
-import { usePageRuntimeStore } from '@coze-studio/bot-detail-store/page-runtime';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
-import { useBotDetailIsReadonly } from '@coze-studio/bot-detail-store';
+import { usePageRuntimeStore } from '@newcoze/bot-detail-store/page-runtime';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
+import { useBotDetailIsReadonly } from '@newcoze/bot-detail-store';
 import { Collapsible } from '@coze-arch/coze-design';
 import {
   type OpenBlockEvent,
   handleEvent,
   removeEvent,
   skillKeyToApiStatusKeyTransformer,
-} from '@coze-arch/bot-utils';
-import { BotPageFromEnum } from '@coze-arch/bot-typings/common';
-import { Image } from '@coze-arch/bot-semi';
+} from '@newcoze-arch/bot-utils';
+import { BotPageFromEnum } from '@newcoze-arch/bot-typings/common';
+import { Image } from '@newcoze-arch/bot-semi';
 import {
   IconInfo,
   IconChevronRight,
   IconChevronDown,
-} from '@coze-arch/bot-icons';
-import { useLayoutContext } from '@coze-arch/bot-hooks';
-import { TabStatus } from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-icons';
+import { useLayoutContext } from '@newcoze-arch/bot-hooks';
+import { TabStatus } from '@newcoze-arch/bot-api/developer_api';
 
 import { ToolTooltip } from '../tool-tooltip';
 import { ToolPopover } from '../tool-popover';
@@ -91,7 +91,7 @@ interface ToolContentRef {
   setOpen?: (isOpen: boolean) => void;
 }
 
-/* eslint @coze-arch/max-line-per-function: ["error", {"max": 250}] */
+/* eslint @newcoze-arch/max-line-per-function: ["error", {"max": 250}] */
 export const ToolContentBlock: React.FC<
   PropsWithChildren<ToolContentBlockProps>
 > = ({

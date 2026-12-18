@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type Scene } from '@coze-common/chat-area';
+import { type Scene } from '@newcoze-common/chat-area';
 
 export interface PluginBizContext {
   botId: string;

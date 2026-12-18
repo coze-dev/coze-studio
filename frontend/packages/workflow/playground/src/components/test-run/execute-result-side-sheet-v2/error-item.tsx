@@ -24,8 +24,8 @@ import {
   WorkflowNodeData,
   type CommonNodeData,
   type NodeData,
-} from '@coze-workflow/nodes';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/nodes';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozInfoCircle } from '@coze-arch/coze-design/icons';
 import {
   Tag,

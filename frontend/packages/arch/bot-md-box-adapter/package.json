@@ -1,7 +1,7 @@
 {
-  "name": "@coze-arch/bot-md-box-adapter",
+  "name": "@newcoze-arch/bot-md-box-adapter",
   "version": "0.0.1",
-  "description": "md-box for coze",
+  "description": "md-box for newcoze",
   "license": "Apache-2.0",
   "author": "gaoyuanhan.duty@bytedance.com",
   "maintainers": [
@@ -50,11 +50,11 @@
     "@bytedance/calypso": "0.1.0-beta.8"
   },
   "devDependencies": {
-    "@coze-arch/bot-typings": "workspace:*",
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/stylelint-config": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
-    "@coze-arch/vitest-config": "workspace:*",
+    "@newcoze-arch/bot-typings": "workspace:*",
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/stylelint-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/vitest-config": "workspace:*",
     "@testing-library/jest-dom": "^6.10.0",
     "@testing-library/react": "^14.3.1",
     "@testing-library/react-hooks": "^8.0.1",

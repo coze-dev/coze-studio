@@ -1,4 +1,4 @@
-# @coze-studio/open-auth
+# @newcoze/open-auth
 
 
 ## Features

@@ -19,7 +19,7 @@ package middleware
 import (
 	"context"
 
-	"github.com/coze-dev/coze-studio/backend/pkg/ctxcache"
+	"github.com/newcoze/newcoze/backend/pkg/ctxcache"
 
 	"github.com/cloudwego/hertz/pkg/app"
 )

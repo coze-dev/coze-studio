@@ -24,12 +24,12 @@ import (
 
 	"gorm.io/gorm"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/admin/config"
-	"github.com/coze-dev/coze-studio/backend/pkg/envkey"
-	"github.com/coze-dev/coze-studio/backend/pkg/kvstore"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/conv"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ternary"
-	"github.com/coze-dev/coze-studio/backend/types/consts"
+	"github.com/newcoze/newcoze/backend/api/model/admin/config"
+	"github.com/newcoze/newcoze/backend/pkg/envkey"
+	"github.com/newcoze/newcoze/backend/pkg/kvstore"
+	"github.com/newcoze/newcoze/backend/pkg/lang/conv"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ternary"
+	"github.com/newcoze/newcoze/backend/types/consts"
 )
 
 const (
@@ -78,9 +78,9 @@ func getBasicConfigurationFromOldConfig() *config.BasicConfiguration {
 		DisableUserRegistration: disableUserRegistration,
 		AllowRegistrationEmail:  os.Getenv(consts.DisableUserRegistration),
 		PluginConfiguration: &config.PluginConfiguration{
-			CozeSaasPluginEnabled: envkey.GetBoolD("COZE_SAAS_PLUGIN_ENABLED", false),
-			CozeAPIToken:          envkey.GetString("COZE_SAAS_API_KEY"),
-			CozeSaasAPIBaseURL:    envkey.GetStringD("COZE_SAAS_API_BASE_URL", "https://api.coze.cn"),
+			NewcozeSaasPluginEnabled: envkey.GetBoolD("NEWCOZE_SAAS_PLUGIN_ENABLED", false),
+			NewcozeAPIToken:          envkey.GetString("NEWCOZE_SAAS_API_KEY"),
+			NewcozeSaasAPIBaseURL:    envkey.GetStringD("NEWCOZE_SAAS_API_BASE_URL", "https://api.newcoze.com"),
 		},
 		CodeRunnerType: codeRunnerType,
 		ServerHost:     os.Getenv(ServerHost),

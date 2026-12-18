@@ -20,8 +20,8 @@ import {
   type FormMetaV2,
   type FlowNodeEntity,
 } from '@flowgram-adapter/free-layout-editor';
-import { WorkflowNodeData } from '@coze-workflow/nodes';
-import { type StandardNodeType } from '@coze-workflow/base';
+import { WorkflowNodeData } from '@newcoze-workflow/nodes';
+import { type StandardNodeType } from '@newcoze-workflow/base';
 
 import { createProvideNodeBatchVariables } from '@/nodes-v2/materials/provide-node-batch-variable';
 import { nodeMetaValidate } from '@/nodes-v2/materials/node-meta-validate';

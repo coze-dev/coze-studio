@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-import { TOOL_KEY_TO_API_STATUS_KEY_MAP } from '@coze-agent-ide/tool-config';
-import { usePageRuntimeStore } from '@coze-studio/bot-detail-store/page-runtime';
-import { TabStatus } from '@coze-arch/bot-api/developer_api';
+import { TOOL_KEY_TO_API_STATUS_KEY_MAP } from '@newcoze-agent-ide/tool-config';
+import { usePageRuntimeStore } from '@newcoze/bot-detail-store/page-runtime';
+import { TabStatus } from '@newcoze-arch/bot-api/developer_api';
 
 import { useAbilityConfig } from '../../builtin/use-ability-config';
 import { isToolKey } from '../../../utils/is-tool-key';

@@ -21,8 +21,8 @@ import {
   DataSourceType,
   WorkflowModalContext,
   type WorkflowModalContextValue,
-} from '@coze-workflow/components';
-import { WorkflowMode } from '@coze-arch/idl/developer_api';
+} from '@newcoze-workflow/components';
+import { WorkflowMode } from '@newcoze-arch/idl/developer_api';
 
 import { useTemplateService } from '@/hooks/use-template-service';
 import { useGlobalState } from '@/hooks';

@@ -20,11 +20,11 @@ import { type ClipboardEvent } from 'react';
 import { isObject } from 'lodash-es';
 import {
   getUploader,
-  type CozeUploader,
+  type NewcozeUploader,
   type EventPayloadMaps,
-} from '@coze-studio/uploader-adapter';
-import { DEFAULT_MAX_FILE_SIZE } from '@coze-common/chat-uikit-shared';
-import { SUCCESS_FILE_ICON_MAP } from '@coze-common/chat-uikit';
+} from '@newcoze/uploader-adapter';
+import { DEFAULT_MAX_FILE_SIZE } from '@newcoze-common/chat-uikit-shared';
+import { SUCCESS_FILE_ICON_MAP } from '@newcoze-common/chat-uikit';
 import {
   type TFileTypeConfig,
   ContentType,
@@ -37,17 +37,17 @@ import {
   type FileMixItem,
   type NormalizedMessagePropsPayload,
   type MessageMentionListFields,
-} from '@coze-common/chat-core';
-import { FILE_TYPE_CONFIG, FileTypeEnum } from '@coze-common/chat-core';
-import { safeAsyncThrow } from '@coze-common/chat-area-utils';
-import { type GetUploadAuthTokenData } from '@coze-arch/bot-api/developer_api';
-import { DeveloperApi } from '@coze-arch/bot-api';
+} from '@newcoze-common/chat-core';
+import { FILE_TYPE_CONFIG, FileTypeEnum } from '@newcoze-common/chat-core';
+import { safeAsyncThrow } from '@newcoze-common/chat-area-utils';
+import { type GetUploadAuthTokenData } from '@newcoze-arch/bot-api/developer_api';
+import { DeveloperApi } from '@newcoze-arch/bot-api';
 
 import { FileType, type FileData, type ImageFileData } from '../store/types';
 import { getReportError } from '../report-events';
 import { UPLOAD_FILE_TIMEOUT } from '../constants/file';
 
-type UploaderInstance = CozeUploader;
+type UploaderInstance = NewcozeUploader;
 const removeAllListeners = (instance: UploaderInstance) => {
   instance.removeAllListeners('stream-progress');
   instance.removeAllListeners('complete');

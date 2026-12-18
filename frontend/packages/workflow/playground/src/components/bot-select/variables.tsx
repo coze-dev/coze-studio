@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type Variable } from '@coze-arch/bot-api/playground_api';
+import { type Variable } from '@newcoze-arch/bot-api/playground_api';
 
 import { TagList } from '../tag-list';
 

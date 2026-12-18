@@ -16,7 +16,7 @@
 
 import { useMemo, useRef } from 'react';
 
-import { type SceneConfig } from '@coze-common/chat-core';
+import { type SceneConfig } from '@newcoze-common/chat-core';
 
 import { OpenApiSource } from '@/types/open';
 import { useChatAppProps } from '@/components/studio-open-chat/store';

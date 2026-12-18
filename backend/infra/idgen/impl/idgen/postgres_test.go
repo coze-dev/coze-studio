@@ -26,7 +26,7 @@ import (
 
 	"gorm.io/gorm"
 
-	ormpostgres "github.com/coze-dev/coze-studio/backend/infra/orm/impl/postgres"
+	ormpostgres "github.com/newcoze/newcoze/backend/infra/orm/impl/postgres"
 )
 
 func openIDGenTestDB(t *testing.T) *gorm.DB {

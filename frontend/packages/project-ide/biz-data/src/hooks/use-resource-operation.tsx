@@ -17,8 +17,8 @@
 import {
   type BizResourceType,
   useResourceCopyDispatch,
-} from '@coze-project-ide/biz-components';
-import { type resource_resource_common } from '@coze-arch/bot-api/plugin_develop';
+} from '@newcoze-project-ide/biz-components';
+import { type resource_resource_common } from '@newcoze-arch/bot-api/plugin_develop';
 
 export interface ResourceOperationProps {
   projectId: string;

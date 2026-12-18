@@ -37,7 +37,7 @@ type Files struct {
 	Source        int32          `gorm:"column:source;not null;comment:source：1 from API," json:"source"`                                       // source：1 from API,
 	CreatorID     string         `gorm:"column:creator_id;not null;comment:creator id" json:"creator_id"`                                       // creator id
 	ContentType   string         `gorm:"column:content_type;not null;comment:content type" json:"content_type"`                                 // content type
-	CozeAccountID int64          `gorm:"column:coze_account_id;not null;comment:coze account id" json:"coze_account_id"`                        // coze account id
+	NewcozeAccountID int64          `gorm:"column:newcoze_account_id;not null;comment:newcoze account id" json:"newcoze_account_id"`                        // newcoze account id
 	CreatedAt     int64          `gorm:"column:created_at;not null;autoCreateTime:milli;comment:Create Time in Milliseconds" json:"created_at"` // Create Time in Milliseconds
 	UpdatedAt     int64          `gorm:"column:updated_at;not null;autoUpdateTime:milli;comment:Update Time in Milliseconds" json:"updated_at"` // Update Time in Milliseconds
 	DeletedAt     gorm.DeletedAt `gorm:"column:deleted_at;comment:Delete Time" json:"deleted_at"`                                               // Delete Time

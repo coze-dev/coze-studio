@@ -16,8 +16,8 @@
 
 import { type FC, useState } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
-import { InputComponentType } from '@coze-arch/bot-api/connector_api';
+import { I18n } from '@newcoze-arch/i18n';
+import { InputComponentType } from '@newcoze-arch/bot-api/connector_api';
 
 import { type InputConfigFe } from '../types';
 import {

@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type TabDisplayItems, TabStatus } from '@coze-arch/idl/developer_api';
-import { SpaceApi } from '@coze-arch/bot-space-api';
+import { type TabDisplayItems, TabStatus } from '@newcoze-arch/idl/developer_api';
+import { SpaceApi } from '@newcoze-arch/bot-space-api';
 
 import { getDefaultPageRuntimeStore } from '../../src/store/page-runtime/store';
 import { DEFAULT_BOT_SKILL_BLOCK_COLLAPSIBLE_STATE } from '../../src/store/page-runtime/defaults';

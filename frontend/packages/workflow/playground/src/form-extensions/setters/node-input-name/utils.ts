@@ -20,12 +20,12 @@ import type { WorkflowNodeEntity } from '@flowgram-adapter/free-layout-editor';
 import type {
   RefExpression,
   WorkflowVariableFacadeService,
-} from '@coze-workflow/variable';
+} from '@newcoze-workflow/variable';
 import {
   type InputValueVO,
   StandardNodeType,
   WorkflowNode,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import type { NodeInputNameFormat } from './type';
 

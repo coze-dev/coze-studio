@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { UnitType } from '@coze-data/knowledge-resource-processor-core';
-import { I18n } from '@coze-arch/i18n';
+import { UnitType } from '@newcoze-data/knowledge-resource-processor-core';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozDicumentOnline,
   IconCozDocument,
@@ -26,7 +26,7 @@ import {
   IconCozPlug,
   IconCozWechatFill,
 } from '@coze-arch/coze-design/icons';
-import { FormatType, type DocumentSource } from '@coze-arch/bot-api/knowledge';
+import { FormatType, type DocumentSource } from '@newcoze-arch/bot-api/knowledge';
 
 export function isNoMore(data, pageSize) {
   return Boolean(

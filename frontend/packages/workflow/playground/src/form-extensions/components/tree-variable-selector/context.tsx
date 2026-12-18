@@ -16,8 +16,8 @@
 
 import { createContext, useContext } from 'react';
 
-import { type ViewVariableMeta } from '@coze-workflow/variable';
-import { type TreeNodeData } from '@coze-arch/bot-semi/Tree';
+import { type ViewVariableMeta } from '@newcoze-workflow/variable';
+import { type TreeNodeData } from '@newcoze-arch/bot-semi/Tree';
 
 interface TreeVariableSelectorContext {
   value?: string[];

@@ -15,23 +15,23 @@
  */
 
 import { type Mock } from 'vitest';
-import { I18n } from '@coze-arch/i18n';
-import { Toast } from '@coze-arch/bot-semi';
-import { PlaygroundApi } from '@coze-arch/bot-api';
+import { I18n } from '@newcoze-arch/i18n';
+import { Toast } from '@newcoze-arch/bot-semi';
+import { PlaygroundApi } from '@newcoze-arch/bot-api';
 
 import { getImageUrl } from '@/component/onboarding-message/onboarding-editor/method/get-image-url';
 
-vi.mock('@coze-arch/bot-api', () => ({
+vi.mock('@newcoze-arch/bot-api', () => ({
   PlaygroundApi: {
     GetImagexShortUrl: vi.fn(),
   },
 }));
-vi.mock('@coze-arch/bot-semi', () => ({
+vi.mock('@newcoze-arch/bot-semi', () => ({
   Toast: {
     error: vi.fn(),
   },
 }));
-vi.mock('@coze-arch/i18n');
+vi.mock('@newcoze-arch/i18n');
 
 describe('getImageUrl', () => {
   beforeEach(() => {

@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type WorkFlowItemType } from '@coze-studio/bot-detail-store';
-import { type PluginApi, ToolType } from '@coze-arch/bot-api/playground_api';
+import { type WorkFlowItemType } from '@newcoze/bot-detail-store';
+import { type PluginApi, ToolType } from '@newcoze-arch/bot-api/playground_api';
 
 import {
   initToolInfoByToolApi,

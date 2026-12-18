@@ -19,8 +19,8 @@ import {
   EXPECT_CONTEXT_WIDTH_MOBILE,
   EXPECT_CONTEXT_WIDTH_PC,
   MD_BOX_INNER_PADDING,
-} from '@coze-common/chat-uikit';
-import { Layout } from '@coze-common/chat-uikit-shared';
+} from '@newcoze-common/chat-uikit';
+import { Layout } from '@newcoze-common/chat-uikit-shared';
 
 import { useScrollViewSize } from '../../context/scroll-view-size';
 import { usePreference } from '../../context/preference';

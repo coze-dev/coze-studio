@@ -20,7 +20,7 @@ import {
   SuggestReplyInfoMode,
   InputMode,
   type ChatFlowRole,
-} from '@coze-arch/bot-api/workflow_api';
+} from '@newcoze-arch/bot-api/workflow_api';
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export const formValue2Data = (values: any) => {

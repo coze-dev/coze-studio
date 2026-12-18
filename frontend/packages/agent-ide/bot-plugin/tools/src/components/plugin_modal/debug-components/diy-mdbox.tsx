@@ -16,10 +16,10 @@
 
 import copy from 'copy-to-clipboard';
 import classNames from 'classnames';
-import { I18n } from '@coze-arch/i18n';
-import { Space, Toast } from '@coze-arch/bot-semi';
-import { MdBoxLazy } from '@coze-arch/bot-md-box-adapter/lazy';
-import { IconCopy } from '@coze-arch/bot-icons';
+import { I18n } from '@newcoze-arch/i18n';
+import { Space, Toast } from '@newcoze-arch/bot-semi';
+import { MdBoxLazy } from '@newcoze-arch/bot-md-box-adapter/lazy';
+import { IconCopy } from '@newcoze-arch/bot-icons';
 
 import s from './index.module.less';
 export enum HeadingType {

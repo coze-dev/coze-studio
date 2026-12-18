@@ -16,7 +16,7 @@
 
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { renderHook } from '@testing-library/react-hooks';
-import { SpaceRoleType } from '@coze-arch/idl/developer_api';
+import { SpaceRoleType } from '@newcoze-arch/idl/developer_api';
 
 import { useSpaceAuthStore } from '../../src/space/store';
 
@@ -27,7 +27,7 @@ vi.mock('zustand/react/shallow', () => ({
 
 // Simulation foundation-sdk
 const mockUseSpace = vi.fn();
-vi.mock('@coze-arch/foundation-sdk', () => ({
+vi.mock('@newcoze-arch/foundation-sdk', () => ({
   useSpace: (...args) => mockUseSpace(...args),
 }));
 

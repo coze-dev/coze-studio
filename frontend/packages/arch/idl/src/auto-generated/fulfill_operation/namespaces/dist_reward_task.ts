@@ -43,12 +43,12 @@ export enum DistRewardType {
   /** 需传递 AddMessageCreditsRewardStruct 结构体 */
   MessageCredits = 1,
   /** 暂时不支持，后续迁移过来 */
-  CozeToken = 2,
+  NewcozeToken = 2,
   /** 退款申请，复用审批任务 */
   Refund = 3,
 }
 
-export interface AddCozeTokenStruct {
+export interface AddNewcozeTokenStruct {
   amount: Int64;
 }
 
@@ -189,8 +189,8 @@ export interface RefundStruct {
 export interface RewardDetail {
   /** DistRewardType 为 MessageCredits 需要传该结构体 */
   add_message_credits_reward_struct?: AddMessageCreditsRewardStruct;
-  /** DistRewardType 为 CozeToken 需要传该结构体 */
-  add_coze_token_struct?: AddCozeTokenStruct;
+  /** DistRewardType 为 NewcozeToken 需要传该结构体 */
+  add_newcoze_token_struct?: AddNewcozeTokenStruct;
   RefundStruct?: RefundStruct;
 }
 /* eslint-enable */

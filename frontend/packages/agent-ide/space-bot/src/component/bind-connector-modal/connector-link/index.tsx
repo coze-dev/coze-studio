@@ -16,8 +16,8 @@
 
 import ReactMarkdown from 'react-markdown';
 
-import { Space, Typography } from '@coze-arch/bot-semi';
-import { type CopyLinkAreaInfo } from '@coze-arch/bot-api/developer_api';
+import { Space, Typography } from '@newcoze-arch/bot-semi';
+import { type CopyLinkAreaInfo } from '@newcoze-arch/bot-api/developer_api';
 
 import { type TFormData } from '../types';
 

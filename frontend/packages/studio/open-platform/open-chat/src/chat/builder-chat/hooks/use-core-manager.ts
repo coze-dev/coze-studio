@@ -19,7 +19,7 @@ import { useMemo, useRef } from 'react';
 import {
   RequestScene,
   type RequestManagerOptions,
-} from '@coze-common/chat-core';
+} from '@newcoze-common/chat-core';
 
 import { openApiHostByRegionWithToken } from '@/util/env';
 

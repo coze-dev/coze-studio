@@ -17,7 +17,7 @@
 import React, { useEffect, useState } from 'react';
 
 import { Spin } from '@coze-arch/coze-design';
-import { useIDEService } from '@coze-project-ide/framework';
+import { useIDEService } from '@newcoze-project-ide/framework';
 
 import { AppContribution } from '../../plugins/create-app-plugin/app-contribution';
 

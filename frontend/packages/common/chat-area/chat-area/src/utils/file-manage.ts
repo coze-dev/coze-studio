@@ -15,7 +15,7 @@
  */
 
 import EventEmitter from 'eventemitter3';
-import { type UploadPluginInterface } from '@coze-common/chat-core';
+import { type UploadPluginInterface } from '@newcoze-common/chat-core';
 
 import { type EventPayloadMap } from '../service/upload-plugin';
 

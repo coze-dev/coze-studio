@@ -17,7 +17,7 @@
 import { shallow } from 'zustand/vanilla/shallow';
 import { devtools, subscribeWithSelector } from 'zustand/middleware';
 import { create } from 'zustand';
-import { type Model } from '@coze-arch/bot-api/developer_api';
+import { type Model } from '@newcoze-arch/bot-api/developer_api';
 
 import { getModelById } from '../utils/model/get-model-by-id';
 import { type ModelPresetValues } from './type';

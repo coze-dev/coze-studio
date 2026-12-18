@@ -15,13 +15,13 @@
  */
 
 import { useMemoizedFn } from 'ahooks';
-import { type ProjectApi } from '@coze-workflow/playground';
+import { type ProjectApi } from '@newcoze-workflow/playground';
 import {
   useSendMessageEvent,
   useIDENavigate,
   useCurrentWidgetContext,
   useIDEGlobalContext,
-} from '@coze-project-ide/framework';
+} from '@newcoze-project-ide/framework';
 
 /**
  * The ability to inject project APIs into workflow.

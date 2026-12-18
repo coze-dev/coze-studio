@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type Model } from '@coze-arch/bot-api/developer_api';
+import { type Model } from '@newcoze-arch/bot-api/developer_api';
 
 import { type ModelPresetValues } from '../type';
 import { convertModelValueType } from '../../utils/model/convert-model-value-type';

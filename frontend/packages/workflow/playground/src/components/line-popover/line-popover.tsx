@@ -17,7 +17,7 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 
 import classNames from 'classnames';
-import { Popover } from '@coze-arch/bot-semi';
+import { Popover } from '@newcoze-arch/bot-semi';
 import { type IPoint } from '@flowgram-adapter/common';
 
 import { LineErrorTip } from './line-error-tip';

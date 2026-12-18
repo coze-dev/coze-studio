@@ -54,7 +54,7 @@ const (
 	HostKeyInCtx          = "HOST_KEY_IN_CTX"
 	RequestSchemeKeyInCtx = "REQUEST_SCHEME_IN_CTX"
 
-	MQTypeKey                = "COZE_MQ_TYPE"
+	MQTypeKey                = "NEWCOZE_MQ_TYPE"
 	MQServer                 = "MQ_NAME_SERVER"
 	RMQSecretKey             = "RMQ_SECRET_KEY"
 	RMQAccessKey             = "RMQ_ACCESS_KEY"
@@ -66,14 +66,14 @@ const (
 	NATSPassword             = "NATS_PASSWORD"
 	NATSToken                = "NATS_TOKEN"
 	NATSUseJetStream         = "NATS_USE_JETSTREAM"
-	RMQTopicApp              = "opencoze_search_app"
-	RMQTopicResource         = "opencoze_search_resource"
-	RMQTopicKnowledge        = "opencoze_knowledge"
+	RMQTopicApp              = "newcoze_search_app"
+	RMQTopicResource         = "newcoze_search_resource"
+	RMQTopicKnowledge        = "newcoze_knowledge"
 	RMQConsumeGroupResource  = "cg_search_resource"
 	RMQConsumeGroupApp       = "cg_search_app"
 	RMQConsumeGroupKnowledge = "cg_knowledge"
 
-	CozeConnectorID   = int64(10000010)
+	NewcozeConnectorID   = int64(10000010)
 	WebSDKConnectorID = int64(999)
 	APIConnectorID    = int64(1024)
 

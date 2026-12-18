@@ -94,7 +94,7 @@ export interface GetFeatureConfigBySpaceIDReq {
 }
 
 export interface GetFeatureConfigBySpaceIDResp {
-  cozeBot?: space.CozeBotFeatureConfig;
+  newcozeBot?: space.NewcozeBotFeatureConfig;
   featureSwitchMap?: Record<string, boolean>;
   IsRelatedToDoubao?: boolean;
   /** 功能黑名单，该列表代表这些功能要被隐藏 */

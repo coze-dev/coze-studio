@@ -14,4 +14,4 @@
  * limitations under the License.
  */
 
-export const PROMPT_EDITOR_KIT_BIZ_KEY = 'coze-prompt-editor';
+export const PROMPT_EDITOR_KIT_BIZ_KEY = 'newcoze-prompt-editor';

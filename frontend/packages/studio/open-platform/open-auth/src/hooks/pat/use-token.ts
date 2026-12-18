@@ -17,8 +17,8 @@
 import { useEffect, useState } from 'react';
 
 import { useMemoizedFn, useRequest } from 'ahooks';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { reporter } from '@coze-arch/logger';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { reporter } from '@newcoze-arch/logger';
 import {
   type PersonalAccessToken,
   type CreatePersonalAccessTokenAndPermissionRequest,
@@ -26,8 +26,8 @@ import {
   type CreatePersonalAccessTokenAndPermissionResponseData,
   type GetPersonalAccessTokenAndPermissionResponseData,
   type ListPersonalAccessTokensResponse2,
-} from '@coze-arch/bot-api/pat_permission_api';
-import { patPermissionApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/pat_permission_api';
+import { patPermissionApi } from '@newcoze-arch/bot-api';
 
 export type FetchCustomPatList =
   () => Promise<ListPersonalAccessTokensResponse2>;

@@ -1,6 +1,6 @@
-# @coze-arch/stylelint-config
+# @newcoze-arch/stylelint-config
 
-A comprehensive and opinionated stylelint configuration package designed for Coze's frontend projects. This package provides a standardized set of CSS/Less linting rules that enforce consistent code style, maintainability, and best practices across the codebase.
+A comprehensive and opinionated stylelint configuration package designed for Newcoze's frontend projects. This package provides a standardized set of CSS/Less linting rules that enforce consistent code style, maintainability, and best practices across the codebase.
 
 ## Features
 
@@ -22,7 +22,7 @@ Add the package to your project:
 # In your project's package.json
 {
   "devDependencies": {
-    "@coze-arch/stylelint-config": "workspace:*"
+    "@newcoze-arch/stylelint-config": "workspace:*"
   }
 }
 ```
@@ -38,7 +38,7 @@ rush update
 Create a `.stylelintrc.js` file in your project root:
 
 ```javascript
-const { defineConfig } = require('@coze-arch/stylelint-config');
+const { defineConfig } = require('@newcoze-arch/stylelint-config');
 
 module.exports = defineConfig({
   extends: [],
@@ -52,7 +52,7 @@ Or use the configuration directly:
 
 ```javascript
 module.exports = {
-  extends: ['@coze-arch/stylelint-config']
+  extends: ['@newcoze-arch/stylelint-config']
 };
 ```
 
@@ -71,7 +71,7 @@ The main configuration function that extends the base stylelint configuration.
 **Example:**
 
 ```javascript
-const { defineConfig } = require('@coze-arch/stylelint-config');
+const { defineConfig } = require('@newcoze-arch/stylelint-config');
 
 module.exports = defineConfig({
   extends: ['stylelint-config-recommended-scss'],

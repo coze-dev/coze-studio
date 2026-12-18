@@ -16,9 +16,9 @@
 
 import { type ReactElement, useState } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Typography, Space } from '@coze-arch/coze-design';
-import { UITabBar, Divider } from '@coze-arch/bot-semi';
+import { UITabBar, Divider } from '@newcoze-arch/bot-semi';
 
 import { useModal } from './use-modal';
 

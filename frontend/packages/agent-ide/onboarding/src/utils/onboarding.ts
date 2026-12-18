@@ -16,8 +16,8 @@
 
 import { intersectionBy, xorBy } from 'lodash-es';
 import { produce } from 'immer';
-import { useBotSkillStore } from '@coze-studio/bot-detail-store/bot-skill';
-import { type BotEditorOnboardingSuggestion } from '@coze-agent-ide/bot-editor-context-store';
+import { useBotSkillStore } from '@newcoze/bot-detail-store/bot-skill';
+import { type BotEditorOnboardingSuggestion } from '@newcoze-agent-ide/bot-editor-context-store';
 
 import { recordExhaustiveCheck } from './exhaustive-check';
 

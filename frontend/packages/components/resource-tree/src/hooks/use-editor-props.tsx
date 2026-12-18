@@ -39,7 +39,7 @@ export const useEditorProps = (data?: any, json?: any) =>
       },
       nodeRegistries: [Split],
       constants: {
-        [ConstantKeys.BASE_ACTIVATED_COLOR]: '#5147ff',
+        [ConstantKeys.BASE_ACTIVATED_COLOR]: '#2b5cff',
         [ConstantKeys.INLINE_BLOCKS_PADDING_TOP]: 44,
         [ConstantKeys.NODE_SPACING]: 64,
       },

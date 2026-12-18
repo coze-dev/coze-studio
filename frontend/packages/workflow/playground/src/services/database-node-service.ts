@@ -16,7 +16,7 @@
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import { type FlowNodeEntity } from '@flowgram-adapter/free-layout-editor';
-import { type ConditionOperator } from '@coze-workflow/base';
+import { type ConditionOperator } from '@newcoze-workflow/base';
 export abstract class DatabaseNodeService {
   /**
    * Converts a database settings field to a database settings field DTO.

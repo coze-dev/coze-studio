@@ -16,14 +16,14 @@
 
 import React from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozChatSetting } from '@coze-arch/coze-design/icons';
 import {
   LayoutPanelType,
   withLazyLoad,
   type WidgetRegistry,
   type WidgetContext,
-} from '@coze-project-ide/framework';
+} from '@newcoze-project-ide/framework';
 
 export const ConversationRegistry: WidgetRegistry = {
   match: /(\/session.*|\/conversation.*)/,

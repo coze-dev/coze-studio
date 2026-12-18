@@ -17,8 +17,8 @@
 import {
   type UploadBaseAction,
   type UploadBaseState,
-} from '@coze-data/knowledge-resource-processor-core';
-import { type DocumentInfo } from '@coze-arch/bot-api/knowledge';
+} from '@newcoze-data/knowledge-resource-processor-core';
+import { type DocumentInfo } from '@newcoze-arch/bot-api/knowledge';
 
 import type { SemanticValidate, TableSettings, TableInfo } from '@/types';
 import { type TableStatus } from '@/constants';

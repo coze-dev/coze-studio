@@ -19,10 +19,10 @@ import {
   workflowApi,
   type OperateType,
   type DiffContent,
-} from '@coze-workflow/base/api';
-import { UITag, UITable, UIEmpty, Typography } from '@coze-arch/bot-semi';
-import { IconYesFilled } from '@coze-arch/bot-icons';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/base/api';
+import { UITag, UITable, UIEmpty, Typography } from '@newcoze-arch/bot-semi';
+import { IconYesFilled } from '@newcoze-arch/bot-icons';
+import { I18n } from '@newcoze-arch/i18n';
 
 const { Text } = Typography;
 

@@ -17,7 +17,7 @@
 import { devtools } from 'zustand/middleware';
 import { create } from 'zustand';
 import { produce } from 'immer';
-import { type SendFileMessagePayload } from '@coze-common/chat-uikit-shared';
+import { type SendFileMessagePayload } from '@newcoze-common/chat-uikit-shared';
 
 export interface FileState {
   /**

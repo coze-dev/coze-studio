@@ -19,13 +19,13 @@ import {
   DEFAULT_OUTPUTS_PATH,
   DEFAULT_BATCH_PATH,
   type ApiNodeDataDTO,
-} from '@coze-workflow/nodes';
+} from '@newcoze-workflow/nodes';
 import {
   StandardNodeType,
   type WorkflowNodeJSON,
   type WorkflowNodeRegistry,
-} from '@coze-workflow/base';
-import { PluginFrom } from '@coze-arch/bot-api/playground_api';
+} from '@newcoze-workflow/base';
+import { PluginFrom } from '@newcoze-arch/bot-api/playground_api';
 
 import { type WorkflowPlaygroundContext } from '@/workflow-playground-context';
 import { type NodeTestMeta } from '@/test-run-kit';

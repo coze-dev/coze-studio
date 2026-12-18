@@ -17,7 +17,7 @@
 import { useEffect } from 'react';
 
 import { useRequest } from 'ahooks';
-import { PluginDevelopApi } from '@coze-arch/bot-api';
+import { PluginDevelopApi } from '@newcoze-arch/bot-api';
 
 export const usePluginPermissionManage = ({ botId }: { botId: string }) => {
   const {

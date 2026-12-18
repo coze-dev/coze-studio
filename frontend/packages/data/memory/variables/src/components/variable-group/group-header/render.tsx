@@ -15,7 +15,7 @@
  */
 
 import cls from 'classnames';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 export const VariableGroupParamHeader = ({
   hideHeaderKeys,
 }: {

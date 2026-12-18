@@ -19,7 +19,7 @@ import { useEffect, useMemo } from 'react';
 import {
   createChatBackgroundPlugin,
   ChatBackgroundEventName,
-} from '@coze-common/chat-area-plugin-chat-background';
+} from '@newcoze-common/chat-area-plugin-chat-background';
 
 import {
   useChatAppProps,

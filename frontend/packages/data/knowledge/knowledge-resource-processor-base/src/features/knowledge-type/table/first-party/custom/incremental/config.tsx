@@ -18,8 +18,8 @@ import {
   type UploadConfig,
   type FooterControlsProps,
   type ContentProps,
-} from '@coze-data/knowledge-resource-processor-core';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-data/knowledge-resource-processor-core';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { UploadFooter } from '@/components';
 

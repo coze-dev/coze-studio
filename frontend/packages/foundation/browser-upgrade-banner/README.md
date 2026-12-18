@@ -1,4 +1,4 @@
-# @coze-foundation/browser-upgrade-banner
+# @newcoze-foundation/browser-upgrade-banner
 
 低版本浏览器升级条幅
 

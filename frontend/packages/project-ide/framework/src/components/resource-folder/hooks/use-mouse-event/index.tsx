@@ -16,12 +16,12 @@
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 /* eslint-disable complexity */
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 /* eslint-disable max-lines-per-function */
 import type React from 'react';
 import { useEffect, useRef, useState } from 'react';
 
-import { DragService, type URI, useIDEService } from '@coze-project-ide/client';
+import { DragService, type URI, useIDEService } from '@newcoze-project-ide/client';
 
 import { EventKey } from '../use-custom-event';
 import { flatTree, getResourceListFromIdToId } from '../../utils';

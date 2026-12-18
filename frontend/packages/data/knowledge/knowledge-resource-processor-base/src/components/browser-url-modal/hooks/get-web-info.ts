@@ -15,7 +15,7 @@
  */
 
 import { useRequest } from 'ahooks';
-import { KnowledgeApi } from '@coze-arch/bot-api';
+import { KnowledgeApi } from '@newcoze-arch/bot-api';
 
 import { type ViewOnlinePageDetailProps } from '@/types';
 

@@ -16,10 +16,10 @@
 
 import { type FC, type RefObject } from 'react';
 
-import { type WithCustomStyle } from '@coze-workflow/base/types';
-import { I18n } from '@coze-arch/i18n';
-import { Tooltip } from '@coze-arch/bot-semi';
-import { IconInfo } from '@coze-arch/bot-icons';
+import { type WithCustomStyle } from '@newcoze-workflow/base/types';
+import { I18n } from '@newcoze-arch/i18n';
+import { Tooltip } from '@newcoze-arch/bot-semi';
+import { IconInfo } from '@newcoze-arch/bot-icons';
 import { Input, Switch, Table, Tag } from '@coze-arch/coze-design';
 
 import { VariableTypeTag } from '@/form-extensions/components/variable-type-tag';

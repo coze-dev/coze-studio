@@ -1,10 +1,10 @@
-# @coze-workflow/sdk
+# @newcoze-workflow/sdk
 
 workflow对外sdk
 
 ## Overview
 
-This package is part of the Coze Studio monorepo and provides architecture functionality. It includes component, editor.
+This package is part of the Newcoze monorepo and provides architecture functionality. It includes component, editor.
 
 ## Getting Started
 
@@ -15,7 +15,7 @@ Add this package to your `package.json`:
 ```json
 {
   "dependencies": {
-    "@coze-workflow/sdk": "workspace:*"
+    "@newcoze-workflow/sdk": "workspace:*"
   }
 }
 ```
@@ -29,7 +29,7 @@ rush update
 ### Usage
 
 ```typescript
-import { /* exported functions/components */ } from '@coze-workflow/sdk';
+import { /* exported functions/components */ } from '@newcoze-workflow/sdk';
 
 // Example usage
 // TODO: Add specific usage examples
@@ -77,7 +77,7 @@ This package is built with:
 
 ## Contributing
 
-This package is part of the Coze Studio monorepo. Please follow the monorepo contribution guidelines.
+This package is part of the Newcoze monorepo. Please follow the monorepo contribution guidelines.
 
 ## License
 

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { logger } from '@coze-arch/logger';
+import { logger } from '@newcoze-arch/logger';
 
 import { readFromCache, saveToCache } from '../src/utils/persist-cache'; // Adjust the import path
 
@@ -59,7 +59,7 @@ describe('Feature Flags Cache', () => {
       const flags = { feature1: true, feature2: false };
       await saveToCache(flags);
       expect(localStorageMock.setItem).toBeCalledWith(
-        'cache:@coze-arch/bot-flags',
+        'cache:@newcoze-arch/bot-flags',
         JSON.stringify(flags),
       );
     });

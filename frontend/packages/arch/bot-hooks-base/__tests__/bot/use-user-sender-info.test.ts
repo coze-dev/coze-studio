@@ -20,12 +20,12 @@ import {
   userStoreService,
   type UserInfo,
   type UserLabel,
-} from '@coze-studio/user-store';
+} from '@newcoze/user-store';
 
 import { useUserSenderInfo } from '../../src/bot/use-user-sender-info';
 
 // Mock dependencies
-vi.mock('@coze-studio/user-store', () => ({
+vi.mock('@newcoze/user-store', () => ({
   userStoreService: {
     useUserLabel: vi.fn(),
     useUserInfo: vi.fn(),

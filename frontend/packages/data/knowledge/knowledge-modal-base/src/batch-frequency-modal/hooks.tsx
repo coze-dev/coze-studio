@@ -20,14 +20,14 @@ import { useRequest } from 'ahooks';
 import {
   getUpdateIntervalOptions,
   isFeishuOrLarkDocumentSource,
-  useDataModalWithCoze,
-} from '@coze-data/utils';
-import { DataNamespace, dataReporter } from '@coze-data/reporter';
-import { KnowledgeE2e } from '@coze-data/e2e';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { I18n } from '@coze-arch/i18n';
-import { DocumentSource, UpdateType } from '@coze-arch/bot-api/knowledge';
-import { KnowledgeApi } from '@coze-arch/bot-api';
+  useDataModalWithNewcoze,
+} from '@newcoze-data/utils';
+import { DataNamespace, dataReporter } from '@newcoze-data/reporter';
+import { KnowledgeE2e } from '@newcoze-data/e2e';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { I18n } from '@newcoze-arch/i18n';
+import { DocumentSource, UpdateType } from '@newcoze-arch/bot-api/knowledge';
+import { KnowledgeApi } from '@newcoze-arch/bot-api';
 import { Select, Toast } from '@coze-arch/coze-design';
 
 import {
@@ -95,7 +95,7 @@ export const useBatchFrequencyModal = (props: TBatchFrequencyModalProps) => {
     initCheckedList();
   };
 
-  const { modal, open, close } = useDataModalWithCoze({
+  const { modal, open, close } = useDataModalWithNewcoze({
     className: styles['batch-update-frequency-modal'],
     title: I18n.t('knowledge_optimize_014'),
     centered: true,

@@ -17,11 +17,11 @@
 // start_aigc
 import { useEffect, useState } from 'react';
 
-import { I18n, type I18nKeysNoOptionsType } from '@coze-arch/i18n';
+import { I18n, type I18nKeysNoOptionsType } from '@newcoze-arch/i18n';
 import { IconCozWarningCircleFillPalette } from '@coze-arch/coze-design/icons';
 import { Image, Spin, Button, Typography } from '@coze-arch/coze-design';
-import { type PluginOauthInfo } from '@coze-arch/bot-api/developer_api';
-import { DeveloperApi } from '@coze-arch/bot-api';
+import { type PluginOauthInfo } from '@newcoze-arch/bot-api/developer_api';
+import { DeveloperApi } from '@newcoze-arch/bot-api';
 
 interface IConfirmCardProps {
   confirmCode: string;

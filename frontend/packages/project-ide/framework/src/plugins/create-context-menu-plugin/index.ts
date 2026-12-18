@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   definePluginCreator,
   type PluginCreator,
@@ -25,7 +25,7 @@ import {
   type FlowDockPanel,
   TabBar,
   ShortcutsService,
-} from '@coze-project-ide/client';
+} from '@newcoze-project-ide/client';
 
 import { ViewService } from '../create-preset-plugin/view-service';
 

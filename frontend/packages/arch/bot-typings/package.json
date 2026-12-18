@@ -1,5 +1,5 @@
 {
-  "name": "@coze-arch/bot-typings",
+  "name": "@newcoze-arch/bot-typings",
   "version": "0.0.1",
   "description": "bot typings that extract from bot/src/typings",
   "license": "Apache-2.0",
@@ -33,9 +33,9 @@
   },
   "dependencies": {},
   "devDependencies": {
-    "@coze-arch/bot-env": "workspace:*",
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/bot-env": "workspace:*",
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
     "@rspack/core": "0.6.5",
     "@types/node": "^18.19.130",
     "debug": "^4.4.3",

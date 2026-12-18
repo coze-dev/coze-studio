@@ -17,8 +17,8 @@
 package convert
 
 import (
-	"github.com/coze-dev/coze-studio/backend/domain/datacopy/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/datacopy/internal/dal/model"
+	"github.com/newcoze/newcoze/backend/domain/datacopy/entity"
+	"github.com/newcoze/newcoze/backend/domain/datacopy/internal/dal/model"
 )
 
 func ConvertToDataCopyTaskModel(task *entity.CopyDataTask) *model.DataCopyTask {

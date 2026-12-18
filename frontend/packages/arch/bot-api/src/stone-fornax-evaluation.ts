@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import StoneFornaxEvaluationService from '@coze-arch/idl/stone_fornax_evaluation';
+import StoneFornaxEvaluationService from '@newcoze-arch/idl/stone_fornax_evaluation';
 
 import { axiosInstance, type BotAPIRequestConfig } from './axios';
 

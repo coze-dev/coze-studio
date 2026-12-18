@@ -16,10 +16,10 @@
 
 import { type FC, useState } from 'react';
 
-import { CozeBrand } from '@coze-studio/components/coze-brand';
-import { I18n } from '@coze-arch/i18n';
+import { NewcozeBrand } from '@newcoze/components/newcoze-brand';
+import { I18n } from '@newcoze-arch/i18n';
 import { Button, Form } from '@coze-arch/coze-design';
-import { SignFrame, SignPanel } from '@coze-arch/bot-semi';
+import { SignFrame, SignPanel } from '@newcoze-arch/bot-semi';
 
 import { useLoginService } from './service';
 import { Favicon } from './favicon';
@@ -37,11 +37,11 @@ export const LoginPage: FC = () => {
   const submitDisabled = !email || !password || hasError;
 
   return (
-    <SignFrame brandNode={<CozeBrand isOversea={IS_OVERSEA} />}>
+    <SignFrame brandNode={<NewcozeBrand isOversea={IS_OVERSEA} />}>
       <SignPanel className="w-[600px] h-[640px] pt-[96px]">
         <div className="flex flex-col items-center w-full h-full">
           <Favicon />
-          <div className="text-[24px] font-medium coze-fg-plug leading-[36px] mt-[32px]">
+          <div className="text-[24px] font-medium newcoze-fg-plug leading-[36px] mt-[32px]">
             {I18n.t('open_source_login_welcome')}
           </div>
           <div className="mt-[64px] w-[320px] flex flex-col items-stretch [&_.semi-input-wrapper]:overflow-hidden">
@@ -108,7 +108,7 @@ export const LoginPage: FC = () => {
             <div className="mt-[12px] flex justify-center">
               <a
                 data-testid="login.link.terms"
-                href="https://github.com/coze-dev/coze-studio?tab=Apache-2.0-1-ov-file"
+                href="https://github.com/newcoze/newcoze?tab=Apache-2.0-1-ov-file"
                 target="_blank"
                 className="no-underline coz-fg-hglt"
               >

@@ -17,8 +17,8 @@
 import { describe, expect, it } from 'vitest';
 import { render, screen, fireEvent } from '@testing-library/react';
 import '@testing-library/jest-dom';
-import { type DatabaseList } from '@coze-studio/bot-detail-store';
-import { BotTableRWMode, FieldItemType } from '@coze-arch/bot-api/memory';
+import { type DatabaseList } from '@newcoze/bot-detail-store';
+import { BotTableRWMode, FieldItemType } from '@newcoze-arch/bot-api/memory';
 
 import MultiTable from '../../src/components/database-debug/multi-table';
 import s from '../../src/components/database-debug/index.module.less';
@@ -81,7 +81,7 @@ vi.mock('@coze-arch/coze-design', () => ({
   Divider: vi.fn(({ key }) => <div key={key}>|</div>),
 }));
 
-vi.mock('@coze-data/e2e', () => ({
+vi.mock('@newcoze-data/e2e', () => ({
   BotE2e: {
     BotDatabaseDebugModalTableNameTab: 'BotDatabaseDebugModalTableNameTab',
     BotDatabaseDebugModalResetBtn: 'BotDatabaseDebugModalResetBtn',

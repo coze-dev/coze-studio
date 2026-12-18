@@ -19,7 +19,7 @@ import {
   type NodeResultExtracted,
   NodeResultExtractor,
   type NodeResult,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 export const nodeResultExtractor = (params: {
   nodeResults: NodeResult[];

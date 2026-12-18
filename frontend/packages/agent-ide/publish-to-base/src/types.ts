@@ -20,7 +20,7 @@ import {
   type InputConfig,
   type OutputSubComponent,
   type OutputSubComponentItem,
-} from '@coze-arch/bot-api/connector_api';
+} from '@newcoze-arch/bot-api/connector_api';
 
 export type OutputSubComponentItemFe = Omit<
   OutputSubComponentItem,

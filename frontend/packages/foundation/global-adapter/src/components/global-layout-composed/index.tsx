@@ -17,11 +17,11 @@
 import { useParams } from 'react-router-dom';
 import { type FC, type PropsWithChildren } from 'react';
 
-import { GlobalLayout } from '@coze-foundation/layout';
-import { useCreateBotAction } from '@coze-foundation/global';
-import { RequireAuthContainer } from '@coze-foundation/account-ui-adapter';
-import { I18n } from '@coze-arch/i18n';
-import { useRouteConfig } from '@coze-arch/bot-hooks';
+import { GlobalLayout } from '@newcoze-foundation/layout';
+import { useCreateBotAction } from '@newcoze-foundation/global';
+import { RequireAuthContainer } from '@newcoze-foundation/account-ui-adapter';
+import { I18n } from '@newcoze-arch/i18n';
+import { useRouteConfig } from '@newcoze-arch/bot-hooks';
 import {
   IconCozPlusCircle,
   IconCozWorkspace,
@@ -81,7 +81,7 @@ export const GlobalLayoutComposed: FC<PropsWithChildren> = ({ children }) => {
             tooltip: I18n.t('menu_documents'),
             onClick: () => {
               // cp-disable-next-line
-              window.open('https://www.coze.cn/open/docs/guides');
+              window.open('https://www.newcoze.com/open/docs/guides');
             },
             dataTestId: 'layout_document-button',
           },

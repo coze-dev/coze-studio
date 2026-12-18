@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type SendMessageOptions } from '@coze-common/chat-core';
-import websocketManager from '@coze-common/websocket-manager-adapter';
+import { type SendMessageOptions } from '@newcoze-common/chat-core';
+import websocketManager from '@newcoze-common/websocket-manager-adapter';
 
 import { type StoreSet } from '../context/chat-area-context/type';
 import { findMessageById } from './message';

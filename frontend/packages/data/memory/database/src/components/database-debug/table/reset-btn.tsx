@@ -14,15 +14,15 @@
  * limitations under the License.
  */
 
-import { type DatabaseInfo } from '@coze-studio/bot-detail-store';
-import { DataNamespace, dataReporter } from '@coze-data/reporter';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { I18n } from '@coze-arch/i18n';
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
-import { Button, useUIModal } from '@coze-arch/bot-semi';
-import { IconWarningSize24 } from '@coze-arch/bot-icons';
-import { TableType } from '@coze-arch/bot-api/memory';
-import { MemoryApi } from '@coze-arch/bot-api';
+import { type DatabaseInfo } from '@newcoze/bot-detail-store';
+import { DataNamespace, dataReporter } from '@newcoze-data/reporter';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { I18n } from '@newcoze-arch/i18n';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
+import { Button, useUIModal } from '@newcoze-arch/bot-semi';
+import { IconWarningSize24 } from '@newcoze-arch/bot-icons';
+import { TableType } from '@newcoze-arch/bot-api/memory';
+import { MemoryApi } from '@newcoze-arch/bot-api';
 
 import s from './index.module.less';
 

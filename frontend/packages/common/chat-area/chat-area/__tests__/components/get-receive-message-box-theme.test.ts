@@ -30,7 +30,7 @@ const MockContentType = {
   Mix: 'mix',
 };
 
-vi.mock('@coze-common/chat-core', () => ({
+vi.mock('@newcoze-common/chat-core', () => ({
   ContentType: {
     Text: 'text',
     Link: 'link',
@@ -235,7 +235,7 @@ describe('get receive message box theme should be correct', () => {
     expect(noneTheme2).toBe('none');
   });
 
-  it('enable uikit coze design', () => {
+  it('enable uikit newcoze design', () => {
     const whiteTheme2 = getReceiveMessageBoxTheme({
       message: answerMessage,
       bizTheme: 'home',

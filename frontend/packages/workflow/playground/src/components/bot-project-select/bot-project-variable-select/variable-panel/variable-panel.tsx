@@ -17,9 +17,9 @@
 import React, { useMemo } from 'react';
 
 import cls from 'classnames';
-import { useGlobalVariableServiceState } from '@coze-workflow/variable';
-import { VARIABLE_TYPE_ALIAS_MAP } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+import { useGlobalVariableServiceState } from '@newcoze-workflow/variable';
+import { VARIABLE_TYPE_ALIAS_MAP } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozEmpty } from '@coze-arch/coze-design/icons';
 import { Select, Tag, Typography } from '@coze-arch/coze-design';
 

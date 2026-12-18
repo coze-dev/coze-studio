@@ -17,7 +17,7 @@
 import { useShallow } from 'zustand/react/shallow';
 import { trim } from 'lodash-es';
 import { produce } from 'immer';
-import { useBotSkillStore } from '@coze-studio/bot-detail-store/bot-skill';
+import { useBotSkillStore } from '@newcoze/bot-detail-store/bot-skill';
 
 import {
   getEditorLines,
@@ -50,7 +50,7 @@ export const useSubmitEditor = () => {
 
     api.current.validate().then(async () => {
       const { checkAndGetMarkdown } = await import(
-        '@coze-common/md-editor-adapter'
+        '@newcoze-common/md-editor-adapter'
       );
       const obj = await checkAndGetMarkdown({
         editor: editorRef.current,

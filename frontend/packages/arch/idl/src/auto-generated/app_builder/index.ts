@@ -740,7 +740,7 @@ export default class AppBuilderService<T> {
    *
    * RequestGPTResponse RequestGPT(1:RequestGPTRequest req)                                          (agw.method = 'POST',   agw.uri = '/api/app_builder/v1/gpt/request')                        // 请求 Chat-GPT
    *
-   * RequestCozeResponse RequestCoze(1:RequestCozeRequest req)                                       (agw.method = 'POST',   agw.uri = '/api/app_builder/v1/coze/request')                       // 请求 Coze Bot
+   * RequestNewcozeResponse RequestNewcoze(1:RequestNewcozeRequest req)                                       (agw.method = 'POST',   agw.uri = '/api/app_builder/v1/newcoze/request')                       // 请求 Newcoze Bot
    *
    * 请求 plugin
    */

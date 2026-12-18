@@ -16,16 +16,16 @@
 
 import { nanoid } from 'nanoid';
 import { pick } from 'lodash-es';
-import { ChatType } from '@coze-studio/open-chat/types';
-import { OpenApiSource, type IframeParams } from '@coze-studio/open-chat/types';
+import { ChatType } from '@newcoze/open-chat/types';
+import { OpenApiSource, type IframeParams } from '@newcoze/open-chat/types';
 
-import { type CozeChatOptions } from '@/types/client';
+import { type NewcozeChatOptions } from '@/types/client';
 
 export const getChatConfig = (
   chatClientId: string,
-  cozeChatOption: CozeChatOptions,
+  newcozeChatOption: NewcozeChatOptions,
 ): IframeParams => {
-  const { config, auth, userInfo, ui, extra } = cozeChatOption;
+  const { config, auth, userInfo, ui, extra } = newcozeChatOption;
   return {
     chatClientId,
     chatConfig: {

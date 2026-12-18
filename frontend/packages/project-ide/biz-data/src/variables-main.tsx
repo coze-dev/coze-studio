@@ -22,10 +22,10 @@ import {
   useIDENavigate,
   useProjectId,
   useCommitVersion,
-} from '@coze-project-ide/framework';
-import { VariablesPage } from '@coze-data/variable';
-import { KnowledgeParamsStoreProvider } from '@coze-data/knowledge-stores';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-project-ide/framework';
+import { VariablesPage } from '@newcoze-data/variable';
+import { KnowledgeParamsStoreProvider } from '@newcoze-data/knowledge-stores';
+import { I18n } from '@newcoze-arch/i18n';
 
 const Main = () => {
   const IDENav = useIDENavigate();

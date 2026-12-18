@@ -19,12 +19,12 @@ import { useMemo } from 'react';
 import {
   type GetLLMNodeFCSettingDetailResponse,
   WorkflowMode,
-} from '@coze-arch/idl/workflow_api';
+} from '@newcoze-arch/idl/workflow_api';
 import { useCurrentEntity } from '@flowgram-adapter/free-layout-editor';
 import {
   type ILibraryList,
   type ILibraryItem,
-} from '@coze-common/editor-plugins/library-insert';
+} from '@newcoze-common/editor-plugins/library-insert';
 
 import { useGlobalState } from '@/hooks';
 

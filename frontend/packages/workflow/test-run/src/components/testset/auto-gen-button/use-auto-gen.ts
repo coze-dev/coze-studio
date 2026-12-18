@@ -16,7 +16,7 @@
 
 import { useCallback, useRef } from 'react';
 
-import { debuggerApi } from '@coze-arch/bot-api';
+import { debuggerApi } from '@newcoze-arch/bot-api';
 
 import { useTestsetManageStore } from '../use-testset-manage-store';
 import { typeSafeJSONParse } from '../../../utils';

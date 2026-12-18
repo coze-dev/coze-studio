@@ -21,7 +21,7 @@ import {
 } from '@flowgram-adapter/fixed-layout-editor';
 
 export const BASE_DEFAULT_COLOR = '#BBBFC4';
-export const BASE_DEFAULT_ACTIVATED_COLOR = '#5147ff';
+export const BASE_DEFAULT_ACTIVATED_COLOR = '#2b5cff';
 
 export function useBaseColor(): {
   baseColor: string;

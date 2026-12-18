@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { I18n, type I18nKeysNoOptionsType } from '@coze-arch/i18n';
+import { I18n, type I18nKeysNoOptionsType } from '@newcoze-arch/i18n';
 
 import thumbnail8 from '../../assets/8.png';
 import thumbnail7 from '../../assets/7.jpg';

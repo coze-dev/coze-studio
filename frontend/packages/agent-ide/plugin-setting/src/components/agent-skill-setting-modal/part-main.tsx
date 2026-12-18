@@ -19,14 +19,14 @@ import { useRef, useState } from 'react';
 import {
   type BindSubjectInfo,
   type BizCtxInfo,
-} from '@coze-studio/mockset-shared';
-import { I18n } from '@coze-arch/i18n';
-import { Nav, UIModal } from '@coze-arch/bot-semi';
-import { useFlags } from '@coze-arch/bot-flags';
+} from '@newcoze/mockset-shared';
+import { I18n } from '@newcoze-arch/i18n';
+import { Nav, UIModal } from '@newcoze-arch/bot-semi';
+import { useFlags } from '@newcoze-arch/bot-flags';
 import {
   type PluginInfoForPlayground,
   type PluginApi,
-} from '@coze-arch/bot-api/plugin_develop';
+} from '@newcoze-arch/bot-api/plugin_develop';
 
 import { PartParams } from './part-params-set';
 import { PartMockSet } from './part-mock-set';

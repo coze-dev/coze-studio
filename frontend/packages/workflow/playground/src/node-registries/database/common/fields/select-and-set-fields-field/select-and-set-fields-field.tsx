@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type DatabaseField } from '@coze-workflow/base';
+import { type DatabaseField } from '@newcoze-workflow/base';
 
 import { withFieldArray, type FieldProps } from '@/form';
 

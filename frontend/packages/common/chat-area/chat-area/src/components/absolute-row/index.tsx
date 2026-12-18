@@ -17,8 +17,8 @@
 import { useShallow } from 'zustand/react/shallow';
 import classNames from 'classnames';
 import { useCountDown } from 'ahooks';
-import { AudioStaticToast, StopRespondButton } from '@coze-common/chat-uikit';
-import { I18n } from '@coze-arch/i18n';
+import { AudioStaticToast, StopRespondButton } from '@newcoze-common/chat-uikit';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozArrowDownward } from '@coze-arch/coze-design/icons';
 
 import { useShowBackGround } from '../../hooks/public/use-show-bgackground';
@@ -65,7 +65,7 @@ export const AbsoluteRow: React.FC = () => {
     <div className={classNames(styles['absolute-row'])}>
       {showStopRespond && finalWaiting ? (
         <StopRespondButton
-          content={I18n.t('coze_home_stop_btn')}
+          content={I18n.t('newcoze_home_stop_btn')}
           onClick={onStopRes}
           className={classNames(
             showBackground

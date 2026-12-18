@@ -25,7 +25,7 @@ import {
 } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozSideNav } from '@coze-arch/coze-design/icons';
 import { Input, Modal, SideSheet } from '@coze-arch/coze-design';
 import { type Conversation } from '@coze/api';
@@ -49,12 +49,12 @@ export const ConversationListSider = forwardRef<
   }
 >(({ children }, ref) => {
   const conversationListRef = useRef<ConversationListSiderRef>(null);
-  const { currentConversationInfo, updateConversations, cozeApi } =
+  const { currentConversationInfo, updateConversations, newcozeApi } =
     useChatAppStore(
       useShallow(state => ({
         currentConversationInfo: state.currentConversationInfo,
         updateConversations: state.updateConversations,
-        cozeApi: state.cozeApi,
+        newcozeApi: state.newcozeApi,
       })),
     );
 
@@ -87,7 +87,7 @@ export const ConversationListSider = forwardRef<
 
   const handleUpdateConversationName = async (conversation: Conversation) => {
     try {
-      const res = (await cozeApi?.put(`/v1/conversations/${conversation.id}`, {
+      const res = (await newcozeApi?.put(`/v1/conversations/${conversation.id}`, {
         name: conversation.name,
       })) as {
         data: Conversation;
@@ -170,7 +170,7 @@ export const ConversationListSider = forwardRef<
         closeOnEsc={false}
         maskClosable={false}
         getPopupContainer={() =>
-          document.querySelector('.coze-chat-sdk') as HTMLElement
+          document.querySelector('.newcoze-chat-sdk') as HTMLElement
         }
         placement="left"
         width={320}
@@ -196,7 +196,7 @@ export const ConversationListSider = forwardRef<
       </SideSheet>
       <Modal
         getPopupContainer={() =>
-          document.querySelector('.coze-chat-sdk') as HTMLElement
+          document.querySelector('.newcoze-chat-sdk') as HTMLElement
         }
         okButtonProps={{
           loading: isModalLoading,

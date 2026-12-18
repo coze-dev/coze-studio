@@ -16,7 +16,7 @@
 
 import { groupBy, uniq } from 'lodash-es';
 import { inject, injectable } from 'inversify';
-import { type WorkflowJSON } from '@coze-workflow/base';
+import { type WorkflowJSON } from '@newcoze-workflow/base';
 import {
   type WorkflowLineEntity,
   WorkflowNodeLinesData,

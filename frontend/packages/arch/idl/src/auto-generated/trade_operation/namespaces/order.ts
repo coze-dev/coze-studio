@@ -33,7 +33,7 @@ export enum OrderOp {
 }
 
 export interface CreateChargeOrder {
-  /** coze交易单号 */
+  /** newcoze交易单号 */
   order_id?: string;
   /** checkout_url */
   pay_params?: string;
@@ -49,7 +49,7 @@ export interface CreateChargeOrderRequest {
   quantity?: number;
   /** extra 信息 */
   extra?: string;
-  /** Coze用户 传common文件里的 ConnectorIDBotStudio */
+  /** Newcoze用户 传common文件里的 ConnectorIDBotStudio */
   UserType?: Int64;
   Cookie?: string;
   'Tt-Agw-Client-Ip'?: string;

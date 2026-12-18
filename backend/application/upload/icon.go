@@ -44,24 +44,24 @@ import (
 
 	"github.com/google/uuid"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/app/bot_open_api"
-	"github.com/coze-dev/coze-studio/backend/api/model/app/developer_api"
-	dataset "github.com/coze-dev/coze-studio/backend/api/model/data/knowledge"
-	"github.com/coze-dev/coze-studio/backend/api/model/file/upload"
-	"github.com/coze-dev/coze-studio/backend/api/model/playground"
-	"github.com/coze-dev/coze-studio/backend/application/base/ctxutil"
-	"github.com/coze-dev/coze-studio/backend/domain/upload/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/upload/service"
-	"github.com/coze-dev/coze-studio/backend/infra/cache"
-	"github.com/coze-dev/coze-studio/backend/infra/idgen"
-	"github.com/coze-dev/coze-studio/backend/infra/storage"
-	"github.com/coze-dev/coze-studio/backend/pkg/errorx"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/conv"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
-	"github.com/coze-dev/coze-studio/backend/pkg/sonic"
-	"github.com/coze-dev/coze-studio/backend/types/consts"
-	"github.com/coze-dev/coze-studio/backend/types/errno"
+	"github.com/newcoze/newcoze/backend/api/model/app/bot_open_api"
+	"github.com/newcoze/newcoze/backend/api/model/app/developer_api"
+	dataset "github.com/newcoze/newcoze/backend/api/model/data/knowledge"
+	"github.com/newcoze/newcoze/backend/api/model/file/upload"
+	"github.com/newcoze/newcoze/backend/api/model/playground"
+	"github.com/newcoze/newcoze/backend/application/base/ctxutil"
+	"github.com/newcoze/newcoze/backend/domain/upload/entity"
+	"github.com/newcoze/newcoze/backend/domain/upload/service"
+	"github.com/newcoze/newcoze/backend/infra/cache"
+	"github.com/newcoze/newcoze/backend/infra/idgen"
+	"github.com/newcoze/newcoze/backend/infra/storage"
+	"github.com/newcoze/newcoze/backend/pkg/errorx"
+	"github.com/newcoze/newcoze/backend/pkg/lang/conv"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/pkg/sonic"
+	"github.com/newcoze/newcoze/backend/types/consts"
+	"github.com/newcoze/newcoze/backend/types/errno"
 )
 
 func InitService(components *UploadComponents) *UploadService {
@@ -452,7 +452,7 @@ func (u *UploadService) UploadFileOpen(ctx context.Context, req *bot_open_api.Up
 		Status:        entity.FileStatusValid,
 		CreatorID:     strconv.FormatInt(uid, 10),
 		Source:        entity.FileSourceAPI,
-		CozeAccountID: uid,
+		NewcozeAccountID: uid,
 		ContentType:   fileHeader.Header.Get("Content-Type"),
 		CreatedAt:     time.Now().UnixMilli(),
 		UpdatedAt:     time.Now().UnixMilli(),

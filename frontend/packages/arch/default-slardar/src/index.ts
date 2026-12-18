@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type SlardarInstance } from '@coze-studio/slardar-interface';
+import { type SlardarInstance } from '@newcoze/slardar-interface';
 
 const noop = () => {
   // do nothing

@@ -16,15 +16,15 @@
 
 import React, { type FC, useContext, useState } from 'react';
 
-import { WorkflowMode, BindBizType } from '@coze-arch/idl/workflow_api';
-import { I18n } from '@coze-arch/i18n';
+import { WorkflowMode, BindBizType } from '@newcoze-arch/idl/workflow_api';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozWorkflow,
   IconCozChat,
   IconCozArrowDown,
 } from '@coze-arch/coze-design/icons';
 import { Menu, Button } from '@coze-arch/coze-design';
-import { CustomError } from '@coze-arch/bot-error';
+import { CustomError } from '@newcoze-arch/bot-error';
 
 import WorkflowModalContext from '../workflow-modal-context';
 import { WorkflowModalFrom, type WorkFlowModalModeProps } from '../type';

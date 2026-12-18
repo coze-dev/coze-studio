@@ -17,9 +17,9 @@
 import { useNavigate } from 'react-router-dom';
 import { useState } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Modal } from '@coze-arch/coze-design';
-import { logout } from '@coze-foundation/account-adapter';
+import { logout } from '@newcoze-foundation/account-adapter';
 
 export interface UseLogoutReturnType {
   open: () => void;

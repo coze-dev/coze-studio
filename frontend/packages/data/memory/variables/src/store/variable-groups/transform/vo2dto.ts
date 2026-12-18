@@ -17,8 +17,8 @@
 import {
   exhaustiveCheckSimple,
   safeAsyncThrow,
-} from '@coze-common/chat-area-utils';
-import { type project_memory as ProjectMemory } from '@coze-arch/bot-api/memory';
+} from '@newcoze-common/chat-area-utils';
+import { type project_memory as ProjectMemory } from '@newcoze-arch/bot-api/memory';
 
 import { type VariableSchemaDTO, VariableTypeDTO } from '../types';
 import { type Variable } from '../store';

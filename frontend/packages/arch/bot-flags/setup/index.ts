@@ -20,7 +20,7 @@ const log = {
   success: vi.fn().mockImplementation(console.log.bind(console, '[success]')),
 };
 
-vi.mock('@coze-arch/logger', () => ({
+vi.mock('@newcoze-arch/logger', () => ({
   logger: {
     ...log,
     persist: log,

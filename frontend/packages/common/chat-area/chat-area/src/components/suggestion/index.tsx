@@ -15,12 +15,12 @@
  */
 
 import classNames from 'classnames';
-import { SuggestionItem } from '@coze-common/chat-uikit';
-import { exhaustiveCheckSimple } from '@coze-common/chat-area-utils';
-import { I18n } from '@coze-arch/i18n';
-import { IconAlertStroked } from '@coze-arch/bot-icons';
-import { SuggestedQuestionsShowMode } from '@coze-arch/bot-api/developer_api';
-import { Layout } from '@coze-common/chat-uikit-shared';
+import { SuggestionItem } from '@newcoze-common/chat-uikit';
+import { exhaustiveCheckSimple } from '@newcoze-common/chat-area-utils';
+import { I18n } from '@newcoze-arch/i18n';
+import { IconAlertStroked } from '@newcoze-arch/bot-icons';
+import { SuggestedQuestionsShowMode } from '@newcoze-arch/bot-api/developer_api';
+import { Layout } from '@newcoze-common/chat-uikit-shared';
 
 import { useShowBackGround } from '../../hooks/public/use-show-bgackground';
 import { useMessagesOverview } from '../../hooks/public/use-messages-overview';

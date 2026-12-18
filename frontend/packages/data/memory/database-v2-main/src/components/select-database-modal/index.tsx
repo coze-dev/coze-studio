@@ -28,26 +28,26 @@ import classNames from 'classnames';
 import { useInfiniteScroll } from 'ahooks';
 import { IllustrationNoContent } from '@douyinfe/semi-illustrations';
 import { IconSpin } from '@douyinfe/semi-icons';
-import { userStoreService } from '@coze-studio/user-store';
-import { type DatabaseInfo as DatabaseInitInfo } from '@coze-studio/bot-detail-store';
-import { DatabaseCreateTableModal } from '@coze-data/database-v2-adapter/components/create-table-modal';
-import { getUnReactiveLanguage, I18n } from '@coze-arch/i18n';
+import { userStoreService } from '@newcoze/user-store';
+import { type DatabaseInfo as DatabaseInitInfo } from '@newcoze/bot-detail-store';
+import { DatabaseCreateTableModal } from '@newcoze-data/database-v2-adapter/components/create-table-modal';
+import { getUnReactiveLanguage, I18n } from '@newcoze-arch/i18n';
 import {
   Image,
   UICompositionModal,
   UICompositionModalMain,
   UICompositionModalSider,
-} from '@coze-arch/bot-semi';
-import { IconCozArrowDown } from '@coze-arch/bot-icons';
+} from '@newcoze-arch/bot-semi';
+import { IconCozArrowDown } from '@newcoze-arch/bot-icons';
 import {
   BotTableRWMode,
   type DatabaseInfo,
   TableType,
   SortDirection,
   type SingleDatabaseResponse,
-} from '@coze-arch/bot-api/memory';
-import { FormatType } from '@coze-arch/bot-api/knowledge';
-import { MemoryApi, KnowledgeApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/memory';
+import { FormatType } from '@newcoze-arch/bot-api/knowledge';
+import { MemoryApi, KnowledgeApi } from '@newcoze-arch/bot-api';
 import {
   Button,
   Dropdown,
@@ -95,7 +95,7 @@ enum ModalMode {
   TEMPLATE = 'template',
 }
 
-// eslint-disable-next-line @coze-arch/max-line-per-function, max-lines-per-function
+// eslint-disable-next-line @newcoze-arch/max-line-per-function, max-lines-per-function
 export const useSelectDatabaseModal = ({
   visible,
   onClose,

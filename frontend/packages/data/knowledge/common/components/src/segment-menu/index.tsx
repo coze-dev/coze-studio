@@ -17,10 +17,10 @@
 import { type ReactNode, useState } from 'react';
 
 import cls from 'classnames';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozInfoCircle } from '@coze-arch/coze-design/icons';
 import { Search, Tooltip } from '@coze-arch/coze-design';
-import { type ILevelSegment } from '@coze-data/knowledge-stores';
+import { type ILevelSegment } from '@newcoze-data/knowledge-stores';
 
 import MergeOperation from '../assets/merge-operation.png';
 import MergeOperationEn from '../assets/merge-operation-en.png';

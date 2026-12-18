@@ -16,10 +16,10 @@
 
 import { type ComponentProps } from 'react';
 
-import { type VariableItem } from '@coze-studio/bot-detail-store';
-import { UIModal, Image, type Modal } from '@coze-arch/bot-semi';
-import { Button, Popconfirm } from '@coze-arch/bot-semi';
-import { I18n } from '@coze-arch/i18n';
+import { type VariableItem } from '@newcoze/bot-detail-store';
+import { UIModal, Image, type Modal } from '@newcoze-arch/bot-semi';
+import { Button, Popconfirm } from '@newcoze-arch/bot-semi';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconAlertCircle } from '@douyinfe/semi-icons';
 
 import { BotDebugButton } from '../bot-debug-button';

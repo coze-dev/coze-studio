@@ -18,7 +18,7 @@ import {
   type URI,
   type ReactWidget,
   type LayoutPanelType,
-} from '@coze-project-ide/client';
+} from '@newcoze-project-ide/client';
 
 import { type WidgetContext } from '@/context/widget-context';
 

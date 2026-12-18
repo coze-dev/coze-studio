@@ -16,8 +16,8 @@
 
 import React from 'react';
 
-import { BottomPanel } from '@coze-workflow/test-run-shared';
-import { type TraceFrontendSpan } from '@coze-arch/bot-api/workflow_api';
+import { BottomPanel } from '@newcoze-workflow/test-run-shared';
+import { type TraceFrontendSpan } from '@newcoze-arch/bot-api/workflow_api';
 
 import { TraceGraph } from '../trace-graph';
 import { type GotoParams } from '../../types';

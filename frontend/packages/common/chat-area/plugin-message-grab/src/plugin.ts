@@ -19,7 +19,7 @@ import {
   PluginName,
   WriteableChatAreaPlugin,
   createCustomComponents,
-} from '@coze-common/chat-area';
+} from '@newcoze-common/chat-area';
 
 import { type GrabPublicMethod } from './types/public-methods';
 import { type GrabPluginBizContext } from './types/plugin-biz-context';

@@ -22,13 +22,13 @@ import {
   type FieldError,
   type FieldWarning,
 } from '@flowgram-adapter/free-layout-editor';
-import { type WithCustomStyle } from '@coze-workflow/base/types';
+import { type WithCustomStyle } from '@newcoze-workflow/base/types';
 
 import s from './index.module.less';
 
 export interface FormItemErrorProps extends WithCustomStyle {
   errors?: FieldState['errors'];
-  // Coze has no warnings
+  // Newcoze has no warnings
   // warnings?: FieldState['warnings'];
 }
 

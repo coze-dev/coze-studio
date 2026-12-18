@@ -17,10 +17,10 @@
 import { useRef } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
-import { useKnowledgeStore } from '@coze-data/knowledge-stores';
-import { I18n } from '@coze-arch/i18n';
+import { useKnowledgeStore } from '@newcoze-data/knowledge-stores';
+import { I18n } from '@newcoze-arch/i18n';
 import { Toast } from '@coze-arch/coze-design';
-import { UpdateType } from '@coze-arch/bot-api/knowledge';
+import { UpdateType } from '@newcoze-arch/bot-api/knowledge';
 
 import { useUpdateDocument } from '@/service/document';
 

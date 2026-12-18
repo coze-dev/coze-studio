@@ -16,10 +16,10 @@
 
 import { type FC, useRef } from 'react';
 
-import { type ShortCutCommand } from '@coze-agent-ide/tool-config';
+import { type ShortCutCommand } from '@newcoze-agent-ide/tool-config';
 import { Button } from '@coze-arch/coze-design';
-import { IconShortcutComponentTag } from '@coze-arch/bot-icons';
-import { SendType } from '@coze-arch/bot-api/playground_api';
+import { IconShortcutComponentTag } from '@newcoze-arch/bot-icons';
+import { SendType } from '@newcoze-arch/bot-api/playground_api';
 
 import {
   typeSafeShortcutCommandTextVariants,

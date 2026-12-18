@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-// eslint-disable-next-line @coze-arch/no-pkg-dir-import
-import { IconFactory } from '@coze-arch/bot-icons/src/factory';
+// eslint-disable-next-line @newcoze-arch/no-pkg-dir-import
+import { IconFactory } from '@newcoze-arch/bot-icons/src/factory';
 
 import { ReactComponent as SvgLineError } from './line-error.svg';
 import { ReactComponent as SvgLineErrorCaseI18n } from './line-error-case-i18n.svg';

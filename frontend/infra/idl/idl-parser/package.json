@@ -1,5 +1,5 @@
 {
-  "name": "@coze-arch/idl-parser",
+  "name": "@newcoze-arch/idl-parser",
   "version": "0.0.1",
   "description": "idl parser",
   "license": "Apache-2.0",
@@ -13,14 +13,14 @@
     "test:cov": "npm run test -- --coverage"
   },
   "dependencies": {
-    "@coze-arch/rush-logger": "workspace:*",
+    "@newcoze-arch/rush-logger": "workspace:*",
     "@lancewuz/thrift-parser": "0.0.13",
     "proto-parser": "0.0.9"
   },
   "devDependencies": {
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
-    "@coze-arch/vitest-config": "workspace:*",
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/vitest-config": "workspace:*",
     "@types/node": "^18.19.130",
     "@vitest/coverage-v8": "~3.2.7",
     "sucrase": "^3.35.1",

@@ -15,13 +15,13 @@
  */
 
 import { isNil } from 'lodash-es';
-import { variableUtils } from '@coze-workflow/variable';
-import { type ApiNodeDetailDTO } from '@coze-workflow/nodes';
+import { variableUtils } from '@newcoze-workflow/variable';
+import { type ApiNodeDetailDTO } from '@newcoze-workflow/nodes';
 import {
   ValueExpressionType,
   type ValueExpression,
   ViewVariableType,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 /**
  * Get the value of a custom setter

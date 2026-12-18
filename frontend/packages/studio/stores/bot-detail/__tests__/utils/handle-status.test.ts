@@ -15,7 +15,7 @@
  */
 
 import { describe, it, expect, vi, beforeEach } from 'vitest';
-import { type Branch, type Committer } from '@coze-arch/bot-api/developer_api';
+import { type Branch, type Committer } from '@newcoze-arch/bot-api/developer_api';
 
 import { updateHeaderStatus } from '../../src/utils/handle-status';
 import { useCollaborationStore } from '../../src/store/collaboration';

@@ -19,9 +19,9 @@
  */
 
 import { create } from 'zustand';
-import { I18n } from '@coze-arch/i18n';
-import { Modal } from '@coze-arch/bot-semi';
-import { IconWarningInfo } from '@coze-arch/bot-icons';
+import { I18n } from '@newcoze-arch/i18n';
+import { Modal } from '@newcoze-arch/bot-semi';
+import { IconWarningInfo } from '@newcoze-arch/bot-icons';
 
 import { useSingletonInnerSideSheet } from '../components/workflow-inner-side-sheet';
 

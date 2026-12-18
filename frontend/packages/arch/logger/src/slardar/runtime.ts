@@ -18,10 +18,10 @@ import { reporter } from '../reporter';
 
 export const getSlardarInstance = () => reporter.slardarInstance;
 
-// Set coze's uid information asynchronously
+// Set newcoze's uid information asynchronously
 export const setUserInfoContext = (userInfo: DataItem.UserInfo) => {
   const slardarInstance = getSlardarInstance();
   if (slardarInstance) {
-    slardarInstance?.('context.set', 'coze_uid', userInfo?.user_id_str);
+    slardarInstance?.('context.set', 'newcoze_uid', userInfo?.user_id_str);
   }
 };

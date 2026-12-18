@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type MessageMeta } from '@coze-common/chat-area';
+import { type MessageMeta } from '@newcoze-common/chat-area';
 
 export const getIsLastGroup = ({
   meta: { isFromLatestGroup, sectionId },

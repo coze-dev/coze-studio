@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { reporter as originReporter } from '@coze-arch/logger';
+import { reporter as originReporter } from '@newcoze-arch/logger';
 
 import { PACKAGE_NAMESPACE } from '../constant';
 

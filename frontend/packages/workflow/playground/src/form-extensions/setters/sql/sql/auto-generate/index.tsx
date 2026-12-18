@@ -16,7 +16,7 @@
 
 import React, { useState } from 'react';
 
-import { useNodeTestId } from '@coze-workflow/base';
+import { useNodeTestId } from '@newcoze-workflow/base';
 import { Popover } from '@coze-arch/coze-design';
 
 import { useCurrentDatabaseID } from '@/hooks';

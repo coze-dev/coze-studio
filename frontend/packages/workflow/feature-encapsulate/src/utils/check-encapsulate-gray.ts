@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { getFlags } from '@coze-arch/bot-flags';
+import { getFlags } from '@newcoze-arch/bot-flags';
 /**
  * Verify whether it can be encapsulated
  * Can @returns be encapsulated?

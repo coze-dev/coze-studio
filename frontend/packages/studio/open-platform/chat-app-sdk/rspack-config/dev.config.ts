@@ -25,7 +25,7 @@ import {
   HtmlRspackPlugin,
 } from '@rspack/core';
 import { SemiRspackPlugin } from '@douyinfe/semi-rspack-plugin';
-import PkgRootWebpackPlugin from '@coze-arch/pkg-root-webpack-plugin';
+import PkgRootWebpackPlugin from '@newcoze-arch/pkg-root-webpack-plugin';
 
 import { devCssLoaders, swcTsLoader } from './rules';
 import { devDefineEnvs } from './dev';
@@ -45,9 +45,9 @@ const config: Configuration = {
   resolve: {
     tsConfigPath: path.resolve(__rootName, 'tsconfig.json'), // https://www.rspack.dev/config/resolve.html#resolvetsconfigpath
     alias: {
-      '@coze-arch/i18n$': path.resolve(
+      '@newcoze-arch/i18n$': path.resolve(
         __rootName,
-        './node_modules/@coze-arch/i18n/src/raw/index.ts',
+        './node_modules/@newcoze-arch/i18n/src/raw/index.ts',
       ),
       /**
        * swc.env.mode='usage'
@@ -161,7 +161,7 @@ const config: Configuration = {
     new ProgressPlugin({}),
     new PkgRootWebpackPlugin({}),
     new SemiRspackPlugin({
-      prefixCls: 'coze-chat-sdk-semi',
+      prefixCls: 'newcoze-chat-sdk-semi',
     }),
     new HtmlRspackPlugin(),
     new refreshPlugin(),

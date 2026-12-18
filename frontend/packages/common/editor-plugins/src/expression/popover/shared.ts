@@ -15,7 +15,7 @@
  */
 
 import { type EditorAPI as ExpressionEditorAPI } from '@coze-editor/editor/preset-expression';
-import { getFlags } from '@coze-arch/bot-flags';
+import { getFlags } from '@newcoze-arch/bot-flags';
 import {
   EditorSelection,
   type EditorState,

@@ -14,15 +14,15 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
-import { type TagColor } from '@coze-arch/bot-semi/Tag';
+import { I18n } from '@newcoze-arch/i18n';
+import { type TagColor } from '@newcoze-arch/bot-semi/Tag';
 import {
   CreationMethod,
   PluginType as PluginTypeFromApi,
   GrantType,
   APIDebugStatus,
   OnlineStatus,
-} from '@coze-arch/bot-api/plugin_develop';
+} from '@newcoze-arch/bot-api/plugin_develop';
 
 import { type ExtInfoText } from '../types';
 
@@ -254,9 +254,9 @@ export const authOptionsPlaceholder = {
   key: I18n.t('create_plugin_modal_Parameter_empty'),
 };
 
-export const CLOUD_PLUGIN_COZE = `${PluginTypeFromApi.PLUGIN}-${CreationMethod.COZE}`;
+export const CLOUD_PLUGIN_NEWCOZE = `${PluginTypeFromApi.PLUGIN}-${CreationMethod.NEWCOZE}`;
 export const CLOUD_PLUGIN_IDE = `${PluginTypeFromApi.PLUGIN}-${CreationMethod.IDE}`;
-export const LOCAL_PLUGIN_COZE = `${PluginTypeFromApi.LOCAL}-${CreationMethod.COZE}`;
+export const LOCAL_PLUGIN_NEWCOZE = `${PluginTypeFromApi.LOCAL}-${CreationMethod.NEWCOZE}`;
 
 export const doGetCreationMethodTips = () => extInfoText.creation_method;
 

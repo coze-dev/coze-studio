@@ -14,16 +14,16 @@
  * limitations under the License.
  */
 
-import { useCursorInInputSlot } from '@coze-common/editor-plugins/input-slot';
+import { useCursorInInputSlot } from '@newcoze-common/editor-plugins/input-slot';
 import {
   PromptConfiguratorModal as BasePromptConfiguratorModal,
   type PromptConfiguratorModalProps,
   ImportPromptWhenEmptyPlaceholder,
   useCreatePromptContext,
   InsertInputSlotButton,
-} from '@coze-common/prompt-kit-base/create-prompt';
+} from '@newcoze-common/prompt-kit-base/create-prompt';
 
-export { usePromptConfiguratorModal } from '@coze-common/prompt-kit-base/create-prompt';
+export { usePromptConfiguratorModal } from '@newcoze-common/prompt-kit-base/create-prompt';
 
 export const PromptConfiguratorModal = (
   props: PromptConfiguratorModalProps,

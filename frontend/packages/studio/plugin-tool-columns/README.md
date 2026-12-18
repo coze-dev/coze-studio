@@ -1,4 +1,4 @@
-# @coze-studio/plugin-tool-columns
+# @newcoze/plugin-tool-columns
 
 > Project template for react component with storybook.
 

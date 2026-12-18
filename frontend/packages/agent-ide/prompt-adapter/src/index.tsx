@@ -14,17 +14,17 @@
  * limitations under the License.
  */
 
-import { useBotDetailIsReadonly } from '@coze-studio/bot-detail-store';
-import { I18n } from '@coze-arch/i18n';
-import { InsertInputSlotAction } from '@coze-common/editor-plugins/actions';
-import { ActionBar } from '@coze-common/editor-plugins/action-bar';
-import { ActiveLinePlaceholder } from '@coze-common/prompt-kit-base/editor';
+import { useBotDetailIsReadonly } from '@newcoze/bot-detail-store';
+import { I18n } from '@newcoze-arch/i18n';
+import { InsertInputSlotAction } from '@newcoze-common/editor-plugins/actions';
+import { ActionBar } from '@newcoze-common/editor-plugins/action-bar';
+import { ActiveLinePlaceholder } from '@newcoze-common/prompt-kit-base/editor';
 import {
   PromptView as BaseComponent,
   ImportToLibrary,
   PromptLibrary,
   type PromptViewProps as BaseProps,
-} from '@coze-agent-ide/prompt';
+} from '@newcoze-agent-ide/prompt';
 export type PromptViewProps = Omit<BaseProps, 'actionButton'>;
 
 export const PromptView: React.FC<PromptViewProps> = (...props) => {

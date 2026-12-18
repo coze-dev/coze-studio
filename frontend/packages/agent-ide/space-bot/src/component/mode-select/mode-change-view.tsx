@@ -17,9 +17,9 @@
 import { type ReactNode } from 'react';
 
 import classNames from 'classnames';
-import { I18n } from '@coze-arch/i18n';
-import { Typography, Popover, Radio } from '@coze-arch/bot-semi';
-import { BotMode } from '@coze-arch/bot-api/developer_api';
+import { I18n } from '@newcoze-arch/i18n';
+import { Typography, Popover, Radio } from '@newcoze-arch/bot-semi';
+import { BotMode } from '@newcoze-arch/bot-api/developer_api';
 
 import { ChangeButton } from './change-button';
 

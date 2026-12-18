@@ -15,6 +15,6 @@
  */
 
 export {
-  WorkFlowItemCozeDesign,
+  WorkFlowItemNewcozeDesign,
   type WorkflowItemProps,
 } from './components/workflow-item';

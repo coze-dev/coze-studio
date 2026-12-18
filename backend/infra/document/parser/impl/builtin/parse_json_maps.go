@@ -25,8 +25,8 @@ import (
 	"github.com/cloudwego/eino/components/document/parser"
 	"github.com/cloudwego/eino/schema"
 
-	"github.com/coze-dev/coze-studio/backend/infra/document"
-	contract "github.com/coze-dev/coze-studio/backend/infra/document/parser"
+	"github.com/newcoze/newcoze/backend/infra/document"
+	contract "github.com/newcoze/newcoze/backend/infra/document/parser"
 )
 
 func ParseJSONMaps(config *contract.Config) ParseFn {

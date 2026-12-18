@@ -17,8 +17,8 @@
 import { useParams, useSearchParams } from 'react-router-dom';
 
 import { useRequest } from 'ahooks';
-import { type DynamicParams } from '@coze-arch/bot-typings/teamspace';
-import { MemoryApi } from '@coze-arch/bot-api';
+import { type DynamicParams } from '@newcoze-arch/bot-typings/teamspace';
+import { MemoryApi } from '@newcoze-arch/bot-api';
 
 /**
  * Mapping of migrated old channel IDs to new channel IDs

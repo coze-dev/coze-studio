@@ -18,10 +18,10 @@ import { type FC, useEffect, useRef } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
 import { isUndefined } from 'lodash-es';
-import { useKnowledgeParams } from '@coze-data/knowledge-stores';
-import { type ContentProps } from '@coze-data/knowledge-resource-processor-core';
-import { KnowledgeE2e } from '@coze-data/e2e';
-import { I18n } from '@coze-arch/i18n';
+import { useKnowledgeParams } from '@newcoze-data/knowledge-stores';
+import { type ContentProps } from '@newcoze-data/knowledge-resource-processor-core';
+import { KnowledgeE2e } from '@newcoze-data/e2e';
+import { I18n } from '@newcoze-arch/i18n';
 import { type FormApi } from '@coze-arch/coze-design';
 
 import { validateCommonDocResegmentStep } from '@/utils/validate-common-doc-next-step';

@@ -21,12 +21,12 @@ import {
   ActionKey,
   type ResourceInfo,
   ResType,
-} from '@coze-arch/idl/plugin_develop';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-arch/idl/plugin_develop';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozDatabase } from '@coze-arch/coze-design/icons';
 import { Menu, Table, Toast } from '@coze-arch/coze-design';
-import { MemoryApi } from '@coze-arch/bot-api';
-import { useLibraryCreateDatabaseModal } from '@coze-data/database-v2';
+import { MemoryApi } from '@newcoze-arch/bot-api';
+import { useLibraryCreateDatabaseModal } from '@newcoze-data/database-v2';
 
 import { type UseEntityConfigHook } from './types';
 

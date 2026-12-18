@@ -16,8 +16,8 @@
 
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import { renderHook, act } from '@testing-library/react';
-import { reporter } from '@coze-arch/logger';
-import { workflowApi } from '@coze-arch/bot-api';
+import { reporter } from '@newcoze-arch/logger';
+import { workflowApi } from '@newcoze-arch/bot-api';
 
 import { useSpaceGrayStore, TccKey } from '../../src/space-gray';
 
@@ -26,13 +26,13 @@ vi.stubGlobal('IS_DEV_MODE', false);
 vi.stubGlobal('IS_BOT_OP', false);
 
 // simulated dependency
-vi.mock('@coze-arch/logger', () => ({
+vi.mock('@newcoze-arch/logger', () => ({
   reporter: {
     error: vi.fn(),
   },
 }));
 
-vi.mock('@coze-arch/bot-api', () => ({
+vi.mock('@newcoze-arch/bot-api', () => ({
   workflowApi: {
     GetWorkflowGrayFeature: vi.fn(),
     OPGetWorkflowGrayFeature: vi.fn(),

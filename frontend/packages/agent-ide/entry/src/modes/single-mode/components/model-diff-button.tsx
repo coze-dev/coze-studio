@@ -15,12 +15,12 @@
  */
 
 import { useShallow } from 'zustand/react/shallow';
-import { useDiffTaskStore } from '@coze-studio/bot-detail-store/diff-task';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
-import { I18n } from '@coze-arch/i18n';
+import { useDiffTaskStore } from '@newcoze/bot-detail-store/diff-task';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozCompare } from '@coze-arch/coze-design/icons';
 import { Button } from '@coze-arch/coze-design';
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
 export const ModelDiffButton = (props: { readonly?: boolean }) => {
   const { readonly } = props;
   const { enterDiffMode } = useDiffTaskStore(

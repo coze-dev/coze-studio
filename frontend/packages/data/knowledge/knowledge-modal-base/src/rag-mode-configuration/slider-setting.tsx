@@ -16,7 +16,7 @@
 
 import React from 'react';
 
-import { InputNumber, Slider } from '@coze-arch/bot-semi';
+import { InputNumber, Slider } from '@newcoze-arch/bot-semi';
 
 import styles from './index.module.less';
 

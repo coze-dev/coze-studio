@@ -17,10 +17,10 @@
 import { type FC } from 'react';
 
 import dayjs from 'dayjs';
-import { getTypeIcon } from '@coze-data/knowledge-resource-processor-base';
-import { I18n } from '@coze-arch/i18n';
-import { Typography, UITable } from '@coze-arch/bot-semi';
-import { type FileVO } from '@coze-arch/bot-api/filebox';
+import { getTypeIcon } from '@newcoze-data/knowledge-resource-processor-base';
+import { I18n } from '@newcoze-arch/i18n';
+import { Typography, UITable } from '@newcoze-arch/bot-semi';
+import { type FileVO } from '@newcoze-arch/bot-api/filebox';
 import { type ColumnProps } from '@coze-arch/coze-design';
 
 import { type FileBoxListProps, FileBoxListType } from '../types';

@@ -16,7 +16,7 @@
 
 import { getIsPushedMessage } from '../src/utils/get-is-pushed-message';
 
-vi.mock('@coze-common/chat-area', () => ({
+vi.mock('@newcoze-common/chat-area', () => ({
   getIsTriggerMessage: (param: any) =>
     param.type === 'task_manual_trigger' || param.source === 1,
 

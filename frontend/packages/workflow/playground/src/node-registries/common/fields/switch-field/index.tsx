@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { useNodeTestId } from '@coze-workflow/base';
-import { IconInfo } from '@coze-arch/bot-icons';
+import { useNodeTestId } from '@newcoze-workflow/base';
+import { IconInfo } from '@newcoze-arch/bot-icons';
 import { Switch } from '@coze-arch/coze-design';
 
 import AutoSizeTooltip from '@/ui-components/auto-size-tooltip';

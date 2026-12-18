@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { SpanStatus, SpanCategory } from '@coze-arch/bot-api/ob_query_api';
+import { SpanStatus, SpanCategory } from '@newcoze-arch/bot-api/ob_query_api';
 
 import { type LabelStyle, type RectStyle } from '../flamethread';
 import { type TraceFlamethreadProps } from './typing';

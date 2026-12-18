@@ -27,16 +27,16 @@ import (
 	"go.uber.org/mock/gomock"
 	"gorm.io/gorm"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/data/database/table"
-	database "github.com/coze-dev/coze-studio/backend/crossdomain/database/model"
-	entity2 "github.com/coze-dev/coze-studio/backend/domain/memory/database/entity"
-	"github.com/coze-dev/coze-studio/backend/infra/idgen"
-	"github.com/coze-dev/coze-studio/backend/infra/orm/impl/postgres"
-	rdb2 "github.com/coze-dev/coze-studio/backend/infra/rdb/impl/rdb"
-	"github.com/coze-dev/coze-studio/backend/infra/sqlparser"
-	sqlparserImpl "github.com/coze-dev/coze-studio/backend/infra/sqlparser/impl/sqlparser"
-	storageMock "github.com/coze-dev/coze-studio/backend/internal/mock/infra/storage"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/api/model/data/database/table"
+	database "github.com/newcoze/newcoze/backend/crossdomain/database/model"
+	entity2 "github.com/newcoze/newcoze/backend/domain/memory/database/entity"
+	"github.com/newcoze/newcoze/backend/infra/idgen"
+	"github.com/newcoze/newcoze/backend/infra/orm/impl/postgres"
+	rdb2 "github.com/newcoze/newcoze/backend/infra/rdb/impl/rdb"
+	"github.com/newcoze/newcoze/backend/infra/sqlparser"
+	sqlparserImpl "github.com/newcoze/newcoze/backend/infra/sqlparser/impl/sqlparser"
+	storageMock "github.com/newcoze/newcoze/backend/internal/mock/infra/storage"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
 )
 
 type pgTestIDGen struct {

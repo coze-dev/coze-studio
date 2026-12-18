@@ -15,8 +15,8 @@
  */
 
 import { inject, injectable } from 'inversify';
-import { ValidationService } from '@coze-workflow/base/services';
-import { StandardNodeType } from '@coze-workflow/base';
+import { ValidationService } from '@newcoze-workflow/base/services';
+import { StandardNodeType } from '@newcoze-workflow/base';
 import { type WorkflowNodeEntity } from '@flowgram-adapter/free-layout-editor';
 
 import {

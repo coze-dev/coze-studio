@@ -20,7 +20,7 @@ import {
   type SelectionData,
   type GrabNode,
   type GrabPosition,
-} from '@coze-common/text-grab';
+} from '@newcoze-common/text-grab';
 
 export interface SelectionState {
   humanizedContentText: string;

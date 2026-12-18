@@ -22,8 +22,8 @@ import { HistoryService } from '@flowgram-adapter/common';
 import {
   type WorkflowShortcutsContribution,
   type WorkflowShortcutsRegistry,
-} from '@coze-workflow/render';
-import { reporter } from '@coze-workflow/base';
+} from '@newcoze-workflow/render';
+import { reporter } from '@newcoze-workflow/base';
 
 import { WorkflowHistoryConfig } from './workflow-history-config';
 

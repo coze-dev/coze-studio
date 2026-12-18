@@ -17,7 +17,7 @@
 import path from 'path';
 
 import fs from 'fs-extra';
-import { Program, on } from '@coze-arch/idl2ts-plugin';
+import { Program, on } from '@newcoze-arch/idl2ts-plugin';
 import {
   createFile,
   ignoreField,
@@ -29,7 +29,7 @@ import {
   parseDSL,
   isServiceDefinition,
   safeWriteFile,
-} from '@coze-arch/idl2ts-helper';
+} from '@newcoze-arch/idl2ts-helper';
 import generator from '@babel/generator';
 
 import { type Options } from './types';

@@ -1,4 +1,4 @@
-module github.com/coze-dev/coze-studio/backend
+module github.com/newcoze/newcoze/backend
 
 go 1.27.3
 

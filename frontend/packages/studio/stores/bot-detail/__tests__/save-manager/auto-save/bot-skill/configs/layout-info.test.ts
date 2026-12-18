@@ -15,7 +15,7 @@
  */
 
 import { describe, it, expect } from 'vitest';
-import { DebounceTime } from '@coze-studio/autosave';
+import { DebounceTime } from '@newcoze/autosave';
 
 import { ItemTypeExtra } from '../../../../../src/save-manager/types';
 import { layoutInfoConfig } from '../../../../../src/save-manager/auto-save/bot-skill/configs/layout-info';

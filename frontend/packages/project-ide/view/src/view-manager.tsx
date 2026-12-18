@@ -17,7 +17,7 @@
 import { mergeWith } from 'lodash';
 import { inject, injectable, named } from 'inversify';
 import { ContributionProvider } from '@flowgram-adapter/common';
-import { OpenerService } from '@coze-project-ide/core';
+import { OpenerService } from '@newcoze-project-ide/core';
 
 import { WidgetManager } from './widget-manager';
 import { DebugBarWidget } from './widget/react-widgets/debug-bar-widget';

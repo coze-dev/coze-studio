@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { ConditionLogic } from '@coze-workflow/base';
+import { ConditionLogic } from '@newcoze-workflow/base';
 
 import { useCurrentDatabaseQuery } from '@/hooks';
 import { useForm } from '@/form';

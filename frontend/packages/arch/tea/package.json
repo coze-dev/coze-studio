@@ -1,5 +1,5 @@
 {
-  "name": "@coze-arch/tea",
+  "name": "@newcoze-arch/tea",
   "version": "0.0.1",
   "description": "Tea package for monorepo",
   "license": "Apache-2.0",
@@ -13,14 +13,14 @@
     "test:cov": "npm run test -- --coverage"
   },
   "dependencies": {
-    "@coze-arch/bot-typings": "workspace:*",
-    "@coze-studio/tea-adapter": "workspace:*",
-    "@coze-studio/tea-interface": "workspace:*"
+    "@newcoze-arch/bot-typings": "workspace:*",
+    "@newcoze/tea-adapter": "workspace:*",
+    "@newcoze/tea-interface": "workspace:*"
   },
   "devDependencies": {
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
-    "@coze-arch/vitest-config": "workspace:*",
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/vitest-config": "workspace:*",
     "@testing-library/jest-dom": "^6.10.0",
     "@testing-library/react": "^14.3.1",
     "@testing-library/react-hooks": "^8.0.1",

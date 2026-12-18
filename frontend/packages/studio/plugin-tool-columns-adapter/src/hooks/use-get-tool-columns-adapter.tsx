@@ -19,7 +19,7 @@ import { type ReactNode } from 'react';
 import {
   useGetToolColumns,
   type UseGetToolColumnsProps,
-} from '@coze-studio/plugin-tool-columns';
+} from '@newcoze/plugin-tool-columns';
 
 export interface UseGetToolColumnsAdapterProps
   extends Omit<UseGetToolColumnsProps, 'customRender'> {

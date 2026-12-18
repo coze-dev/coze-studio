@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { StandardNodeType, useWorkflowNode } from '@coze-workflow/base';
+import { StandardNodeType, useWorkflowNode } from '@newcoze-workflow/base';
 
 import { VariableContent } from '@/node-registries/variable';
 import { TriggerUpsertContent } from '@/node-registries/trigger-upsert';

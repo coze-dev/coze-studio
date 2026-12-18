@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-import { I18n, type I18nKeysNoOptionsType } from '@coze-arch/i18n';
-import { Spin } from '@coze-arch/bot-semi';
-import { NodeExeStatus } from '@coze-arch/bot-api/workflow_api';
+import { I18n, type I18nKeysNoOptionsType } from '@newcoze-arch/i18n';
+import { Spin } from '@newcoze-arch/bot-semi';
+import { NodeExeStatus } from '@newcoze-arch/bot-api/workflow_api';
 
 import { useTestRunResult } from './use-test-run-result';
 import waitIcon from './assets/wait.svg';

@@ -20,13 +20,13 @@
  */
 import { useMemo } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozArrowDown } from '@coze-arch/coze-design/icons';
 import { SplitButtonGroup, Menu, IconButton } from '@coze-arch/coze-design';
 import {
   OperateType,
   type PublishWorkflowRequest,
-} from '@coze-arch/bot-api/workflow_api';
+} from '@newcoze-arch/bot-api/workflow_api';
 import { useNavigate } from 'react-router-dom';
 
 import { useGlobalState } from '@/hooks';

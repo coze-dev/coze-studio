@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { LoadDirection } from '@coze-common/chat-core';
+import { LoadDirection } from '@newcoze-common/chat-core';
 
 import { LoadCommand, type LoadCommandEnvTools } from '../load-command';
 import { type LoadAction } from '../../../store/message-index';

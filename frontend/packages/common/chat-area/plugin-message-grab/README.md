@@ -1,4 +1,4 @@
-# @coze-common/chat-area-plugin-message-grab
+# @newcoze-common/chat-area-plugin-message-grab
 
 ChatArea 插件：引用回复
 

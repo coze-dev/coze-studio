@@ -15,9 +15,9 @@
  */
 
 import { nanoid } from '@flowgram-adapter/free-layout-editor';
-import { variableUtils } from '@coze-workflow/variable';
-import { ViewVariableType } from '@coze-workflow/nodes';
-import { type InputValueDTO, type InputValueVO } from '@coze-workflow/base';
+import { variableUtils } from '@newcoze-workflow/variable';
+import { ViewVariableType } from '@newcoze-workflow/nodes';
+import { type InputValueDTO, type InputValueVO } from '@newcoze-workflow/base';
 
 import { ModeValue } from './constants';
 

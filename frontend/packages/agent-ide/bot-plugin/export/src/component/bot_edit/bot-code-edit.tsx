@@ -17,12 +17,12 @@
 import { useState, useEffect, type ReactNode } from 'react';
 
 import classNames from 'classnames';
-import { type PluginInfoProps } from '@coze-studio/plugin-shared';
-import { I18n } from '@coze-arch/i18n';
-import { safeJSONParse } from '@coze-arch/bot-utils';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { UIButton, UIModal, Toast, Space } from '@coze-arch/bot-semi';
-import { PluginDevelopApi } from '@coze-arch/bot-api';
+import { type PluginInfoProps } from '@newcoze/plugin-shared';
+import { I18n } from '@newcoze-arch/i18n';
+import { safeJSONParse } from '@newcoze-arch/bot-utils';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { UIButton, UIModal, Toast, Space } from '@newcoze-arch/bot-semi';
+import { PluginDevelopApi } from '@newcoze-arch/bot-api';
 
 import { Editor } from '../editor';
 

@@ -14,22 +14,22 @@
  * limitations under the License.
  */
 
-import { getDataTypeText } from '@coze-data/utils';
-import { FooterBtnStatus } from '@coze-data/knowledge-resource-processor-core';
+import { getDataTypeText } from '@newcoze-data/utils';
+import { FooterBtnStatus } from '@newcoze-data/knowledge-resource-processor-core';
 import {
   TextRender,
   type TableViewRecord,
   ImageRender,
   ActionsRender,
-} from '@coze-common/table-view';
-import { I18n } from '@coze-arch/i18n';
-import { type ColumnProps } from '@coze-arch/bot-semi/Table';
-import { Typography } from '@coze-arch/bot-semi';
+} from '@newcoze-common/table-view';
+import { I18n } from '@newcoze-arch/i18n';
+import { type ColumnProps } from '@newcoze-arch/bot-semi/Table';
+import { Typography } from '@newcoze-arch/bot-semi';
 import {
   type DocTableColumn,
   type GetDocumentTableInfoResponse,
   ColumnType,
-} from '@coze-arch/bot-api/memory';
+} from '@newcoze-arch/bot-api/memory';
 import { Tag } from '@coze-arch/coze-design';
 
 import { getSrcFromImg } from '@/utils/table';

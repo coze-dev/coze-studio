@@ -1,5 +1,5 @@
 {
-  "name": "@coze-foundation/space-ui-adapter",
+  "name": "@newcoze-foundation/space-ui-adapter",
   "version": "0.0.1",
   "description": "工作空间UI adapter",
   "license": "Apache-2.0",
@@ -13,20 +13,20 @@
     "test:cov": "npm run test -- --coverage"
   },
   "dependencies": {
-    "@coze-arch/bot-hooks": "workspace:*",
+    "@newcoze-arch/bot-hooks": "workspace:*",
     "@coze-arch/coze-design": "0.0.7",
-    "@coze-arch/i18n": "workspace:*",
-    "@coze-arch/idl": "workspace:*",
-    "@coze-foundation/space-store": "workspace:*",
-    "@coze-foundation/space-ui-base": "workspace:*",
+    "@newcoze-arch/i18n": "workspace:*",
+    "@newcoze-arch/idl": "workspace:*",
+    "@newcoze-foundation/space-store": "workspace:*",
+    "@newcoze-foundation/space-ui-base": "workspace:*",
     "react-router-dom": "^6.30.6"
   },
   "devDependencies": {
-    "@coze-arch/bot-typings": "workspace:*",
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/stylelint-config": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
-    "@coze-arch/vitest-config": "workspace:*",
+    "@newcoze-arch/bot-typings": "workspace:*",
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/stylelint-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/vitest-config": "workspace:*",
     "@testing-library/jest-dom": "^6.10.0",
     "@testing-library/react": "^14.3.1",
     "@testing-library/react-hooks": "^8.0.1",

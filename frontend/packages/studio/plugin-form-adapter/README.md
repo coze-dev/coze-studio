@@ -1,4 +1,4 @@
-# @coze-studio/plugin-form-adapter
+# @newcoze/plugin-form-adapter
 
 > Project template for react component with storybook.
 

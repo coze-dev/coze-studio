@@ -19,7 +19,7 @@ import { createContext, useContext } from 'react';
 import {
   type Layout,
   type IEventCallbacks,
-} from '@coze-common/chat-uikit-shared';
+} from '@newcoze-common/chat-uikit-shared';
 
 export interface UIKitMessageBoxContextProps {
   imageAutoSizeContainerWidth?: number;

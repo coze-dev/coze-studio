@@ -19,9 +19,9 @@ import { type ReactNode, type FC } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
 import classNames from 'classnames';
-import { useSpaceStore } from '@coze-foundation/space-store';
-import { localStorageService } from '@coze-foundation/local-storage';
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
+import { useSpaceStore } from '@newcoze-foundation/space-store';
+import { localStorageService } from '@newcoze-foundation/local-storage';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
 
 export interface IWorkspaceListItem {
   icon?: ReactNode;
@@ -52,7 +52,7 @@ export const WorkspaceListItem: FC<IWorkspaceListItemProps> = ({
   return spaceId ? (
     <div
       onClick={() => {
-        sendTeaEvent(EVENT_NAMES.coze_space_sidenavi_ck, {
+        sendTeaEvent(EVENT_NAMES.newcoze_space_sidenavi_ck, {
           item: title?.() || 'unknown-workspace-submenu',
           navi_type: 'second',
           need_login: true,

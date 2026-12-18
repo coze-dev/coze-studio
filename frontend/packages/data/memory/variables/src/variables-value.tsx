@@ -18,11 +18,11 @@ import dayjs from 'dayjs';
 import classNames from 'classnames';
 import { useRequest } from 'ahooks';
 import { IllustrationNoContent } from '@douyinfe/semi-illustrations';
-import { I18n } from '@coze-arch/i18n';
-import { typeSafeJSONParse } from '@coze-arch/bot-utils';
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
-import { type KVItem } from '@coze-arch/bot-api/memory';
-import { MemoryApi } from '@coze-arch/bot-api';
+import { I18n } from '@newcoze-arch/i18n';
+import { typeSafeJSONParse } from '@newcoze-arch/bot-utils';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
+import { type KVItem } from '@newcoze-arch/bot-api/memory';
+import { MemoryApi } from '@newcoze-arch/bot-api';
 import {
   IconCozRefresh,
   IconCozCrossCircleFill,

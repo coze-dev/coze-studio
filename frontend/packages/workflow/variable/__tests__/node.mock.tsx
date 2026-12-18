@@ -26,7 +26,7 @@ import {
   type WorkflowDocument,
   type FlowDocumentContribution,
 } from '@flowgram-adapter/free-layout-editor';
-import { StandardNodeType } from '@coze-workflow/base/types';
+import { StandardNodeType } from '@newcoze-workflow/base/types';
 
 @injectable()
 export class MockNodeRegistry implements FlowDocumentContribution {

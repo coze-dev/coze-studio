@@ -25,13 +25,13 @@ import (
 
 	"gorm.io/gorm"
 
-	"github.com/coze-dev/coze-studio/backend/infra/idgen"
-	"github.com/coze-dev/coze-studio/backend/infra/orm/impl/postgres"
-	"github.com/coze-dev/coze-studio/backend/infra/rdb"
-	"github.com/coze-dev/coze-studio/backend/infra/rdb/entity"
-	sqlparsercontract "github.com/coze-dev/coze-studio/backend/infra/sqlparser"
-	sqlparserImpl "github.com/coze-dev/coze-studio/backend/infra/sqlparser/impl/sqlparser"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/infra/idgen"
+	"github.com/newcoze/newcoze/backend/infra/orm/impl/postgres"
+	"github.com/newcoze/newcoze/backend/infra/rdb"
+	"github.com/newcoze/newcoze/backend/infra/rdb/entity"
+	sqlparsercontract "github.com/newcoze/newcoze/backend/infra/sqlparser"
+	sqlparserImpl "github.com/newcoze/newcoze/backend/infra/sqlparser/impl/sqlparser"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
 )
 
 type testIDGen struct{}

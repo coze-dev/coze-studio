@@ -15,7 +15,7 @@
  */
 
 import { type AxiosError, AxiosHeaders } from 'axios';
-import { logger } from '@coze-arch/logger';
+import { logger } from '@newcoze-arch/logger';
 
 import {
   reportHttpError,
@@ -24,7 +24,7 @@ import {
   isApiError,
 } from '../src/api-error';
 
-vi.mock('@coze-arch/logger', () => ({
+vi.mock('@newcoze-arch/logger', () => ({
   logger: {
     info: vi.fn(),
     persist: {

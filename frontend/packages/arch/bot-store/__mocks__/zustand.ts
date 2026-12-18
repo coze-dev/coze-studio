@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-// eslint-disable-next-line @coze-arch/no-batch-import-or-export, @typescript-eslint/consistent-type-imports
+// eslint-disable-next-line @newcoze-arch/no-batch-import-or-export, @typescript-eslint/consistent-type-imports
 import * as zustand from 'zustand';
 import { act } from '@testing-library/react';
 

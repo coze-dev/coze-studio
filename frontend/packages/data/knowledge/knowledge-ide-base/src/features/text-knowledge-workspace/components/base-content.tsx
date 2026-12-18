@@ -16,12 +16,12 @@
 
 import classnames from 'classnames';
 import { IllustrationNoResult } from '@douyinfe/semi-illustrations';
-import { useKnowledgeStore } from '@coze-data/knowledge-stores';
-import { type DocumentChunk } from '@coze-data/knowledge-common-components/text-knowledge-editor/scenes/base';
-import { BaseTextKnowledgeEditor } from '@coze-data/knowledge-common-components/text-knowledge-editor';
-import { I18n } from '@coze-arch/i18n';
+import { useKnowledgeStore } from '@newcoze-data/knowledge-stores';
+import { type DocumentChunk } from '@newcoze-data/knowledge-common-components/text-knowledge-editor/scenes/base';
+import { BaseTextKnowledgeEditor } from '@newcoze-data/knowledge-common-components/text-knowledge-editor';
+import { I18n } from '@newcoze-arch/i18n';
 import { EmptyState } from '@coze-arch/coze-design';
-import { IconSegmentEmpty } from '@coze-arch/bot-icons';
+import { IconSegmentEmpty } from '@newcoze-arch/bot-icons';
 
 import styles from '../styles/index.module.less';
 

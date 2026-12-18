@@ -103,7 +103,7 @@ export interface FEATURE_FLAGS extends Record<string, boolean> {
 
   /**
    *
-   * coze-design 使用暗黑模式入口
+   * newcoze-design 使用暗黑模式入口
    *
    * Creator: ** huangjian **
    *
@@ -343,7 +343,7 @@ export interface FEATURE_FLAGS extends Record<string, boolean> {
 
   /**
    *
-   * workflwo coze2.0 交互开关
+   * workflwo newcoze2.0 交互开关
    *
    * Creator: ** lvxinsheng **
    *
@@ -355,7 +355,7 @@ export interface FEATURE_FLAGS extends Record<string, boolean> {
    *
    * Status: 1
    */
-  'bot.automation.coze_v2': boolean;
+  'bot.automation.newcoze_v2': boolean;
 
   /**
    *
@@ -663,7 +663,7 @@ export interface FEATURE_FLAGS extends Record<string, boolean> {
 
   /**
    *
-   * coze2.0图像流适配graph
+   * newcoze2.0图像流适配graph
    *
    * Creator: ** zhuxiaowei.711 **
    *
@@ -2263,7 +2263,7 @@ export interface FEATURE_FLAGS extends Record<string, boolean> {
 
   /**
    *
-   * coze docs
+   * newcoze docs
    *
    * Creator: ** shenxiaojie.316 **
    *
@@ -2279,7 +2279,7 @@ export interface FEATURE_FLAGS extends Record<string, boolean> {
 
   /**
    *
-   * 控制coze coin
+   * 控制newcoze coin
    *
    * Creator: ** fengguocai **
    *
@@ -2311,7 +2311,7 @@ export interface FEATURE_FLAGS extends Record<string, boolean> {
 
   /**
    *
-   * coze docs
+   * newcoze docs
    *
    * Creator: ** shenxiaojie.316 **
    *
@@ -2439,7 +2439,7 @@ export interface FEATURE_FLAGS extends Record<string, boolean> {
 
   /**
    *
-   * coze bot search
+   * newcoze bot search
    *
    * Creator: ** chenzhuli.bimo **
    *
@@ -2583,7 +2583,7 @@ export interface FEATURE_FLAGS extends Record<string, boolean> {
 
   /**
    *
-   * coze token payment entrance
+   * newcoze token payment entrance
    *
    * Creator: ** liuhexiang **
    *
@@ -2631,7 +2631,7 @@ export interface FEATURE_FLAGS extends Record<string, boolean> {
 
   /**
    *
-   * 整体控制coze coin和coze token
+   * 整体控制newcoze coin和newcoze token
    *
    * Creator: ** fengguocai **
    *
@@ -2663,7 +2663,7 @@ export interface FEATURE_FLAGS extends Record<string, boolean> {
 
   /**
    *
-   * 手动采集插件二期，coze侧灰度
+   * 手动采集插件二期，newcoze侧灰度
    *
    * Creator: ** zhangyuanzhou.zyz **
    *
@@ -3319,7 +3319,7 @@ export interface FEATURE_FLAGS extends Record<string, boolean> {
 
   /**
    *
-   * 扣子罗盘在扣子的入口
+   * 纽扣罗盘在纽扣的入口
    *
    * Creator: ** wangziqiang.carl **
    *
@@ -3331,11 +3331,11 @@ export interface FEATURE_FLAGS extends Record<string, boolean> {
    *
    * Status: 1
    */
-  'bot.devops.enable_cozeloop_entry': boolean;
+  'bot.devops.enable_newcozeloop_entry': boolean;
 
   /**
    *
-   * coze2.0 评测
+   * newcoze2.0 评测
    *
    *
    * Creator: ** zhangyifei.sky **
@@ -3348,7 +3348,7 @@ export interface FEATURE_FLAGS extends Record<string, boolean> {
    *
    * Status: 2
    */
-  'bot.devops.evaluate_coze_2': boolean;
+  'bot.devops.evaluate_newcoze_2': boolean;
 
   /**
    *
@@ -4008,7 +4008,7 @@ export interface FEATURE_FLAGS extends Record<string, boolean> {
 
   /**
    *
-   * coze assistant
+   * newcoze assistant
    *
    * Creator: ** gaoyuanhan.duty **
    *
@@ -4020,11 +4020,11 @@ export interface FEATURE_FLAGS extends Record<string, boolean> {
    *
    * Status: 2
    */
-  'bot.studio.coze_assistant': boolean;
+  'bot.studio.newcoze_assistant': boolean;
 
   /**
    *
-   * coze-pro-fg
+   * newcoze-pro-fg
    *
    * Creator: ** liwei.1019 **
    *
@@ -4036,11 +4036,11 @@ export interface FEATURE_FLAGS extends Record<string, boolean> {
    *
    * Status: 1
    */
-  'bot.studio.coze_pro': boolean;
+  'bot.studio.newcoze_pro': boolean;
 
   /**
    *
-   * coze pro copy
+   * newcoze pro copy
    *
    * Creator: ** duwenhan **
    *
@@ -4052,7 +4052,7 @@ export interface FEATURE_FLAGS extends Record<string, boolean> {
    *
    * Status: 2
    */
-  'bot.studio.coze_pro_copy': boolean;
+  'bot.studio.newcoze_pro_copy': boolean;
 
   /**
    *
@@ -4068,11 +4068,11 @@ export interface FEATURE_FLAGS extends Record<string, boolean> {
    *
    * Status: 2
    */
-  'bot.studio.coze_pro_debug': boolean;
+  'bot.studio.newcoze_pro_debug': boolean;
 
   /**
    *
-   * Coze Pro Hooks开关
+   * Newcoze Pro Hooks开关
    *
    * Creator: ** lihuiwen.123 **
    *
@@ -4084,11 +4084,11 @@ export interface FEATURE_FLAGS extends Record<string, boolean> {
    *
    * Status: 2
    */
-  'bot.studio.coze_pro_hooks': boolean;
+  'bot.studio.newcoze_pro_hooks': boolean;
 
   /**
    *
-   * coze pro 火山登录 & 权益展示
+   * newcoze pro 火山登录 & 权益展示
    *
    * Creator: ** duwenhan **
    *
@@ -4100,11 +4100,11 @@ export interface FEATURE_FLAGS extends Record<string, boolean> {
    *
    * Status: 1
    */
-  'bot.studio.coze_pro_rights': boolean;
+  'bot.studio.newcoze_pro_rights': boolean;
 
   /**
    *
-   * coze pro 入口fg
+   * newcoze pro 入口fg
    *
    * Creator: ** lihuiwen.123 **
    *
@@ -4116,7 +4116,7 @@ export interface FEATURE_FLAGS extends Record<string, boolean> {
    *
    * Status: 2
    */
-  'bot.studio.coze_pro_update_entry': boolean;
+  'bot.studio.newcoze_pro_update_entry': boolean;
 
   /**
    *
@@ -5259,7 +5259,7 @@ export interface FEATURE_FLAGS extends Record<string, boolean> {
 
   /**
    *
-   * tool coze design
+   * tool newcoze design
    *
    * Creator: ** liushuoyan **
    *

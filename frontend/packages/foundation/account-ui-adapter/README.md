@@ -1,4 +1,4 @@
-# @coze-foundation/account-ui-adapter
+# @newcoze-foundation/account-ui-adapter
 
 > Project template for react component with storybook.
 

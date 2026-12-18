@@ -33,7 +33,7 @@ export const LabelWithTooltip = ({ customClassName, maxWidth, content }) => {
     <Tooltip
       content={<span className="coz-fg-primary text-lg">{content ?? ''}</span>}
       style={{
-        backgroundColor: 'rgba(var(--coze-bg-3), 1)',
+        backgroundColor: 'rgba(var(--newcoze-bg-3), 1)',
         display: isOverflowing ? 'block' : 'none',
       }}
     >

@@ -26,27 +26,27 @@ import React, {
 import { useShallow } from 'zustand/react/shallow';
 import { debounce, isFunction } from 'lodash-es';
 import { produce } from 'immer';
-import { useBotSkillStore } from '@coze-studio/bot-detail-store/bot-skill';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
+import { useBotSkillStore } from '@newcoze/bot-detail-store/bot-skill';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
 import {
   botSkillSaveManager,
   useBotDetailIsReadonly,
-} from '@coze-studio/bot-detail-store';
-import { OpenBlockEvent } from '@coze-arch/bot-utils';
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
-import { Spin } from '@coze-arch/bot-semi';
-import { useDefaultExPandCheck } from '@coze-arch/bot-hooks';
-import { ItemType } from '@coze-arch/bot-api/developer_api';
-import { SkillKeyEnum } from '@coze-agent-ide/tool-config';
+} from '@newcoze/bot-detail-store';
+import { OpenBlockEvent } from '@newcoze-arch/bot-utils';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
+import { Spin } from '@newcoze-arch/bot-semi';
+import { useDefaultExPandCheck } from '@newcoze-arch/bot-hooks';
+import { ItemType } from '@newcoze-arch/bot-api/developer_api';
+import { SkillKeyEnum } from '@newcoze-agent-ide/tool-config';
 import {
   ToolContentBlock,
   useToolValidData,
   type ToolEntryCommonProps,
-} from '@coze-agent-ide/tool';
+} from '@newcoze-agent-ide/tool';
 import {
   BotCreatorScene,
   useBotCreatorContext,
-} from '@coze-agent-ide/bot-creator-context';
+} from '@newcoze-agent-ide/bot-creator-context';
 
 import { SuggestionList } from './suggestion-list';
 import { useSubmitEditor } from './onboarding-editor/hooks/use-submit-editor';

@@ -18,13 +18,13 @@ import { useMemo } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
 import { type BasicTarget } from 'ahooks/lib/utils/domTarget';
-import { DataNamespace, dataReporter } from '@coze-data/reporter';
-import { useKnowledgeStore } from '@coze-data/knowledge-stores';
-import { type DocumentChunk } from '@coze-data/knowledge-common-components/text-knowledge-editor/scenes/base';
-import { REPORT_EVENTS as ReportEventNames } from '@coze-arch/report-events';
-import { I18n } from '@coze-arch/i18n';
+import { DataNamespace, dataReporter } from '@newcoze-data/reporter';
+import { useKnowledgeStore } from '@newcoze-data/knowledge-stores';
+import { type DocumentChunk } from '@newcoze-data/knowledge-common-components/text-knowledge-editor/scenes/base';
+import { REPORT_EVENTS as ReportEventNames } from '@newcoze-arch/report-events';
+import { I18n } from '@newcoze-arch/i18n';
 import { Toast } from '@coze-arch/coze-design';
-import { ChunkType } from '@coze-arch/bot-api/knowledge';
+import { ChunkType } from '@newcoze-arch/bot-api/knowledge';
 
 import { useScrollListSliceReq } from '@/service';
 

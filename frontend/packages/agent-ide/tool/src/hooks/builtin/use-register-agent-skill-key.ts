@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type AgentSkillKey } from '@coze-agent-ide/tool-config';
+import { type AgentSkillKey } from '@newcoze-agent-ide/tool-config';
 
 import { useAbilityAreaContext } from '../../context/ability-area-context';
 

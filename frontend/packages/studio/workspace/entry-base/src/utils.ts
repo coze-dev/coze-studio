@@ -16,7 +16,7 @@
 
 import qs from 'qs';
 import { pick } from 'lodash-es';
-import { type PluginNavType } from '@coze-studio/bot-plugin-store/src/context';
+import { type PluginNavType } from '@newcoze/bot-plugin-store/src/context';
 
 /**
  * Compares two objects for equality, comparing only the specified key, implemented by JSON.stringify

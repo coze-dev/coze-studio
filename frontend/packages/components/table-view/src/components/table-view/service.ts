@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { CustomError } from '@coze-arch/bot-error';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { CustomError } from '@newcoze-arch/bot-error';
 
 /**
  * Method class with cache column width

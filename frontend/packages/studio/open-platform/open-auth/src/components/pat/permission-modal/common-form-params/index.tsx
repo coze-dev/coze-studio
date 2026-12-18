@@ -16,9 +16,9 @@
 
 import { type FC, useState } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Form, Input } from '@coze-arch/coze-design';
-import { type GetPersonalAccessTokenAndPermissionResponseData } from '@coze-arch/bot-api/pat_permission_api';
+import { type GetPersonalAccessTokenAndPermissionResponseData } from '@newcoze-arch/bot-api/pat_permission_api';
 
 import {
   ExpirationDate,
@@ -43,7 +43,7 @@ export const CommonFormParams: FC<{
         trigger={['blur', 'change']}
         field="name"
         label={{
-          text: I18n.t('coze_api_list1'),
+          text: I18n.t('newcoze_api_list1'),
           required: true,
         }}
         placeholder={''}

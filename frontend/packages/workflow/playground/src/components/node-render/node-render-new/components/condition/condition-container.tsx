@@ -16,7 +16,7 @@
 
 import { type FC } from 'react';
 
-import { ConditionLogic } from '@coze-workflow/base';
+import { ConditionLogic } from '@newcoze-workflow/base';
 
 import { LogicDisplay } from './logic-display';
 

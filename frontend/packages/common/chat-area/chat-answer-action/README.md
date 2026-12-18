@@ -1,4 +1,4 @@
-# @coze-common/chat-answer-action
+# @newcoze-common/chat-answer-action
 
 Chat 消息底部的操作按钮功能
 

@@ -17,9 +17,9 @@
 import { type ComponentProps, forwardRef } from 'react';
 
 import classNames from 'classnames';
-import { I18n } from '@coze-arch/i18n';
-import { TextArea, Tooltip, UIIconButton } from '@coze-arch/bot-semi';
-import { IconNo } from '@coze-arch/bot-icons';
+import { I18n } from '@newcoze-arch/i18n';
+import { TextArea, Tooltip, UIIconButton } from '@newcoze-arch/bot-semi';
+import { IconNo } from '@newcoze-arch/bot-icons';
 
 import styles from './index.module.less';
 

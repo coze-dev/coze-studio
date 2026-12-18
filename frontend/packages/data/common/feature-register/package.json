@@ -1,5 +1,5 @@
 {
-  "name": "@coze-data/feature-register",
+  "name": "@newcoze-data/feature-register",
   "version": "0.0.1",
   "description": "feature 注册器",
   "license": "Apache-2.0",
@@ -13,7 +13,7 @@
     "test:cov": "npm run test -- --coverage"
   },
   "dependencies": {
-    "@coze-arch/logger": "workspace:*",
+    "@newcoze-arch/logger": "workspace:*",
     "ahooks": "^3.11.0",
     "classnames": "^2.5.1",
     "immer": "^10.2.0",
@@ -21,11 +21,11 @@
     "use-sync-external-store": "^1.7.0"
   },
   "devDependencies": {
-    "@coze-arch/bot-typings": "workspace:*",
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/stylelint-config": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
-    "@coze-arch/vitest-config": "workspace:*",
+    "@newcoze-arch/bot-typings": "workspace:*",
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/stylelint-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/vitest-config": "workspace:*",
     "@testing-library/jest-dom": "^6.10.0",
     "@testing-library/react": "^14.3.1",
     "@testing-library/react-hooks": "^8.0.1",

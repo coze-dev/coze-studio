@@ -16,7 +16,7 @@
 
 import copy from 'copy-to-clipboard';
 import { useMemoizedFn } from 'ahooks';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozCopy } from '@coze-arch/coze-design/icons';
 import {
   UIModal,
@@ -24,8 +24,8 @@ import {
   Toast,
   Space,
   Tooltip,
-} from '@coze-arch/bot-semi';
-import { type CreatePersonalAccessTokenAndPermissionResponseData } from '@coze-arch/bot-api/pat_permission_api';
+} from '@newcoze-arch/bot-semi';
+import { type CreatePersonalAccessTokenAndPermissionResponseData } from '@newcoze-arch/bot-api/pat_permission_api';
 
 import { getExpirationTime } from '@/utils/time';
 
@@ -69,7 +69,7 @@ export const ResultModal = ({ visible, onOk, data }: ResultProps) => {
       footer={null}
     >
       <p className={s['warn-text']}>{I18n.t('new_pat_reminder_1')}</p>
-      <p className={s['title-text']}>{I18n.t('coze_api_list1')}</p>
+      <p className={s['title-text']}>{I18n.t('newcoze_api_list1')}</p>
       <Typography.Paragraph className={s.para} ellipsis={{ rows: 1 }}>
         {data?.personal_access_token?.name ?? '-'}
       </Typography.Paragraph>

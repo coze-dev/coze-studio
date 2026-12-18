@@ -1,4 +1,4 @@
-# @coze-foundation/space-ui-adapter
+# @newcoze-foundation/space-ui-adapter
 
 > Project template for react component with storybook.
 

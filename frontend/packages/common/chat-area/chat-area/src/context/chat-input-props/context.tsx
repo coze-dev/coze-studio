@@ -19,7 +19,7 @@ import { type ReactNode, createContext } from 'react';
 import {
   type IChatInputProps,
   type InputNativeCallbacks,
-} from '@coze-common/chat-uikit-shared';
+} from '@newcoze-common/chat-uikit-shared';
 
 type OnBeforeSubmit = IChatInputProps['onBeforeSubmit'];
 

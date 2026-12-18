@@ -18,9 +18,9 @@ import { type FC } from 'react';
 
 import { type FlowNodeEntity } from '@flowgram-adapter/free-layout-editor';
 import { usePlayground } from '@flowgram-adapter/free-layout-editor';
-import { type NodeData, WorkflowNodeData } from '@coze-workflow/nodes';
-import { type WithCustomStyle } from '@coze-workflow/base/types';
-import { CustomError } from '@coze-arch/bot-error';
+import { type NodeData, WorkflowNodeData } from '@newcoze-workflow/nodes';
+import { type WithCustomStyle } from '@newcoze-workflow/base/types';
+import { CustomError } from '@newcoze-arch/bot-error';
 export {
   NodeIconOutlined,
   type NodeIconOutlinedProps,

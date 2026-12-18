@@ -17,11 +17,11 @@
 import {
   type logoutOnly as logoutOnlyOfSdk,
   type uploadAvatar as uploadAvatarOfSdk,
-} from '@coze-arch/foundation-sdk';
+} from '@newcoze-arch/foundation-sdk';
 import {
   logout as logoutOnlyImpl,
   passportApi,
-} from '@coze-foundation/account-adapter';
+} from '@newcoze-foundation/account-adapter';
 
 export const logoutOnly = logoutOnlyImpl satisfies typeof logoutOnlyOfSdk;
 

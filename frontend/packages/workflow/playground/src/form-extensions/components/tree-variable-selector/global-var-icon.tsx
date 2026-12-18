@@ -16,7 +16,7 @@
 
 import React, { type ReactNode } from 'react';
 
-import { GlobalVariableKey } from '@coze-workflow/variable';
+import { GlobalVariableKey } from '@newcoze-workflow/variable';
 import {
   IconCozFolder,
   IconCozPeople,

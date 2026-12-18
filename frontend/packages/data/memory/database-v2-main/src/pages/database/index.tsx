@@ -16,9 +16,9 @@
 
 import React from 'react';
 
-import { useKnowledgeParams } from '@coze-data/knowledge-stores';
-import { type DatabaseTabs } from '@coze-data/database-v2-base/types';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
+import { useKnowledgeParams } from '@newcoze-data/knowledge-stores';
+import { type DatabaseTabs } from '@newcoze-data/database-v2-base/types';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
 
 import { DatabaseInner } from '../library';
 

@@ -15,7 +15,7 @@
  */
 
 import { vi, beforeEach, describe, it, expect } from 'vitest';
-import { logger } from '@coze-arch/logger';
+import { logger } from '@newcoze-arch/logger';
 
 import {
   sendTeaEvent,
@@ -24,13 +24,13 @@ import {
   LANDING_PAGE_URL_KEY,
 } from '../src';
 
-vi.mock('@coze-arch/tea', () => ({
+vi.mock('@newcoze-arch/tea', () => ({
   default: {
     sendEvent: vi.fn(),
   },
 }));
 
-vi.mock('@coze-arch/logger', () => ({
+vi.mock('@newcoze-arch/logger', () => ({
   logger: {
     info: vi.fn(),
   },

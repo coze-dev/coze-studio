@@ -21,7 +21,7 @@ import {
   APIErrorEvent,
   handleAPIErrorEvent,
   removeAPIErrorEvent,
-} from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api';
 
 import { checkLoginBase } from '../utils/factory';
 import { type UserInfo } from '../types';

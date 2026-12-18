@@ -21,9 +21,9 @@ import (
 
 	"gorm.io/gorm"
 
-	"github.com/coze-dev/coze-studio/backend/domain/prompt/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/prompt/internal/dal"
-	"github.com/coze-dev/coze-studio/backend/infra/idgen"
+	"github.com/newcoze/newcoze/backend/domain/prompt/entity"
+	"github.com/newcoze/newcoze/backend/domain/prompt/internal/dal"
+	"github.com/newcoze/newcoze/backend/infra/idgen"
 )
 
 func NewPromptRepo(db *gorm.DB, generator idgen.IDGenerator) PromptRepository {

@@ -60,7 +60,7 @@ export enum OperateProcessType {
 }
 
 export enum ParticipantSource {
-  Coze = 1,
+  Newcoze = 1,
   Store = 2,
 }
 

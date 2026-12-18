@@ -18,14 +18,14 @@ import { type MouseEvent, useState } from 'react';
 
 import dayjs from 'dayjs';
 import cls from 'classnames';
-import { I18n } from '@coze-arch/i18n';
-import { Popconfirm, Tooltip, Typography, UIButton } from '@coze-arch/bot-semi';
+import { I18n } from '@newcoze-arch/i18n';
+import { Popconfirm, Tooltip, Typography, UIButton } from '@newcoze-arch/bot-semi';
 import {
   IconDeleteOutline,
   IconEdit,
   IconWarningInfo,
   IconWaringRed,
-} from '@coze-arch/bot-icons';
+} from '@newcoze-arch/bot-icons';
 
 import { type TestsetData } from '../../types';
 

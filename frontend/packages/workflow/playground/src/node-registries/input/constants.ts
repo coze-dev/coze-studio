@@ -15,7 +15,7 @@
  */
 
 import { nanoid } from '@flowgram-adapter/free-layout-editor';
-import { ViewVariableType } from '@coze-workflow/variable';
+import { ViewVariableType } from '@newcoze-workflow/variable';
 
 // Define fixed exported parameters
 export const OUTPUTS = [

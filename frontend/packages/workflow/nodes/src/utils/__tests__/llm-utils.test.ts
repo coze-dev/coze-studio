@@ -19,7 +19,7 @@ import {
   GenerationDiversity,
   type InputValueDTO,
   VariableTypeDTO,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import {
   formatModelData,

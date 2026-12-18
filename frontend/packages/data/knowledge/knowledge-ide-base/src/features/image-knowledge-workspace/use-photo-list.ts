@@ -16,11 +16,11 @@
 
 import { type InfiniteScrollOptions } from 'ahooks/lib/useInfiniteScroll/types';
 import { useInfiniteScroll } from 'ahooks';
-import { DataNamespace, dataReporter } from '@coze-data/reporter';
-import { KNOWLEDGE_MAX_DOC_SIZE } from '@coze-data/knowledge-modal-base';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { type PhotoInfo } from '@coze-arch/bot-api/knowledge';
-import { KnowledgeApi } from '@coze-arch/bot-api';
+import { DataNamespace, dataReporter } from '@newcoze-data/reporter';
+import { KNOWLEDGE_MAX_DOC_SIZE } from '@newcoze-data/knowledge-modal-base';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { type PhotoInfo } from '@newcoze-arch/bot-api/knowledge';
+import { KnowledgeApi } from '@newcoze-arch/bot-api';
 
 import { FilterPhotoType } from '@/types';
 

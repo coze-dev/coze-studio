@@ -17,12 +17,12 @@
 import {
   type FieldItem,
   type CSpan,
-} from '@coze-devops/common-modules/query-trace';
+} from '@newcoze-devops/common-modules/query-trace';
 import {
   type SpanType,
   type ListDebugQueriesRequest,
-} from '@coze-arch/bot-api/ob_query_api';
-import { type SpanStatus } from '@coze-arch/bot-api/debugger_api';
+} from '@newcoze-arch/bot-api/ob_query_api';
+import { type SpanStatus } from '@newcoze-arch/bot-api/debugger_api';
 
 import { type FieldType } from '../utils/field-item';
 

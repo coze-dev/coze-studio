@@ -1,4 +1,4 @@
--- Coze Studio business schema for PostgreSQL (converted from docker/volumes/mysql/schema.sql)
+-- Newcoze business schema for PostgreSQL (converted from docker/volumes/mysql/schema.sql)
 -- Generated for PostgreSQL 16/17/18
 
 CREATE EXTENSION IF NOT EXISTS vector;
@@ -332,7 +332,7 @@ CREATE TABLE IF NOT EXISTS "files" (
     "source" SMALLINT DEFAULT 0 NOT NULL,
     "creator_id" VARCHAR(512) DEFAULT '' NOT NULL,
     "content_type" VARCHAR(255) DEFAULT '' NOT NULL,
-    "coze_account_id" BIGINT DEFAULT 0 NOT NULL,
+    "newcoze_account_id" BIGINT DEFAULT 0 NOT NULL,
     "created_at" BIGINT DEFAULT 0 NOT NULL,
     "updated_at" BIGINT DEFAULT 0 NOT NULL,
     "deleted_at" TIMESTAMPTZ,
@@ -1119,7 +1119,7 @@ COMMENT ON COLUMN "agent_tool_draft"."method" IS 'HTTP Request Method';
 COMMENT ON COLUMN "agent_tool_draft"."tool_name" IS 'Tool Name';
 COMMENT ON COLUMN "agent_tool_draft"."tool_version" IS 'Tool Version, e.g. v1.0.0';
 COMMENT ON COLUMN "agent_tool_draft"."operation" IS 'Tool Openapi Operation Schema';
-COMMENT ON COLUMN "agent_tool_draft"."source" IS 'tool source 1 coze saas 0 default';
+COMMENT ON COLUMN "agent_tool_draft"."source" IS 'tool source 1 newcoze saas 0 default';
 COMMENT ON COLUMN "agent_tool_version"."id" IS 'Primary Key ID';
 COMMENT ON COLUMN "agent_tool_version"."agent_id" IS 'Agent ID';
 COMMENT ON COLUMN "agent_tool_version"."plugin_id" IS 'Plugin ID';
@@ -1131,7 +1131,7 @@ COMMENT ON COLUMN "agent_tool_version"."sub_url" IS 'Sub URL Path';
 COMMENT ON COLUMN "agent_tool_version"."method" IS 'HTTP Request Method';
 COMMENT ON COLUMN "agent_tool_version"."operation" IS 'Tool Openapi Operation Schema';
 COMMENT ON COLUMN "agent_tool_version"."created_at" IS 'Create Time in Milliseconds';
-COMMENT ON COLUMN "agent_tool_version"."source" IS 'tool source 1 coze saas 0 default';
+COMMENT ON COLUMN "agent_tool_version"."source" IS 'tool source 1 newcoze saas 0 default';
 COMMENT ON COLUMN "api_key"."id" IS 'Primary Key ID';
 COMMENT ON COLUMN "api_key"."api_key" IS 'API Key hash';
 COMMENT ON COLUMN "api_key"."name" IS 'API Key Name';
@@ -1294,7 +1294,7 @@ COMMENT ON COLUMN "files"."comment" IS 'file comment';
 COMMENT ON COLUMN "files"."source" IS 'source：1 from API,';
 COMMENT ON COLUMN "files"."creator_id" IS 'creator id';
 COMMENT ON COLUMN "files"."content_type" IS 'content type';
-COMMENT ON COLUMN "files"."coze_account_id" IS 'coze account id';
+COMMENT ON COLUMN "files"."newcoze_account_id" IS 'newcoze account id';
 COMMENT ON COLUMN "files"."created_at" IS 'Create Time in Milliseconds';
 COMMENT ON COLUMN "files"."updated_at" IS 'Update Time in Milliseconds';
 COMMENT ON COLUMN "files"."deleted_at" IS 'Delete Time';
@@ -1547,7 +1547,7 @@ COMMENT ON COLUMN "shortcut_command"."updated_at" IS 'Update Time in Millisecond
 COMMENT ON COLUMN "shortcut_command"."agent_id" IS 'When executing a multi instruction, which node executes the instruction';
 COMMENT ON COLUMN "shortcut_command"."shortcut_icon" IS 'shortcut icon';
 COMMENT ON COLUMN "shortcut_command"."plugin_tool_id" IS 'tool_id';
-COMMENT ON COLUMN "shortcut_command"."source" IS 'plugin source 1 coze saas 0 default';
+COMMENT ON COLUMN "shortcut_command"."source" IS 'plugin source 1 newcoze saas 0 default';
 COMMENT ON COLUMN "single_agent_draft"."id" IS 'Primary Key ID';
 COMMENT ON COLUMN "single_agent_draft"."agent_id" IS 'Agent ID';
 COMMENT ON COLUMN "single_agent_draft"."creator_id" IS 'Creator ID';
@@ -1684,7 +1684,7 @@ COMMENT ON COLUMN "variable_instance"."keyword" IS 'Keyword to Memory';
 COMMENT ON COLUMN "variable_instance"."type" IS 'Memory type 1 KV 2 list';
 COMMENT ON COLUMN "variable_instance"."content" IS 'content';
 COMMENT ON COLUMN "variable_instance"."connector_uid" IS 'connector_uid';
-COMMENT ON COLUMN "variable_instance"."connector_id" IS 'connector_id, e.g. coze = 10000010';
+COMMENT ON COLUMN "variable_instance"."connector_id" IS 'connector_id, e.g. newcoze = 10000010';
 COMMENT ON COLUMN "variable_instance"."created_at" IS 'Create Time in Milliseconds';
 COMMENT ON COLUMN "variable_instance"."updated_at" IS 'Update Time in Milliseconds';
 COMMENT ON COLUMN "variables_meta"."id" IS 'id';

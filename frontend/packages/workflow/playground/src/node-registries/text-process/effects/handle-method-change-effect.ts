@@ -20,7 +20,7 @@ import {
   FlowNodeFormData,
   type FormModelV2,
 } from '@flowgram-adapter/free-layout-editor';
-import { DEFAULT_DELIMITER_OPTIONS } from '@coze-workflow/nodes';
+import { DEFAULT_DELIMITER_OPTIONS } from '@newcoze-workflow/nodes';
 
 import { getDefaultOutput, isSplitMethod } from '../utils';
 

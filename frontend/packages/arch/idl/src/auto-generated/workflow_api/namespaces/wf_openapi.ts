@@ -75,7 +75,7 @@ export interface SubmitToolOutputs {
 
 /** suggest */
 export interface SuggestReplyInfo {
-  /** 对应 Coze Auto-Suggestion
+  /** 对应 Newcoze Auto-Suggestion
 建议问题模型 */
   suggest_reply_mode?: SuggestReplyInfoMode;
   /** 用户自定义建议问题 */

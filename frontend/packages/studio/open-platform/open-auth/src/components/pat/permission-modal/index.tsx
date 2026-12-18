@@ -22,12 +22,12 @@ import {
   useRef,
 } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   type PersonalAccessToken,
   type CreatePersonalAccessTokenAndPermissionResponseData,
   type GetPersonalAccessTokenAndPermissionResponseData,
-} from '@coze-arch/bot-api/pat_permission_api';
+} from '@newcoze-arch/bot-api/pat_permission_api';
 import { Form, type FormApi, Modal, Spin, Toast } from '@coze-arch/coze-design';
 
 import { usePatForm, type FormApiInfo } from '@/hooks/pat/action/use-pat-form';

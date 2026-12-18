@@ -19,7 +19,7 @@ import { createHistoryPlugin } from '@flowgram-adapter/common';
 import {
   createViewPlugin,
   createContextMenuPlugin,
-} from '@coze-project-ide/view';
+} from '@newcoze-project-ide/view';
 import {
   OpenHandler,
   createEventPlugin,
@@ -35,7 +35,7 @@ import {
   LifecycleContribution,
   createNavigationPlugin,
   createLabelPlugin,
-} from '@coze-project-ide/core';
+} from '@newcoze-project-ide/core';
 
 import { type IDEClientOptions, type IDEClientContext } from './types';
 import { ClientDefaultContribution } from './contributions/client-default-contribution';

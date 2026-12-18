@@ -16,7 +16,7 @@
 
 import { useLocation, useNavigate } from 'react-router-dom';
 
-import { useCheckLoginBase } from '@coze-foundation/account-base';
+import { useCheckLoginBase } from '@newcoze-foundation/account-base';
 
 import { signPath, signRedirectKey } from '../utils/constants';
 import { checkLoginImpl } from '../utils';

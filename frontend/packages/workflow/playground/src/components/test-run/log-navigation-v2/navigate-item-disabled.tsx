@@ -17,8 +17,8 @@
 import React from 'react';
 
 import cls from 'classnames';
-import { I18n, type I18nKeysNoOptionsType } from '@coze-arch/i18n';
-import { Tooltip } from '@coze-arch/bot-semi';
+import { I18n, type I18nKeysNoOptionsType } from '@newcoze-arch/i18n';
+import { Tooltip } from '@newcoze-arch/bot-semi';
 
 import styles from './page-selector.module.less';
 

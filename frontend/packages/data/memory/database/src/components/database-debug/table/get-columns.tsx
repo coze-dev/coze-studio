@@ -15,11 +15,11 @@
  */
 
 import { get } from 'lodash-es';
-import { type TableMemoryItem } from '@coze-studio/bot-detail-store';
-import { colWidthCacheService } from '@coze-common/table-view';
-import { type ColumnProps } from '@coze-arch/bot-semi/Table';
-import { Typography } from '@coze-arch/bot-semi';
-import { FieldItemType } from '@coze-arch/bot-api/memory';
+import { type TableMemoryItem } from '@newcoze/bot-detail-store';
+import { colWidthCacheService } from '@newcoze-common/table-view';
+import { type ColumnProps } from '@newcoze-arch/bot-semi/Table';
+import { Typography } from '@newcoze-arch/bot-semi';
+import { FieldItemType } from '@newcoze-arch/bot-api/memory';
 
 import styles from './index.module.less';
 

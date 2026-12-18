@@ -17,8 +17,8 @@
 import { useParams } from 'react-router-dom';
 import React from 'react';
 
-import { useDestoryProject } from '@coze-common/auth';
-import { useInitProjectRole } from '@coze-common/auth-adapter';
+import { useDestoryProject } from '@newcoze-common/auth';
+import { useInitProjectRole } from '@newcoze-common/auth-adapter';
 
 import { ProjectIDE } from './index';
 

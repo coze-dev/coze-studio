@@ -20,10 +20,10 @@ import { useShallow } from 'zustand/react/shallow';
 import {
   useKnowledgeParams,
   useKnowledgeStore,
-} from '@coze-data/knowledge-stores';
-import { I18n } from '@coze-arch/i18n';
-import { SceneType, usePageJumpService } from '@coze-arch/bot-hooks';
-import { StorageLocation } from '@coze-arch/bot-api/knowledge';
+} from '@newcoze-data/knowledge-stores';
+import { I18n } from '@newcoze-arch/i18n';
+import { SceneType, usePageJumpService } from '@newcoze-arch/bot-hooks';
+import { StorageLocation } from '@newcoze-arch/bot-api/knowledge';
 import { Modal, Toast } from '@coze-arch/coze-design';
 
 import { ActionType } from '@/types';

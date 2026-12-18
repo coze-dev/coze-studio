@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { reporter as infraReporter } from '@coze-arch/logger';
+import { reporter as infraReporter } from '@newcoze-arch/logger';
 const namespace = 'workflow';
 
 /**

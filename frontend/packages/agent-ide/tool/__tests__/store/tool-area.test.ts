@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { ToolGroupKey, ToolKey } from '@coze-agent-ide/tool-config';
+import { ToolGroupKey, ToolKey } from '@newcoze-agent-ide/tool-config';
 
 import {
   createToolAreaStore,

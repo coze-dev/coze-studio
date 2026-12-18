@@ -25,20 +25,20 @@ import { useRequest } from 'ahooks';
 import {
   useDataNavigate,
   useKnowledgeParams,
-} from '@coze-data/knowledge-stores';
-import { DataNamespace, dataReporter } from '@coze-data/reporter';
+} from '@newcoze-data/knowledge-stores';
+import { DataNamespace, dataReporter } from '@newcoze-data/reporter';
 import {
   type ProgressItem,
   CreateUnitStatus,
   FooterBtnStatus,
   OptType,
   UnitType,
-} from '@coze-data/knowledge-resource-processor-core';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { type FormApi } from '@coze-arch/bot-semi/Form';
-import { useFlags } from '@coze-arch/bot-flags';
-import { CustomError } from '@coze-arch/bot-error';
-import { DocumentSourceType, FormatType } from '@coze-arch/bot-api/memory';
+} from '@newcoze-data/knowledge-resource-processor-core';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { type FormApi } from '@newcoze-arch/bot-semi/Form';
+import { useFlags } from '@newcoze-arch/bot-flags';
+import { CustomError } from '@newcoze-arch/bot-error';
+import { DocumentSourceType, FormatType } from '@newcoze-arch/bot-api/memory';
 import type {
   AssociateFileResponse,
   DocTableColumn,
@@ -48,7 +48,7 @@ import type {
   GetDocumentTableInfoRequest,
   GetDocumentTableInfoResponse,
   // GetTableSchemaInfoRequest,
-} from '@coze-arch/bot-api/memory';
+} from '@newcoze-arch/bot-api/memory';
 import {
   type GetTableSchemaRequest,
   TableDataType,
@@ -57,8 +57,8 @@ import {
   type CreateDocumentRequest,
   type CreateDocumentResponse,
   type ValidateTableSchemaRequest,
-} from '@coze-arch/bot-api/knowledge';
-import { MemoryApi, KnowledgeApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/knowledge';
+import { MemoryApi, KnowledgeApi } from '@newcoze-arch/bot-api';
 
 import {
   isThirdResegment as isThirdResegmentFunc,

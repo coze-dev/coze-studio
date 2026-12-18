@@ -17,10 +17,10 @@
 import { useLocation } from 'react-router-dom';
 import { useEffect } from 'react';
 
-import { AuthStatus } from '@coze-arch/idl/developer_api';
-import { I18n } from '@coze-arch/i18n';
-import { UIModal } from '@coze-arch/bot-semi';
-import { useResetLocationState } from '@coze-arch/bot-hooks';
+import { AuthStatus } from '@newcoze-arch/idl/developer_api';
+import { I18n } from '@newcoze-arch/i18n';
+import { UIModal } from '@newcoze-arch/bot-semi';
+import { useResetLocationState } from '@newcoze-arch/bot-hooks';
 
 // Tripartite authorization failed, callback to the release page needs to explicitly block the pop-up window
 export const useAuthFail = () => {

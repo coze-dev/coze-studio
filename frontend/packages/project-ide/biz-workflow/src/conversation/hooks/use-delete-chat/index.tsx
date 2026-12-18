@@ -16,15 +16,15 @@
 
 import React, { useMemo, useState } from 'react';
 
-import { useIDEGlobalStore } from '@coze-project-ide/framework';
-import { I18n } from '@coze-arch/i18n';
+import { useIDEGlobalStore } from '@newcoze-project-ide/framework';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozChat } from '@coze-arch/coze-design/icons';
 import { Modal, Select, Typography, Toast } from '@coze-arch/coze-design';
 import {
   type Workflow,
   type ProjectConversation,
-} from '@coze-arch/bot-api/workflow_api';
-import { workflowApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/workflow_api';
+import { workflowApi } from '@newcoze-arch/bot-api';
 
 import { DEFAULT_CONVERSATION_NAME } from '../../constants';
 
@@ -32,7 +32,7 @@ import s from './index.module.less';
 
 const { Text } = Typography;
 
-// eslint-disable-next-line @coze-arch/max-line-per-function
+// eslint-disable-next-line @newcoze-arch/max-line-per-function
 export const useDeleteChat = ({
   staticList,
   manualRefresh,

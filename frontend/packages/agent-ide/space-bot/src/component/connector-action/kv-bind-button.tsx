@@ -16,15 +16,15 @@
 
 import { type SetStateAction } from 'react';
 
-import { type PublishConnectorInfo } from '@coze-arch/idl/intelligence_api';
-import { I18n } from '@coze-arch/i18n';
+import { type PublishConnectorInfo } from '@newcoze-arch/idl/intelligence_api';
+import { I18n } from '@newcoze-arch/i18n';
 import { Button } from '@coze-arch/coze-design';
-import { type DynamicParams } from '@coze-arch/bot-typings/teamspace';
-import { UIButton } from '@coze-arch/bot-semi';
+import { type DynamicParams } from '@newcoze-arch/bot-typings/teamspace';
+import { UIButton } from '@newcoze-arch/bot-semi';
 import {
   type PublishConnectorInfo as BotPublishConnectorInfo,
   ConfigStatus,
-} from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-api/developer_api';
 import { useParams } from 'react-router-dom';
 
 import { useConnectorFormModal } from '../bind-connector-modal/use-connector-form-modal';

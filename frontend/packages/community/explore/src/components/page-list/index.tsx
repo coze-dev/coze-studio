@@ -17,8 +17,8 @@
 import { type FC } from 'react';
 
 import { useRequest } from 'ahooks';
-import { type ProductInfo } from '@coze-studio/api-schema/marketplace';
-import { I18n } from '@coze-arch/i18n';
+import { type ProductInfo } from '@newcoze/api-schema/marketplace';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozIllusError } from '@coze-arch/coze-design/illustrations';
 import { EmptyState } from '@coze-arch/coze-design';
 
@@ -26,7 +26,7 @@ import styles from './index.module.less';
 
 export enum PluginCateTab {
   Local = 'local',
-  Coze = 'coze',
+  Newcoze = 'newcoze',
 }
 
 export const PageList: FC<{

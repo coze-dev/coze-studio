@@ -20,7 +20,7 @@
 
 package model
 
-import "github.com/coze-dev/coze-studio/backend/crossdomain/plugin/model"
+import "github.com/newcoze/newcoze/backend/crossdomain/plugin/model"
 
 const TableNameAgentToolDraft = "agent_tool_draft"
 
@@ -36,7 +36,7 @@ type AgentToolDraft struct {
 	ToolName    string                   `gorm:"column:tool_name;not null;comment:Tool Name" json:"tool_name"`                                          // Tool Name
 	ToolVersion string                   `gorm:"column:tool_version;not null;comment:Tool Version, e.g. v1.0.0" json:"tool_version"`                    // Tool Version, e.g. v1.0.0
 	Operation   *model.Openapi3Operation `gorm:"column:operation;comment:Tool Openapi Operation Schema;serializer:json" json:"operation"`               // Tool Openapi Operation Schema
-	Source      int32                    `gorm:"column:source;not null;comment:tool source 1 coze saas 0 default" json:"source"`                        // tool source 1 coze saas 0 default
+	Source      int32                    `gorm:"column:source;not null;comment:tool source 1 newcoze saas 0 default" json:"source"`                        // tool source 1 newcoze saas 0 default
 }
 
 // TableName AgentToolDraft's table name

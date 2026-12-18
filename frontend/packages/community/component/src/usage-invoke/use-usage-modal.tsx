@@ -20,11 +20,11 @@ import { useState } from 'react';
 
 import dayjs from 'dayjs';
 import { useRequest } from 'ahooks';
-import { explore } from '@coze-studio/api-schema';
-import { I18n } from '@coze-arch/i18n';
+import { explore } from '@newcoze/api-schema';
+import { I18n } from '@newcoze-arch/i18n';
 import { Modal, Space, Tag, Avatar } from '@coze-arch/coze-design';
-import { formatPercent } from '@coze-arch/bot-utils';
-import { UserLevel } from '@coze-arch/bot-api/trade';
+import { formatPercent } from '@newcoze-arch/bot-utils';
+import { UserLevel } from '@newcoze-arch/bot-api/trade';
 
 import { formatNumber } from './format-number';
 
@@ -35,7 +35,7 @@ interface UsageModalProps {
 const getLevel = (level?: UserLevel) => {
   switch (level) {
     case UserLevel.Free:
-      return I18n.t('coze_sidebar_free_ver');
+      return I18n.t('newcoze_sidebar_free_ver');
     case UserLevel.ProPersonal:
       return I18n.t('export_import_2_agent_flow_15');
     case UserLevel.Team:
@@ -43,7 +43,7 @@ const getLevel = (level?: UserLevel) => {
     case UserLevel.Enterprise:
       return I18n.t('export_import_2_agent_flow_17');
     default:
-      return I18n.t('coze_sidebar_free_ver');
+      return I18n.t('newcoze_sidebar_free_ver');
   }
 };
 

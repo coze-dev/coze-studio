@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import type ChatCore from '@coze-common/chat-core';
-import { type Reporter } from '@coze-arch/logger';
+import type ChatCore from '@newcoze-common/chat-core';
+import { type Reporter } from '@newcoze-arch/logger';
 
 import { type WaitingStore, type Waiting } from '../store/waiting';
 import { type Message } from '../store/types';

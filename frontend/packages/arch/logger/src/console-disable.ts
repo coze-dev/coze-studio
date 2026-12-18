@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-// import { runtimeEnv } from '@coze-arch/bot-env/runtime';
+// import { runtimeEnv } from '@newcoze-arch/bot-env/runtime';
 const DEBUG_TAG = 'open_debug';
 const OPEN_CONSOLE_MARK = new RegExp(`(?:\\?|\\&)${DEBUG_TAG}=true`);
 

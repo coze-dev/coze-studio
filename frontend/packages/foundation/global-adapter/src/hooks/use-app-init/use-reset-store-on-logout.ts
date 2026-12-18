@@ -16,9 +16,9 @@
 
 import { useEffect } from 'react';
 
-import { userStoreService } from '@coze-studio/user-store';
-import { useBotListFilterStore } from '@coze-agent-ide/space-bot/store';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
+import { userStoreService } from '@newcoze/user-store';
+import { useBotListFilterStore } from '@newcoze-agent-ide/space-bot/store';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
 
 export const useResetStoreOnLogout = () => {
   const isSettled = userStoreService.useIsSettled();

@@ -20,7 +20,7 @@
 
 package model
 
-import "github.com/coze-dev/coze-studio/backend/crossdomain/plugin/model"
+import "github.com/newcoze/newcoze/backend/crossdomain/plugin/model"
 
 const TableNamePlugin = "plugin"
 

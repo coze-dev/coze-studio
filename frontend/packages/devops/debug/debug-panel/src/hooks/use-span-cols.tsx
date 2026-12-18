@@ -17,8 +17,8 @@
 /* eslint-disable max-lines */
 import { useMemo } from 'react';
 
-import { type CSpan } from '@coze-devops/common-modules/query-trace';
-import { SpanType } from '@coze-arch/bot-api/ob_query_api';
+import { type CSpan } from '@newcoze-devops/common-modules/query-trace';
+import { SpanType } from '@newcoze-arch/bot-api/ob_query_api';
 
 import { fieldHandlers } from '../utils/field-item';
 import { type FieldCol, type FieldColConfig } from '../typings';

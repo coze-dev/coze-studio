@@ -16,13 +16,13 @@
 
 import { useEffect, useState } from 'react';
 
-import { REPORT_EVENTS } from '@coze-arch/report-events';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
 import {
   type GetModeConfigResponse,
   BotTableRWMode,
-} from '@coze-arch/bot-api/memory';
-import { MemoryApi } from '@coze-arch/bot-api';
-import { DataNamespace, dataReporter } from '@coze-data/reporter';
+} from '@newcoze-arch/bot-api/memory';
+import { MemoryApi } from '@newcoze-arch/bot-api';
+import { DataNamespace, dataReporter } from '@newcoze-data/reporter';
 
 export interface ExpertModeConfig {
   isExpertMode: boolean;

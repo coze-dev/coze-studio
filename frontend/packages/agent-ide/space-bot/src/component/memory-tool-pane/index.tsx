@@ -17,19 +17,19 @@
 import { useState, type FC } from 'react';
 
 import { type ReactElement } from 'react-markdown/lib/react-markdown';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { type ButtonProps } from '@coze-arch/coze-design';
-import { IconMemoryDownMenu } from '@coze-arch/bot-icons';
-import { DataErrorBoundary, DataNamespace } from '@coze-data/reporter';
-import { BotE2e } from '@coze-data/e2e';
+import { IconMemoryDownMenu } from '@newcoze-arch/bot-icons';
+import { DataErrorBoundary, DataNamespace } from '@newcoze-data/reporter';
+import { BotE2e } from '@newcoze-data/e2e';
 import {
   MemoryDebugDropdown,
   useMemoryDebugModal,
   type MemoryDebugDropdownMenuItem,
   type MemoryModule,
   useSendTeaEventForMemoryDebug,
-} from '@coze-data/database';
-import { OperateTypeEnum, ToolPane } from '@coze-agent-ide/debug-tool-list';
+} from '@newcoze-data/database';
+import { OperateTypeEnum, ToolPane } from '@newcoze-agent-ide/debug-tool-list';
 
 export interface MemoryToolPaneProps {
   menuList: MemoryDebugDropdownMenuItem[];

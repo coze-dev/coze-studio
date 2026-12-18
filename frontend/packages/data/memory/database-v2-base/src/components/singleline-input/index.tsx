@@ -26,7 +26,7 @@ import React, {
 import isNumber from 'lodash-es/isNumber';
 import cs from 'classnames';
 import { useReactive } from 'ahooks';
-import { type CommonexcludeType } from '@coze-arch/bot-semi/Form';
+import { type CommonexcludeType } from '@newcoze-arch/bot-semi/Form';
 import {
   type CommonFieldProps,
   withField,

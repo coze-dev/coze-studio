@@ -1,4 +1,4 @@
-# @coze-data/variable
+# @newcoze-data/variable
 
 > Project template for react component with storybook.
 

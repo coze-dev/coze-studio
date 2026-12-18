@@ -15,9 +15,9 @@
  */
 
 import { z } from 'zod';
-import { workflowQueryClient } from '@coze-workflow/base/api';
-import { I18n } from '@coze-arch/i18n';
-import { SocialApi } from '@coze-arch/bot-api';
+import { workflowQueryClient } from '@newcoze-workflow/base/api';
+import { I18n } from '@newcoze-arch/i18n';
+import { SocialApi } from '@newcoze-arch/bot-api';
 
 import { SpeakerMessageSetArray } from './speaker-message-set-array';
 

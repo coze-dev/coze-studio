@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type IFormSchema } from '@coze-workflow/test-run-next';
-import { useTestFormService } from '@coze-workflow/test-run';
+import { type IFormSchema } from '@newcoze-workflow/test-run-next';
+import { useTestFormService } from '@newcoze-workflow/test-run';
 
 import { useGlobalState, useTestRunReporterService } from '@/hooks';
 

@@ -15,7 +15,7 @@
  */
 
 import { describe, test, expect, vi } from 'vitest';
-import { AuthType } from '@coze-studio/open-chat/types';
+import { AuthType } from '@newcoze/open-chat/types';
 
 import { createGlobalStore } from '@/store/global';
 import { WebChatClient } from '@/client';
@@ -37,7 +37,7 @@ vi.mock('@/components/widget', () => ({
   default: vi.fn(),
 }));
 
-vi.mock('@coze-studio/open-chat', () => ({
+vi.mock('@newcoze/open-chat', () => ({
   postErrorMessage: vi.fn(),
   ChatSdkErrorType: {
     OPEN_API_ERROR: 'OPEN_API_ERROR',

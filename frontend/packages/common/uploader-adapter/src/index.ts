@@ -19,7 +19,7 @@ import {
   type Config,
   type STSToken,
   type ObjectSync,
-} from '@coze-arch/uploader-interface';
+} from '@newcoze-arch/uploader-interface';
 
 export interface FileOption {
   file: Blob;
@@ -61,12 +61,12 @@ export const getUploader = (config: Config, isOversea?: boolean) => {
     };
     return originalAddImageFile(imageOptions);
   };
-  return uploader as CozeUploader;
+  return uploader as NewcozeUploader;
 };
 
 type UploadEventName = 'complete' | 'error' | 'progress' | 'stream-progress';
 
-export type CozeUploader = Uploader & {
+export type NewcozeUploader = Uploader & {
   addFile: (options: FileOption) => string;
   removeAllListeners: (eventName: UploadEventName) => void;
 };
@@ -74,4 +74,4 @@ export type CozeUploader = Uploader & {
 export {
   type Config,
   type EventPayloadMaps,
-} from '@coze-arch/uploader-interface';
+} from '@newcoze-arch/uploader-interface';

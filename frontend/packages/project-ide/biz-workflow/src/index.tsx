@@ -19,7 +19,7 @@ export {
   usePluginDetail,
   LinkNode,
   navigateResource,
-} from '@coze-workflow/playground';
+} from '@newcoze-workflow/playground';
 
 export { WorkflowWidgetRegistry } from './registry';
 /**

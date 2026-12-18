@@ -16,7 +16,7 @@
 
 import { type FC } from 'react';
 
-import { type FileMixItem } from '@coze-common/chat-core';
+import { type FileMixItem } from '@newcoze-common/chat-core';
 import {
   type IFileAttributeKeys,
   type IOnCopyUploadParams,
@@ -25,7 +25,7 @@ import {
   type IMessage,
   type IFileCopywritingConfig,
   type Layout,
-} from '@coze-common/chat-uikit-shared';
+} from '@newcoze-common/chat-uikit-shared';
 
 import FileCard from '../file-content/components/FileCard';
 import { isFileMixItem } from '../../../utils/multimodal';

@@ -15,16 +15,16 @@
  */
 
 import { useShallow } from 'zustand/react/shallow';
-import { useDiffTaskStore } from '@coze-studio/bot-detail-store/diff-task';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
-import { useEditor } from '@coze-common/prompt-kit-base/editor';
-import { type EditorAPI } from '@coze-common/prompt-kit-base/editor';
-import { usePromptLibraryModal } from '@coze-common/prompt-kit';
-import { SpaceType } from '@coze-arch/idl/developer_api';
-import { I18n } from '@coze-arch/i18n';
+import { useDiffTaskStore } from '@newcoze/bot-detail-store/diff-task';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
+import { useEditor } from '@newcoze-common/prompt-kit-base/editor';
+import { type EditorAPI } from '@newcoze-common/prompt-kit-base/editor';
+import { usePromptLibraryModal } from '@newcoze-common/prompt-kit';
+import { SpaceType } from '@newcoze-arch/idl/developer_api';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozLightbulb } from '@coze-arch/coze-design/icons';
 import { IconButton, Tooltip } from '@coze-arch/coze-design';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
 export const PromptLibrary = (props: {
   readonly: boolean;
   enableDiff: boolean;

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type URI } from '@coze-project-ide/core';
+import { type URI } from '@newcoze-project-ide/core';
 
 export const isURIMatch = (uriA: URI, uriB: URI) =>
   uriA.withoutQuery().toString() === uriB.withoutQuery().toString();

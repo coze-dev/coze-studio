@@ -17,13 +17,13 @@
 import { useState } from 'react';
 
 import { DiffEditor } from '@monaco-editor/react';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Modal } from '@coze-arch/coze-design';
-import { Divider, Spin, Typography } from '@coze-arch/bot-semi';
+import { Divider, Spin, Typography } from '@newcoze-arch/bot-semi';
 import {
   DiffStyle,
   type DiffDisplayNode,
-} from '@coze-arch/bot-api/dp_manage_api';
+} from '@newcoze-arch/bot-api/dp_manage_api';
 
 import { transTimestampText } from '../../utils';
 import { useSendDiffEvent } from '../../hooks/use-send-diff-event';
@@ -115,13 +115,13 @@ export const TextDiffView: React.FC<DiffNodeRenderProps> = ({
         }}
         className="text-xs"
       >
-        {I18n.t('coze_bot_diff_btn_view_diff')}
+        {I18n.t('newcoze_bot_diff_btn_view_diff')}
       </Typography.Text>
       <Modal
         visible={visible}
         title={
           <div className="flex gap-1 items-center">
-            {I18n.t('coze_bot_diff_diffdetail_pagetitle')}
+            {I18n.t('newcoze_bot_diff_diffdetail_pagetitle')}
           </div>
         }
         footer={null}
@@ -135,16 +135,16 @@ export const TextDiffView: React.FC<DiffNodeRenderProps> = ({
             <div className={styles['editor-title']}>
               {I18n.t(
                 isDiffView
-                  ? 'coze_bot_diff_diffdetail_latestversion'
-                  : 'coze_bot_diff_diffdetail_onlineversion',
+                  ? 'newcoze_bot_diff_diffdetail_latestversion'
+                  : 'newcoze_bot_diff_diffdetail_onlineversion',
               )}
             </div>
             <Divider className={styles['editor-divider']} layout="vertical" />
             <div className={styles['editor-title']}>
               {I18n.t(
                 isDiffView
-                  ? 'coze_bot_diff_diffdetail_mydraft'
-                  : 'coze_bot_diff_diffdetail_tobereleasedversion',
+                  ? 'newcoze_bot_diff_diffdetail_mydraft'
+                  : 'newcoze_bot_diff_diffdetail_tobereleasedversion',
               )}
             </div>
           </div>

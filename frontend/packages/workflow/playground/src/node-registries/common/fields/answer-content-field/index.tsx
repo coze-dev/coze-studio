@@ -16,8 +16,8 @@
 
 import { type FC } from 'react';
 
-import { type InputValueVO, useNodeTestId } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+import { type InputValueVO, useNodeTestId } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { Section } from '@/form';
 

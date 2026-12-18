@@ -18,8 +18,8 @@
 import { type RefObject, type FC } from 'react';
 
 import classNames from 'classnames';
-import { I18n } from '@coze-arch/i18n';
-import { Tooltip } from '@coze-arch/bot-semi';
+import { I18n } from '@newcoze-arch/i18n';
+import { Tooltip } from '@newcoze-arch/bot-semi';
 import {
   IconCozArrowDown,
   IconCozBold,

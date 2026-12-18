@@ -16,7 +16,7 @@
 
 import { useEffect, type RefObject } from 'react';
 
-import { useBotEditor } from '@coze-agent-ide/bot-editor-context-store';
+import { useBotEditor } from '@newcoze-agent-ide/bot-editor-context-store';
 
 import { useBotEditorService } from '../context/bot-editor-service';
 

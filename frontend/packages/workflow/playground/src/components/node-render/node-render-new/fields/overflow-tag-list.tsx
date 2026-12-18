@@ -24,7 +24,7 @@ import React, {
 import classnames from 'classnames';
 import { IconCozMore } from '@coze-arch/coze-design/icons';
 import { Tooltip, IconButton } from '@coze-arch/coze-design';
-import { Dropdown } from '@coze-arch/bot-semi';
+import { Dropdown } from '@newcoze-arch/bot-semi';
 
 import s from './overflow-tag-list.module.less';
 
@@ -87,7 +87,7 @@ export function OverflowTagList<T extends TagProps = TagProps>({
         <Tooltip
           key={key ? `tooltip-${key}` : undefined}
           content={<span className="coz-fg-primary text-lg">{tooltip}</span>}
-          style={{ backgroundColor: 'rgba(var(--coze-bg-3), 1)' }}
+          style={{ backgroundColor: 'rgba(var(--newcoze-bg-3), 1)' }}
         >
           {tagItem}
         </Tooltip>

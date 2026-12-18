@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import {
   type CSSProperties,
   type FC,
@@ -26,15 +26,15 @@ import {
 
 import classNames from 'classnames';
 import { useBoolean } from 'ahooks';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozTrashCan,
   IconCozRefresh,
   IconCozUpload,
   IconCozImageBroken,
 } from '@coze-arch/coze-design/icons';
-import { type SelectProps } from '@coze-arch/bot-semi/Select';
-import { Image, ImagePreview, Popover, Space, Spin } from '@coze-arch/bot-semi';
+import { type SelectProps } from '@newcoze-arch/bot-semi/Select';
+import { Image, ImagePreview, Popover, Space, Spin } from '@newcoze-arch/bot-semi';
 
 import useImageUploader from './use-image-uploader';
 import { type ImageRule, ImgUploadErrNo } from './image-uploader';

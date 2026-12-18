@@ -56,7 +56,7 @@ export enum TableRightStatus {
   HasNoRight = 2,
 }
 
-/** 火山数据库状态（Coze的火山数据库其实就是一张火山数据表，这里本质就是表的状态） */
+/** 火山数据库状态（Newcoze的火山数据库其实就是一张火山数据表，这里本质就是表的状态） */
 export enum VolcanoDatabaseStatus {
   /** 生效 */
   Valid = 1,

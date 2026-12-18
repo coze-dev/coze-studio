@@ -19,11 +19,11 @@ import { type FC, useEffect } from 'react';
 import {
   useDataNavigate,
   useKnowledgeParams,
-} from '@coze-data/knowledge-stores';
-import { type ContentProps } from '@coze-data/knowledge-resource-processor-core';
-import { getKnowledgeIDEQuery } from '@coze-data/knowledge-common-services/use-case';
-import { KnowledgeE2e } from '@coze-data/e2e';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-data/knowledge-stores';
+import { type ContentProps } from '@newcoze-data/knowledge-resource-processor-core';
+import { getKnowledgeIDEQuery } from '@newcoze-data/knowledge-common-services/use-case';
+import { KnowledgeE2e } from '@newcoze-data/e2e';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { getProcessingDescMsg } from '@/utils';
 import { UnitProgress } from '@/components';

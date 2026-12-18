@@ -19,11 +19,11 @@ import {
   CreateUnitStatus,
   type ProgressItem,
   type UnitItem,
-} from '@coze-data/knowledge-resource-processor-core';
+} from '@newcoze-data/knowledge-resource-processor-core';
 import {
   type OpenSearchConfig,
   StorageLocation,
-} from '@coze-arch/idl/knowledge';
+} from '@newcoze-arch/idl/knowledge';
 
 import { SegmentMode, type CustomSegmentRule } from '@/types';
 import { defaultCustomSegmentRule } from '@/constants';

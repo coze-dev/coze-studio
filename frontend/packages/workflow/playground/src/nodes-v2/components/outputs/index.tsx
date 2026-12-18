@@ -19,11 +19,11 @@ import { useEffect, useMemo, useRef } from 'react';
 
 import { useForm, useRefresh } from '@flowgram-adapter/free-layout-editor';
 import { useService } from '@flowgram-adapter/free-layout-editor';
-import { WorkflowBatchService } from '@coze-workflow/variable';
-import { sortErrorBody, useIsSettingOnErrorV2 } from '@coze-workflow/nodes';
-import { HistoryService } from '@coze-workflow/history';
-import { BatchMode, type ViewVariableTreeNode } from '@coze-workflow/base';
-import { useNodeTestId } from '@coze-workflow/base';
+import { WorkflowBatchService } from '@newcoze-workflow/variable';
+import { sortErrorBody, useIsSettingOnErrorV2 } from '@newcoze-workflow/nodes';
+import { HistoryService } from '@newcoze-workflow/history';
+import { BatchMode, type ViewVariableTreeNode } from '@newcoze-workflow/base';
+import { useNodeTestId } from '@newcoze-workflow/base';
 
 import { useReadonly } from '@/nodes-v2/hooks/use-readonly';
 import { type ValidationProps } from '@/nodes-v2/components/validation/with-validation';

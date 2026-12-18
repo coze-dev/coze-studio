@@ -216,9 +216,9 @@ struct BasicConfiguration {
 }
 
 struct PluginConfiguration {
-    1: bool coze_saas_plugin_enabled
-    2: string coze_api_token
-    3: string coze_saas_api_base_url
+    1: bool newcoze_saas_plugin_enabled
+    2: string newcoze_api_token
+    3: string newcoze_saas_api_base_url
 }
 
 struct UpdateKnowledgeConfigReq {

@@ -4,7 +4,7 @@
 
 ## Overview
 
-This package is part of the Coze Studio monorepo and provides utilities functionality. It includes service, manager, editor and more.
+This package is part of the Newcoze monorepo and provides utilities functionality. It includes service, manager, editor and more.
 
 ## Getting Started
 
@@ -130,7 +130,7 @@ This package is built with:
 
 ## Contributing
 
-This package is part of the Coze Studio monorepo. Please follow the monorepo contribution guidelines.
+This package is part of the Newcoze monorepo. Please follow the monorepo contribution guidelines.
 
 ## License
 

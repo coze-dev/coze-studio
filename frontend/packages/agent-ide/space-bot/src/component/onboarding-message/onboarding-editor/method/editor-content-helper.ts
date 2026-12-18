@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { DEFAULT_ZONE } from '@coze-common/md-editor-adapter';
-import type { Editor } from '@coze-common/md-editor-adapter';
+import { DEFAULT_ZONE } from '@newcoze-common/md-editor-adapter';
+import type { Editor } from '@newcoze-common/md-editor-adapter';
 
 const countTextLines = (text: string) => text.split('\n').length;
 

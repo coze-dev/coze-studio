@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
-import { intelligenceApi } from '@coze-arch/bot-api';
+import { I18n } from '@newcoze-arch/i18n';
+import { intelligenceApi } from '@newcoze-arch/bot-api';
 
 export async function checkVersionNum(
   versionNumber: string,

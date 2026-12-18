@@ -15,7 +15,7 @@
  */
 
 import type { CommentEditorBlock } from '../../type';
-import { getCozeCom, getCozeCn } from './util';
+import { getNewcozeCom, getNewcozeCn } from './util';
 
 export const commentEditorMockBlocks = [
   {
@@ -246,12 +246,12 @@ export const commentEditorMockBlocks = [
     type: 'paragraph',
     children: [
       {
-        text: 'Coze 👉🏻 ',
+        text: 'Newcoze 👉🏻 ',
         type: 'text',
       },
       {
-        link: getCozeCom(),
-        text: 'coze.com',
+        link: getNewcozeCom(),
+        text: 'newcoze.com',
         type: 'text',
       },
     ],
@@ -260,12 +260,12 @@ export const commentEditorMockBlocks = [
     type: 'paragraph',
     children: [
       {
-        text: 'Coze for CN 👉🏻 ',
+        text: 'Newcoze for CN 👉🏻 ',
         type: 'text',
       },
       {
-        text: 'coze.cn',
-        link: getCozeCn(),
+        text: 'newcoze.com',
+        link: getNewcozeCn(),
         type: 'text',
       },
     ],

@@ -15,7 +15,7 @@
  */
 
 import { EditorRenderer } from '@flowgram-adapter/fixed-layout-editor';
-import { type DependencyTree } from '@coze-arch/bot-api/workflow_api';
+import { type DependencyTree } from '@newcoze-arch/bot-api/workflow_api';
 
 import { useEditorProps } from './hooks';
 import { FixedLayoutEditorProvider } from './fixed-layout-editor-provider';

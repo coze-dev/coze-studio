@@ -15,7 +15,7 @@
  */
 
 import { groupBy, sortBy } from 'lodash-es';
-import { type DTODefine } from '@coze-workflow/base';
+import { type DTODefine } from '@newcoze-workflow/base';
 
 export type InputVariableDTO = DTODefine.InputVariableDTO;
 

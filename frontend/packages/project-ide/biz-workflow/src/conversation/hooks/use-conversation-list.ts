@@ -21,9 +21,9 @@ import {
   type ListProjectConversationRequest,
   CreateMethod,
   CreateEnv,
-} from '@coze-arch/bot-api/workflow_api';
-import { workflowApi } from '@coze-arch/bot-api';
-import { useIDEGlobalStore } from '@coze-project-ide/framework';
+} from '@newcoze-arch/bot-api/workflow_api';
+import { workflowApi } from '@newcoze-arch/bot-api';
+import { useIDEGlobalStore } from '@newcoze-project-ide/framework';
 
 export const MAX_LIMIT = 1000;
 

@@ -19,14 +19,14 @@ import { useMemo, useState, type FC } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
 import { escape } from 'lodash-es';
-import { BaseEnum } from '@coze-arch/web-context';
-import { getSlardarInstance } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
-import { Typography, UIButton } from '@coze-arch/bot-semi';
-import { useRouteConfig } from '@coze-arch/bot-hooks';
-import { isCustomError, useRouteErrorCatch } from '@coze-arch/bot-error';
+import { BaseEnum } from '@newcoze-arch/web-context';
+import { getSlardarInstance } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
+import { Typography, UIButton } from '@newcoze-arch/bot-semi';
+import { useRouteConfig } from '@newcoze-arch/bot-hooks';
+import { isCustomError, useRouteErrorCatch } from '@newcoze-arch/bot-error';
 import { IllustrationNoAccess } from '@douyinfe/semi-illustrations';
-import { useSpaceStore, useSpaceApp } from '@coze-foundation/space-store';
+import { useSpaceStore, useSpaceApp } from '@newcoze-foundation/space-store';
 
 import s from './index.module.less';
 

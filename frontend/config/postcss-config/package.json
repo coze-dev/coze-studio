@@ -1,5 +1,5 @@
 {
-  "name": "@coze-arch/postcss-config",
+  "name": "@newcoze-arch/postcss-config",
   "version": "0.0.1",
   "author": "huangjian@bytedance.com",
   "maintainers": [],
@@ -20,8 +20,8 @@
     "postcss-nesting": "^12.1.5"
   },
   "devDependencies": {
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
     "@types/node": "^18.19.130"
   }
 }

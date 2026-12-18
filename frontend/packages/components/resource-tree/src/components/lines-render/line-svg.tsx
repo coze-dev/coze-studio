@@ -29,7 +29,7 @@ import { LINE_CLASS_NAME } from '../../constants/line';
 import { STROKE_WIDTH, ARROW_HEIGHT } from '../../constants';
 
 const defaultColor = 'rgba(216, 219, 232, 1)';
-const activateColor = '#5147FF';
+const activateColor = '#2B5CFF';
 
 export const LineSVG = (props: {
   line: CustomLine;

@@ -31,8 +31,8 @@ import {
   getAntiOverlapPosition,
   type WorkflowNodeEntity,
 } from '@flowgram-adapter/free-layout-editor';
-import { WorkflowPortRender } from '@coze-workflow/render';
-import { type StandardNodeType } from '@coze-workflow/base';
+import { WorkflowPortRender } from '@newcoze-workflow/render';
+import { type StandardNodeType } from '@newcoze-workflow/base';
 import { Toast } from '@coze-arch/coze-design';
 
 import { WorkflowCustomDragService, WorkflowEditService } from '@/services';

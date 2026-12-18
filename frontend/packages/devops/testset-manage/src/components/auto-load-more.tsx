@@ -17,8 +17,8 @@
 import { type CSSProperties } from 'react';
 
 import cls from 'classnames';
-import { I18n } from '@coze-arch/i18n';
-import { Spin } from '@coze-arch/bot-semi';
+import { I18n } from '@newcoze-arch/i18n';
+import { Spin } from '@newcoze-arch/bot-semi';
 
 import s from './auto-load-more.module.less';
 

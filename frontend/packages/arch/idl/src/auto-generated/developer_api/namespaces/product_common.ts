@@ -30,7 +30,7 @@ export enum ProductDraftStatus {
 export enum ProductEntityType {
   Bot = 1,
   Plugin = 2,
-  CozeToken = 50,
+  NewcozeToken = 50,
   Common = 99,
 }
 

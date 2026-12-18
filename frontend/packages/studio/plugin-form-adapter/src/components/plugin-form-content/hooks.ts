@@ -16,14 +16,14 @@
 
 import { useRef, useState } from 'react';
 
-import { type FormApi } from '@coze-arch/bot-semi/Form';
+import { type FormApi } from '@newcoze-arch/bot-semi/Form';
 import {
   type AuthorizationType,
   type RegisterPluginMetaRequest,
   type commonParamSchema,
-} from '@coze-arch/bot-api/plugin_develop';
-import { type UploadValue } from '@coze-common/biz-components';
-import { type OauthTccOpt } from '@coze-studio/plugin-shared';
+} from '@newcoze-arch/bot-api/plugin_develop';
+import { type UploadValue } from '@newcoze-common/biz-components';
+import { type OauthTccOpt } from '@newcoze/plugin-shared';
 
 import { type UsePluginSchameReturnValue, usePluginSchame } from './utils';
 
@@ -58,7 +58,7 @@ export const usePluginFormState = (): UsePluginFormStateReturn => {
   const { authOption, runtimeOptions, defaultRuntime } = usePluginSchame();
   const [extItems, setExtItems] = useState<OauthTccOpt[]>([]);
   const [headerList, setHeaderList] = useState<commonParamSchema[]>([
-    { name: 'User-Agent', value: 'Coze/1.0' },
+    { name: 'User-Agent', value: 'Newcoze/1.0' },
   ]);
   // Compliance audit results
   const [isValidCheckResult, setIsValidCheckResult] = useState(true);

@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import type ChatCore from '@coze-common/chat-core';
-import { safeAsyncThrow } from '@coze-common/chat-area-utils';
+import type ChatCore from '@newcoze-common/chat-core';
+import { safeAsyncThrow } from '@newcoze-common/chat-area-utils';
 
 const fakeChatCoreMark = Symbol('fake-chat-core');
 

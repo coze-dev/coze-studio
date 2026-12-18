@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { useKnowledgeStore } from '@coze-data/knowledge-stores';
-import { type DocumentInfo } from '@coze-arch/bot-api/knowledge';
+import { useKnowledgeStore } from '@newcoze-data/knowledge-stores';
+import { type DocumentInfo } from '@newcoze-arch/bot-api/knowledge';
 
 import { useReloadKnowledgeIDE } from '@/hooks/use-case/use-reload-knowledge-ide';
 

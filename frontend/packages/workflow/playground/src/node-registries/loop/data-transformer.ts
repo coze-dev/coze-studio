@@ -16,8 +16,8 @@
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import { set } from 'lodash-es';
-import { variableUtils } from '@coze-workflow/variable';
-import { type NodeDataDTO } from '@coze-workflow/base';
+import { variableUtils } from '@newcoze-workflow/variable';
+import { type NodeDataDTO } from '@newcoze-workflow/base';
 
 import { LoopType } from './constants';
 

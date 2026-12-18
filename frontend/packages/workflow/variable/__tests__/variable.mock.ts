@@ -21,7 +21,7 @@ import {
   ViewVariableType,
   type ViewVariableMeta,
 } from 'src';
-import { type InputValueVO } from '@coze-workflow/base/types';
+import { type InputValueVO } from '@newcoze-workflow/base/types';
 
 export const genInput = (name: string, keyPath: string[]): InputItem => ({
   name,

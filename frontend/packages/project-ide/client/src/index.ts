@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-export * from '@coze-project-ide/core';
+export * from '@newcoze-project-ide/core';
 
 export {
   type CustomTitleType,
@@ -63,7 +63,7 @@ export {
   type DragPropsType,
   type PresetConfigType,
   type ToolbarItem,
-} from '@coze-project-ide/view';
+} from '@newcoze-project-ide/view';
 export { createDefaultPreset } from './create-default-preset';
 export { type IDEClientOptions, IDEClientContext } from './types';
 export * from './components';

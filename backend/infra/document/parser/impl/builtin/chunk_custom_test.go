@@ -22,7 +22,7 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/coze-dev/coze-studio/backend/infra/document/parser"
+	"github.com/newcoze/newcoze/backend/infra/document/parser"
 )
 
 func TestChunkCustom(t *testing.T) {

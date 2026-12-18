@@ -1,7 +1,7 @@
 {
-  "name": "@coze-arch/idl2ts-helper",
+  "name": "@newcoze-arch/idl2ts-helper",
   "version": "0.1.6",
-  "description": "@coze-arch/idl2ts-helper",
+  "description": "@newcoze-arch/idl2ts-helper",
   "license": "Apache-2.0",
   "author": "fanwenjie.fe@bytedance.com",
   "main": "./src/index.ts",
@@ -15,14 +15,14 @@
     "@babel/parser": "^7.29.20",
     "@babel/template": "^7.29.17",
     "@babel/types": "^7.29.20",
-    "@coze-arch/idl-parser": "workspace:*",
+    "@newcoze-arch/idl-parser": "workspace:*",
     "fs-extra": "^9.1.0",
     "prettier": "~3.10.3"
   },
   "devDependencies": {
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
-    "@coze-arch/vitest-config": "workspace:*",
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/vitest-config": "workspace:*",
     "@types/fs-extra": "^9.0.13",
     "@types/jssha": "^2.0.0",
     "@types/lodash": "^4.17.28",

@@ -26,7 +26,7 @@ import {
   LayoutRestorer,
   type PluginCreator,
   OptionsService,
-} from '@coze-project-ide/framework';
+} from '@newcoze-project-ide/framework';
 
 import { WidgetEventService } from './widget-event-service';
 import { ProjectInfoService } from './project-info-service';

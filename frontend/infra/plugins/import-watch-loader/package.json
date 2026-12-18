@@ -1,5 +1,5 @@
 {
-  "name": "@coze-arch/import-watch-loader",
+  "name": "@newcoze-arch/import-watch-loader",
   "version": "1.0.0",
   "description": "",
   "license": "Apache-2.0",
@@ -12,9 +12,9 @@
     "test:cov": "npm run test -- --coverage"
   },
   "devDependencies": {
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
-    "@coze-arch/vitest-config": "workspace:*",
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/vitest-config": "workspace:*",
     "@vitest/coverage-v8": "~3.2.7",
     "vitest": "~3.2.7"
   }

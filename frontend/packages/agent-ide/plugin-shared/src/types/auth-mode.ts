@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/** for open coze */
+/** for open newcoze */
 export enum PluginAuthMode {
   /** No authorization required */
   NoAuth = 0,
@@ -29,6 +29,6 @@ export enum PluginAuthMode {
 }
 
 export interface AuthMode {
-  /** for open coze */
+  /** for open newcoze */
   auth_mode?: PluginAuthMode;
 }

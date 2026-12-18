@@ -19,14 +19,14 @@ import { create } from 'zustand';
 import { size } from 'lodash-es';
 import { produce } from 'immer';
 import dayjs from 'dayjs';
-import { type GetDraftBotInfoAgwData } from '@coze-arch/idl/playground_api';
-import { type BotPageFromEnum } from '@coze-arch/bot-typings/common';
-import { SpaceApi } from '@coze-arch/bot-space-api';
+import { type GetDraftBotInfoAgwData } from '@newcoze-arch/idl/playground_api';
+import { type BotPageFromEnum } from '@newcoze-arch/bot-typings/common';
+import { SpaceApi } from '@newcoze-arch/bot-space-api';
 import {
   type GetDraftBotDisplayInfoResponse,
   type TabDisplayItems,
-} from '@coze-arch/bot-api/developer_api';
-import { DeveloperApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/developer_api';
+import { DeveloperApi } from '@newcoze-arch/bot-api';
 
 import { useBotInfoStore } from '../bot-info';
 import {

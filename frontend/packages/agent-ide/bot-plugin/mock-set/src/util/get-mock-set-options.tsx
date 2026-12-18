@@ -14,10 +14,10 @@
  * limitations under the License.
  */
 
-import { type BotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
-import { getFlags } from '@coze-arch/bot-flags';
-import { BotMode } from '@coze-arch/bot-api/developer_api';
-import { TrafficScene } from '@coze-arch/bot-api/debugger_api';
+import { type BotInfoStore } from '@newcoze/bot-detail-store/bot-info';
+import { getFlags } from '@newcoze-arch/bot-flags';
+import { BotMode } from '@newcoze-arch/bot-api/developer_api';
+import { TrafficScene } from '@newcoze-arch/bot-api/debugger_api';
 
 export enum MockTrafficEnabled {
   DISABLE = 0,
@@ -32,8 +32,8 @@ export function getMockSetReqOptions(baseBotInfo: BotInfoStore) {
         headers: {
           'rpc-persist-mock-traffic-scene':
             baseBotInfo.mode === BotMode.MultiMode
-              ? TrafficScene.CozeMultiAgentDebug
-              : TrafficScene.CozeSingleAgentDebug,
+              ? TrafficScene.NewcozeMultiAgentDebug
+              : TrafficScene.NewcozeSingleAgentDebug,
           'rpc-persist-mock-traffic-caller-id': baseBotInfo.botId,
           'rpc-persist-mock-space-id': baseBotInfo?.space_id,
           'rpc-persist-mock-traffic-enable': MockTrafficEnabled.ENABLE,

@@ -22,7 +22,7 @@ import {
 import type {
   WorkflowShortcutsContribution,
   WorkflowShortcutsRegistry,
-} from '@coze-workflow/render';
+} from '@newcoze-workflow/render';
 import { Toast } from '@coze-arch/coze-design';
 
 import { WorkflowGlobalStateEntity } from '@/typing';

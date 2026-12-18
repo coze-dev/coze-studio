@@ -1,4 +1,4 @@
-# @coze-agent-ide/bot-plugin-mock-set
+# @newcoze-agent-ide/bot-plugin-mock-set
 
 > Project template for react component with storybook.
 

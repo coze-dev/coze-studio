@@ -17,8 +17,8 @@
 import { type NodeApi } from 'react-arborist';
 import { useState } from 'react';
 
-import { useKnowledgeParams } from '@coze-data/knowledge-stores';
-import { I18n } from '@coze-arch/i18n';
+import { useKnowledgeParams } from '@newcoze-data/knowledge-stores';
+import { I18n } from '@newcoze-arch/i18n';
 import { Menu, MenuSubMenu } from '@coze-arch/coze-design';
 
 import { type LevelDocumentTree } from './types';
@@ -120,7 +120,7 @@ export function useSegmentContextMenu({
       let clickX = e.pageX;
       let clickY = e.pageY;
       const ideDom = document.getElementById(
-        `coze-project:///knowledge/${params.datasetID}`,
+        `newcoze-project:///knowledge/${params.datasetID}`,
       );
 
       if (ideDom) {

@@ -23,10 +23,10 @@ export {
   type ModifyUploadValueType,
   type RequireCopyProjectRequest,
   type DeleteIntelligenceParam,
-} from '@coze-studio/project-entity-base';
+} from '@newcoze/project-entity-base';
 import { type ReactNode } from 'react';
 
-import { type DraftProjectCopyRequest } from '@coze-arch/idl/intelligence_api';
+import { type DraftProjectCopyRequest } from '@newcoze-arch/idl/intelligence_api';
 import {
   useCreateProjectModalBase,
   useUpdateProjectModalBase,
@@ -37,7 +37,7 @@ import {
   type CopyProjectSuccessCallbackParam,
   type ModifyUploadValueType,
   type RequireCopyProjectRequest,
-} from '@coze-studio/project-entity-base';
+} from '@newcoze/project-entity-base';
 
 export const useCreateProjectModal = (
   params: CreateProjectHookProps,

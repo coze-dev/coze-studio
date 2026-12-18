@@ -22,28 +22,28 @@ import (
 	"strings"
 	"time"
 
-	"github.com/coze-dev/coze-studio/backend/bizpkg/config"
+	"github.com/newcoze/newcoze/backend/bizpkg/config"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/app/bot_common"
-	productCommon "github.com/coze-dev/coze-studio/backend/api/model/marketplace/product_common"
-	productAPI "github.com/coze-dev/coze-studio/backend/api/model/marketplace/product_public_api"
-	pluginAPI "github.com/coze-dev/coze-studio/backend/api/model/plugin_develop"
-	common "github.com/coze-dev/coze-studio/backend/api/model/plugin_develop/common"
-	"github.com/coze-dev/coze-studio/backend/application/base/ctxutil"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/plugin/consts"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/plugin/convert/api"
-	"github.com/coze-dev/coze-studio/backend/domain/plugin/dto"
-	"github.com/coze-dev/coze-studio/backend/domain/plugin/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/plugin/repository"
-	"github.com/coze-dev/coze-studio/backend/domain/plugin/service"
-	search "github.com/coze-dev/coze-studio/backend/domain/search/service"
-	userEntity "github.com/coze-dev/coze-studio/backend/domain/user/entity"
-	user "github.com/coze-dev/coze-studio/backend/domain/user/service"
-	"github.com/coze-dev/coze-studio/backend/infra/storage"
-	"github.com/coze-dev/coze-studio/backend/pkg/errorx"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
-	"github.com/coze-dev/coze-studio/backend/types/errno"
+	"github.com/newcoze/newcoze/backend/api/model/app/bot_common"
+	productCommon "github.com/newcoze/newcoze/backend/api/model/marketplace/product_common"
+	productAPI "github.com/newcoze/newcoze/backend/api/model/marketplace/product_public_api"
+	pluginAPI "github.com/newcoze/newcoze/backend/api/model/plugin_develop"
+	common "github.com/newcoze/newcoze/backend/api/model/plugin_develop/common"
+	"github.com/newcoze/newcoze/backend/application/base/ctxutil"
+	"github.com/newcoze/newcoze/backend/crossdomain/plugin/consts"
+	"github.com/newcoze/newcoze/backend/crossdomain/plugin/convert/api"
+	"github.com/newcoze/newcoze/backend/domain/plugin/dto"
+	"github.com/newcoze/newcoze/backend/domain/plugin/entity"
+	"github.com/newcoze/newcoze/backend/domain/plugin/repository"
+	"github.com/newcoze/newcoze/backend/domain/plugin/service"
+	search "github.com/newcoze/newcoze/backend/domain/search/service"
+	userEntity "github.com/newcoze/newcoze/backend/domain/user/entity"
+	user "github.com/newcoze/newcoze/backend/domain/user/service"
+	"github.com/newcoze/newcoze/backend/infra/storage"
+	"github.com/newcoze/newcoze/backend/pkg/errorx"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/types/errno"
 )
 
 var PluginApplicationSVC = &PluginApplicationService{}
@@ -203,7 +203,7 @@ func (p *PluginApplicationService) buildProductMetaInfo(ctx context.Context, plu
 		Status:      productCommon.ProductStatus_Listed,
 		ListedAt:    time.Now().Unix(),
 		UserInfo: &productCommon.UserInfo{
-			Name: "Coze Official",
+			Name: "Newcoze Official",
 		},
 	}, nil
 }
@@ -348,9 +348,9 @@ func convertPluginToProductInfo(plugin *entity.PluginInfo) *productAPI.ProductIn
 			UserInfo: &productCommon.UserInfo{
 				Name: func() string {
 					if isOfficial {
-						return "Coze Official"
+						return "Newcoze Official"
 					}
-					return "Coze Community"
+					return "Newcoze Community"
 				}(),
 			},
 		},
@@ -400,7 +400,7 @@ func (p *PluginApplicationService) getSaasPluginToolsList(ctx context.Context, p
 	return tools, err
 }
 
-func (p *PluginApplicationService) GetCozeSaasPluginList(ctx context.Context, req *productAPI.GetProductListRequest) (resp *productAPI.GetProductListResponse, err error) {
+func (p *PluginApplicationService) GetNewcozeSaasPluginList(ctx context.Context, req *productAPI.GetProductListRequest) (resp *productAPI.GetProductListResponse, err error) {
 	domainResp, err := p.getSaasPluginList(ctx, &dto.ListSaasPluginProductsRequest{
 		PageNum:     ptr.Of(req.PageNum),
 		PageSize:    ptr.Of(req.PageSize),
@@ -637,10 +637,10 @@ func (p *PluginApplicationService) GetMarketPluginConfig(ctx context.Context, re
 		return nil, err
 	}
 
-	cozeSaasPluginEnabled := baseConfig.PluginConfiguration.CozeSaasPluginEnabled
-	saasAPIKey := baseConfig.PluginConfiguration.CozeAPIToken
+	newcozeSaasPluginEnabled := baseConfig.PluginConfiguration.NewcozeSaasPluginEnabled
+	saasAPIKey := baseConfig.PluginConfiguration.NewcozeAPIToken
 
-	enableSaasPlugin := cozeSaasPluginEnabled && len(saasAPIKey) > 0
+	enableSaasPlugin := newcozeSaasPluginEnabled && len(saasAPIKey) > 0
 
 	resp = &productAPI.GetMarketPluginConfigResponse{
 		Code:    0,

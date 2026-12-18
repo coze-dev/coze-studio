@@ -1,5 +1,5 @@
 {
-  "name": "@coze-arch/bot-http",
+  "name": "@newcoze-arch/bot-http",
   "version": "0.0.1",
   "description": "Global Context for whole hot studio web app. You should keep using this package instead of call `window.xxx` directly",
   "author": "fanwenjie.fe@bytedance.com",
@@ -11,15 +11,15 @@
     "test:cov": "npm run test -- --coverage"
   },
   "dependencies": {
-    "@coze-arch/logger": "workspace:*",
+    "@newcoze-arch/logger": "workspace:*",
     "axios": "^1.22.0"
   },
   "devDependencies": {
-    "@coze-arch/bot-typings": "workspace:*",
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
-    "@coze-arch/vitest-config": "workspace:*",
-    "@coze-arch/web-context": "workspace:*",
+    "@newcoze-arch/bot-typings": "workspace:*",
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/vitest-config": "workspace:*",
+    "@newcoze-arch/web-context": "workspace:*",
     "@vitest/coverage-v8": "~3.2.7",
     "axios-mock-adapter": "^1.22.0",
     "debug": "^4.4.3",

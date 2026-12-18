@@ -14,15 +14,15 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
-import { Modal } from '@coze-arch/bot-semi';
+import { I18n } from '@newcoze-arch/i18n';
+import { Modal } from '@newcoze-arch/bot-semi';
 import {
   IconApiOutlined,
   IconCommunityTabOutlined,
   IconDiscussOutlined,
-} from '@coze-arch/bot-icons';
-import { RiskAlertType } from '@coze-arch/bot-api/playground_api';
-import { PlaygroundApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-icons';
+import { RiskAlertType } from '@newcoze-arch/bot-api/playground_api';
+import { PlaygroundApi } from '@newcoze-arch/bot-api';
 
 import { useRiskWarningStore } from './store';
 

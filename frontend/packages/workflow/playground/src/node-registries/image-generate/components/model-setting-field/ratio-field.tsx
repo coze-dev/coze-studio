@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { SizeSelect } from '@coze-workflow/components';
+import { SizeSelect } from '@newcoze-workflow/components';
 
 import { withField, useField } from '@/form';
 

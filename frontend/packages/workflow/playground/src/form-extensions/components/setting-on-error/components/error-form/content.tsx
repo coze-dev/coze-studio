@@ -16,7 +16,7 @@
 
 import React from 'react';
 
-import { SettingOnErrorProcessType } from '@coze-workflow/nodes';
+import { SettingOnErrorProcessType } from '@newcoze-workflow/nodes';
 
 import { Timeout } from '../timeout';
 import { RetryTimes } from '../retry-times';

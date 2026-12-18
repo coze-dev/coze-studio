@@ -1,5 +1,5 @@
 {
-  "name": "@coze-data/knowledge-resource-processor-core",
+  "name": "@newcoze-data/knowledge-resource-processor-core",
   "version": "0.1.0",
   "description": "knowledge resource processor core framework",
   "license": "Apache-2.0",
@@ -13,21 +13,21 @@
     "test:cov": "npm run test -- --coverage"
   },
   "dependencies": {
-    "@coze-arch/bot-api": "workspace:*",
-    "@coze-arch/bot-error": "workspace:*",
-    "@coze-arch/bot-semi": "workspace:*",
+    "@newcoze-arch/bot-api": "workspace:*",
+    "@newcoze-arch/bot-error": "workspace:*",
+    "@newcoze-arch/bot-semi": "workspace:*",
     "@coze-arch/coze-design": "0.0.7",
-    "@coze-arch/pdfjs-shadow": "workspace:*",
-    "@coze-arch/report-events": "workspace:*",
+    "@newcoze-arch/pdfjs-shadow": "workspace:*",
+    "@newcoze-arch/report-events": "workspace:*",
     "classnames": "^2.5.1",
     "immer": "^10.2.0",
     "zustand": "^4.5.7"
   },
   "devDependencies": {
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/stylelint-config": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
-    "@coze-arch/vitest-config": "workspace:*",
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/stylelint-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/vitest-config": "workspace:*",
     "@testing-library/jest-dom": "^6.10.0",
     "@testing-library/react": "^14.3.1",
     "@testing-library/react-hooks": "^8.0.1",

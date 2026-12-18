@@ -19,7 +19,7 @@ import {
   useWorkflowNode,
   type DatabaseSettingField,
   type DatabaseField,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import { useCurrentDatabaseQuery } from '@/hooks';
 

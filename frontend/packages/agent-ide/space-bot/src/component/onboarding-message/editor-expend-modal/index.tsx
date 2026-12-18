@@ -16,10 +16,10 @@
 
 import { type FC, type PropsWithChildren } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Tooltip } from '@coze-arch/coze-design';
-import { UIModal, type UIModalProps } from '@coze-arch/bot-semi';
-import { IconMinimizeOutlined } from '@coze-arch/bot-icons';
+import { UIModal, type UIModalProps } from '@newcoze-arch/bot-semi';
+import { IconMinimizeOutlined } from '@newcoze-arch/bot-icons';
 
 import styles from '../index.module.less';
 

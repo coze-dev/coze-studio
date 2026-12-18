@@ -21,18 +21,18 @@ import cls from 'classnames';
 import {
   SearchInput,
   type SearchInputRef,
-} from '@coze-community/components/search-input/index.js';
-import { getEntityUrl } from '@coze-community/components/search-input/config.js';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-community/components/search-input/index.js';
+import { getEntityUrl } from '@newcoze-community/components/search-input/config.js';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozCross } from '@coze-arch/coze-design/icons';
-import { sendTeaEvent, EVENT_NAMES } from '@coze-arch/bot-tea';
-import { UILayout, UIButton, Space } from '@coze-arch/bot-semi';
+import { sendTeaEvent, EVENT_NAMES } from '@newcoze-arch/bot-tea';
+import { UILayout, UIButton, Space } from '@newcoze-arch/bot-semi';
 import {
-  IconSvgCozeTxtCn,
-  IconSvgCozeTxtEn,
-  IconSvgCozeLogo,
-} from '@coze-arch/bot-icons';
-import { useInitialValue } from '@coze-arch/bot-hooks';
+  IconSvgNewcozeTxtCn,
+  IconSvgNewcozeTxtEn,
+  IconSvgNewcozeLogo,
+} from '@newcoze-arch/bot-icons';
+import { useInitialValue } from '@newcoze-arch/bot-hooks';
 
 import { type ValidEntityType } from '../../../pages/search/type';
 
@@ -83,13 +83,13 @@ export const Header = (props: Props) => {
       {isResponsive && !isLogin ? (
         <div className={styles.headerTop}>
           <Space spacing={8} className={styles.logoContainer}>
-            <IconSvgCozeLogo className={styles['logo-coze']} />
+            <IconSvgNewcozeLogo className={styles['logo-newcoze']} />
 
             <div className={cls(styles['logo-text-container'])}>
               {IS_OVERSEA ? (
-                <IconSvgCozeTxtEn className={styles['logo-txt']} />
+                <IconSvgNewcozeTxtEn className={styles['logo-txt']} />
               ) : (
-                <IconSvgCozeTxtCn className={styles['logo-txt']} />
+                <IconSvgNewcozeTxtCn className={styles['logo-txt']} />
               )}
             </div>
           </Space>

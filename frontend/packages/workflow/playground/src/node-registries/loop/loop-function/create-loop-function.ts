@@ -19,7 +19,7 @@ import type {
   WorkflowNodeEntity,
 } from '@flowgram-adapter/free-layout-editor';
 import { type IPoint } from '@flowgram-adapter/common';
-import type { WorkflowNodeJSON } from '@coze-workflow/base';
+import type { WorkflowNodeJSON } from '@newcoze-workflow/base';
 
 import { LoopFunctionIDPrefix } from './relation';
 import { createLoopFunctionTemplateData } from './create-loop-function-template-data';

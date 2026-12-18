@@ -64,7 +64,7 @@ export default class ResourceService<T> {
   /**
    * POST /api/resource/library_resource_list
    *
-   * Coze资源库列表
+   * Newcoze资源库列表
    */
   LibraryResourceList(
     req: resource.LibraryResourceListRequest,

@@ -14,6 +14,6 @@
  * limitations under the License.
  */
 
-export * from '@coze-arch/idl/developer_api';
-export { default as default } from '@coze-arch/idl/developer_api';
-export { SuggestReplyMode } from '@coze-arch/idl';
+export * from '@newcoze-arch/idl/developer_api';
+export { default as default } from '@newcoze-arch/idl/developer_api';
+export { SuggestReplyMode } from '@newcoze-arch/idl';
