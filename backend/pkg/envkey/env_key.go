@@ -70,7 +70,7 @@ func GetI64D(key string, defaultValue int64) int64 {
 		return defaultValue
 	}
 
-	i, err := strconv.ParseInt(v, 10, 32)
+	i, err := strconv.ParseInt(v, 10, 64)
 	if err != nil {
 		return defaultValue
 	}
