@@ -95,19 +95,18 @@ export function unifyUrl(
 
   matches.forEach(item => {
     const target = item.slice(1);
-    if (!pathParams.includes(target)) {
-      const param =
-        option.pathParams?.[target] ||
-        (option.getParams && option.getParams(target));
-      apiUri = apiUri.replace(item, param || '');
+    const fromOption =
+      option.pathParams?.[target] ??
+      (option.getParams ? option.getParams(target) : undefined);
+    const isMapped = pathParams.includes(target);
+    const fromRequest = isMapped ? req[target] : undefined;
+    const param = fromRequest ?? fromOption;
+    // A function replacer keeps `$` patterns in the value literal and turns a
+    // missing value into an empty segment instead of the text "undefined".
+    const value = param ?? '';
+    apiUri = apiUri.replace(item, () => String(value));
+    if (!isMapped) {
       unmappedParams.push(target);
-    } else {
-      const param =
-        req[target] ||
-        option.pathParams?.[target] ||
-        option.pathParams?.[target] ||
-        (option.getParams && option.getParams(target));
-      apiUri = apiUri.replace(item, param);
     }
   });
   return { apiUri, unmappedParams };
