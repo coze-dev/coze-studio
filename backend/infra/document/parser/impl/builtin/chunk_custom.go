@@ -74,6 +74,7 @@ func ChunkCustom(_ context.Context, text string, config *contract.Config, opts .
 		}
 		docs = append(docs, doc)
 		buffer = []rune{}
+		currentLength = 0
 	}
 
 	processPart := func(part string) {
@@ -82,17 +83,15 @@ func ChunkCustom(_ context.Context, text string, config *contract.Config, opts .
 			pos := min(partLength, cs.ChunkSize-currentLength)
 			buffer = append(buffer, runes[:pos]...)
 			currentLength = int64(len(buffer))
+			runes = runes[pos:]
 
 			if currentLength >= cs.ChunkSize {
 				add()
-				if cs.Overlap > 0 {
+				if len(runes) > 0 && cs.Overlap > 0 {
 					buffer = getOverlap([]rune(docs[len(docs)-1].Content), cs.Overlap, cs.ChunkSize)
 					currentLength = int64(len(buffer))
-				} else {
-					currentLength = 0
 				}
 			}
-			runes = runes[pos:]
 		}
 
 		add()
