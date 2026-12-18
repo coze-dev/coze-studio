@@ -18,6 +18,7 @@ package builtin
 
 import (
 	"context"
+	"strings"
 	"testing"
 
 	"github.com/stretchr/testify/assert"
@@ -43,5 +44,27 @@ func TestChunkCustom(t *testing.T) {
 
 		assert.NoError(t, err)
 		assert.Len(t, slices, 10)
+	})
+
+	t.Run("no duplicate overlap chunk when segment fills chunk size", func(t *testing.T) {
+		cs := &parser.ChunkingStrategy{
+			ChunkType: parser.ChunkTypeCustom,
+			ChunkSize: 100,
+			Separator: "\n",
+			Overlap:   10,
+		}
+
+		exact := strings.Repeat("a", 100)
+		slices, err := ChunkCustom(ctx, exact, &parser.Config{ChunkingStrategy: cs})
+		assert.NoError(t, err)
+		assert.Len(t, slices, 1)
+		assert.Equal(t, exact, slices[0].Content)
+
+		overflow := strings.Repeat("b", 100) + "c"
+		slicesOverflow, err := ChunkCustom(ctx, overflow, &parser.Config{ChunkingStrategy: cs})
+		assert.NoError(t, err)
+		assert.Len(t, slicesOverflow, 2)
+		assert.Equal(t, strings.Repeat("b", 100), slicesOverflow[0].Content)
+		assert.Equal(t, strings.Repeat("b", 10)+"c", slicesOverflow[1].Content)
 	})
 }
