@@ -15,7 +15,7 @@
  */
 
 import { type AsClass, type MaybePromise } from '@flowgram-adapter/common';
-import { type URI } from '@coze-project-ide/core';
+import { type URI } from '@newcoze-project-ide/core';
 
 import { type LayoutPanelType, type ToolbarAlign } from '../types';
 import { type ReactWidget } from './react-widget';

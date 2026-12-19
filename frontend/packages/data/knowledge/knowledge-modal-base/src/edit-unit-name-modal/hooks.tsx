@@ -16,8 +16,8 @@
 
 import { useEffect, useState } from 'react';
 
-import { useDataModalWithCoze } from '@coze-data/utils';
-import { I18n } from '@coze-arch/i18n';
+import { useDataModalWithNewcoze } from '@newcoze-data/utils';
+import { I18n } from '@newcoze-arch/i18n';
 import { TextArea } from '@coze-arch/coze-design';
 
 export interface IEditUnitNameProps {
@@ -35,7 +35,7 @@ export const useEditUnitNameModal = (props: IEditUnitNameProps) => {
     close();
     setValue(name);
   };
-  const { modal, open, close } = useDataModalWithCoze({
+  const { modal, open, close } = useDataModalWithNewcoze({
     width: 480,
     title: I18n.t('knowledge_edit_unit_name_title'),
     cancelText: I18n.t('Cancel'),

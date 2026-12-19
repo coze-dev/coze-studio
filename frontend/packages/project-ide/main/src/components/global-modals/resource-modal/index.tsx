@@ -20,11 +20,11 @@ import {
   ModalService,
   ModalType,
   useIDEService,
-} from '@coze-project-ide/framework';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-project-ide/framework';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozWarningCircleFillPalette } from '@coze-arch/coze-design/icons';
 import { Modal } from '@coze-arch/coze-design';
-import { ResourceCopyScene } from '@coze-arch/bot-api/plugin_develop';
+import { ResourceCopyScene } from '@newcoze-arch/bot-api/plugin_develop';
 
 import { LoopContent } from './loop-content';
 

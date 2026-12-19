@@ -14,24 +14,24 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function -- migrating code */
+/* eslint-disable @newcoze-arch/max-line-per-function -- migrating code */
 import { useRef } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
-import { PluginMockDataGenerateMode } from '@coze-arch/bot-tea';
+import { I18n } from '@newcoze-arch/i18n';
+import { PluginMockDataGenerateMode } from '@newcoze-arch/bot-tea';
 import {
   EVENT_NAMES,
   sendTeaEvent,
   type ParamsTypeDefine,
-} from '@coze-arch/bot-tea';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { type FormApi } from '@coze-arch/bot-semi/Form';
-import { Form, UIFormTextArea, UIModal, UIToast } from '@coze-arch/bot-semi';
-import { type ApiError, isApiError } from '@coze-arch/bot-http';
-import { useFlags } from '@coze-arch/bot-flags';
-import { SpaceType } from '@coze-arch/bot-api/developer_api';
-import { type MockSet } from '@coze-arch/bot-api/debugger_api';
-import { debuggerApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-tea';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { type FormApi } from '@newcoze-arch/bot-semi/Form';
+import { Form, UIFormTextArea, UIModal, UIToast } from '@newcoze-arch/bot-semi';
+import { type ApiError, isApiError } from '@newcoze-arch/bot-http';
+import { useFlags } from '@newcoze-arch/bot-flags';
+import { SpaceType } from '@newcoze-arch/bot-api/developer_api';
+import { type MockSet } from '@newcoze-arch/bot-api/debugger_api';
+import { debuggerApi } from '@newcoze-arch/bot-api';
 
 import {
   type AutoGenerateConfig,
@@ -285,7 +285,7 @@ export const MockSetEditModal = ({
                 >
                   {I18n.t('auto_generate')}
                 </Form.Checkbox>
-                {formState.values.autoGenerate ? (
+                {formState.values?.autoGenerate ? (
                   <AutoGenerateSelect
                     onInit={handleAutoGenerateSelect}
                     onChange={handleAutoGenerateSelect}

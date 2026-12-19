@@ -21,20 +21,20 @@ import (
 	"encoding/json"
 	"strings"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/conversation/common"
-	"github.com/coze-dev/coze-studio/backend/api/model/conversation/conversation"
-	"github.com/coze-dev/coze-studio/backend/application/base/ctxutil"
-	agentrun "github.com/coze-dev/coze-studio/backend/domain/conversation/agentrun/service"
-	"github.com/coze-dev/coze-studio/backend/domain/conversation/conversation/entity"
-	conversationService "github.com/coze-dev/coze-studio/backend/domain/conversation/conversation/service"
-	message "github.com/coze-dev/coze-studio/backend/domain/conversation/message/service"
-	"github.com/coze-dev/coze-studio/backend/domain/shortcutcmd/service"
-	uploadService "github.com/coze-dev/coze-studio/backend/domain/upload/service"
-	"github.com/coze-dev/coze-studio/backend/pkg/errorx"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/slices"
-	"github.com/coze-dev/coze-studio/backend/types/consts"
-	"github.com/coze-dev/coze-studio/backend/types/errno"
+	"github.com/newcoze/newcoze/backend/api/model/conversation/common"
+	"github.com/newcoze/newcoze/backend/api/model/conversation/conversation"
+	"github.com/newcoze/newcoze/backend/application/base/ctxutil"
+	agentrun "github.com/newcoze/newcoze/backend/domain/conversation/agentrun/service"
+	"github.com/newcoze/newcoze/backend/domain/conversation/conversation/entity"
+	conversationService "github.com/newcoze/newcoze/backend/domain/conversation/conversation/service"
+	message "github.com/newcoze/newcoze/backend/domain/conversation/message/service"
+	"github.com/newcoze/newcoze/backend/domain/shortcutcmd/service"
+	uploadService "github.com/newcoze/newcoze/backend/domain/upload/service"
+	"github.com/newcoze/newcoze/backend/pkg/errorx"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/pkg/lang/slices"
+	"github.com/newcoze/newcoze/backend/types/consts"
+	"github.com/newcoze/newcoze/backend/types/errno"
 )
 
 type ConversationApplicationService struct {
@@ -85,7 +85,7 @@ func (c *ConversationApplicationService) ClearHistory(ctx context.Context, req *
 		AgentID:     currentRes.AgentID,
 		CreatorID:   currentRes.CreatorID,
 		Scene:       currentRes.Scene,
-		ConnectorID: consts.CozeConnectorID,
+		ConnectorID: consts.NewcozeConnectorID,
 	})
 	if err != nil {
 		return resp, err
@@ -104,7 +104,7 @@ func (c *ConversationApplicationService) CreateSection(ctx context.Context, conv
 		return 0, errorx.New(errno.ErrConversationNotFound, errorx.KV("msg", "conversation not found"))
 	}
 	var userID int64
-	if currentRes.ConnectorID == consts.CozeConnectorID {
+	if currentRes.ConnectorID == consts.NewcozeConnectorID {
 		userID = ctxutil.MustGetUIDFromCtx(ctx)
 	} else {
 		userID = ctxutil.MustGetUIDFromApiAuthCtx(ctx)

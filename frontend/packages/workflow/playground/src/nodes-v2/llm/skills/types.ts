@@ -14,13 +14,13 @@
  * limitations under the License.
  */
 
-import { type IDataSetInfo } from '@coze-data/knowledge-modal-base';
+import { type IDataSetInfo } from '@newcoze-data/knowledge-modal-base';
 import {
   type FCPluginSetting,
   type APIParameter,
   type FCWorkflowSetting,
-} from '@coze-arch/idl/workflow_api';
-import { type PluginFrom } from '@coze-arch/idl/playground_api';
+} from '@newcoze-arch/idl/workflow_api';
+import { type PluginFrom } from '@newcoze-arch/idl/playground_api';
 
 export enum SkillType {
   Plugin = 'plugin',

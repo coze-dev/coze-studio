@@ -21,10 +21,10 @@ import (
 
 	"gorm.io/gorm"
 
-	"github.com/coze-dev/coze-studio/backend/domain/user/repository"
-	"github.com/coze-dev/coze-studio/backend/domain/user/service"
-	"github.com/coze-dev/coze-studio/backend/infra/idgen"
-	"github.com/coze-dev/coze-studio/backend/infra/storage"
+	"github.com/newcoze/newcoze/backend/domain/user/repository"
+	"github.com/newcoze/newcoze/backend/domain/user/service"
+	"github.com/newcoze/newcoze/backend/infra/idgen"
+	"github.com/newcoze/newcoze/backend/infra/storage"
 )
 
 func InitService(ctx context.Context, db *gorm.DB, oss storage.Storage, idgen idgen.IDGenerator) *UserApplicationService {

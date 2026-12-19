@@ -35,7 +35,7 @@ export const useErrorInCatch: Rule.RuleModule = {
 
         let hasUsed = false;
         if (errorParam) {
-          traverse(context, node.body, path => {
+          traverse(context as unknown as Parameters<typeof traverse>[0], node.body, path => {
             const n = path.node;
             if (n.type === 'Identifier' && n.name === errorParam) {
               hasUsed = true;

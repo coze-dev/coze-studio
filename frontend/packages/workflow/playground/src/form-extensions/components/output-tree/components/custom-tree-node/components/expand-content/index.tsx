@@ -17,7 +17,7 @@
 import { type FC } from 'react';
 
 import classNames from 'classnames';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Typography, Tooltip, TextArea } from '@coze-arch/coze-design';
 
 import { ValidationErrorWrapper } from '@/form-extensions/components/validation/validation-error-wrapper';
@@ -60,7 +60,9 @@ export const ExpandContent: FC<ExpandContentProps> = props => {
       defaultValue={data.description}
       maxLength={disabledDesc ? undefined : 1000}
       onBlur={e => {
-        onDescChange(e.target.value);
+        if (e.target instanceof HTMLTextAreaElement) {
+          onDescChange(e.target.value);
+        }
       }}
       placeholder={I18n.t('wf_chatflow_98')}
     />

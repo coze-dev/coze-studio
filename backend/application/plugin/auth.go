@@ -22,17 +22,17 @@ import (
 	"net/url"
 	"os"
 
-	botOpenAPI "github.com/coze-dev/coze-studio/backend/api/model/app/bot_open_api"
-	developerAPI "github.com/coze-dev/coze-studio/backend/api/model/app/developer_api"
-	pluginAPI "github.com/coze-dev/coze-studio/backend/api/model/plugin_develop"
-	common "github.com/coze-dev/coze-studio/backend/api/model/plugin_develop/common"
-	"github.com/coze-dev/coze-studio/backend/application/base/ctxutil"
-	pluginConf "github.com/coze-dev/coze-studio/backend/domain/plugin/conf"
-	"github.com/coze-dev/coze-studio/backend/domain/plugin/dto"
-	"github.com/coze-dev/coze-studio/backend/domain/plugin/encrypt"
-	"github.com/coze-dev/coze-studio/backend/pkg/errorx"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/conv"
-	"github.com/coze-dev/coze-studio/backend/types/errno"
+	botOpenAPI "github.com/newcoze/newcoze/backend/api/model/app/bot_open_api"
+	developerAPI "github.com/newcoze/newcoze/backend/api/model/app/developer_api"
+	pluginAPI "github.com/newcoze/newcoze/backend/api/model/plugin_develop"
+	common "github.com/newcoze/newcoze/backend/api/model/plugin_develop/common"
+	"github.com/newcoze/newcoze/backend/application/base/ctxutil"
+	pluginConf "github.com/newcoze/newcoze/backend/domain/plugin/conf"
+	"github.com/newcoze/newcoze/backend/domain/plugin/dto"
+	"github.com/newcoze/newcoze/backend/domain/plugin/encrypt"
+	"github.com/newcoze/newcoze/backend/pkg/errorx"
+	"github.com/newcoze/newcoze/backend/pkg/lang/conv"
+	"github.com/newcoze/newcoze/backend/types/errno"
 )
 
 func (p *PluginApplicationService) GetOAuthSchema(ctx context.Context, req *pluginAPI.GetOAuthSchemaRequest) (resp *pluginAPI.GetOAuthSchemaResponse, err error) {

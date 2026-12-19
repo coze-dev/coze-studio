@@ -17,11 +17,11 @@
 import {
   createImportKnowledgeSourceRadioFeatureRegistry,
   type ImportKnowledgeRadioSourceFeatureRegistry,
-} from '@coze-data/knowledge-ide-base/features/import-knowledge-sources/radio';
+} from '@newcoze-data/knowledge-ide-base/features/import-knowledge-sources/radio';
 import {
   TextCustomModule,
   TextLocalModule,
-} from '@coze-data/knowledge-ide-base/features/import-knowledge-sources/radio';
+} from '@newcoze-data/knowledge-ide-base/features/import-knowledge-sources/radio';
 
 export const importTextKnowledgeSourceRadioGroupContributes: ImportKnowledgeRadioSourceFeatureRegistry =
   (() => {

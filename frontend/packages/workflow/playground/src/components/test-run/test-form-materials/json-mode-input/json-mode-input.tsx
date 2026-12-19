@@ -20,7 +20,7 @@ import { useRef } from 'react';
 import {
   FormBaseInputJson,
   type IFormSchema,
-} from '@coze-workflow/test-run-next';
+} from '@newcoze-workflow/test-run-next';
 
 import { useGlobalState } from '@/hooks';
 

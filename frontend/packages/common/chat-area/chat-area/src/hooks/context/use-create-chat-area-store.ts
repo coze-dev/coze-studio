@@ -17,9 +17,9 @@
 import { useEffect } from 'react';
 
 import { useCreation } from 'ahooks';
-import { type Scene } from '@coze-common/chat-core';
-import { exhaustiveCheckForRecord } from '@coze-common/chat-area-utils';
-import { type Reporter } from '@coze-arch/logger';
+import { type Scene } from '@newcoze-common/chat-core';
+import { exhaustiveCheckForRecord } from '@newcoze-common/chat-area-utils';
+import { type Reporter } from '@newcoze-arch/logger';
 
 import { createWaitingStore } from '../../store/waiting';
 import { createSuggestionsStore } from '../../store/suggestions';

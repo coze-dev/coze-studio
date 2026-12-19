@@ -24,10 +24,10 @@ import {
   type LLMNodeDataDatasetSkill,
   type LLMNodeDataPluginSkill,
   type LLMNodeDataWorkflowSkill,
-} from '@coze-workflow/nodes';
-import { type StandardNodeType } from '@coze-workflow/base/types';
-import { logger } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/nodes';
+import { type StandardNodeType } from '@newcoze-workflow/base/types';
+import { logger } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { type FunctionCallLog, type FunctionCallLogItem } from '../types';
 import { LogType } from '../constants';
@@ -167,7 +167,7 @@ function parseOutput(
 ): FunctionCallDetailOutput | string {
   try {
     return jsonBig.parse(output) as FunctionCallDetailOutput;
-    // eslint-disable-next-line @coze-arch/no-empty-catch, @coze-arch/use-error-in-catch, no-empty
+    // eslint-disable-next-line @newcoze-arch/no-empty-catch, @newcoze-arch/use-error-in-catch, no-empty
   } catch (e) {}
   return output;
 }

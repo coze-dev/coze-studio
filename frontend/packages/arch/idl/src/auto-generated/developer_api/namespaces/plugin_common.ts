@@ -66,7 +66,7 @@ export enum AttributeValueType {
   BooleanList = 12,
 }
 
-export enum CozeReleaseChannel {
+export enum NewcozeReleaseChannel {
   Inhouse = 0,
   Release = 1,
 }

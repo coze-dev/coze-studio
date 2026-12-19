@@ -18,10 +18,10 @@ import { type PropsWithChildren, type ReactNode } from 'react';
 
 import { object as zObject, string as zString, type TypeOf } from 'zod';
 import classNames from 'classnames';
-import { VerboseMsgType } from '@coze-common/chat-core';
-import { typeSafeJsonParse } from '@coze-common/chat-area-utils';
-import { reporter } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
+import { VerboseMsgType } from '@newcoze-common/chat-core';
+import { typeSafeJsonParse } from '@newcoze-common/chat-area-utils';
+import { reporter } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozLoading,
   IconCozMagnifier,
@@ -31,7 +31,7 @@ import {
   IconCozCompass,
 } from '@coze-arch/coze-design/icons';
 import { Typography } from '@coze-arch/coze-design';
-import { Layout } from '@coze-common/chat-uikit-shared';
+import { Layout } from '@newcoze-common/chat-uikit-shared';
 
 import { isVerboseContent, isVerboseContentData } from '../../../utils/verbose';
 import { safeJSONParse, safeJSONParseV2 } from '../../../utils/safe-json-parse';
@@ -50,7 +50,7 @@ import s from './index.module.less';
 const FAILED = '1';
 
 /**
- * Coze home plugin display, keep it as fallback logic here
+ * Newcoze home plugin display, keep it as fallback logic here
  */
 const specialPluginNameMap = {
   'ts-bot_creator-bot_creator': {
@@ -134,7 +134,7 @@ const getFunctionCallMessageIconAndName: (props: {
     };
   }
 
-  // Coze home related tips
+  // Newcoze home related tips
   const specialPluginNameText = getPluginNameText(name);
 
   const prefix = isLoading ? I18n.t('Using') : I18n.t('Used');

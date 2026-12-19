@@ -14,4 +14,4 @@
  * limitations under the License.
  */
 
-export { OnboardingMessage } from '@coze-agent-ide/space-bot/component';
+export { OnboardingMessage } from '@newcoze-agent-ide/space-bot/component';

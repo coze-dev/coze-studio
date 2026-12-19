@@ -33,7 +33,7 @@ import {
   ScrollAreaThumb,
   ScrollAreaViewport,
 } from '@radix-ui/react-scroll-area';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozEmpty, IconCozMagnifier } from '@coze-arch/coze-design/icons';
 import { EmptyState, Input } from '@coze-arch/coze-design';
 import { type WorkflowNodeEntity } from '@flowgram-adapter/free-layout-editor';

@@ -21,7 +21,7 @@ import {
   type HistoryPluginOptions,
   HistoryService,
 } from '@flowgram-adapter/common';
-import { type ViewPluginOptions } from '@coze-project-ide/view';
+import { type ViewPluginOptions } from '@newcoze-project-ide/view';
 import {
   type OpenHandler,
   type NavigationPluginOptions,
@@ -36,7 +36,7 @@ import {
   type PluginContext,
   type Plugin,
   type LifecycleContribution,
-} from '@coze-project-ide/core';
+} from '@newcoze-project-ide/core';
 
 export interface IDEClientContext extends PluginContext {
   resourceService: ResourceService;

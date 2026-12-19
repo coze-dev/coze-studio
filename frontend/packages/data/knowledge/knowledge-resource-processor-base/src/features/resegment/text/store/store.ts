@@ -17,7 +17,7 @@
 import { devtools } from 'zustand/middleware';
 import { create } from 'zustand';
 import { merge } from 'lodash-es';
-import { ParsingType } from '@coze-arch/idl/knowledge';
+import { ParsingType } from '@newcoze-arch/idl/knowledge';
 
 import {
   createTextSlice,

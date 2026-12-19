@@ -17,20 +17,20 @@
 import React, { type FC, Fragment, useRef, type MutableRefObject } from 'react';
 
 import cls from 'classnames';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozDiamondFill } from '@coze-arch/coze-design/icons';
 import { Tag } from '@coze-arch/coze-design';
-import { formatNumber, getParamsFromQuery } from '@coze-arch/bot-utils';
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
-import { Space, Avatar, Typography, Skeleton } from '@coze-arch/bot-semi';
-import { IconArrowDownFill } from '@coze-arch/bot-icons';
-import { useExposure } from '@coze-arch/bot-hooks';
+import { formatNumber, getParamsFromQuery } from '@newcoze-arch/bot-utils';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
+import { Space, Avatar, Typography, Skeleton } from '@newcoze-arch/bot-semi';
+import { IconArrowDownFill } from '@newcoze-arch/bot-icons';
+import { useExposure } from '@newcoze-arch/bot-hooks';
 import {
   BusinessType,
   ProductEntityType,
   ProductPaidType,
   type ProductInfo,
-} from '@coze-arch/bot-api/product_api';
+} from '@newcoze-arch/bot-api/product_api';
 
 import { getProductShowFrontCommonParams } from '@/utils/tea/product';
 import { StoreAvatarName } from '@/avatar-name';
@@ -91,7 +91,7 @@ const StatisticsModule = ({
   </>
 );
 
-// eslint-disable-next-line @coze-arch/max-line-per-function, complexity
+// eslint-disable-next-line @newcoze-arch/max-line-per-function, complexity
 export const RecommendItem = (props: RecommendItemProps) => {
   const {
     isSelected = false,

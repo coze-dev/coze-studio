@@ -17,7 +17,7 @@
 import { devtools, subscribeWithSelector } from 'zustand/middleware';
 import { create } from 'zustand';
 import { produce } from 'immer';
-import { type TaskNotice, type PicTask } from '@coze-arch/idl/playground_api';
+import { type TaskNotice, type PicTask } from '@newcoze-arch/idl/playground_api';
 
 import {
   type GenerateImageState,

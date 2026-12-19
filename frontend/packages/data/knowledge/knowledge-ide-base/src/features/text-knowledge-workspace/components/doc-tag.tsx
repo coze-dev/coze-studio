@@ -16,14 +16,14 @@
 
 import { useMemo } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Space, Tag } from '@coze-arch/coze-design';
 import {
   ChunkType,
   DocumentSource,
   FormatType,
   type DocumentInfo,
-} from '@coze-arch/bot-api/knowledge';
+} from '@newcoze-arch/bot-api/knowledge';
 
 import { getSourceName } from '@/utils';
 import { DOCUMENT_UPDATE_TYPE_MAP } from '@/constant';

@@ -17,11 +17,11 @@
 import { useMemo, useState } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
-import { useMultiAgentStore } from '@coze-studio/bot-detail-store/multi-agent';
-import { useModelStore } from '@coze-studio/bot-detail-store/model';
-import { useBotDetailIsReadonly } from '@coze-studio/bot-detail-store';
-import { CustomError } from '@coze-arch/bot-error';
-import { useBotEditor } from '@coze-agent-ide/bot-editor-context-store';
+import { useMultiAgentStore } from '@newcoze/bot-detail-store/multi-agent';
+import { useModelStore } from '@newcoze/bot-detail-store/model';
+import { useBotDetailIsReadonly } from '@newcoze/bot-detail-store';
+import { CustomError } from '@newcoze-arch/bot-error';
+import { useBotEditor } from '@newcoze-agent-ide/bot-editor-context-store';
 
 import { ModelForm } from '../../model-form';
 import { useAgentModelCapabilityCheckAndAlert } from '../../model-capability-confirm-model';

@@ -17,10 +17,10 @@
 import { EventEmitter } from 'eventemitter3';
 import {
   getUploader,
-  type CozeUploader,
+  type NewcozeUploader,
   type Config,
-} from '@coze-studio/uploader-adapter';
-import { safeAsyncThrow } from '@coze-common/chat-area-utils';
+} from '@newcoze/uploader-adapter';
+import { safeAsyncThrow } from '@newcoze-common/chat-area-utils';
 
 import { requestInstance } from '../../request-manager';
 import {
@@ -36,7 +36,7 @@ const GET_AUTH_URL = '/api/playground/upload/auth_token';
 type ChatCoreUploadPluginProps = Config & UploadPluginProps;
 
 export class ChatCoreUploadPlugin implements UploadPluginInterface {
-  private uploader: CozeUploader | null = null;
+  private uploader: NewcozeUploader | null = null;
 
   private eventBus = new EventEmitter();
 

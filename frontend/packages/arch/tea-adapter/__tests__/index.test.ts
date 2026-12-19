@@ -18,8 +18,8 @@ import { describe, it, expect, beforeEach } from 'vitest';
 import type {
   EVENT_NAMES,
   ParamsTypeDefine,
-} from '@coze-studio/tea-interface/events';
-import type { IConfigParam } from '@coze-studio/tea-interface';
+} from '@newcoze/tea-interface/events';
+import type { IConfigParam } from '@newcoze/tea-interface';
 
 import proxy, { type Tea } from '../src/index';
 

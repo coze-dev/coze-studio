@@ -1,4 +1,4 @@
-# @coze-agent-ide/skills-pane
+# @newcoze-agent-ide/skills-pane
 
 > Project template for react component with storybook.
 

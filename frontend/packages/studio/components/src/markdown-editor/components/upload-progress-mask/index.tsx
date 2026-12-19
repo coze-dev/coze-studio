@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
-import { Progress } from '@coze-arch/bot-semi';
+import { I18n } from '@newcoze-arch/i18n';
+import { Progress } from '@newcoze-arch/bot-semi';
 
 import { type UploadState } from '../../type';
 

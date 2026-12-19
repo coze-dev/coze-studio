@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/no-batch-import-or-export */
+/* eslint-disable @newcoze-arch/no-batch-import-or-export */
 export {
   ViewVariableType,
   VARIABLE_TYPE_ALIAS_MAP,
@@ -69,7 +69,7 @@ export {
 export { type WorkflowJSON, type WorkflowNodeJSON } from './node';
 // ! Notice data-set.ts is using io-ts for runtime type checking, and direct export is prohibited to avoid io-ts being hit into other pages
 // export { datasetParams, type DatasetParams } from './data-set';
-import { InputType } from '@coze-arch/bot-api/developer_api';
+import { InputType } from '@newcoze-arch/bot-api/developer_api';
 
 import {
   VARIABLE_TYPE_ALIAS_MAP,

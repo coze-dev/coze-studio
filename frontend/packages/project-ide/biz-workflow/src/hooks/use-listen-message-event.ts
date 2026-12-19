@@ -17,12 +17,12 @@
 import { type RefObject } from 'react';
 
 import { useMemoizedFn } from 'ahooks';
-import { type WorkflowPlaygroundRef } from '@coze-workflow/playground';
+import { type WorkflowPlaygroundRef } from '@newcoze-workflow/playground';
 import {
   useListenMessageEvent,
   type URI,
   type MessageEvent,
-} from '@coze-project-ide/framework';
+} from '@newcoze-project-ide/framework';
 
 export const useListenWFMessageEvent = (
   uri: URI,

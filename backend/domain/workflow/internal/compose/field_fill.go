@@ -24,9 +24,9 @@ import (
 
 	"github.com/cloudwego/eino/schema"
 
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/entity/vo"
-	schema2 "github.com/coze-dev/coze-studio/backend/domain/workflow/internal/schema"
-	"github.com/coze-dev/coze-studio/backend/pkg/sonic"
+	"github.com/newcoze/newcoze/backend/domain/workflow/entity/vo"
+	schema2 "github.com/newcoze/newcoze/backend/domain/workflow/internal/schema"
+	"github.com/newcoze/newcoze/backend/pkg/sonic"
 )
 
 // outputValueFiller will fill the output value with nil if the key is not present in the output map.

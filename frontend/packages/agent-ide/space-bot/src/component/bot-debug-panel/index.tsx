@@ -18,19 +18,19 @@ import { useHotkeys } from 'react-hotkeys-hook';
 import { Suspense, lazy, useEffect } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
-import { userStoreService } from '@coze-studio/user-store';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
-import { setPCBody } from '@coze-arch/bot-utils';
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { Spin } from '@coze-arch/bot-semi';
+import { userStoreService } from '@newcoze/user-store';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
+import { setPCBody } from '@newcoze-arch/bot-utils';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { Spin } from '@newcoze-arch/bot-semi';
 
 import { setPCBodyWithDebugPanel } from '../../util';
 import { useDebugStore } from '../../store/debug-panel';
 
 import s from './index.module.less';
 
-const DebugPanel = lazy(() => import('@coze-devops/debug-panel'));
+const DebugPanel = lazy(() => import('@newcoze-devops/debug-panel'));
 
 export const BotDebugPanel = () => {
   const {

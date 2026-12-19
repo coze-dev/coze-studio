@@ -21,8 +21,8 @@ import qs from 'qs';
 import {
   KnowledgeParamsStoreProvider,
   type IKnowledgeParams,
-} from '@coze-data/knowledge-stores';
-import { DatabaseDetail } from '@coze-data/database-v2';
+} from '@newcoze-data/knowledge-stores';
+import { DatabaseDetail } from '@newcoze-data/database-v2';
 
 const DatabaseDetailPage = () => {
   const urlParams = useParams();

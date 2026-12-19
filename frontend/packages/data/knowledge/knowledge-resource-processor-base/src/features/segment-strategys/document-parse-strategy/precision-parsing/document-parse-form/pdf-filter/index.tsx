@@ -16,7 +16,7 @@
 
 import { type ComponentProps, type ComponentType, useState } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   type CommonFieldProps,
   TextArea,

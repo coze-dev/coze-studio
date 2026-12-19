@@ -1,4 +1,4 @@
-# @coze-common/chat-area-plugin-chat-background
+# @newcoze-common/chat-area-plugin-chat-background
 
 > Project template for react component with storybook.
 

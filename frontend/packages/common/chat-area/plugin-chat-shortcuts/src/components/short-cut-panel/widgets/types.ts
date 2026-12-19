@@ -16,8 +16,8 @@
 
 import { type PropsWithChildren, type FC } from 'react';
 
-import { type RuleItem } from '@coze-arch/bot-semi/Form';
-import { type InputType } from '@coze-arch/bot-api/playground_api';
+import { type RuleItem } from '@newcoze-arch/bot-semi/Form';
+import { type InputType } from '@newcoze-arch/bot-api/playground_api';
 
 import { type DSL } from '../../../types';
 

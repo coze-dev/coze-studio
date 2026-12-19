@@ -22,7 +22,7 @@ import {
 } from 'react';
 
 import { defer } from 'lodash-es';
-import { type GrabPosition } from '@coze-common/text-grab';
+import { type GrabPosition } from '@newcoze-common/text-grab';
 
 import { type MenuListRef } from '../custom-components/menu-list';
 

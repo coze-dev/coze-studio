@@ -14,19 +14,19 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { NavLink, useParams } from 'react-router-dom';
 import ReactMarkdown from 'react-markdown';
 import { useMemo } from 'react';
 
 import { partition } from 'lodash-es';
 import classNames from 'classnames';
-import { useIsPublishRecordReady } from '@coze-studio/publish-manage-hooks';
-import { IntelligenceType } from '@coze-arch/idl/intelligence_api';
-import { I18n } from '@coze-arch/i18n';
+import { useIsPublishRecordReady } from '@newcoze/publish-manage-hooks';
+import { IntelligenceType } from '@newcoze-arch/idl/intelligence_api';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozInfoCircleFill } from '@coze-arch/coze-design/icons';
-import { type DynamicParams } from '@coze-arch/bot-typings/teamspace';
-import { type ColumnProps } from '@coze-arch/bot-semi/Table';
+import { type DynamicParams } from '@newcoze-arch/bot-typings/teamspace';
+import { type ColumnProps } from '@newcoze-arch/bot-semi/Table';
 import {
   Avatar,
   Banner,
@@ -35,17 +35,17 @@ import {
   Typography,
   Tag,
   Space,
-} from '@coze-arch/bot-semi';
-import { useFlags } from '@coze-arch/bot-flags';
+} from '@newcoze-arch/bot-semi';
+import { useFlags } from '@newcoze-arch/bot-flags';
 import {
   BindType,
   PublishResultStatus,
-} from '@coze-arch/bot-api/developer_api';
-import { PublishPlatformDescription } from '@coze-agent-ide/space-bot/component';
+} from '@newcoze-arch/bot-api/developer_api';
+import { PublishPlatformDescription } from '@newcoze-agent-ide/space-bot/component';
 import {
   type PublishResultInfo,
   type ConnectResultInfo,
-} from '@coze-agent-ide/space-bot';
+} from '@newcoze-agent-ide/space-bot';
 
 import { PublishResultArea } from './component/publish-result-area';
 import styles from '../index.module.less';

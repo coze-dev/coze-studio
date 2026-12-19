@@ -10,7 +10,7 @@ struct CreateDatasetRequest  {
     3: i64 space_id (agw.js_conv="str", api.js_conv="true")  // Space ID
     4: string icon_uri                // Knowledge Base Avatar URI
     5: common.FormatType format_type
-    6: i64 biz_id (agw.js_conv="str", api.js_conv="true") // Open to third-party business identity, coze pass 0 or no pass
+    6: i64 biz_id (agw.js_conv="str", api.js_conv="true") // Open to third-party business identity, newcoze pass 0 or no pass
     7: i64 project_id (agw.js_conv="str", api.js_conv="true") // Project ID
 
     255: optional base.Base Base

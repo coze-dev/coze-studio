@@ -15,7 +15,7 @@
  */
 
 import { type StateCreator } from 'zustand';
-import { type Review } from '@coze-arch/idl/knowledge';
+import { type Review } from '@newcoze-arch/idl/knowledge';
 
 export interface IDocReviewState {
   /**

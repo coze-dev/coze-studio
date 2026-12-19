@@ -26,21 +26,21 @@ import (
 	"github.com/getkin/kin-openapi/openapi3"
 	"gopkg.in/yaml.v3"
 
-	pluginAPI "github.com/coze-dev/coze-studio/backend/api/model/plugin_develop"
-	common "github.com/coze-dev/coze-studio/backend/api/model/plugin_develop/common"
-	resCommon "github.com/coze-dev/coze-studio/backend/api/model/resource/common"
-	"github.com/coze-dev/coze-studio/backend/application/base/ctxutil"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/plugin/consts"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/plugin/convert"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/plugin/model"
-	"github.com/coze-dev/coze-studio/backend/domain/plugin/dto"
-	"github.com/coze-dev/coze-studio/backend/domain/plugin/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/plugin/repository"
-	searchEntity "github.com/coze-dev/coze-studio/backend/domain/search/entity"
-	"github.com/coze-dev/coze-studio/backend/pkg/errorx"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
-	"github.com/coze-dev/coze-studio/backend/types/errno"
+	pluginAPI "github.com/newcoze/newcoze/backend/api/model/plugin_develop"
+	common "github.com/newcoze/newcoze/backend/api/model/plugin_develop/common"
+	resCommon "github.com/newcoze/newcoze/backend/api/model/resource/common"
+	"github.com/newcoze/newcoze/backend/application/base/ctxutil"
+	"github.com/newcoze/newcoze/backend/crossdomain/plugin/consts"
+	"github.com/newcoze/newcoze/backend/crossdomain/plugin/convert"
+	"github.com/newcoze/newcoze/backend/crossdomain/plugin/model"
+	"github.com/newcoze/newcoze/backend/domain/plugin/dto"
+	"github.com/newcoze/newcoze/backend/domain/plugin/entity"
+	"github.com/newcoze/newcoze/backend/domain/plugin/repository"
+	searchEntity "github.com/newcoze/newcoze/backend/domain/search/entity"
+	"github.com/newcoze/newcoze/backend/pkg/errorx"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/types/errno"
 )
 
 func (p *PluginApplicationService) GetPluginInfo(ctx context.Context, req *pluginAPI.GetPluginInfoRequest) (resp *pluginAPI.GetPluginInfoResponse, err error) {
@@ -70,7 +70,7 @@ func (p *PluginApplicationService) GetPluginInfo(ctx context.Context, req *plugi
 		Creator:        common.NewCreator(),
 		StatisticData:  common.NewPluginStatisticData(),
 		PluginType:     draftPlugin.PluginType,
-		CreationMethod: common.CreationMethod_COZE,
+		CreationMethod: common.CreationMethod_NEWCOZE,
 		Published:      exist,
 	}
 
@@ -83,14 +83,14 @@ func (p *PluginApplicationService) getPluginCodeInfo(ctx context.Context, draftP
 		return nil, errorx.Wrapf(err, "GetPluginAllDraftTools failed, pluginID=%d", draftPlugin.ID)
 	}
 
-	paths := openapi3.Paths{}
+	paths := openapi3.NewPaths()
 	for _, tool := range tools {
 		if tool.IsDeactivated() {
 			continue
 		}
 		item := &openapi3.PathItem{}
 		item.SetOperation(tool.GetMethod(), tool.Operation.Operation)
-		paths[tool.GetSubURL()] = item
+		paths.Set(tool.GetSubURL(), item)
 	}
 	draftPlugin.OpenapiDoc.Paths = paths
 

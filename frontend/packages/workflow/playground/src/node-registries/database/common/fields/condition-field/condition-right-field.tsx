@@ -18,7 +18,7 @@ import {
   type DatabaseConditionRight,
   type DatabaseConditionOperator,
   type ViewVariableType,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 import { Input } from '@coze-arch/coze-design';
 
 import { ValueExpressionInput } from '@/nodes-v2/components/value-expression-input';

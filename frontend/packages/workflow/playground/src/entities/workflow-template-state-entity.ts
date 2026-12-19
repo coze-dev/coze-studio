@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type Workflow } from '@coze-arch/idl/workflow_api';
+import { type Workflow } from '@newcoze-arch/idl/workflow_api';
 import { ConfigEntity } from '@flowgram-adapter/free-layout-editor';
 import { Emitter } from '@flowgram-adapter/common';
 

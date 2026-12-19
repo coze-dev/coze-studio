@@ -223,8 +223,8 @@ export default class BenefitService<T> {
     const method = 'GET';
     const params = {
       benefit_types: _req['benefit_types'],
-      coze_account_id: _req['coze_account_id'],
-      coze_account_type: _req['coze_account_type'],
+      newcoze_account_id: _req['newcoze_account_id'],
+      newcoze_account_type: _req['newcoze_account_type'],
     };
     return this.request({ url, method, params }, options);
   }
@@ -426,8 +426,8 @@ export default class BenefitService<T> {
       renewal_period_times: _req['renewal_period_times'],
     };
     const params = {
-      coze_account_id: _req['coze_account_id'],
-      coze_account_type: _req['coze_account_type'],
+      newcoze_account_id: _req['newcoze_account_id'],
+      newcoze_account_type: _req['newcoze_account_type'],
     };
     return this.request({ url, method, data, params }, options);
   }

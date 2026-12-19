@@ -1,5 +1,5 @@
 {
-  "extends": "@coze-arch/ts-config/tsconfig.node.json",
+  "extends": "@newcoze-arch/ts-config/tsconfig.node.json",
   "$schema": "https://json.schemastore.org/tsconfig",
   "compilerOptions": {
     "outDir": "dist",
@@ -13,22 +13,22 @@
   "exclude": ["node_modules", "dist"],
   "references": [
     {
-      "path": "../eslint-config/tsconfig.build.json"
+      "path": "..\\..\\infra\\plugins\\pkg-root-webpack-plugin\\tsconfig.build.json"
     },
     {
-      "path": "../../infra/plugins/pkg-root-webpack-plugin/tsconfig.build.json"
+      "path": "..\\..\\packages\\arch\\bot-env\\tsconfig.build.json"
     },
     {
-      "path": "../../packages/arch/bot-env/tsconfig.build.json"
+      "path": "..\\..\\packages\\common\\assets\\tsconfig.build.json"
     },
     {
-      "path": "../../packages/common/assets/tsconfig.build.json"
+      "path": "..\\eslint-config\\tsconfig.build.json"
     },
     {
-      "path": "../ts-config/tsconfig.build.json"
+      "path": "..\\ts-config\\tsconfig.build.json"
     },
     {
-      "path": "../vitest-config/tsconfig.build.json"
+      "path": "..\\vitest-config\\tsconfig.build.json"
     }
   ]
 }

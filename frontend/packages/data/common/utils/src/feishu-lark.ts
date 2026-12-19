@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-import { DataSourceType } from '@coze-arch/bot-api/memory';
-import { DocumentSource } from '@coze-arch/bot-api/knowledge';
-import { UnitType } from '@coze-data/knowledge-resource-processor-core';
+import { DataSourceType } from '@newcoze-arch/bot-api/memory';
+import { DocumentSource } from '@newcoze-arch/bot-api/knowledge';
+import { UnitType } from '@newcoze-data/knowledge-resource-processor-core';
 
 export const isFeishuOrLarkDocumentSource = (
   source: DocumentSource | undefined,

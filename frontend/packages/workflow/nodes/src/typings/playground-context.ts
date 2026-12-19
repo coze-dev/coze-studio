@@ -19,8 +19,8 @@ import {
   type WorkflowBatchService,
   type WorkflowVariableService,
   type WorkflowVariableValidationService,
-} from '@coze-workflow/variable';
-import { type StandardNodeType } from '@coze-workflow/base';
+} from '@newcoze-workflow/variable';
+import { type StandardNodeType } from '@newcoze-workflow/base';
 
 import { type WorkflowNodesService } from '../service';
 import { type NodeTemplateInfo } from './node';

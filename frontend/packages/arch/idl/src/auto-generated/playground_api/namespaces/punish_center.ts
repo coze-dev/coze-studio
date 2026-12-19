@@ -20,12 +20,12 @@
 
 export type Int64 = string | number;
 
-export enum CozePunishTaskStatus {
+export enum NewcozePunishTaskStatus {
   Success = 0,
   Fail = 1,
 }
 
-export interface CozePunishRequest {
+export interface NewcozePunishRequest {
   /** 处罚措施id，通过这个id来选择执行哪个处罚 */
   PunishMeasureID: Int64;
   /** 处罚对象id列表 */
@@ -42,17 +42,17 @@ export interface CozePunishRequest {
   Remark?: string;
 }
 
-export interface CozePunishResponse {
+export interface NewcozePunishResponse {
   /** 处罚系统无法感知和校验处罚对象id，需要接入方返回处罚结果
 key:对象id；value:处罚结果 */
-  PunishResultMap: Record<string, CozePunishTaskResult>;
+  PunishResultMap: Record<string, NewcozePunishTaskResult>;
 }
 
-export interface CozePunishTaskResult {
-  status: CozePunishTaskStatus;
+export interface NewcozePunishTaskResult {
+  status: NewcozePunishTaskStatus;
 }
 
-export interface CozeUnPunishRequest {
+export interface NewcozeUnPunishRequest {
   PunishMeasureID: Int64;
   ObjectIDs: Array<string>;
   OperatorUID?: Int64;
@@ -61,7 +61,7 @@ export interface CozeUnPunishRequest {
   Remark?: string;
 }
 
-export interface CozeUnPunishResponse {
-  UnPunishResultMap: Record<string, CozePunishTaskResult>;
+export interface NewcozeUnPunishResponse {
+  UnPunishResultMap: Record<string, NewcozePunishTaskResult>;
 }
 /* eslint-enable */

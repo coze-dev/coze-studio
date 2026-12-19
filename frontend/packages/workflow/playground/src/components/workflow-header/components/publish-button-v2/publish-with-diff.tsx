@@ -20,7 +20,7 @@ import { useMemoizedFn } from 'ahooks';
 import {
   OperateType,
   type PublishWorkflowRequest,
-} from '@coze-arch/bot-api/workflow_api';
+} from '@newcoze-arch/bot-api/workflow_api';
 
 import { useGlobalState } from '@/hooks';
 

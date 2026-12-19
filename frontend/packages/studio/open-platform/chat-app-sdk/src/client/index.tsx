@@ -19,17 +19,17 @@ import { isMobileOnly } from 'react-device-detect';
 
 import { createRoot } from 'react-dom/client';
 import { nanoid } from 'nanoid';
-import { Language, Layout, AuthType } from '@coze-studio/open-chat/types';
+import { Language, Layout, AuthType } from '@newcoze/open-chat/types';
 
-import { type CozeChatOptions } from '@/types/client';
+import { type NewcozeChatOptions } from '@/types/client';
 import { createGlobalStore, type ClientStore } from '@/store/global';
-import CozeClientWidget from '@/components/widget';
-import '@coze-common/assets/style/index.less';
+import NewcozeClientWidget from '@/components/widget';
+import '@newcoze-common/assets/style/index.less';
 import './main.less';
 
 import { AuthClient } from './auth';
-const formatOptions = (optionsRaw: CozeChatOptions) => {
-  const options: CozeChatOptions = optionsRaw;
+const formatOptions = (optionsRaw: NewcozeChatOptions) => {
+  const options: NewcozeChatOptions = optionsRaw;
   const layoutDefault = isMobileOnly ? Layout.MOBILE : Layout.PC;
   options.config = options.config || {};
   options.config.botId =
@@ -83,10 +83,10 @@ export class WebChatClient {
   private readonly globalStore: ClientStore;
   readonly authClient: AuthClient;
   readonly chatClientId = nanoid();
-  readonly options: CozeChatOptions;
+  readonly options: NewcozeChatOptions;
   readonly senderName: string;
 
-  public constructor(options: CozeChatOptions) {
+  public constructor(options: NewcozeChatOptions) {
     console.info('WebChatClient constructorxxx', options);
     this.senderName = `chat-app-sdk-${Date.now()}`;
     this.options = formatOptions(options);
@@ -109,7 +109,7 @@ export class WebChatClient {
 
     this.root = createRoot(renderEl);
     this.root.render(
-      <CozeClientWidget
+      <NewcozeClientWidget
         client={this}
         globalStore={this.globalStore}
         position={el ? 'static' : undefined}

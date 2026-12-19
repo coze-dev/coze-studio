@@ -16,7 +16,7 @@
 
 import React from 'react';
 
-import { withField } from '@coze-arch/bot-semi';
+import { withField } from '@newcoze-arch/bot-semi';
 
 import { Conversations } from './conversations';
 

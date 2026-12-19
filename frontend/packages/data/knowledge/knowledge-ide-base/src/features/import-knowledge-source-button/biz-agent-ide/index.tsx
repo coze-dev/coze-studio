@@ -18,11 +18,11 @@ import { useShallow } from 'zustand/react/shallow';
 import {
   useKnowledgeParams,
   useKnowledgeStore,
-} from '@coze-data/knowledge-stores';
-import { type UnitType } from '@coze-data/knowledge-resource-processor-core';
-import { useKnowledgeNavigate } from '@coze-data/knowledge-common-hooks/use-case';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { type FormatType } from '@coze-arch/bot-api/knowledge';
+} from '@newcoze-data/knowledge-stores';
+import { type UnitType } from '@newcoze-data/knowledge-resource-processor-core';
+import { useKnowledgeNavigate } from '@newcoze-data/knowledge-common-hooks/use-case';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { type FormatType } from '@newcoze-arch/bot-api/knowledge';
 
 import { getAddContentUrl } from '@/utils';
 import { ActionType } from '@/types';

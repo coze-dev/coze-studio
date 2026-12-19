@@ -29,7 +29,7 @@ import (
 	context "context"
 	reflect "reflect"
 
-	entity "github.com/coze-dev/coze-studio/backend/domain/shortcutcmd/entity"
+	entity "github.com/newcoze/newcoze/backend/domain/shortcutcmd/entity"
 	gomock "go.uber.org/mock/gomock"
 )
 

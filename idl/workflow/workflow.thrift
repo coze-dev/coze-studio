@@ -1706,7 +1706,7 @@ struct ListProjectConversationRequest {
 struct ProjectConversation {
     1: string unique_id,
     2: string conversation_name,
-    3: string conversation_id, // For your own conversationid in the coze channel
+    3: string conversation_id, // For your own conversationid in the newcoze channel
     4: string release_conversation_name,
 }
 
@@ -1726,7 +1726,7 @@ enum SuggestReplyInfoMode{
 }
 
 // suggest
-struct SuggestReplyInfo {                               // Coze Auto-Suggestion
+struct SuggestReplyInfo {                               // Newcoze Auto-Suggestion
     1: optional SuggestReplyInfoMode SuggestReplyMode        (agw.key="suggest_reply_mode",go.tag = "json:\"suggest_reply_mode\"")       , // suggestion problem model
     2: optional string           CustomizedSuggestPrompt (agw.key="customized_suggest_prompt",go.tag = "json:\"customized_suggest_prompt\""), // user-defined suggestion questions
 }

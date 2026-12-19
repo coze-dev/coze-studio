@@ -26,13 +26,13 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	crossdatabase "github.com/coze-dev/coze-studio/backend/crossdomain/database"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/database/databasemock"
-	database "github.com/coze-dev/coze-studio/backend/crossdomain/database/model"
-	workflowModel "github.com/coze-dev/coze-studio/backend/crossdomain/workflow/model"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/entity/vo"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/internal/execute"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/internal/schema"
+	crossdatabase "github.com/newcoze/newcoze/backend/crossdomain/database"
+	"github.com/newcoze/newcoze/backend/crossdomain/database/databasemock"
+	database "github.com/newcoze/newcoze/backend/crossdomain/database/model"
+	workflowModel "github.com/newcoze/newcoze/backend/crossdomain/workflow/model"
+	"github.com/newcoze/newcoze/backend/domain/workflow/entity/vo"
+	"github.com/newcoze/newcoze/backend/domain/workflow/internal/execute"
+	"github.com/newcoze/newcoze/backend/domain/workflow/internal/schema"
 )
 
 type mockDsSelect struct {

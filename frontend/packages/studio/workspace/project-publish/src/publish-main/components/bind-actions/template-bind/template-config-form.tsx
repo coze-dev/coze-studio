@@ -23,11 +23,11 @@ import {
 } from 'react';
 
 import classNames from 'classnames';
-import { ProductEntityType, type UserInfo } from '@coze-arch/idl/product_api';
-import { type PublishConnectorInfo } from '@coze-arch/idl/intelligence_api';
-import { I18n, type I18nKeysNoOptionsType } from '@coze-arch/i18n';
-import { typeSafeJSONParse } from '@coze-arch/bot-utils';
-import { useFlags } from '@coze-arch/bot-flags';
+import { ProductEntityType, type UserInfo } from '@newcoze-arch/idl/product_api';
+import { type PublishConnectorInfo } from '@newcoze-arch/idl/intelligence_api';
+import { I18n, type I18nKeysNoOptionsType } from '@newcoze-arch/i18n';
+import { typeSafeJSONParse } from '@newcoze-arch/bot-utils';
+import { useFlags } from '@newcoze-arch/bot-flags';
 import {
   LazyEditorFullInput,
   DeltaSet,
@@ -35,7 +35,7 @@ import {
   type Editor,
   EditorEventType,
   normalizeSchema,
-} from '@coze-common/md-editor-adapter';
+} from '@newcoze-common/md-editor-adapter';
 import { IconCozPlus } from '@coze-arch/coze-design/icons';
 import {
   type FileItem,
@@ -83,7 +83,7 @@ export interface TemplateConfigFormProps {
 export const TemplateConfigForm = forwardRef<
   TemplateConfigFormRef,
   TemplateConfigFormProps
-  // eslint-disable-next-line @coze-arch/max-line-per-function
+  // eslint-disable-next-line @newcoze-arch/max-line-per-function
 >(({ record, userInfo }, ref) => {
   const [FLAGS] = useFlags();
   // Support soon, so stay tuned.

@@ -16,8 +16,8 @@
 
 import { type PropsWithChildren } from 'react';
 
-import { PublicScopeProvider } from '@coze-workflow/variable';
-import { useIsSettingOnError } from '@coze-workflow/nodes';
+import { PublicScopeProvider } from '@newcoze-workflow/variable';
+import { useIsSettingOnError } from '@newcoze-workflow/nodes';
 
 import { useGlobalState } from '@/hooks';
 import { Form } from '@/form';

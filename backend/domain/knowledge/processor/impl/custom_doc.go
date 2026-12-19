@@ -16,7 +16,10 @@
 
 package impl
 
-import "github.com/coze-dev/coze-studio/backend/pkg/logs"
+import (
+	"github.com/newcoze/newcoze/backend/infra/storage"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
+)
 
 // Create a document after the user enters custom content
 type customDocProcessor struct {
@@ -28,7 +31,7 @@ func (c *customDocProcessor) BeforeCreate() error {
 		if c.Documents[i].RawContent != "" {
 			c.Documents[i].FileExtension = getFormatType(c.Documents[i].Type)
 			uri := getTosUri(c.UserID, string(c.Documents[i].FileExtension))
-			err := c.storage.PutObject(c.ctx, uri, []byte(c.Documents[i].RawContent))
+			err := c.storage.PutObject(c.ctx, uri, []byte(c.Documents[i].RawContent), storage.WithContentType("text/plain; charset=utf-8"))
 			if err != nil {
 				logs.CtxErrorf(c.ctx, "put object failed, err: %v", err)
 				return err

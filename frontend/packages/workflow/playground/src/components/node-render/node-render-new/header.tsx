@@ -16,7 +16,7 @@
 
 import { useCallback } from 'react';
 
-import { WorkflowNode } from '@coze-workflow/base';
+import { WorkflowNode } from '@newcoze-workflow/base';
 import {
   useCurrentEntity,
   type FormModelV2,

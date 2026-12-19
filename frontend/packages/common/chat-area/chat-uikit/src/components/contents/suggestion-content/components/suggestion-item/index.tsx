@@ -17,7 +17,7 @@
 import { type FC } from 'react';
 
 import classNames from 'classnames';
-import { type IMessage } from '@coze-common/chat-uikit-shared';
+import { type IMessage } from '@newcoze-common/chat-uikit-shared';
 
 import { isText } from '../../../../../utils/is-text';
 import { typeSafeSuggestionItemVariants } from './variants';

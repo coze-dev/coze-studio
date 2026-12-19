@@ -17,7 +17,7 @@
 import React from 'react';
 
 import classnames from 'classnames';
-import { type WithCustomStyle } from '@coze-workflow/base/types';
+import { type WithCustomStyle } from '@newcoze-workflow/base/types';
 import { type FeedbackStatus } from '@flowgram-adapter/free-layout-editor';
 
 import s from './index.module.less';

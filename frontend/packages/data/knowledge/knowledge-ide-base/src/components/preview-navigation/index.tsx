@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-import { type DataSetInfo } from '@coze-arch/bot-api/memory';
-import { type Dataset } from '@coze-arch/bot-api/knowledge';
-import { UIBreadcrumb } from '@coze-studio/components';
+import { type DataSetInfo } from '@newcoze-arch/bot-api/memory';
+import { type Dataset } from '@newcoze-arch/bot-api/knowledge';
+import { UIBreadcrumb } from '@newcoze/components';
 import { Layout } from '@coze-arch/coze-design';
 
 import styles from './index.module.less';

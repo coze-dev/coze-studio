@@ -17,17 +17,17 @@
 import { type FC, useRef, useState } from 'react';
 
 import classNames from 'classnames';
-import { ModalI18nKey } from '@coze-workflow/components/workflow-modal';
+import { ModalI18nKey } from '@newcoze-workflow/components/workflow-modal';
 import {
   WorkflowModalFrom,
   useWorkflowModalParts,
-} from '@coze-workflow/components';
-import { KnowledgeListModalContent } from '@coze-data/knowledge-modal-adapter';
-import { I18n } from '@coze-arch/i18n';
-import { UITabsModal } from '@coze-arch/bot-semi';
-import { type Dataset } from '@coze-arch/bot-api/knowledge';
-import { From } from '@coze-agent-ide/plugin-shared';
-import { usePluginModalParts } from '@coze-agent-ide/bot-plugin-export/agentSkillPluginModal/hooks';
+} from '@newcoze-workflow/components';
+import { KnowledgeListModalContent } from '@newcoze-data/knowledge-modal-adapter';
+import { I18n } from '@newcoze-arch/i18n';
+import { UITabsModal } from '@newcoze-arch/bot-semi';
+import { type Dataset } from '@newcoze-arch/bot-api/knowledge';
+import { From } from '@newcoze-agent-ide/plugin-shared';
+import { usePluginModalParts } from '@newcoze-agent-ide/bot-plugin-export/agentSkillPluginModal/hooks';
 
 import { useGlobalState, useSpaceId, useNodeVersionService } from '@/hooks';
 

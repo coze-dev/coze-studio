@@ -19,11 +19,11 @@ import { renderHook, act } from '@testing-library/react-hooks';
 
 import { useParametersInSettingModalController } from '../../../src/hooks/parameters/use-parameters-in-setting-modal-controller';
 
-vi.mock('@coze-arch/bot-flags', () => ({
+vi.mock('@newcoze-arch/bot-flags', () => ({
   useFlags: vi.fn(),
 }));
 
-vi.mock('@coze-arch/bot-studio-store', () => ({
+vi.mock('@newcoze-arch/bot-studio-store', () => ({
   useSpaceStore: {
     getState: vi.fn(() => ({
       getSpaceId: vi.fn(() => 'test-space-id'),
@@ -31,7 +31,7 @@ vi.mock('@coze-arch/bot-studio-store', () => ({
   },
 }));
 
-vi.mock('@coze-arch/bot-api', () => ({
+vi.mock('@newcoze-arch/bot-api', () => ({
   PluginDevelopApi: {
     GetBotDefaultParams: vi.fn().mockResolvedValue({
       request_params: [

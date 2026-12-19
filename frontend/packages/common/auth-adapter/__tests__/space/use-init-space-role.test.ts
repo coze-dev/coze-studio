@@ -16,13 +16,13 @@
 
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { renderHook } from '@testing-library/react-hooks';
-import { useSpaceAuthStore } from '@coze-common/auth';
-import { SpaceRoleType } from '@coze-arch/idl/developer_api';
+import { useSpaceAuthStore } from '@newcoze-common/auth';
+import { SpaceRoleType } from '@newcoze-arch/idl/developer_api';
 
 import { useInitSpaceRole } from '../../src/space/use-init-space-role';
 
 // Mock the auth store
-vi.mock('@coze-common/auth', () => ({
+vi.mock('@newcoze-common/auth', () => ({
   useSpaceAuthStore: vi.fn(),
 }));
 

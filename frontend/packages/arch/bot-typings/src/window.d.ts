@@ -55,7 +55,7 @@ interface Window {
       getEnv: (res) => void;
     };
   };
-  __cozeapp__?: {
+  __newcozeapp__?: {
     props: Record<string, unknown>;
     setLoading?: (loading: boolean) => void;
   };

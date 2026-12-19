@@ -20,4 +20,4 @@ export {
   ModalMode,
   type DatabaseBaseInfoModalProps,
   type FormData,
-} from '@coze-data/database-v2-base/components/base-info-modal';
+} from '@newcoze-data/database-v2-base/components/base-info-modal';

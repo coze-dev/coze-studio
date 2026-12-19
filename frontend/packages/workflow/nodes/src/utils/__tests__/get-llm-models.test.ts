@@ -29,16 +29,16 @@ import {
   RESPONSE_FORMAT_NAME,
   ResponseFormat,
   StandardNodeType,
-} from '@coze-workflow/base';
-import { logger } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
-import { DeveloperApi as developerApi } from '@coze-arch/bot-api';
+} from '@newcoze-workflow/base';
+import { logger } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
+import { DeveloperApi as developerApi } from '@newcoze-arch/bot-api';
 
 import { getLLMModels } from '../get-llm-models';
 import { mockSchemaForLLM } from './__mocks__/mock-schema';
 import { mockLLMModels } from './__mocks__/mock-models';
 
-vi.mock('@coze-arch/bot-api', () => ({
+vi.mock('@newcoze-arch/bot-api', () => ({
   DeveloperApi: {
     GetTypeList: vi.fn(),
   },
@@ -47,7 +47,7 @@ vi.mock('@coze-arch/bot-api', () => ({
   },
 }));
 
-vi.mock('@coze-arch/logger', () => {
+vi.mock('@newcoze-arch/logger', () => {
   const mockCreatedLogger = {
     error: vi.fn(),
     info: vi.fn(),
@@ -66,24 +66,24 @@ vi.mock('@coze-arch/logger', () => {
   };
   return {
     __esModule: true, // Indicates that this is an ES module mock
-    default: mockLogger, // Mock for `import logger from '@coze-arch/logger'`
-    logger: mockLogger, // Mock for `import { logger } from '@coze-arch/logger'`
+    default: mockLogger, // Mock for `import logger from '@newcoze-arch/logger'`
+    logger: mockLogger, // Mock for `import { logger } from '@newcoze-arch/logger'`
     reporter: {
       createReporterWithPreset: vi.fn(),
       slardarInstance: vi.fn(),
     },
-    createLoggerWith: vi.fn(() => mockCreatedLogger), // Mock for `import { createLoggerWith } from '@coze-arch/logger'`
+    createLoggerWith: vi.fn(() => mockCreatedLogger), // Mock for `import { createLoggerWith } from '@newcoze-arch/logger'`
   };
 });
 
-vi.mock('@coze-arch/i18n', () => ({
+vi.mock('@newcoze-arch/i18n', () => ({
   I18n: {
     t: vi.fn(key => key), // Simple mock for I18n.t
   },
 }));
 
-vi.mock('@coze-workflow/base', async () => {
-  const actual = await vi.importActual('@coze-workflow/base');
+vi.mock('@newcoze-workflow/base', async () => {
+  const actual = await vi.importActual('@newcoze-workflow/base');
   return {
     ...actual,
     captureException: vi.fn(),

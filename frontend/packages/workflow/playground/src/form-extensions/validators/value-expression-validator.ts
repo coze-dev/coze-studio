@@ -15,9 +15,9 @@
  */
 
 import { type WorkflowNodeEntity } from '@flowgram-adapter/free-layout-editor';
-import { type PlaygroundContext } from '@coze-workflow/nodes';
-import { ValueExpression, ValueExpressionType } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+import { type PlaygroundContext } from '@newcoze-workflow/nodes';
+import { ValueExpression, ValueExpressionType } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 
 export interface ValueExpressionValidatorProps {
   // eslint-disable-next-line @typescript-eslint/no-explicit-any

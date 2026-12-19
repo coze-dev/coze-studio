@@ -17,16 +17,16 @@
 import { useNavigate } from 'react-router-dom';
 import { useMemo } from 'react';
 
-import { type WorkflowGlobalStateEntity } from '@coze-workflow/playground';
-import { type WorkflowMode, workflowApi } from '@coze-workflow/base/api';
-import { reporter } from '@coze-arch/logger';
+import { type WorkflowGlobalStateEntity } from '@newcoze-workflow/playground';
+import { type WorkflowMode, workflowApi } from '@newcoze-workflow/base/api';
+import { reporter } from '@newcoze-arch/logger';
 import {
   usePageJumpResponse,
   PageType,
   usePageJumpService,
   SceneType,
-} from '@coze-arch/bot-hooks';
-import { CustomError } from '@coze-arch/bot-error';
+} from '@newcoze-arch/bot-hooks';
+import { CustomError } from '@newcoze-arch/bot-error';
 
 const MAX_HISTORY_COUNT = 2;
 
@@ -145,7 +145,7 @@ export const useNavigateBack = () => {
       });
       // If history is only one page, navigate (-1) does not take effect at this time, you need to manually specify the path
       // At present, the dead path is written first. The disadvantage is that it needs to be changed with the change of the page structure, and then optimized for a better implementation later.
-      // /library coze 2.0 mixed resource list page
+      // /library newcoze 2.0 mixed resource list page
       navigate(`/space/${spaceId}/library`);
     }
   };

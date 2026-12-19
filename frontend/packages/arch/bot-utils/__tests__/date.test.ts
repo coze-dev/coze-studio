@@ -15,7 +15,7 @@
  */
 
 import dayjs from 'dayjs';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 
 import {
   getCurrentTZ,
@@ -26,7 +26,7 @@ import {
   formatTimestamp,
 } from '../src/date';
 
-vi.mock('@coze-arch/i18n');
+vi.mock('@newcoze-arch/i18n');
 vi.spyOn(I18n, 't');
 
 describe('Date', () => {

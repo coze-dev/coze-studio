@@ -17,7 +17,7 @@
 import { Fragment, useMemo } from 'react';
 
 import cls from 'classnames';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   Form,
   FormSelect,
@@ -25,8 +25,8 @@ import {
   Avatar,
   useFieldState,
 } from '@coze-arch/coze-design';
-import { IntelligenceType } from '@coze-arch/bot-api/intelligence_api';
-import { ComponentType } from '@coze-arch/bot-api/debugger_api';
+import { IntelligenceType } from '@newcoze-arch/bot-api/intelligence_api';
+import { ComponentType } from '@newcoze-arch/bot-api/debugger_api';
 
 import { useTestsetManageStore } from '../use-testset-manage-store';
 import {
@@ -52,7 +52,7 @@ import styles from './edit-form-section.module.less';
 const INTEGER_PRECISION = 0.1;
 
 /** Bot field name fixed value */
-const BOT_FIELD_NAME = `${TESTSET_BOT_NAME}_${ComponentType.CozeVariableBot}`;
+const BOT_FIELD_NAME = `${TESTSET_BOT_NAME}_${ComponentType.NewcozeVariableBot}`;
 
 interface EditFormSectionTitleProps {
   schema: NodeFormSchema;
@@ -64,11 +64,11 @@ const EditFormSectionTitle: React.FC<EditFormSectionTitleProps> = ({
   const title = useMemo(() => {
     // Currently only two nodes are start and variable
     switch (schema.component_type) {
-      case ComponentType.CozeStartNode:
+      case ComponentType.NewcozeStartNode:
         return I18n.t('workflow_testset_start_node');
-      case ComponentType.CozeVariableBot:
+      case ComponentType.NewcozeVariableBot:
         return I18n.t('workflow_testset_vardatabase_node');
-      case ComponentType.CozeVariableChat:
+      case ComponentType.NewcozeVariableChat:
         return I18n.t('wf_chatflow_72');
       default:
         return schema.component_name;

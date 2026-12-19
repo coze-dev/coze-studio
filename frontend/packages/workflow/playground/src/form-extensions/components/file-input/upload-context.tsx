@@ -21,8 +21,8 @@ import {
   useContext,
 } from 'react';
 
-import { ViewVariableType, type LiteralExpression } from '@coze-workflow/base';
-import { usePersistCallback, useUpdateEffect } from '@coze-arch/hooks';
+import { ViewVariableType, type LiteralExpression } from '@newcoze-workflow/base';
+import { usePersistCallback, useUpdateEffect } from '@newcoze-arch/hooks';
 
 import { useUpload, getAccept, type FileItem } from '../../../hooks/use-upload';
 import { transformExpressionInputToFileList } from './transform';

@@ -20,8 +20,8 @@ import { merge } from 'lodash-es';
 import {
   createLevelSegmentsSlice,
   getDefaultLevelSegmentsState,
-} from '@coze-data/knowledge-stores';
-import { ParsingType, type DocumentInfo } from '@coze-arch/idl/knowledge';
+} from '@newcoze-data/knowledge-stores';
+import { ParsingType, type DocumentInfo } from '@newcoze-arch/idl/knowledge';
 
 import {
   createTextSlice,

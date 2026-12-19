@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { findLatestObject, numberEqual } from '../util';
 import { Snap } from '../../../typings';
 

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type AgentModalTabKey } from '@coze-agent-ide/tool-config';
+import { type AgentModalTabKey } from '@newcoze-agent-ide/tool-config';
 
 import { useEvent } from '../event/use-event';
 import { EventCenterEventName } from '../../typings/scoped-events';

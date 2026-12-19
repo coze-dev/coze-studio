@@ -16,14 +16,14 @@
 
 /* eslint-disable @typescript-eslint/naming-convention -- copy */
 import Ajv from 'ajv';
-import { logger } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
-import { type RuleItem } from '@coze-arch/bot-semi/Form';
+import { logger } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
+import { type RuleItem } from '@newcoze-arch/bot-semi/Form';
 import {
   type ComponentSubject,
   type BizCtx,
-} from '@coze-arch/bot-api/debugger_api';
-import { debuggerApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/debugger_api';
+import { debuggerApi } from '@newcoze-arch/bot-api';
 
 import {
   type NodeFormSchema,
@@ -169,7 +169,7 @@ export function getTestsetNameRules({
             return;
           }
           cb(I18n.t('workflow_testset_name_duplicated'));
-          // eslint-disable-next-line @coze-arch/use-error-in-catch -- no catch
+          // eslint-disable-next-line @newcoze-arch/use-error-in-catch -- no catch
         } catch {
           cb();
         }
@@ -315,7 +315,7 @@ function validateByJsonSchema(val: any, jsonSchema: any) {
     const valid = validate(JSON.parse(val));
 
     return valid;
-    // eslint-disable-next-line @coze-arch/use-error-in-catch -- no-catch
+    // eslint-disable-next-line @newcoze-arch/use-error-in-catch -- no-catch
   } catch {
     return false;
   }

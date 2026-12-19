@@ -16,8 +16,8 @@
 
 import { type FC } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
-import { InputType } from '@coze-arch/bot-api/playground_api';
+import { I18n } from '@newcoze-arch/i18n';
+import { InputType } from '@newcoze-arch/bot-api/playground_api';
 
 import {
   type SelectComponentTypeItem,

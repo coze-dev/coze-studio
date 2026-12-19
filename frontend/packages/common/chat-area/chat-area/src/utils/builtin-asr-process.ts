@@ -15,7 +15,7 @@
  */
 
 import { cloneDeep } from 'lodash-es';
-import { ContentType, type ChatCore } from '@coze-common/chat-core';
+import { ContentType, type ChatCore } from '@newcoze-common/chat-core';
 
 import { type Message } from '../store/types';
 import { type MessageStoreStateAction } from '../store/messages';

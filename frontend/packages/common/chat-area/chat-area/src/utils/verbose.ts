@@ -20,7 +20,7 @@ import {
   VerboseMsgType,
   FinishReasonType,
   type AnswerFinishVerboseData,
-} from '@coze-common/chat-core';
+} from '@newcoze-common/chat-core';
 
 import {
   type VerboseContentData,

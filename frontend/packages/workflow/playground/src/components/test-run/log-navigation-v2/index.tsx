@@ -16,9 +16,9 @@
 
 import React, { useMemo, useEffect } from 'react';
 
-import { type NodeResult } from '@coze-workflow/base/api';
-import { Typography, Checkbox } from '@coze-arch/bot-semi';
-import { I18n } from '@coze-arch/i18n';
+import { type NodeResult } from '@newcoze-workflow/base/api';
+import { Typography, Checkbox } from '@newcoze-arch/bot-semi';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { useTestRunStatus } from '../hooks/use-test-run-status';
 import { START_NODE_ID } from '../constants';

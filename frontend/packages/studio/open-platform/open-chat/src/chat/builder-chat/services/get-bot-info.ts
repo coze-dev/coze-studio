@@ -15,7 +15,7 @@
  */
 
 import { cloneDeep } from 'lodash-es';
-import i18n from '@coze-arch/i18n/intl';
+import i18n from '@newcoze-arch/i18n/intl';
 import { type CozeAPI } from '@coze/api';
 
 import { EInputMode } from '@/types/props';
@@ -27,7 +27,7 @@ import {
   type ProjectInfoResp,
   type WorkflowInfoResp,
   type InitData,
-  type CozeApiFullFilledRes,
+  type NewcozeApiFullFilledRes,
 } from '../data-type';
 const getFormatAppData = (
   appData?: ProjectInfoResp['data'],
@@ -177,7 +177,7 @@ export const getBotInfo = async (
       ? workflowRes?.value?.data?.role
       : undefined;
   if (isWebSdk && !appData) {
-    throw { code: (appRes as CozeApiFullFilledRes)?.reason?.code, message: '' };
+    throw { code: (appRes as NewcozeApiFullFilledRes)?.reason?.code, message: '' };
   }
   const appInfo = getFormatAppData(appData, workflowData, props);
   if (props?.workflow?.id && !appInfo.botInfo.url) {

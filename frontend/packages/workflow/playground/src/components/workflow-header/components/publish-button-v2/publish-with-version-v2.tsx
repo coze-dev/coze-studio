@@ -17,11 +17,11 @@
 import React, { useState, useRef, useEffect } from 'react';
 
 import semver from 'semver';
-import type { PublishWorkflowRequest } from '@coze-arch/idl/workflow_api';
-import { type SetDefaultTestCaseReq } from '@coze-arch/idl/debugger_api';
-import { I18n } from '@coze-arch/i18n';
+import type { PublishWorkflowRequest } from '@newcoze-arch/idl/workflow_api';
+import { type SetDefaultTestCaseReq } from '@newcoze-arch/idl/debugger_api';
+import { I18n } from '@newcoze-arch/i18n';
 import { Form, Button, Popover, type useFormApi } from '@coze-arch/coze-design';
-import { debuggerApi } from '@coze-arch/bot-api';
+import { debuggerApi } from '@newcoze-arch/bot-api';
 
 import { useGlobalState } from '@/hooks';
 import { BasePublishButton } from '@/components/workflow-header/components/publish-button-v2/base-publish-button';
@@ -104,7 +104,7 @@ const VersionForm: React.FC<{
 
       trySaveDefaultCase();
 
-      // eslint-disable-next-line @coze-arch/no-empty-catch
+      // eslint-disable-next-line @newcoze-arch/no-empty-catch
     } catch {
       // Validation error requires no additional processing
     }

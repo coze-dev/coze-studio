@@ -18,17 +18,17 @@ import { useCallback, useState } from 'react';
 
 import dayjs from 'dayjs';
 import { useService } from '@flowgram-adapter/free-layout-editor';
-import { FormItemSchemaType } from '@coze-workflow/test-run';
-import { ViewVariableType } from '@coze-workflow/nodes';
-import { logger } from '@coze-arch/logger';
+import { FormItemSchemaType } from '@newcoze-workflow/test-run';
+import { ViewVariableType } from '@newcoze-workflow/nodes';
+import { logger } from '@newcoze-arch/logger';
 import {
-  type flow_devops_debugger_coze,
+  type flow_devops_debugger_newcoze,
   type CaseDataDetail,
-} from '@coze-arch/idl/debugger_api';
-import { I18n } from '@coze-arch/i18n';
-import { Toast } from '@coze-arch/bot-semi';
-import { ComponentType } from '@coze-arch/bot-api/debugger_api';
-import { debuggerApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/idl/debugger_api';
+import { I18n } from '@newcoze-arch/i18n';
+import { Toast } from '@newcoze-arch/bot-semi';
+import { ComponentType } from '@newcoze-arch/bot-api/debugger_api';
+import { debuggerApi } from '@newcoze-arch/bot-api';
 
 import { useGetStartNode } from '../hooks/use-get-start-node';
 import { FieldName, TESTSET_BOT_NAME, TESTSET_CHAT_NAME } from '../constants';
@@ -70,7 +70,7 @@ const genDefaultCaseName = () =>
   });
 
 const checkName = async (
-  data: flow_devops_debugger_coze.CheckCaseDuplicateReq,
+  data: flow_devops_debugger_newcoze.CheckCaseDuplicateReq,
 ) => {
   let count = 0;
   let caseName = data?.caseName || genDefaultCaseName();
@@ -142,14 +142,14 @@ export const useSaveTestset = () => {
       }));
       const input = {
         component_id: startNode?.id,
-        component_type: ComponentType.CozeStartNode,
+        component_type: ComponentType.NewcozeStartNode,
         inputs: inputFields,
       };
       const inputs = [input];
       if (botId) {
         inputs.push({
-          component_id: `${ComponentType.CozeVariableBot}`,
-          component_type: ComponentType.CozeVariableBot,
+          component_id: `${ComponentType.NewcozeVariableBot}`,
+          component_type: ComponentType.NewcozeVariableBot,
           inputs: [
             ...(botId
               ? [
@@ -166,8 +166,8 @@ export const useSaveTestset = () => {
       }
       if (chatId) {
         inputs.push({
-          component_id: `${ComponentType.CozeVariableChat}`,
-          component_type: ComponentType.CozeVariableChat,
+          component_id: `${ComponentType.NewcozeVariableChat}`,
+          component_type: ComponentType.NewcozeVariableChat,
           inputs: [
             ...(chatId
               ? [
@@ -188,9 +188,9 @@ export const useSaveTestset = () => {
           bizCtx,
           bizComponentSubject: {
             componentID: startNode?.id,
-            componentType: ComponentType.CozeStartNode,
+            componentType: ComponentType.NewcozeStartNode,
             parentComponentID: runService.globalState.config.workflowId,
-            parentComponentType: ComponentType.CozeWorkflow,
+            parentComponentType: ComponentType.NewcozeWorkflow,
           },
           caseName: name,
         });
@@ -219,9 +219,9 @@ export const useSaveTestset = () => {
             bizCtx,
             bizComponentSubject: {
               componentID: startNode?.id,
-              componentType: ComponentType.CozeStartNode,
+              componentType: ComponentType.NewcozeStartNode,
               parentComponentID: runService.globalState.config.workflowId,
-              parentComponentType: ComponentType.CozeWorkflow,
+              parentComponentType: ComponentType.NewcozeWorkflow,
             },
             caseBase: {
               name: caseName,

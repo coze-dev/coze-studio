@@ -16,8 +16,8 @@
 
 import React, { useMemo } from 'react';
 
-import { type NodeResult } from '@coze-workflow/base/api';
-import { I18n } from '@coze-arch/i18n';
+import { type NodeResult } from '@newcoze-workflow/base/api';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { PageItem } from './page-item';
 import { MoreSelector } from './more-selector';

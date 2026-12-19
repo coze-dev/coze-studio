@@ -16,7 +16,7 @@
 
 import type React from 'react';
 
-import type { FormatType } from '@coze-arch/bot-api/memory';
+import type { FormatType } from '@newcoze-arch/bot-api/memory';
 import type { CommonFieldProps } from '@coze-arch/coze-design';
 
 export interface SelectFormatTypeModuleProps {

@@ -15,7 +15,7 @@
  */
 
 import { inject, injectable } from 'inversify';
-import { WorkflowNode } from '@coze-workflow/base';
+import { WorkflowNode } from '@newcoze-workflow/base';
 import {
   WorkflowDocument,
   type WorkflowNodeEntity,

@@ -15,7 +15,7 @@
  */
 
 /* eslint-disable max-lines-per-function */
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 
 import {
   type Dispatch,
@@ -44,9 +44,9 @@ import {
   SchemaType,
   BindBizType,
   CheckType,
-} from '@coze-workflow/base/api';
-import { I18n } from '@coze-arch/i18n';
-import { CustomError } from '@coze-arch/bot-error';
+} from '@newcoze-workflow/base/api';
+import { I18n } from '@newcoze-arch/i18n';
+import { CustomError } from '@newcoze-arch/bot-error';
 import { Toast } from '@coze-arch/coze-design';
 
 import { reporter, wait } from '../utils';

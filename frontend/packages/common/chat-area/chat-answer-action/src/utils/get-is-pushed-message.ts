@@ -19,7 +19,7 @@ import {
   getIsNotificationMessage,
   getIsTriggerMessage,
   getIsAsyncResultMessage,
-} from '@coze-common/chat-area';
+} from '@newcoze-common/chat-area';
 
 export const getIsPushedMessage = (
   message: Pick<Message, 'type' | 'source'>,

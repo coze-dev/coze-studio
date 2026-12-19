@@ -17,25 +17,25 @@
 import { useEffect, useRef } from 'react';
 
 import { useRequest } from 'ahooks';
-import { DataNamespace, dataReporter } from '@coze-data/reporter';
-import { reportFailGetProgress } from '@coze-data/knowledge-resource-processor-base/utils';
+import { DataNamespace, dataReporter } from '@newcoze-data/reporter';
+import { reportFailGetProgress } from '@newcoze-data/knowledge-resource-processor-base/utils';
 import {
   clearPolling,
   isStopPolling,
-} from '@coze-data/knowledge-resource-processor-base';
-import { KNOWLEDGE_MAX_DOC_SIZE } from '@coze-data/knowledge-modal-base';
+} from '@newcoze-data/knowledge-resource-processor-base';
+import { KNOWLEDGE_MAX_DOC_SIZE } from '@newcoze-data/knowledge-modal-base';
 import {
   REPORT_EVENTS,
   REPORT_EVENTS as ReportEventNames,
-} from '@coze-arch/report-events';
-import { useErrorHandler } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
-import { CustomError } from '@coze-arch/bot-error';
+} from '@newcoze-arch/report-events';
+import { useErrorHandler } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
+import { CustomError } from '@newcoze-arch/bot-error';
 import {
   type PhotoDetailResponse,
   type DocumentInfo,
-} from '@coze-arch/bot-api/knowledge';
-import { KnowledgeApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/knowledge';
+import { KnowledgeApi } from '@newcoze-arch/bot-api';
 import { Toast } from '@coze-arch/coze-design';
 
 import { type ProgressMap } from '@/types';

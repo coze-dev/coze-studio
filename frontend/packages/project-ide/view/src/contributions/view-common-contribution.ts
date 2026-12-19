@@ -26,7 +26,7 @@ import {
   CommandRegistryFactory,
   Command,
   NavigationService,
-} from '@coze-project-ide/core';
+} from '@newcoze-project-ide/core';
 
 import { WidgetOpenHandler } from '../widget/widget-open-handler';
 import { type FlowDockPanel } from '../widget/dock-panel';

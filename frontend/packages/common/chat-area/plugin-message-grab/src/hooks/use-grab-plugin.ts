@@ -16,7 +16,7 @@
 
 import { useMemo, useState } from 'react';
 
-import { type MessageSource } from '@coze-common/chat-area';
+import { type MessageSource } from '@newcoze-common/chat-area';
 
 import { type Scene, createGrabPlugin } from '../create';
 

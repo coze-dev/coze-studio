@@ -19,8 +19,8 @@ import { type FC } from 'react';
 import {
   ViewVariableType,
   type InputVariable,
-} from '@coze-workflow/base/types';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/base/types';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozImage, IconCozString } from '@coze-arch/coze-design/icons';
 import { Tag } from '@coze-arch/coze-design';
 

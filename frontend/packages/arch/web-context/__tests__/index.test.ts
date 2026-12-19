@@ -19,7 +19,7 @@ import {
   redirect,
   GlobalEventBus,
   globalVars,
-  COZE_TOKEN_INSUFFICIENT_ERROR_CODE,
+  NEWCOZE_TOKEN_INSUFFICIENT_ERROR_CODE,
   BaseEnum,
   SpaceAppEnum,
   defaultConversationKey,
@@ -27,7 +27,7 @@ import {
 } from '../src/index';
 import { globalVars as originalGlobalVars } from '../src/global-var';
 import { GlobalEventBus as originalGlobalEventBus } from '../src/event-bus';
-import { COZE_TOKEN_INSUFFICIENT_ERROR_CODE as originalCOZE_TOKEN_INSUFFICIENT_ERROR_CODE } from '../src/const/custom';
+import { NEWCOZE_TOKEN_INSUFFICIENT_ERROR_CODE as originalNEWCOZE_TOKEN_INSUFFICIENT_ERROR_CODE } from '../src/const/custom';
 import {
   defaultConversationKey as originalDefaultConversationKey,
   defaultConversationUniqId as originalDefaultConversationUniqId,
@@ -50,9 +50,9 @@ describe('index', () => {
     expect(globalVars).toBe(originalGlobalVars);
   });
 
-  test('should export COZE_TOKEN_INSUFFICIENT_ERROR_CODE from const/custom', () => {
-    expect(COZE_TOKEN_INSUFFICIENT_ERROR_CODE).toBe(
-      originalCOZE_TOKEN_INSUFFICIENT_ERROR_CODE,
+  test('should export NEWCOZE_TOKEN_INSUFFICIENT_ERROR_CODE from const/custom', () => {
+    expect(NEWCOZE_TOKEN_INSUFFICIENT_ERROR_CODE).toBe(
+      originalNEWCOZE_TOKEN_INSUFFICIENT_ERROR_CODE,
     );
   });
 

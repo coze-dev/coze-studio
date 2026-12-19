@@ -14,12 +14,12 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import ReactJson from 'react-json-view';
 import { useMemo } from 'react';
 
 import classNames from 'classnames';
-import { JsonLinkPreview } from '@coze-devops/json-link-preview';
+import { JsonLinkPreview } from '@newcoze-devops/json-link-preview';
 import {
   type CSpanSingle,
   type CSPanBatch,
@@ -27,10 +27,10 @@ import {
   TopologyFlow,
   DataSourceTypeEnum,
   isBatchSpanType,
-} from '@coze-devops/common-modules/query-trace';
-import { I18n } from '@coze-arch/i18n';
-import { Divider, Pagination, Tag } from '@coze-arch/bot-semi';
-import { SpanStatus } from '@coze-arch/bot-api/ob_query_api';
+} from '@newcoze-devops/common-modules/query-trace';
+import { I18n } from '@newcoze-arch/i18n';
+import { Divider, Pagination, Tag } from '@newcoze-arch/bot-semi';
+import { SpanStatus } from '@newcoze-arch/bot-api/ob_query_api';
 
 import { NodeDescription, NodeDetailTitle } from '../common';
 import { jsonParse, textWithFallback } from '../../../utils';

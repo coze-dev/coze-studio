@@ -26,15 +26,15 @@ import {
 } from '@coze-editor/editor/react';
 import { type EditorAPI } from '@coze-editor/editor/preset-prompt';
 import { Modal, Form, Toast, type FormApi } from '@coze-arch/coze-design';
-import { sendTeaEvent, EVENT_NAMES } from '@coze-arch/bot-tea';
-import { PlaygroundApi } from '@coze-arch/bot-api';
+import { sendTeaEvent, EVENT_NAMES } from '@newcoze-arch/bot-tea';
+import { PlaygroundApi } from '@newcoze-arch/bot-api';
 import {
   LibraryBlockWidget,
   type ILibraryList,
-} from '@coze-common/editor-plugins/library-insert';
-import { InputSlotWidget } from '@coze-common/editor-plugins/input-slot';
-import { ActionBar } from '@coze-common/editor-plugins/action-bar';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-common/editor-plugins/library-insert';
+import { InputSlotWidget } from '@newcoze-common/editor-plugins/input-slot';
+import { ActionBar } from '@newcoze-common/editor-plugins/action-bar';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { PromptEditorRender } from '@/editor';
 
@@ -65,7 +65,7 @@ interface PromptValues {
 const EMPTY_LIBRARY: ILibraryList = [];
 
 const ReactMarkdown = lazy(() => import('react-markdown'));
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 export const PromptConfiguratorModal = (
   props: PromptConfiguratorModalProps,
 ) => {

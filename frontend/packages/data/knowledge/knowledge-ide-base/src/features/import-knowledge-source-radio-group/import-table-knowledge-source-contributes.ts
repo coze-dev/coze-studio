@@ -14,12 +14,12 @@
  * limitations under the License.
  */
 
-import { TableLocalModule } from '@coze-data/knowledge-ide-base/features/import-knowledge-sources/radio/table-local';
+import { TableLocalModule } from '@newcoze-data/knowledge-ide-base/features/import-knowledge-sources/radio/table-local';
 import {
   createImportKnowledgeSourceRadioFeatureRegistry,
   type ImportKnowledgeRadioSourceFeatureRegistry,
-} from '@coze-data/knowledge-ide-base/features/import-knowledge-sources/radio';
-import { TableCustomModule } from '@coze-data/knowledge-ide-base/features/import-knowledge-sources/radio';
+} from '@newcoze-data/knowledge-ide-base/features/import-knowledge-sources/radio';
+import { TableCustomModule } from '@newcoze-data/knowledge-ide-base/features/import-knowledge-sources/radio';
 
 export const importTableKnowledgeSourceRadioGroupContributes: ImportKnowledgeRadioSourceFeatureRegistry =
   (() => {

@@ -27,11 +27,11 @@ import {
   ConnectorConfigStatus,
   type ConnectorPublishConfig,
   type PublishConnectorInfo,
-} from '@coze-arch/idl/intelligence_api';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-arch/idl/intelligence_api';
+import { I18n } from '@newcoze-arch/i18n';
 import { Checkbox, Tooltip, Typography } from '@coze-arch/coze-design';
-import { typeSafeJSONParse } from '@coze-arch/bot-utils';
-import { type TextProps } from '@coze-arch/bot-semi/Typography';
+import { typeSafeJSONParse } from '@newcoze-arch/bot-utils';
+import { type TextProps } from '@newcoze-arch/bot-semi/Typography';
 
 import { TEMPLATE_CONNECTOR_ID } from '@/utils/constants';
 import { useProjectPublishStore } from '@/store';
@@ -119,7 +119,7 @@ function getConnectorDisabledConfig({
     return notConfigured;
   }
   const isStorePublish =
-    connector.connector_classification === ConnectorClassification.Coze &&
+    connector.connector_classification === ConnectorClassification.Newcoze &&
     connector.bind_type === ConnectorBindType.StoreBind;
   const storeConfig = connectorConfigMap[connector.id];
   if (isStorePublish && (!storeConfig || !isStoreBindConfigured(storeConfig))) {
@@ -140,7 +140,7 @@ export interface ConnectorCardProps {
   onShowWebSdkGuide: () => void;
 }
 
-// eslint-disable-next-line @coze-arch/max-line-per-function -- it's complex
+// eslint-disable-next-line @newcoze-arch/max-line-per-function -- it's complex
 export function ConnectorCard({
   connectorInfo,
   checked,
@@ -287,7 +287,7 @@ export function ConnectorCard({
                 ),
                 a: props => {
                   const textProps: TextProps =
-                    props.href === 'coze://web-sdk-guide'
+                    props.href === 'newcoze://web-sdk-guide'
                       ? {
                           link: true,
                           onClick: e => {
@@ -336,7 +336,7 @@ export function ConnectorCard({
           ) : null}
           {/* The open-source version does not support MCP service channels for future expansion */}
           {connectorInfo.connector_classification ===
-            ConnectorClassification.CozeSpaceExtensionLibrary &&
+            ConnectorClassification.NewcozeSpaceExtensionLibrary &&
             connectorInfo.bind_type === ConnectorBindType.TemplateBind && (
               <McpConfigBtn record={connectorInfo} />
             )}

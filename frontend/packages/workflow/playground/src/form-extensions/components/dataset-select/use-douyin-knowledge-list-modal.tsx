@@ -16,8 +16,8 @@
 
 import React, { useState } from 'react';
 
-import { type Dataset } from '@coze-arch/bot-api/knowledge';
-import { DouyinKnowledgeListModal } from '@coze-workflow/resources-adapter';
+import { type Dataset } from '@newcoze-arch/bot-api/knowledge';
+import { DouyinKnowledgeListModal } from '@newcoze-workflow/resources-adapter';
 
 export interface UseDouyinKnowledgeListModalParams {
   botId: string;

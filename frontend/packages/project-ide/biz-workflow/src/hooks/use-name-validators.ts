@@ -19,10 +19,10 @@ import { type RefObject } from 'react';
 import {
   useResourceList,
   type BizResourceType,
-} from '@coze-project-ide/biz-components';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { I18n } from '@coze-arch/i18n';
-import { CustomError } from '@coze-arch/bot-error';
+} from '@newcoze-project-ide/biz-components';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { I18n } from '@newcoze-arch/i18n';
+import { CustomError } from '@newcoze-arch/bot-error';
 export const useNameValidators = ({
   currentResourceRef,
 }: {

@@ -16,9 +16,9 @@
 
 import { useEffect, useRef } from 'react';
 
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
-import { useCreateProjectModal } from '@coze-studio/project-entity-adapter';
-import { cozeMitt } from '@coze-common/coze-mitt';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
+import { useCreateProjectModal } from '@newcoze/project-entity-adapter';
+import { newcozeMitt } from '@newcoze-common/newcoze-mitt';
 
 export const useCreateBotAction = ({
   autoCreate,
@@ -89,7 +89,7 @@ export const useCreateBotAction = ({
       newWindowRef.current.location = baseUrl;
     },
     onCopyProjectTemplateSuccess: param => {
-      cozeMitt.emit('createProjectByCopyTemplateFromSidebar', param);
+      newcozeMitt.emit('createProjectByCopyTemplateFromSidebar', param);
       if (newWindowRef.current) {
         newWindowRef.current.location = `/space/${param.toSpaceId}/develop`;
       }

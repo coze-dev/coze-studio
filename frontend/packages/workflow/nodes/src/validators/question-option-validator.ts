@@ -15,7 +15,7 @@
  */
 
 import { z, ZodIssueCode } from 'zod';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { type ValidatorProps } from '@flowgram-adapter/free-layout-editor';
 
 // Custom validator to check if the array is empty and there are no duplicate values

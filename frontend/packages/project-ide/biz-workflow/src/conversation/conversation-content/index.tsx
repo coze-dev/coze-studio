@@ -24,15 +24,15 @@ import React, {
   useEffect,
 } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   type ProjectConversation,
   CreateEnv,
-} from '@coze-arch/bot-api/workflow_api';
+} from '@newcoze-arch/bot-api/workflow_api';
 import {
   CONVERSATION_URI,
   getURIPathByPathname,
-} from '@coze-project-ide/framework';
+} from '@newcoze-project-ide/framework';
 
 import { StaticChatList } from '../static-chat-list';
 import {
@@ -55,7 +55,7 @@ interface ConversationContentProps {
   canEdit?: boolean;
 }
 
-// eslint-disable-next-line @coze-arch/max-line-per-function
+// eslint-disable-next-line @newcoze-arch/max-line-per-function
 export const ConversationContent: React.FC<ConversationContentProps> = ({
   connectorId,
   createEnv,

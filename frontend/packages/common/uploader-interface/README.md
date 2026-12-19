@@ -1,10 +1,10 @@
-# @coze-arch/uploader-interface
+# @newcoze-arch/uploader-interface
 
 uploader interface
 
 ## Overview
 
-This package is part of the Coze Studio monorepo and provides utilities functionality. It includes store, service.
+This package is part of the Newcoze monorepo and provides utilities functionality. It includes store, service.
 
 ## Getting Started
 
@@ -15,7 +15,7 @@ Add this package to your `package.json`:
 ```json
 {
   "dependencies": {
-    "@coze-arch/uploader-interface": "workspace:*"
+    "@newcoze-arch/uploader-interface": "workspace:*"
   }
 }
 ```
@@ -29,7 +29,7 @@ rush update
 ### Usage
 
 ```typescript
-import { /* exported functions/components */ } from '@coze-arch/uploader-interface';
+import { /* exported functions/components */ } from '@newcoze-arch/uploader-interface';
 
 // Example usage
 // TODO: Add specific usage examples
@@ -62,7 +62,7 @@ This package is built with:
 
 ## Contributing
 
-This package is part of the Coze Studio monorepo. Please follow the monorepo contribution guidelines.
+This package is part of the Newcoze monorepo. Please follow the monorepo contribution guidelines.
 
 ## License
 

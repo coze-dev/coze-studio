@@ -16,9 +16,9 @@
     "test:cov": "npm run test -- --coverage"
   },
   "dependencies": {
-    "@coze-arch/bot-api": "workspace:*",
-    "@coze-arch/i18n": "workspace:*",
-    "@coze-arch/logger": "workspace:*",
+    "@newcoze-arch/bot-api": "workspace:*",
+    "@newcoze-arch/i18n": "workspace:*",
+    "@newcoze-arch/logger": "workspace:*",
     "@douyinfe/semi-icons": "^2.36.0",
     "@douyinfe/semi-ui": "2.61.0",
     "immer": "^10.0.3",
@@ -29,10 +29,10 @@
     "zustand": "^4.4.7"
   },
   "devDependencies": {
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/stylelint-config": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
-    "@coze-arch/vitest-config": "workspace:*",
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/stylelint-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/vitest-config": "workspace:*",
     "@douyinfe/semi-rspack-plugin": "~2.48.0",
     "@edenx/plugin-tailwind": "1.51.0",
     "@rspack/cli": "0.4.0",

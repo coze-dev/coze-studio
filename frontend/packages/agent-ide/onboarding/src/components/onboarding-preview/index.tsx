@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { OnBoarding } from '@coze-common/chat-uikit';
-import { type BotEditorOnboardingSuggestion } from '@coze-agent-ide/bot-editor-context-store';
+import { OnBoarding } from '@newcoze-common/chat-uikit';
+import { type BotEditorOnboardingSuggestion } from '@newcoze-agent-ide/bot-editor-context-store';
 
 import { useRenderVariable } from '../../hooks/onboarding/use-render-variable-element';
 import { OnboardingVariable } from '../../constant/onboarding-variable';

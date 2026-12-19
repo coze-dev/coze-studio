@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { exhaustiveCheckSimple } from '@coze-common/chat-area-utils';
+import { exhaustiveCheckSimple } from '@newcoze-common/chat-area-utils';
 
 import type { UploadPluginConstructor } from '@/plugins/upload-plugin/types/plugin-upload';
 

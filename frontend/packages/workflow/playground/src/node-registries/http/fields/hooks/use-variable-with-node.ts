@@ -15,8 +15,8 @@
  */
 
 import { type FlowNodeEntity } from '@flowgram-adapter/free-layout-editor';
-import { type WorkflowVariableFacade } from '@coze-workflow/variable/src/core/workflow-variable-facade';
-import { TRANS_WORKFLOW_VARIABLE_SOURCE } from '@coze-workflow/variable';
+import { type WorkflowVariableFacade } from '@newcoze-workflow/variable/src/core/workflow-variable-facade';
+import { TRANS_WORKFLOW_VARIABLE_SOURCE } from '@newcoze-workflow/variable';
 
 import { type VariableWithNodeInfo } from '../../components/variable-support/types';
 

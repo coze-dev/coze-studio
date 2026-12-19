@@ -18,8 +18,8 @@
  * Check the reference relationship before the process is published
  */
 import { isEmpty } from 'lodash-es';
-import { Modal } from '@coze-arch/bot-semi';
-import { I18n } from '@coze-arch/i18n';
+import { Modal } from '@newcoze-arch/bot-semi';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { PublishConfirmContent } from '../../workflow-references/publish-confirm-content';
 import { useWorkflowReferences } from '../../../hooks/use-workflow-references';

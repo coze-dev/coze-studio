@@ -14,10 +14,16 @@
  * limitations under the License.
  */
 
-import { forwardRef, useEffect } from 'react';
+import {
+  forwardRef,
+  useEffect,
+  type ForwardRefExoticComponent,
+  type PropsWithoutRef,
+  type RefAttributes,
+} from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozTeamFill } from '@coze-arch/coze-design/icons';
 import {
   Avatar,
@@ -29,12 +35,20 @@ import {
   Typography,
   withField,
 } from '@coze-arch/coze-design';
-import { type BotSpace, SpaceType } from '@coze-arch/bot-api/developer_api';
-import { useSpaceStore, useRefreshSpaces } from '@coze-foundation/space-store';
+import { type BotSpace, SpaceType } from '@newcoze-arch/bot-api/developer_api';
+import { useSpaceStore, useRefreshSpaces } from '@newcoze-foundation/space-store';
 
 const { Text } = Typography;
 
-export const BaseSpaceFormSelect = withField(
+type BaseSpaceFormSelectProps = Omit<
+  SelectProps,
+  'renderSelectedItem'
+> &
+  CommonFieldProps;
+
+export const BaseSpaceFormSelect: ForwardRefExoticComponent<
+  PropsWithoutRef<BaseSpaceFormSelectProps> & RefAttributes<SemiSelect>
+> = withField(
   forwardRef<SemiSelect, Omit<SelectProps, 'renderSelectedItem'>>(
     (props, ref) => {
       useRefreshSpaces();
@@ -109,19 +123,20 @@ export const BaseSpaceFormSelect = withField(
   ),
 );
 
-export const SpaceFormSelect = forwardRef<
-  SemiSelect,
-  Omit<
-    SelectProps & CommonFieldProps,
-    | 'className'
-    | 'label'
-    | 'initValue'
-    | 'placeholder'
-    | 'noErrorMessage'
-    | 'rules'
-    | 'renderSelectedItem'
-  >
->((props, ref) => (
+type SpaceFormSelectProps = Omit<
+  SelectProps & CommonFieldProps,
+  | 'className'
+  | 'label'
+  | 'initValue'
+  | 'placeholder'
+  | 'noErrorMessage'
+  | 'rules'
+  | 'renderSelectedItem'
+>;
+
+export const SpaceFormSelect: ForwardRefExoticComponent<
+  PropsWithoutRef<SpaceFormSelectProps> & RefAttributes<SemiSelect>
+> = forwardRef<SemiSelect, SpaceFormSelectProps>((props, ref) => (
   <BaseSpaceFormSelect
     {...props}
     ref={ref}

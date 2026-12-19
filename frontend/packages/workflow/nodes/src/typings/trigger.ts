@@ -17,7 +17,7 @@
 import {
   type ValueExpression,
   type OutputValueVO,
-} from '@coze-workflow/base/types';
+} from '@newcoze-workflow/base/types';
 import {
   type FormDataTypeName,
   type IFormItemMeta,

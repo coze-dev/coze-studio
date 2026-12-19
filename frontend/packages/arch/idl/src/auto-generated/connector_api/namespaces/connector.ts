@@ -169,8 +169,8 @@ export interface CreatePreviewVersionRequest {
   /** 0-bot，1-project */
   agent_type: Int64;
   connector_ids?: Array<string>;
-  'COZE-WX-TEMPLATE-ID'?: number;
-  'COZE-DY-TEMPLATE-ID'?: number;
+  'NEWCOZE-WX-TEMPLATE-ID'?: number;
+  'NEWCOZE-DY-TEMPLATE-ID'?: number;
   Base?: base.Base;
 }
 

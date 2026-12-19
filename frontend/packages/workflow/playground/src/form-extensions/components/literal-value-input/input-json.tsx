@@ -110,7 +110,7 @@ export const InputJson: FC<LiteralValueInputProps> = ({
             uri: fileUri,
             placeholder,
             lineWrapping: true,
-            theme: 'coze-light',
+            theme: 'newcoze-light',
             languageId: 'json',
             editable: !disabled && !readonly,
             fontSize: 12,

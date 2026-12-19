@@ -16,7 +16,7 @@
 
 import { type FC } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozUpload } from '@coze-arch/coze-design/icons';
 import { Button } from '@coze-arch/coze-design';
 export interface FileUploadBtnProps {
@@ -28,7 +28,7 @@ export const FileUploadBtn: FC<FileUploadBtnProps> = ({ isImage }) => (
     color="primary"
     size="small"
     icon={<IconCozUpload />}
-    style={{ width: '100%', height: '20px', borderRadius: 'var(--coze-4)' }}
+    style={{ width: '100%', height: '20px', borderRadius: 'var(--newcoze-4)' }}
   >
     {isImage
       ? I18n.t('imageflow_input_upload_placeholder')

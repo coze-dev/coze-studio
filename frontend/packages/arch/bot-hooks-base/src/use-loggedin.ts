@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { userStoreService } from '@coze-studio/user-store';
+import { userStoreService } from '@newcoze/user-store';
 
 /**
  * Determine whether the current user is logged in

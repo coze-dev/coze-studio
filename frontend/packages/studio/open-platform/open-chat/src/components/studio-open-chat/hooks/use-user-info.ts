@@ -17,7 +17,7 @@
 import { useMemo } from 'react';
 
 import { nanoid } from 'nanoid';
-import { type UserSenderInfo } from '@coze-common/chat-area';
+import { type UserSenderInfo } from '@newcoze-common/chat-area';
 
 import { useChatAppStore } from '../store';
 export const useUserInfo = () => {

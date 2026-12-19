@@ -16,10 +16,10 @@
 
 import { useEffect } from 'react';
 
-import { PublicScopeProvider } from '@coze-workflow/variable';
-import { NLPromptButton } from '@coze-workflow/resources-adapter';
-import { PromptEditorProvider } from '@coze-common/prompt-kit-base/editor';
-import { I18n } from '@coze-arch/i18n';
+import { PublicScopeProvider } from '@newcoze-workflow/variable';
+import { NLPromptButton } from '@newcoze-workflow/resources-adapter';
+import { PromptEditorProvider } from '@newcoze-common/prompt-kit-base/editor';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozExpand,
   IconCozLightbulb,
@@ -27,7 +27,7 @@ import {
   IconCozTrayArrowUp,
 } from '@coze-arch/coze-design/icons';
 import { Tooltip, IconButton, Button } from '@coze-arch/coze-design';
-import { UIIconButton } from '@coze-arch/bot-semi';
+import { UIIconButton } from '@newcoze-arch/bot-semi';
 
 import { useNodeFormPanelState } from '@/hooks/use-node-side-sheet-store';
 import { CopyButton } from '@/components/copy-button';

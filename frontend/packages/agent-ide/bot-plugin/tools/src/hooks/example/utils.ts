@@ -19,7 +19,7 @@ import { get } from 'lodash-es';
 import {
   ParameterType,
   type APIParameter,
-} from '@coze-arch/bot-api/plugin_develop';
+} from '@newcoze-arch/bot-api/plugin_develop';
 
 export const typesConfig = {
   string: ParameterType.String,

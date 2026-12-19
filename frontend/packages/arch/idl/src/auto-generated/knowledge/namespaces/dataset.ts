@@ -32,7 +32,7 @@ export enum AttributeValueType {
   BooleanList = 12,
 }
 
-/** coze专业版复制knowledge */
+/** newcoze专业版复制knowledge */
 export enum CopyTaskStatus {
   /** 创建 */
   Create = 1,
@@ -65,7 +65,7 @@ export enum DatasetStatus {
 }
 
 export enum DatasetType {
-  Coze = 0,
+  Newcoze = 0,
   Volcano = 1,
 }
 
@@ -160,7 +160,7 @@ export interface CreateDatasetRequest {
   space_id?: string;
   icon_uri?: string;
   format_type?: common.FormatType;
-  /** 开放给第三方的业务标识, coze 传 0 或者不传 */
+  /** 开放给第三方的业务标识, newcoze 传 0 或者不传 */
   biz_id?: string;
   /** 新增project ID */
   project_id?: string;
@@ -226,7 +226,7 @@ export interface Dataset {
   /** 存储配置id */
   storage_config_id?: string;
   dy_bot_id?: string;
-  /** 0=coze知识库 1=火山知识库 */
+  /** 0=newcoze知识库 1=火山知识库 */
   dataset_type?: DatasetType;
   /** storage_config详细信息 */
   storage_config?: StorageConfig;
@@ -259,7 +259,7 @@ export interface DatasetFilter {
   scope_type?: DatasetScopeType;
   /** 类型 */
   format_type?: common.FormatType;
-  /** 按coze/火山筛选 */
+  /** 按newcoze/火山筛选 */
   dataset_type_list?: Array<DatasetType>;
 }
 
@@ -319,7 +319,7 @@ export interface Icon {
 export interface KnowledgeBenefitCheckRequest {
   UserID?: string;
   SpaceID?: string;
-  CozeAccountType?: string;
+  NewcozeAccountType?: string;
   Base?: base.Base;
 }
 

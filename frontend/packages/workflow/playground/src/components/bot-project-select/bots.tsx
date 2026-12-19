@@ -20,15 +20,15 @@ import { debounce } from 'lodash-es';
 import classNames from 'classnames';
 import { useService } from '@flowgram-adapter/free-layout-editor';
 import { IconSearch } from '@douyinfe/semi-icons';
-import { PUBLIC_SPACE_ID } from '@coze-workflow/base/constants';
-import { concatTestId } from '@coze-workflow/base';
+import { PUBLIC_SPACE_ID } from '@newcoze-workflow/base/constants';
+import { concatTestId } from '@newcoze-workflow/base';
 import {
   IntelligenceStatus,
   IntelligenceType,
-} from '@coze-arch/idl/intelligence_api';
-import { I18n } from '@coze-arch/i18n';
-import { Typography, Spin, Avatar, Select } from '@coze-arch/bot-semi';
-import { intelligenceApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/idl/intelligence_api';
+import { I18n } from '@newcoze-arch/i18n';
+import { Typography, Spin, Avatar, Select } from '@newcoze-arch/bot-semi';
+import { intelligenceApi } from '@newcoze-arch/bot-api';
 import { Tag, Tooltip } from '@coze-arch/coze-design';
 
 import { ChatflowService } from '@/services';

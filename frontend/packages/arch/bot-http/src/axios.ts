@@ -15,8 +15,8 @@
  */
 
 import axios, { type AxiosResponse, isAxiosError } from 'axios';
-import { redirect } from '@coze-arch/web-context';
-import { logger } from '@coze-arch/logger';
+import { redirect } from '@newcoze-arch/web-context';
+import { logger } from '@newcoze-arch/logger';
 
 import { emitAPIErrorEvent, APIErrorEvent } from './eventbus';
 import { ApiError, reportHttpError, ReportEventNames } from './api-error';
@@ -32,8 +32,8 @@ interface UnauthorizedResponse {
 export enum ErrorCodes {
   NOT_LOGIN = 700012006,
   COUNTRY_RESTRICTED = 700012015,
-  COZE_TOKEN_INSUFFICIENT = 702082020,
-  COZE_TOKEN_INSUFFICIENT_WORKFLOW = 702095072,
+  NEWCOZE_TOKEN_INSUFFICIENT = 702082020,
+  NEWCOZE_TOKEN_INSUFFICIENT_WORKFLOW = 702095072,
 }
 
 export const axiosInstance = axios.create();
@@ -74,18 +74,18 @@ axiosInstance.interceptors.response.use(
           emitAPIErrorEvent(APIErrorEvent.COUNTRY_RESTRICTED, apiError);
           break;
         }
-        case ErrorCodes.COZE_TOKEN_INSUFFICIENT: {
+        case ErrorCodes.NEWCOZE_TOKEN_INSUFFICIENT: {
           // eslint-disable-next-line @typescript-eslint/ban-ts-comment
           // @ts-expect-error
           apiError.config.__disableErrorToast = true;
-          emitAPIErrorEvent(APIErrorEvent.COZE_TOKEN_INSUFFICIENT, apiError);
+          emitAPIErrorEvent(APIErrorEvent.NEWCOZE_TOKEN_INSUFFICIENT, apiError);
           break;
         }
-        case ErrorCodes.COZE_TOKEN_INSUFFICIENT_WORKFLOW: {
+        case ErrorCodes.NEWCOZE_TOKEN_INSUFFICIENT_WORKFLOW: {
           // eslint-disable-next-line @typescript-eslint/ban-ts-comment
           // @ts-expect-error
           apiError.config.__disableErrorToast = true;
-          emitAPIErrorEvent(APIErrorEvent.COZE_TOKEN_INSUFFICIENT, apiError);
+          emitAPIErrorEvent(APIErrorEvent.NEWCOZE_TOKEN_INSUFFICIENT, apiError);
           break;
         }
         default: {

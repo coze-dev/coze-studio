@@ -17,9 +17,9 @@
 import { useParams, useSearchParams } from 'react-router-dom';
 
 import { useInfiniteScroll } from 'ahooks';
-import { VoiceScene, type VoiceConfigV2 } from '@coze-arch/idl/playground_api';
-import { type DynamicParams } from '@coze-arch/bot-typings/teamspace';
-import { PlaygroundApi } from '@coze-arch/bot-api';
+import { VoiceScene, type VoiceConfigV2 } from '@newcoze-arch/idl/playground_api';
+import { type DynamicParams } from '@newcoze-arch/bot-typings/teamspace';
+import { PlaygroundApi } from '@newcoze-arch/bot-api';
 
 export interface VoiceOptionParams {
   language?: string;

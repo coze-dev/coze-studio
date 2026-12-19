@@ -37,7 +37,7 @@ export function UrlContainer({ apiUrl }: { apiUrl: string }) {
         motion={false}
         style={{
           transform: 'translateX(60%)',
-          backgroundColor: 'rgba(var(--coze-bg-3), 1)',
+          backgroundColor: 'rgba(var(--newcoze-bg-3), 1)',
         }}
         content={<UrlField apiUrl={apiUrl} isTooltips />}
         getPopupContainer={() =>

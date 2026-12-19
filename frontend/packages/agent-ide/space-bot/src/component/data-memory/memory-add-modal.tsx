@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 /* eslint-disable max-lines-per-function */
 import { type ComponentProps, useState, useRef, useEffect } from 'react';
 
@@ -22,17 +22,17 @@ import { useShallow } from 'zustand/react/shallow';
 import { nanoid } from 'nanoid';
 import { uniqBy } from 'lodash-es';
 import classNames from 'classnames';
-import { useBotSkillStore } from '@coze-studio/bot-detail-store/bot-skill';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
+import { useBotSkillStore } from '@newcoze/bot-detail-store/bot-skill';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
 import {
   useBotDetailIsReadonly,
   type VariableItem,
   uniqMemoryList,
   VariableKeyErrType,
-} from '@coze-studio/bot-detail-store';
-import { useBotInfoAuditor } from '@coze-studio/bot-audit-adapter';
-import { BotE2e } from '@coze-data/e2e';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze/bot-detail-store';
+import { useBotInfoAuditor } from '@newcoze/bot-audit-adapter';
+import { BotE2e } from '@newcoze-data/e2e';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozTrashCan, IconCozPlus } from '@coze-arch/coze-design/icons';
 import {
   IconButton,
@@ -46,7 +46,7 @@ import {
   Switch,
   Button,
 } from '@coze-arch/coze-design';
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
 
 import { AddButton } from '../add-button';
 import { MemoryTemplateModal } from './memory-template-modal';

@@ -87,10 +87,10 @@ export interface OpenCreateSpaceRequest {
   name?: string;
   /** 空间描述 */
   description?: string;
-  /** 空间图标，通过上传接口https://www.coze.cn/open/docs/developer_guides/upload_files，未指定文件ID则使用默认头像 */
+  /** 空间图标，通过上传接口https://www.newcoze.com/open/docs/developer_guides/upload_files，未指定文件ID则使用默认头像 */
   icon_file_id?: string;
   /** 组织id */
-  coze_account_id?: string;
+  newcoze_account_id?: string;
   /** 空间所有者id，不传则为当前用户 */
   owner_uid?: string;
 }
@@ -205,7 +205,7 @@ export interface OpenSpaceListRequest {
   page_size?: Int64;
   enterprise_id?: string;
   user_id?: string;
-  coze_account_id?: string;
+  newcoze_account_id?: string;
   /** 不传默认 "joined" */
   scope?: string;
 }

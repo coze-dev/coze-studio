@@ -16,7 +16,7 @@
 
 import { useShallow } from 'zustand/react/shallow';
 import classNames from 'classnames';
-import { ToNewestTipUI, FullWidthAligner } from '@coze-common/chat-uikit';
+import { ToNewestTipUI, FullWidthAligner } from '@newcoze-common/chat-uikit';
 
 import { useShowBackGround } from '../../hooks/public/use-show-bgackground';
 import { useChatAreaStoreSet } from '../../hooks/context/use-chat-area-context';

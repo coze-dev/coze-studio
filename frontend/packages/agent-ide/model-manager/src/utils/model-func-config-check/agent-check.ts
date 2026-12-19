@@ -14,14 +14,14 @@
  * limitations under the License.
  */
 
-import { type Agent } from '@coze-studio/bot-detail-store';
-import { type Dataset, FormatType } from '@coze-arch/bot-api/knowledge';
+import { type Agent } from '@newcoze/bot-detail-store';
+import { type Dataset, FormatType } from '@newcoze-arch/bot-api/knowledge';
 import {
   type Model,
   ModelFuncConfigStatus,
   ModelFuncConfigType,
   RecognitionMode,
-} from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-api/developer_api';
 
 interface AgentModelFuncConfigCheckContext {
   // The dataset in the agent may lack meta information and require a way to obtain the complete data

@@ -24,7 +24,7 @@ import {
   useMemo,
 } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozBroom } from '@coze-arch/coze-design/icons';
 import { IconButton, Tooltip, Modal } from '@coze-arch/coze-design';
 
@@ -38,7 +38,7 @@ import {
 import lightStyles from './light.module.less';
 
 const LazyBizIDEMonacoEditor = lazy(async () => {
-  const { Editor } = await import('@coze-arch/bot-monaco-editor');
+  const { Editor } = await import('@newcoze-arch/bot-monaco-editor');
   return { default: Editor };
 });
 
@@ -66,7 +66,7 @@ const ValidateRules = {
         const rs = JSON.parse(value);
         const isJson = typeof rs === 'object';
         return isJson;
-        // eslint-disable-next-line @coze-arch/use-error-in-catch
+        // eslint-disable-next-line @newcoze-arch/use-error-in-catch
       } catch (error) {
         return false;
       }

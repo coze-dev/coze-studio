@@ -15,7 +15,7 @@
  */
 
 import { type interfaces } from 'inversify';
-import { type URI } from '@coze-project-ide/core';
+import { type URI } from '@newcoze-project-ide/core';
 
 import { WidgetFactory } from '../widget/widget-factory';
 import { STATUS_BAR_CONTENT } from '../widget/react-widgets/status-bar-widget';

@@ -1,4 +1,4 @@
-# @coze-agent-ide/space-bot-publish-to-base
+# @newcoze-agent-ide/space-bot-publish-to-base
 
 > Project template for react component with storybook.
 

@@ -20,7 +20,7 @@ import {
   lookupSubPackages,
   getPackageLocation,
   getPackageJson,
-} from '@coze-arch/monorepo-kits';
+} from '@newcoze-arch/monorepo-kits';
 
 export const getTailwindContents = (projectRoot: string) => {
   if (!projectRoot) {
@@ -46,7 +46,7 @@ export const getTailwindContents = (projectRoot: string) => {
       .map(location => path.resolve(location, 'src/**/*.{ts,tsx}')),
   );
 
-  // Compatible with coze-design internal tailwind style
+  // Compatible with newcoze-design internal tailwind style
   contents.push('./node_modules/@coze-arch/coze-design/**/*.{js,jsx}');
 
   return contents;

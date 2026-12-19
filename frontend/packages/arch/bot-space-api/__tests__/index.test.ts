@@ -14,14 +14,14 @@
  * limitations under the License.
  */
 
-import { globalVars } from '@coze-arch/web-context';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { CustomError } from '@coze-arch/bot-error';
-import { DeveloperApi } from '@coze-arch/bot-api';
+import { globalVars } from '@newcoze-arch/web-context';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { CustomError } from '@newcoze-arch/bot-error';
+import { DeveloperApi } from '@newcoze-arch/bot-api';
 
 import { SpaceApi } from '../src/index';
 
-vi.mock('@coze-arch/bot-api', () => ({
+vi.mock('@newcoze-arch/bot-api', () => ({
   DeveloperApi: {
     CreateWorkFlow: vi.fn(),
     CreateWorkflowV2: vi.fn(),
@@ -32,17 +32,17 @@ vi.mock('@coze-arch/bot-api', () => ({
   },
 }));
 
-vi.mock('@coze-arch/bot-studio-store', () => ({
+vi.mock('@newcoze-arch/bot-studio-store', () => ({
   useSpaceStore: {
     getState: vi.fn().mockReturnValue({ getSpaceId: vi.fn() }),
   },
 }));
 
-vi.mock('@coze-arch/report-events', () => ({ REPORT_EVENTS: { a: 'a' } }));
-vi.mock('@coze-arch/web-context', () => ({
+vi.mock('@newcoze-arch/report-events', () => ({ REPORT_EVENTS: { a: 'a' } }));
+vi.mock('@newcoze-arch/web-context', () => ({
   globalVars: { LAST_EXECUTE_ID: undefined },
 }));
-vi.mock('@coze-arch/bot-error', () => ({ CustomError: vi.fn() }));
+vi.mock('@newcoze-arch/bot-error', () => ({ CustomError: vi.fn() }));
 vi.mock('axios', () => ({ default: { defaults: { transformResponse: [] } } }));
 vi.mock('../src/space-api-v2', () => ({ SpaceApiV2: vi.fn() }));
 

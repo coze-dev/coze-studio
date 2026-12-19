@@ -24,14 +24,14 @@ import {
   roleInformationKeyword,
   WorkflowNodeData,
   WorkflowNodesService,
-} from '@coze-workflow/nodes';
-import { StandardNodeType } from '@coze-workflow/base/types';
+} from '@newcoze-workflow/nodes';
+import { StandardNodeType } from '@newcoze-workflow/base/types';
 import {
   isPresetStartParams,
   WorkflowMode,
   CONVERSATION_NAME,
-} from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { AuthType, BodyType } from '@/node-registries/http/setters/constants';
 import { OptionType } from '@/constants/question-settings';

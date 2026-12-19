@@ -15,7 +15,7 @@
  */
 
 import type { WorkflowNodeEntity } from '@flowgram-adapter/free-layout-editor';
-import { ValueExpressionType, type ValueExpression } from '@coze-workflow/base';
+import { ValueExpressionType, type ValueExpression } from '@newcoze-workflow/base';
 
 import { LoopVariablePrefix } from '../../constants';
 

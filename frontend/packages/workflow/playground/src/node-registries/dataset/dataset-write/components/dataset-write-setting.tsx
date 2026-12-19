@@ -15,7 +15,7 @@
  */
 
 import React from 'react';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { Section, useWatch } from '@/form';
 import { ColumnsTitle } from '@/form-extensions/components/columns-title';

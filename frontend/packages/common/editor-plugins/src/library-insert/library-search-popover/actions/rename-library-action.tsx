@@ -17,7 +17,7 @@
 import { type RefObject } from 'react';
 
 import { type EditorAPI } from '@coze-editor/editor/preset-prompt';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Button } from '@coze-arch/coze-design';
 
 import { type ILibraryItem } from '../../types';

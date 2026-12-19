@@ -15,12 +15,12 @@
  */
 
 import axios, { type AxiosRequestConfig } from 'axios';
-import { globalVars } from '@coze-arch/web-context';
-import { REPORT_EVENTS as ReportEventNames } from '@coze-arch/report-events';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { CustomError } from '@coze-arch/bot-error';
-import type DeveloperApiService from '@coze-arch/bot-api/developer_api';
-import { DeveloperApi, type BotAPIRequestConfig } from '@coze-arch/bot-api';
+import { globalVars } from '@newcoze-arch/web-context';
+import { REPORT_EVENTS as ReportEventNames } from '@newcoze-arch/report-events';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { CustomError } from '@newcoze-arch/bot-error';
+import type DeveloperApiService from '@newcoze-arch/bot-api/developer_api';
+import { DeveloperApi, type BotAPIRequestConfig } from '@newcoze-arch/bot-api';
 
 export type SpaceRequest<T> = Omit<T, 'space_id'>;
 

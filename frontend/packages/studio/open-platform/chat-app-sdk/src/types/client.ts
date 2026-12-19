@@ -22,9 +22,9 @@ import {
   type ChatType,
   type AppInfo,
   type BotInfo,
-} from '@coze-studio/open-chat/types';
+} from '@newcoze/open-chat/types';
 
-export interface CozeChatOptions {
+export interface NewcozeChatOptions {
   config: {
     /** @deprecated 该使用方式已废弃，请使用botId   */
     bot_id?: string;

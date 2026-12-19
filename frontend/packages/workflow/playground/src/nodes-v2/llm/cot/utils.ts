@@ -18,8 +18,8 @@ import { nanoid } from '@flowgram-adapter/free-layout-editor';
 import {
   ViewVariableType,
   type ViewVariableTreeNode,
-} from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { type WorkflowModelsService } from '@/services';
 

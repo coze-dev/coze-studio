@@ -19,7 +19,7 @@ import { loopJSON } from '__tests__/workflow.mock';
 import { allConstantInputs, allEndRefInputs } from '__tests__/variable.mock';
 import { createContainer } from '__tests__/create-container';
 import { WorkflowDocument } from '@flowgram-adapter/free-layout-editor';
-import { ValueExpression } from '@coze-workflow/base';
+import { ValueExpression } from '@newcoze-workflow/base';
 
 import { mockFullOutputs } from './../variable.mock';
 

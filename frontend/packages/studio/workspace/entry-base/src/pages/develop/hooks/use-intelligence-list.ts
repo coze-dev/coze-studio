@@ -19,21 +19,21 @@ import { useEffect, useRef } from 'react';
 import axios, { type CancelTokenSource } from 'axios';
 import { type InfiniteScrollOptions } from 'ahooks/lib/useInfiniteScroll/types';
 import { useInfiniteScroll } from 'ahooks';
-import { withSlardarIdButton } from '@coze-studio/bot-utils';
+import { withSlardarIdButton } from '@newcoze/bot-utils';
 import {
   createReportEvent,
   REPORT_EVENTS as ReportEventNames,
-} from '@coze-arch/report-events';
-import { logger } from '@coze-arch/logger';
+} from '@newcoze-arch/report-events';
+import { logger } from '@newcoze-arch/logger';
 import {
   IntelligenceStatus,
   type IntelligenceType,
   type search,
   type SearchScope,
-} from '@coze-arch/idl/intelligence_api';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-arch/idl/intelligence_api';
+import { I18n } from '@newcoze-arch/i18n';
 import { Toast } from '@coze-arch/coze-design';
-import { intelligenceApi } from '@coze-arch/bot-api';
+import { intelligenceApi } from '@newcoze-arch/bot-api';
 
 import { type DraftIntelligenceList } from '../type';
 

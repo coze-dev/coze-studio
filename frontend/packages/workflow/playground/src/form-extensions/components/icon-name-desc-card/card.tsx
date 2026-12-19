@@ -17,10 +17,10 @@
 import { type FC, type ReactNode } from 'react';
 
 import classnames from 'classnames';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozTrashCan } from '@coze-arch/coze-design/icons';
 import { Avatar } from '@coze-arch/coze-design';
-import { type Position } from '@coze-arch/bot-semi/Tooltip';
+import { type Position } from '@newcoze-arch/bot-semi/Tooltip';
 
 import { Text } from '../text';
 import { TooltipAction } from './tooltip-action';

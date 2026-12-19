@@ -16,7 +16,7 @@
 
 import { uniqBy } from 'lodash-es';
 import { injectable, inject } from 'inversify';
-import { StandardNodeType } from '@coze-workflow/base/types';
+import { StandardNodeType } from '@newcoze-workflow/base/types';
 import { type FlowNodeEntity } from '@flowgram-adapter/free-layout-editor';
 import {
   type WorkflowNodeEntity,

@@ -26,7 +26,7 @@ const global = vi.hoisted(() => ({
   },
 }));
 
-vi.mock('@coze-arch/logger', () => ({
+vi.mock('@newcoze-arch/logger', () => ({
   reporter: global.reporter,
 }));
 

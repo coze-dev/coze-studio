@@ -19,9 +19,9 @@ package ctxutil
 import (
 	"context"
 
-	"github.com/coze-dev/coze-studio/backend/domain/openauth/openapiauth/entity"
-	"github.com/coze-dev/coze-studio/backend/pkg/ctxcache"
-	"github.com/coze-dev/coze-studio/backend/types/consts"
+	"github.com/newcoze/newcoze/backend/domain/openauth/openapiauth/entity"
+	"github.com/newcoze/newcoze/backend/pkg/ctxcache"
+	"github.com/newcoze/newcoze/backend/types/consts"
 )
 
 func GetApiAuthFromCtx(ctx context.Context) *entity.ApiKey {

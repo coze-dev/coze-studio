@@ -24,8 +24,8 @@ import {
   getStrictShortcuts,
   type ShortCutCommand,
   ToolKey,
-} from '@coze-agent-ide/tool-config';
-import type { IToggleContentBlockEventParams } from '@coze-agent-ide/tool';
+} from '@newcoze-agent-ide/tool-config';
+import type { IToggleContentBlockEventParams } from '@newcoze-agent-ide/tool';
 import {
   AddButton,
   EventCenterEventName,
@@ -34,19 +34,19 @@ import {
   useToolContentBlockDefaultExpand,
   useToolDispatch,
   useToolValidData,
-} from '@coze-agent-ide/tool';
-import { useBotSkillStore } from '@coze-studio/bot-detail-store/bot-skill';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
+} from '@newcoze-agent-ide/tool';
+import { useBotSkillStore } from '@newcoze/bot-detail-store/bot-skill';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
 import {
   getBotDetailIsReadonly,
   updateShortcutSort,
-} from '@coze-studio/bot-detail-store';
-import { logger } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { Toast } from '@coze-arch/bot-semi';
-import { BotMode } from '@coze-arch/bot-api/playground_api';
-import { PlaygroundApi } from '@coze-arch/bot-api';
+} from '@newcoze/bot-detail-store';
+import { logger } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { Toast } from '@newcoze-arch/bot-semi';
+import { BotMode } from '@newcoze-arch/bot-api/playground_api';
+import { PlaygroundApi } from '@newcoze-arch/bot-api';
 
 import { type SkillsModalProps } from '../types';
 import { useShortcutEditModal } from '../shortcut-edit';
@@ -66,7 +66,7 @@ export interface ShortcutToolConfigProps {
   botMode: BotMode;
 }
 
-// eslint-disable-next-line @coze-arch/max-line-per-function
+// eslint-disable-next-line @newcoze-arch/max-line-per-function
 export const ShortcutToolConfig: FC<ShortcutToolConfigProps> = props => {
   const [apiErrorMessage, setApiErrorMessage] = useState('');
   const { title, skillModal: SkillModal, botMode } = props;

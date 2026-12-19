@@ -14,19 +14,19 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozInfoCircle } from '@coze-arch/coze-design/icons';
 import { Tooltip, Select } from '@coze-arch/coze-design';
-import { BotMonetizationRefreshPeriod } from '@coze-arch/bot-api/benefit';
+import { BotMonetizationRefreshPeriod } from '@newcoze-arch/bot-api/benefit';
 
 const refreshCycleTextMap: Record<BotMonetizationRefreshPeriod, string> = {
   [BotMonetizationRefreshPeriod.Unknown]: I18n.t(
-    'coze_premium_credits_cycle_4',
+    'newcoze_premium_credits_cycle_4',
   ),
-  [BotMonetizationRefreshPeriod.Never]: I18n.t('coze_premium_credits_cycle_4'),
-  [BotMonetizationRefreshPeriod.Day]: I18n.t('coze_premium_credits_cycle_1'),
-  [BotMonetizationRefreshPeriod.Week]: I18n.t('coze_premium_credits_cycle_2'),
-  [BotMonetizationRefreshPeriod.Month]: I18n.t('coze_premium_credits_cycle_3'),
+  [BotMonetizationRefreshPeriod.Never]: I18n.t('newcoze_premium_credits_cycle_4'),
+  [BotMonetizationRefreshPeriod.Day]: I18n.t('newcoze_premium_credits_cycle_1'),
+  [BotMonetizationRefreshPeriod.Week]: I18n.t('newcoze_premium_credits_cycle_2'),
+  [BotMonetizationRefreshPeriod.Month]: I18n.t('newcoze_premium_credits_cycle_3'),
 };
 
 const getOptionList = () => [
@@ -37,17 +37,17 @@ const getOptionList = () => [
   {
     value: BotMonetizationRefreshPeriod.Day,
     text: refreshCycleTextMap[BotMonetizationRefreshPeriod.Day],
-    tooltip: I18n.t('coze_premium_credits_cycle_tip6'),
+    tooltip: I18n.t('newcoze_premium_credits_cycle_tip6'),
   },
   {
     value: BotMonetizationRefreshPeriod.Week,
     text: refreshCycleTextMap[BotMonetizationRefreshPeriod.Week],
-    tooltip: I18n.t('coze_premium_credits_cycle_tip7'),
+    tooltip: I18n.t('newcoze_premium_credits_cycle_tip7'),
   },
   {
     value: BotMonetizationRefreshPeriod.Month,
     text: refreshCycleTextMap[BotMonetizationRefreshPeriod.Month],
-    tooltip: I18n.t('coze_premium_credits_cycle_tip8'),
+    tooltip: I18n.t('newcoze_premium_credits_cycle_tip8'),
   },
 ];
 
@@ -66,11 +66,11 @@ export function MonetizeCreditRefreshCycle({
     <div className="flex items-center justify-between">
       <div className="flex items-center gap-4px">
         <div className="coz-fg-primary text-lg font-medium">
-          {I18n.t('coze_premium_credits_cycle_5')}
+          {I18n.t('newcoze_premium_credits_cycle_5')}
         </div>
         <Tooltip
           theme="dark"
-          content={I18n.t('coze_premium_credits_cycle_tip1')}
+          content={I18n.t('newcoze_premium_credits_cycle_tip1')}
         >
           <IconCozInfoCircle className="text-base coz-fg-secondary" />
         </Tooltip>
@@ -79,7 +79,7 @@ export function MonetizeCreditRefreshCycle({
       <Tooltip
         key={freeCount}
         trigger={freeCount <= 0 ? 'hover' : 'custom'}
-        content={I18n.t('coze_premium_credits_cycle_tip4')}
+        content={I18n.t('newcoze_premium_credits_cycle_tip4')}
       >
         <Select
           disabled={disabled}

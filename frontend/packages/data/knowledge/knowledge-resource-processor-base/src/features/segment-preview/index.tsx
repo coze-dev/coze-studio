@@ -17,25 +17,25 @@
 /* eslint-disable react-hooks/exhaustive-deps */
 /* eslint-disable @typescript-eslint/no-magic-numbers */
 /* eslint-disable complexity */
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { useEffect, useState, type ReactNode } from 'react';
 
 import { nanoid } from 'nanoid';
 import cls from 'classnames';
 import { useRequest } from 'ahooks';
-import { type ILevelSegment } from '@coze-data/knowledge-stores';
-import { useTosContent } from '@coze-data/knowledge-common-hooks';
-import { withTitle } from '@coze-data/knowledge-common-components/text-knowledge-editor/scenes/level';
-import { LevelTextKnowledgeEditor } from '@coze-data/knowledge-common-components/text-knowledge-editor';
+import { type ILevelSegment } from '@newcoze-data/knowledge-stores';
+import { useTosContent } from '@newcoze-data/knowledge-common-hooks';
+import { withTitle } from '@newcoze-data/knowledge-common-components/text-knowledge-editor/scenes/level';
+import { LevelTextKnowledgeEditor } from '@newcoze-data/knowledge-common-components/text-knowledge-editor';
 import {
   SegmentMenu,
   usePreviewPdf,
   PreviewTxt,
   PreviewMd,
-} from '@coze-data/knowledge-common-components';
-import { ReviewStatus, type Review } from '@coze-arch/idl/knowledge';
-import { I18n } from '@coze-arch/i18n';
-import { KnowledgeApi } from '@coze-arch/bot-api';
+} from '@newcoze-data/knowledge-common-components';
+import { ReviewStatus, type Review } from '@newcoze-arch/idl/knowledge';
+import { I18n } from '@newcoze-arch/i18n';
+import { KnowledgeApi } from '@newcoze-arch/bot-api';
 import {
   IconCozArrowLeft,
   IconCozArrowRight,
@@ -118,6 +118,10 @@ export const SegmentPreview = (props: ISegmentPreviewProps) => {
     },
   );
 
+  const previewPending =
+    currentReview?.status === undefined ||
+    currentReview?.status === ReviewStatus.Processing;
+
   const {
     pdfNode,
     numPages,
@@ -129,6 +133,7 @@ export const SegmentPreview = (props: ISegmentPreviewProps) => {
     decreaseScale,
   } = usePreviewPdf({
     fileUrl,
+    emptyNode: previewPending ? <Spin /> : undefined,
   });
 
   const { content, loading: tosLoading } = useTosContent(

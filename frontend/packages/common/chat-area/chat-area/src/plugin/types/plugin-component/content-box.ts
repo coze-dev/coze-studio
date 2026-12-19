@@ -16,7 +16,7 @@
 
 import { type RefObject, type ComponentType, type ReactNode } from 'react';
 
-import { type ScrollViewController } from '@coze-common/scroll-view';
+import { type ScrollViewController } from '@newcoze-common/scroll-view';
 
 import { type ContentBoxProps } from '../../../components/types';
 

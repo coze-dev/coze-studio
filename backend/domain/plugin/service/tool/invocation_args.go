@@ -26,19 +26,19 @@ import (
 	"github.com/bytedance/sonic"
 	"github.com/getkin/kin-openapi/openapi3"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/data/variable/project_memory"
-	api "github.com/coze-dev/coze-studio/backend/api/model/plugin_develop/common"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/plugin/consts"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/plugin/convert"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/plugin/model"
-	crossvariables "github.com/coze-dev/coze-studio/backend/crossdomain/variables"
-	variables "github.com/coze-dev/coze-studio/backend/crossdomain/variables/model"
-	"github.com/coze-dev/coze-studio/backend/domain/plugin/entity"
-	"github.com/coze-dev/coze-studio/backend/infra/storage"
-	"github.com/coze-dev/coze-studio/backend/pkg/errorx"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/slices"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/api/model/data/variable/project_memory"
+	api "github.com/newcoze/newcoze/backend/api/model/plugin_develop/common"
+	"github.com/newcoze/newcoze/backend/crossdomain/plugin/consts"
+	"github.com/newcoze/newcoze/backend/crossdomain/plugin/convert"
+	"github.com/newcoze/newcoze/backend/crossdomain/plugin/model"
+	crossvariables "github.com/newcoze/newcoze/backend/crossdomain/variables"
+	variables "github.com/newcoze/newcoze/backend/crossdomain/variables/model"
+	"github.com/newcoze/newcoze/backend/domain/plugin/entity"
+	"github.com/newcoze/newcoze/backend/infra/storage"
+	"github.com/newcoze/newcoze/backend/pkg/errorx"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/pkg/lang/slices"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
 )
 
 type groupedKeys struct {
@@ -293,7 +293,7 @@ func setParameterDefaultValues(ctx context.Context, dic map[string]any, paramSch
 			continue
 		}
 
-		if valueSchema.Schema.Value.Type == openapi3.TypeObject {
+		if valueSchema.Schema.Value.Type.Is(openapi3.TypeObject) {
 			return nil, fmt.Errorf("the type of '%s' parameter '%s' cannot be 'object'", valueSchema.In, key)
 		}
 
@@ -324,7 +324,7 @@ func setBodyDefaultValues(ctx context.Context, dic map[string]any, sc *openapi3.
 
 	for paramName, prop := range sc.Properties {
 		paramSchema := prop.Value
-		if paramSchema.Type == openapi3.TypeObject {
+		if paramSchema.Type.Is(openapi3.TypeObject) {
 			val := dic[paramName]
 			if val == nil {
 				val = map[string]any{}
@@ -489,7 +489,7 @@ func convertURItoURL(ctx context.Context, uri string, oss storage.Storage) (newA
 }
 
 func isFileSchema(valueSchema *openapi3.Schema) bool {
-	if valueSchema.Type != openapi3.TypeString {
+	if !valueSchema.Type.Is(openapi3.TypeString) {
 		// file value must be string
 		return false
 	}

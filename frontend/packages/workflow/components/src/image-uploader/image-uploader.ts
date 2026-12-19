@@ -14,13 +14,13 @@
  * limitations under the License.
  */
 
-import { workflowApi } from '@coze-workflow/base/api';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { I18n } from '@coze-arch/i18n';
-import { upLoadFile } from '@coze-arch/bot-utils';
-import { CustomError } from '@coze-arch/bot-error';
-import { FileBizType } from '@coze-arch/bot-api/developer_api';
-import { DeveloperApi } from '@coze-arch/bot-api';
+import { workflowApi } from '@newcoze-workflow/base/api';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { I18n } from '@newcoze-arch/i18n';
+import { upLoadFile } from '@newcoze-arch/bot-utils';
+import { CustomError } from '@newcoze-arch/bot-error';
+import { FileBizType } from '@newcoze-arch/bot-api/developer_api';
+import { DeveloperApi } from '@newcoze-arch/bot-api';
 
 /** image upload error code */
 export enum ImgUploadErrNo {

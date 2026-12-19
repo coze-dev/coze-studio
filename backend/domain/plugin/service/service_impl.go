@@ -21,12 +21,12 @@ import (
 
 	"gorm.io/gorm"
 
-	"github.com/coze-dev/coze-studio/backend/domain/plugin/internal/dal"
-	"github.com/coze-dev/coze-studio/backend/domain/plugin/repository"
-	"github.com/coze-dev/coze-studio/backend/infra/cache"
-	"github.com/coze-dev/coze-studio/backend/infra/idgen"
-	"github.com/coze-dev/coze-studio/backend/infra/storage"
-	"github.com/coze-dev/coze-studio/backend/pkg/safego"
+	"github.com/newcoze/newcoze/backend/domain/plugin/internal/dal"
+	"github.com/newcoze/newcoze/backend/domain/plugin/repository"
+	"github.com/newcoze/newcoze/backend/infra/cache"
+	"github.com/newcoze/newcoze/backend/infra/idgen"
+	"github.com/newcoze/newcoze/backend/infra/storage"
+	"github.com/newcoze/newcoze/backend/pkg/safego"
 )
 
 type Components struct {

@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
-import { VariableChannel } from '@coze-arch/bot-api/memory';
+import { I18n } from '@newcoze-arch/i18n';
+import { VariableChannel } from '@newcoze-arch/bot-api/memory';
 
 import { type Variable, type VariableGroup } from '@/store';
 

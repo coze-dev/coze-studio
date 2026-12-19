@@ -14,11 +14,11 @@
  * limitations under the License.
  */
 
-import { type Program, after } from '@coze-arch/idl2ts-plugin';
+import { type Program, after } from '@newcoze-arch/idl2ts-plugin';
 import {
   isStructDefinition,
   type FieldDefinition,
-} from '@coze-arch/idl2ts-helper';
+} from '@newcoze-arch/idl2ts-helper';
 
 type Filter = (f: FieldDefinition) => boolean;
 

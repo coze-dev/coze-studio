@@ -14,13 +14,13 @@
  * limitations under the License.
  */
 
-import { TabStatus } from '@coze-arch/bot-api/playground_api';
+import { TabStatus } from '@newcoze-arch/bot-api/playground_api';
 
 vi.stubGlobal('IS_DEV_MODE', false);
 vi.stubGlobal('IS_OVERSEA', false);
 // vi.mock('zustand');
 
-vi.mock('@coze-arch/bot-semi', () => ({
+vi.mock('@newcoze-arch/bot-semi', () => ({
   Toast: {
     success: vi.fn(),
   },
@@ -29,8 +29,8 @@ vi.mock('@coze-arch/bot-semi', () => ({
     error: vi.fn(),
   },
 }));
-vi.mock('@coze-arch/bot-studio-store', () => ({}));
-vi.mock('@coze-arch/bot-flags', () => ({
+vi.mock('@newcoze-arch/bot-studio-store', () => ({}));
+vi.mock('@newcoze-arch/bot-flags', () => ({
   getFlags: () =>
     new Proxy(
       {},
@@ -40,25 +40,25 @@ vi.mock('@coze-arch/bot-flags', () => ({
     ),
 }));
 
-vi.mock('@coze-arch/bot-utils', () => ({
+vi.mock('@newcoze-arch/bot-utils', () => ({
   safeJSONParse: vi.fn(),
 }));
 
-vi.mock('@coze-arch/i18n', () => ({
+vi.mock('@newcoze-arch/i18n', () => ({
   I18n: { t: vi.fn() },
 }));
 
-vi.mock('@coze-arch/bot-error', () => ({
+vi.mock('@newcoze-arch/bot-error', () => ({
   CustomError: vi.fn(),
 }));
 
-vi.mock('@coze-arch/logger', () => ({
+vi.mock('@newcoze-arch/logger', () => ({
   reporter: {
     errorEvent: vi.fn(),
   },
 }));
 
-vi.mock('@coze-arch/bot-studio-store', () => ({
+vi.mock('@newcoze-arch/bot-studio-store', () => ({
   useSpaceStore: {
     getState: () => ({
       space: {
@@ -69,7 +69,7 @@ vi.mock('@coze-arch/bot-studio-store', () => ({
   },
 }));
 
-vi.mock('@coze-arch/bot-space-api', () => ({
+vi.mock('@newcoze-arch/bot-space-api', () => ({
   SpaceApi: {
     CreateChatflowAgent: vi
       .fn()
@@ -136,7 +136,7 @@ vi.mock('@coze-arch/bot-space-api', () => ({
     UpdateDraftBotDisplayInfo: vi.fn().mockResolvedValueOnce({ code: 0 }),
   },
 }));
-vi.mock('@coze-arch/bot-api', () => ({
+vi.mock('@newcoze-arch/bot-api', () => ({
   DeveloperApi: {
     UpdateDraftBotDisplayInfo: vi
       .fn()
@@ -253,6 +253,6 @@ vi.mock('@coze-arch/bot-api', () => ({
   },
 }));
 
-vi.mock('@coze-studio/bot-utils', () => ({
+vi.mock('@newcoze/bot-utils', () => ({
   withSlardarIdButton: vi.fn(),
 }));

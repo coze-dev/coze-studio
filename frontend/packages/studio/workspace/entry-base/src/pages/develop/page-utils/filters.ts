@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { exhaustiveCheckForRecord } from '@coze-common/chat-area-utils';
-import { SearchScope } from '@coze-arch/idl/intelligence_api';
+import { exhaustiveCheckForRecord } from '@newcoze-common/chat-area-utils';
+import { SearchScope } from '@newcoze-arch/idl/intelligence_api';
 
 import { DevelopCustomTypeStatus, type FilterParamsType } from '../type';
 import { FILTER_PARAMS_DEFAULT } from '../develop-filter-options';

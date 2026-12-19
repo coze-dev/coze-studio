@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import Tea from '@coze-studio/tea-adapter';
+import Tea from '@newcoze/tea-adapter';
 
 export {
   EVENT_NAMES,
@@ -29,7 +29,7 @@ export {
   FlowStoreType,
   FlowResourceFrom,
   FlowDuplicateType,
-} from '@coze-studio/tea-interface/events';
+} from '@newcoze/tea-interface/events';
 
 export type {
   ExploreBotCardCommonParams,
@@ -45,6 +45,6 @@ export type {
   ProductEventEntityType,
   ProductShowFrontParams,
   DocClickCommonParams,
-} from '@coze-studio/tea-interface/events';
+} from '@newcoze/tea-interface/events';
 
 export default Tea;

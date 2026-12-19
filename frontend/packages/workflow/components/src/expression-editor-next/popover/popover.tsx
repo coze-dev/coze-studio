@@ -30,9 +30,9 @@ import {
   SelectionSide,
 } from '@coze-editor/editor/react';
 import { type EditorAPI as ExpressionEditorAPI } from '@coze-editor/editor/preset-expression';
-import { type TreeNodeData } from '@coze-arch/bot-semi/Tree';
-import { type PopoverProps } from '@coze-arch/bot-semi/Popover';
-import { Popover as SemiPopover, Tree } from '@coze-arch/bot-semi';
+import { type TreeNodeData } from '@newcoze-arch/bot-semi/Tree';
+import { type PopoverProps } from '@newcoze-arch/bot-semi/Popover';
+import { Popover as SemiPopover, Tree } from '@newcoze-arch/bot-semi';
 
 import { type ExpressionEditorTreeNode } from '@/expression-editor';
 
@@ -61,7 +61,7 @@ interface Props {
   onVisibilityChange?: (visible: boolean) => void;
 }
 
-// eslint-disable-next-line @coze-arch/max-line-per-function
+// eslint-disable-next-line @newcoze-arch/max-line-per-function
 function Popover({
   getPopupContainer,
   variableTree: vTree,

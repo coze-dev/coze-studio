@@ -20,16 +20,16 @@ import { nanoid } from 'nanoid';
 import {
   useDataNavigate,
   useKnowledgeParams,
-} from '@coze-data/knowledge-stores';
+} from '@newcoze-data/knowledge-stores';
 import {
   FooterBtnStatus,
   type ContentProps,
-} from '@coze-data/knowledge-resource-processor-core';
-import { KnowledgeE2e } from '@coze-data/e2e';
-import { I18n } from '@coze-arch/i18n';
-import { Tooltip } from '@coze-arch/bot-semi';
-import { type DocTableColumn } from '@coze-arch/bot-api/memory';
-import { DocumentSource, FormatType } from '@coze-arch/bot-api/knowledge';
+} from '@newcoze-data/knowledge-resource-processor-core';
+import { KnowledgeE2e } from '@newcoze-data/e2e';
+import { I18n } from '@newcoze-arch/i18n';
+import { Tooltip } from '@newcoze-arch/bot-semi';
+import { type DocTableColumn } from '@newcoze-arch/bot-api/memory';
+import { DocumentSource, FormatType } from '@newcoze-arch/bot-api/knowledge';
 import { IconCozPlus } from '@coze-arch/coze-design/icons';
 import { Button } from '@coze-arch/coze-design';
 

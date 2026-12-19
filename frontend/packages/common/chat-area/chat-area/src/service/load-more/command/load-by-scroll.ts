@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-import { LoadDirection } from '@coze-common/chat-core';
-import { safeAsyncThrow } from '@coze-common/chat-area-utils';
-import { reporter } from '@coze-arch/logger';
+import { LoadDirection } from '@newcoze-common/chat-core';
+import { safeAsyncThrow } from '@newcoze-common/chat-area-utils';
+import { reporter } from '@newcoze-arch/logger';
 
 import { LoadCommand } from '../load-command';
 import { type LoadAction } from '../../../store/message-index';

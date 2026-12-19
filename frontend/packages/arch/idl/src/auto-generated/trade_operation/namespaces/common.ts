@@ -187,7 +187,7 @@ export enum ChargeScene {
   Credit = 2,
 }
 
-export enum CozeAccountType {
+export enum NewcozeAccountType {
   /** 未知 */
   Unknown = 0,
   /** 组织账号 */
@@ -205,7 +205,7 @@ export enum CreditChangeType {
   EvaluateConsume = 5,
   /** 应用 */
   ProjectConsume = 6,
-  /** 扣子罗盘 */
+  /** 纽扣罗盘 */
   FornaxConsume = 7,
   /** 智能语音 */
   IntelligentVoiceConsume = 8,

@@ -21,8 +21,8 @@ import { useMemoizedFn } from 'ahooks';
 import { useService } from '@flowgram-adapter/free-layout-editor';
 import { WorkflowDocument } from '@flowgram-adapter/free-layout-editor';
 import { DisposableCollection } from '@flowgram-adapter/common';
-import { GlobalVariableService } from '@coze-workflow/variable';
-import { useValidationService } from '@coze-workflow/base/services';
+import { GlobalVariableService } from '@newcoze-workflow/variable';
+import { useValidationService } from '@newcoze-workflow/base/services';
 
 import { useLineService, useGlobalState } from '@/hooks';
 

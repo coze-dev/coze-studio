@@ -15,9 +15,9 @@
  */
 
 import { useMemoizedFn } from 'ahooks';
-import { type ProductEntityType } from '@coze-arch/bot-api/product_api';
-import { ProductApi } from '@coze-arch/bot-api';
-import { cozeMitt } from '@coze-common/coze-mitt';
+import { type ProductEntityType } from '@newcoze-arch/bot-api/product_api';
+import { ProductApi } from '@newcoze-arch/bot-api';
+import { newcozeMitt } from '@newcoze-common/newcoze-mitt';
 
 import { type FavoriteCommParams } from '../type';
 export const useFavoriteStatusRequest = ({
@@ -43,7 +43,7 @@ export const useFavoriteStatusRequest = ({
           topic_id: topicId,
         });
         onChange?.(isCurFavorite ? -1 : 1);
-        cozeMitt.emit('refreshFavList', {
+        newcozeMitt.emit('refreshFavList', {
           id: entityId,
           numDelta: action === 'add' ? 1 : -1,
           emitPosition: 'favorite-icon-btn',

@@ -14,10 +14,10 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { useRef } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozPlus } from '@coze-arch/coze-design/icons';
 import {
   Button,
@@ -29,9 +29,9 @@ import {
   Modal,
   Space,
 } from '@coze-arch/coze-design';
-import { FileBizType, IconType } from '@coze-arch/bot-api/developer_api';
-import { useIsCurrentPersonalEnterprise } from '@coze-foundation/enterprise-store-adapter';
-import { PictureUpload } from '@coze-common/biz-components/picture-upload';
+import { FileBizType, IconType } from '@newcoze-arch/bot-api/developer_api';
+import { useIsCurrentPersonalEnterprise } from '@newcoze-foundation/enterprise-store-adapter';
+import { PictureUpload } from '@newcoze-common/biz-components/picture-upload';
 import { NavLink } from 'react-router-dom';
 
 import { useCustomPlatformSettingModalController } from '@/hook/publish-platform-setting/use-custom-platform-setting-modal-controller';
@@ -89,7 +89,7 @@ const CustomPlatformSettingModal = ({
         to={'/open/oauth/apps'}
         target="_blank"
       >
-        {I18n.t('coze_custom_publish_platform_21')}
+        {I18n.t('newcoze_custom_publish_platform_21')}
       </NavLink>
     </Space>
   );
@@ -99,12 +99,12 @@ const CustomPlatformSettingModal = ({
       <Modal
         visible
         width={480}
-        title={I18n.t('coze_custom_publish_platform_55')}
+        title={I18n.t('newcoze_custom_publish_platform_55')}
         footer={null}
         onCancel={onCancel}
       >
         <p className="px-[8px] py-[6px] text-[12px] not-italic text-[var(--coz-fg-secondary)]">
-          {I18n.t('coze_custom_publish_platform_57')}
+          {I18n.t('newcoze_custom_publish_platform_57')}
         </p>
         <Space spacing={8}>
           <Input
@@ -116,7 +116,7 @@ const CustomPlatformSettingModal = ({
             color="highlight"
             onClick={() => doCopy(actionTarget.payload?.token as string)}
           >
-            {I18n.t('coze_custom_publish_platform_58')}
+            {I18n.t('newcoze_custom_publish_platform_58')}
           </Button>
         </Space>
       </Modal>
@@ -128,14 +128,14 @@ const CustomPlatformSettingModal = ({
       <Modal
         visible
         width={320}
-        title={I18n.t('coze_custom_publish_platform_39')}
-        okText={I18n.t('coze_custom_publish_platform_38')}
+        title={I18n.t('newcoze_custom_publish_platform_39')}
+        okText={I18n.t('newcoze_custom_publish_platform_38')}
         okButtonColor="red"
-        cancelText={I18n.t('coze_custom_publish_platform_27')}
+        cancelText={I18n.t('newcoze_custom_publish_platform_27')}
         onOk={doSubmit}
         onCancel={onCancel}
       >
-        {I18n.t('coze_custom_publish_platform_56')}
+        {I18n.t('newcoze_custom_publish_platform_56')}
       </Modal>
     );
   }
@@ -145,11 +145,11 @@ const CustomPlatformSettingModal = ({
       width={480}
       title={
         actionTarget.action === 'create'
-          ? I18n.t('coze_custom_publish_platform_3')
-          : I18n.t('coze_custom_publish_platform_37')
+          ? I18n.t('newcoze_custom_publish_platform_3')
+          : I18n.t('newcoze_custom_publish_platform_37')
       }
-      okText={I18n.t('coze_custom_publish_platform_28')}
-      cancelText={I18n.t('coze_custom_publish_platform_27')}
+      okText={I18n.t('newcoze_custom_publish_platform_28')}
+      cancelText={I18n.t('newcoze_custom_publish_platform_27')}
       visible
       onCancel={onCancel}
       onOk={doSubmit}
@@ -171,7 +171,7 @@ const CustomPlatformSettingModal = ({
           rules={[
             {
               required: !0,
-              message: I18n.t('coze_custom_publish_platform_29'),
+              message: I18n.t('newcoze_custom_publish_platform_29'),
             },
             {
               max: 20,
@@ -181,18 +181,18 @@ const CustomPlatformSettingModal = ({
             },
             {
               pattern: /^[A-Za-z0-9\u4e00-\u9fa5_]+$/g,
-              message: I18n.t('coze_custom_publish_platform_64'),
+              message: I18n.t('newcoze_custom_publish_platform_64'),
             },
           ]}
           field="connector_title"
-          label={I18n.t('coze_custom_publish_platform_16')}
-          placeholder={I18n.t('coze_custom_publish_platform_16')}
+          label={I18n.t('newcoze_custom_publish_platform_16')}
+          placeholder={I18n.t('newcoze_custom_publish_platform_16')}
         />
         <FormTextArea
           rules={[
             {
               required: !0,
-              message: I18n.t('coze_custom_publish_platform_30'),
+              message: I18n.t('newcoze_custom_publish_platform_30'),
             },
             {
               max: 100,
@@ -202,8 +202,8 @@ const CustomPlatformSettingModal = ({
             },
           ]}
           field="connector_desc"
-          label={I18n.t('coze_custom_publish_platform_17')}
-          placeholder={I18n.t('coze_custom_publish_platform_18')}
+          label={I18n.t('newcoze_custom_publish_platform_17')}
+          placeholder={I18n.t('newcoze_custom_publish_platform_18')}
           required
           maxCount={100}
           rows={3}
@@ -212,16 +212,16 @@ const CustomPlatformSettingModal = ({
           rules={[
             {
               required: !0,
-              message: I18n.t('coze_custom_publish_platform_31'),
+              message: I18n.t('newcoze_custom_publish_platform_31'),
             },
           ]}
           placeholder={
             <span className="text-[var(--coz-fg-dim)]">
-              {I18n.t('coze_custom_publish_platform_20')}
+              {I18n.t('newcoze_custom_publish_platform_20')}
             </span>
           }
           field="oauth_app_id"
-          label={I18n.t('coze_custom_publish_platform_19')}
+          label={I18n.t('newcoze_custom_publish_platform_19')}
           className="w-full"
           innerBottomSlot={innerBottomSlot}
           optionList={oauthOptionsList}
@@ -229,14 +229,14 @@ const CustomPlatformSettingModal = ({
           loading={isLoadingOauthDatasource}
         />
         <FormInput
-          placeholder={I18n.t('coze_custom_publish_platform_24')}
+          placeholder={I18n.t('newcoze_custom_publish_platform_24')}
           field="callback_url"
-          label={I18n.t('coze_custom_publish_platform_23')}
+          label={I18n.t('newcoze_custom_publish_platform_23')}
           className="w-full"
           rules={[
             {
               pattern: /^https?:\/\//g,
-              message: I18n.t('coze_custom_publish_platform_32'),
+              message: I18n.t('newcoze_custom_publish_platform_32'),
             },
           ]}
         />
@@ -245,7 +245,7 @@ const CustomPlatformSettingModal = ({
             rules={[
               {
                 required: !0,
-                message: I18n.t('coze_custom_publish_platform_34'),
+                message: I18n.t('newcoze_custom_publish_platform_34'),
               },
             ]}
             maxTagCount={2}
@@ -253,11 +253,11 @@ const CustomPlatformSettingModal = ({
             ellipsisTrigger
             optionList={spaceOptionList}
             field="space_id_list"
-            label={I18n.t('coze_custom_publish_platform_63')}
+            label={I18n.t('newcoze_custom_publish_platform_63')}
             className="w-full"
             placeholder={
               <span className="text-[var(--coz-fg-dim)]">
-                {I18n.t('coze_custom_publish_platform_26')}
+                {I18n.t('newcoze_custom_publish_platform_26')}
               </span>
             }
             showRestTagsPopover

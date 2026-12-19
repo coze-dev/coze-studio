@@ -21,10 +21,10 @@ import {
   AbilityScope,
   TOOL_KEY_TO_API_STATUS_KEY_MAP,
   type ToolKey,
-} from '@coze-agent-ide/tool-config';
-import { usePageRuntimeStore } from '@coze-studio/bot-detail-store/page-runtime';
-import { ErrorBoundary } from '@coze-arch/logger';
-import { TabStatus } from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-agent-ide/tool-config';
+import { usePageRuntimeStore } from '@newcoze/bot-detail-store/page-runtime';
+import { ErrorBoundary } from '@newcoze-arch/logger';
+import { TabStatus } from '@newcoze-arch/bot-api/developer_api';
 
 import { ToolContainerFallback } from '../fallbacks';
 import { useGetToolConfig } from '../../hooks/builtin/use-get-tool-config';

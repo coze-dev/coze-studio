@@ -17,8 +17,8 @@
 import {
   ContentType,
   type TextAndFileMixMessageProps,
-} from '@coze-common/chat-core';
-import { type SendTextMessagePayload } from '@coze-common/chat-uikit-shared';
+} from '@newcoze-common/chat-core';
+import { type SendTextMessagePayload } from '@newcoze-common/chat-uikit-shared';
 
 import {
   createNormalizedFilePayload,

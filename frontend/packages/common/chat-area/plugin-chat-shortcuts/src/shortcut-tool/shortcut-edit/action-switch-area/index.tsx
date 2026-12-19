@@ -24,11 +24,11 @@ import React, {
   useState,
 } from 'react';
 
-import { type Form } from '@coze-arch/bot-semi';
+import { type Form } from '@newcoze-arch/bot-semi';
 import {
   type shortcut_command,
   ToolType,
-} from '@coze-arch/bot-api/playground_api';
+} from '@newcoze-arch/bot-api/playground_api';
 
 import VarQueryTextareaWrapperWithField from '../var-query-textarea/field';
 import { ComponentsTable } from '../components-table';
@@ -140,7 +140,7 @@ export const ActionSwitchArea = forwardRef<
 
     try {
       await componentsRef.current?.formApi?.validate();
-      // eslint-disable-next-line @coze-arch/use-error-in-catch -- form validate
+      // eslint-disable-next-line @newcoze-arch/use-error-in-catch -- form validate
     } catch (err) {
       return false;
     }

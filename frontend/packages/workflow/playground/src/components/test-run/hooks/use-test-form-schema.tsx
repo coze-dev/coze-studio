@@ -20,13 +20,13 @@ import { get } from 'lodash-es';
 import { FlowNodeFormData } from '@flowgram-adapter/free-layout-editor';
 import { useService } from '@flowgram-adapter/free-layout-editor';
 import { type WorkflowNodeEntity } from '@flowgram-adapter/free-layout-editor';
-import { GlobalVariableService } from '@coze-workflow/variable';
-import { type NodeData, WorkflowNodeData } from '@coze-workflow/nodes';
-import { StandardNodeType, WorkflowMode } from '@coze-workflow/base';
-import { logger } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
-import { ComponentType, type infra } from '@coze-arch/bot-api/debugger_api';
-import { debuggerApi } from '@coze-arch/bot-api';
+import { GlobalVariableService } from '@newcoze-workflow/variable';
+import { type NodeData, WorkflowNodeData } from '@newcoze-workflow/nodes';
+import { StandardNodeType, WorkflowMode } from '@newcoze-workflow/base';
+import { logger } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
+import { ComponentType, type infra } from '@newcoze-arch/bot-api/debugger_api';
+import { debuggerApi } from '@newcoze-arch/bot-api';
 import { Typography } from '@coze-arch/coze-design';
 
 import { type TestFormField } from '../types';
@@ -98,9 +98,9 @@ const generateTestsetField = (
                     bizCtx: options.bizCtx,
                     bizComponentSubject: {
                       componentID: startNodeId,
-                      componentType: ComponentType.CozeStartNode,
+                      componentType: ComponentType.NewcozeStartNode,
                       parentComponentID: workflowId,
-                      parentComponentType: ComponentType.CozeWorkflow,
+                      parentComponentType: ComponentType.NewcozeWorkflow,
                     },
                     caseName: value,
                   });

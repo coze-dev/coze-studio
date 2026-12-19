@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-import type { ApiNodeData } from '@coze-workflow/nodes';
-import { StandardNodeType } from '@coze-workflow/base';
-import { PluginProductStatus } from '@coze-arch/idl/developer_api';
+import type { ApiNodeData } from '@newcoze-workflow/nodes';
+import { StandardNodeType } from '@newcoze-workflow/base';
+import { PluginProductStatus } from '@newcoze-arch/idl/developer_api';
 
 import {
   BaseNodeValidator,

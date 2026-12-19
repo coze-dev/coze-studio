@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type NodeResult } from '@coze-workflow/base/api';
+import { type NodeResult } from '@newcoze-workflow/base/api';
 
 function getPromptExecuteValue(
   prompt: string,

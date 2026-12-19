@@ -20,10 +20,10 @@ import classNames from 'classnames';
 import {
   useLatestSectionId,
   useMessageBoxContext,
-} from '@coze-common/chat-area';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-common/chat-area';
+import { I18n } from '@newcoze-arch/i18n';
 import { Button } from '@coze-arch/coze-design';
-import { TriggerEnabled } from '@coze-arch/bot-api/developer_api';
+import { TriggerEnabled } from '@newcoze-arch/bot-api/developer_api';
 
 import { getShowBotTriggerButton } from '../../utils/get-show-bot-trigger-button';
 import { useUpdateHomeTriggerConfig } from '../../hooks/use-update-home-trigger-config';

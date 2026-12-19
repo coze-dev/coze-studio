@@ -14,21 +14,21 @@
  * limitations under the License.
  */
 
-import { SpaceType } from '@coze-arch/bot-api/playground_api';
-import { PlaygroundApi } from '@coze-arch/bot-api';
+import { SpaceType } from '@newcoze-arch/bot-api/playground_api';
+import { PlaygroundApi } from '@newcoze-arch/bot-api';
 
 import { useSpaceStore, defaultState } from '../src/space';
 
-vi.mock('@coze-arch/bot-flags', () => ({
+vi.mock('@newcoze-arch/bot-flags', () => ({
   getFlags: vi.fn(),
 }));
 
-vi.mock('@coze-arch/bot-error', () => ({
+vi.mock('@newcoze-arch/bot-error', () => ({
   CustomError: vi.fn(),
 }));
 
 // FIXME changed to mock on demand
-vi.mock('@coze-arch/bot-api', () => ({
+vi.mock('@newcoze-arch/bot-api', () => ({
   DeveloperApi: {
     GetUserAuthList: vi
       .fn()
@@ -101,7 +101,7 @@ vi.mock('@coze-arch/bot-api', () => ({
   },
 }));
 
-vi.mock('@coze-arch/logger', () => ({
+vi.mock('@newcoze-arch/logger', () => ({
   reporter: {
     errorEvent: vi.fn(),
   },

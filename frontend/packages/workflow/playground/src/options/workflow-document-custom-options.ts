@@ -21,7 +21,7 @@ import {
   type WorkflowLineEntity,
   type WorkflowPortEntity,
 } from '@flowgram-adapter/free-layout-editor';
-import { StandardNodeType } from '@coze-workflow/base/types';
+import { StandardNodeType } from '@newcoze-workflow/base/types';
 
 import {
   WorkflowLinesServiceProvider,

@@ -17,7 +17,7 @@
 import { devtools } from 'zustand/middleware';
 import { create } from 'zustand';
 import { produce } from 'immer';
-import { compareInt64 } from '@coze-common/chat-area-utils';
+import { compareInt64 } from '@newcoze-common/chat-area-utils';
 
 import { type Message } from './types';
 import { type MessagesStore } from './messages';

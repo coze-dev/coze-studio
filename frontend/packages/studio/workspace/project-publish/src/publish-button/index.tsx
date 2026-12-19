@@ -19,14 +19,14 @@
 import { useNavigate } from 'react-router-dom';
 import React, { type ReactNode, useCallback } from 'react';
 
-import { useIsPublishRecordReady } from '@coze-studio/publish-manage-hooks';
+import { useIsPublishRecordReady } from '@newcoze/publish-manage-hooks';
 import {
   useProjectAuth,
   EProjectPermission,
   useProjectRole,
-} from '@coze-common/auth';
-import { IntelligenceType } from '@coze-arch/idl/intelligence_api';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-common/auth';
+import { IntelligenceType } from '@newcoze-arch/idl/intelligence_api';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozAnalytics,
   IconCozArrowDown,
@@ -43,7 +43,7 @@ import {
   Popover,
   Tooltip,
 } from '@coze-arch/coze-design';
-import { useFlags } from '@coze-arch/bot-flags';
+import { useFlags } from '@newcoze-arch/bot-flags';
 
 import { usePublishStatus } from '../hooks/use-publish-status';
 import { useBizConnectorAnchor } from '../hooks/use-biz-connector-anchor';
@@ -53,7 +53,7 @@ const isLocalDevMode = () => {
   return searchParams.has('devBlock');
 };
 
-/* eslint @coze-arch/max-line-per-function: ["error", {"max": 300}] */
+/* eslint @newcoze-arch/max-line-per-function: ["error", {"max": 300}] */
 export const PublishButton = ({
   spaceId,
   projectId,

@@ -1,4 +1,4 @@
-# @coze-studio/mockset-edit-modal-adapter
+# @newcoze/mockset-edit-modal-adapter
 
 > Project template for react component with storybook.
 

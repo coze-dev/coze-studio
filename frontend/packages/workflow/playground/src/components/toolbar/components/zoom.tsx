@@ -17,7 +17,7 @@
 /* eslint-disable @typescript-eslint/no-magic-numbers */
 import { useMemo, useState, type CSSProperties } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozArrowDown } from '@coze-arch/coze-design/icons';
 import { Dropdown, Divider } from '@coze-arch/coze-design';
 import { usePlaygroundTools } from '@flowgram-adapter/free-layout-editor';
@@ -31,7 +31,7 @@ export const Zoom = () => {
     const zoomValue = tools.zoom * 100;
     return zoomValue.toFixed(0);
   }, [tools.zoom]);
-  // In order to override the style of the cozed design, you cannot use tailwind css.
+  // In order to override the style of the newcozed design, you cannot use tailwind css.
   const zoomOptionStyle: CSSProperties = {
     padding: '8px',
     lineHeight: '16px',

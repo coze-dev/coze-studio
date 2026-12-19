@@ -15,7 +15,7 @@
  */
 
 import EventEmitter from 'eventemitter3';
-import { type AbilityKey } from '@coze-agent-ide/tool-config';
+import { type AbilityKey } from '@newcoze-agent-ide/tool-config';
 
 interface EventWithData<T extends EventEmitter.ValidEventTypes> {
   event: EventEmitter.EventNames<T>;

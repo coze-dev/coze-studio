@@ -15,7 +15,7 @@
  */
 
 import { describe, it, expect, vi } from 'vitest';
-import { PromptType } from '@coze-arch/bot-api/developer_api';
+import { PromptType } from '@newcoze-arch/bot-api/developer_api';
 
 import { getReplacedBotPrompt } from '../../src/utils/save';
 import { usePersonaStore } from '../../src/store/persona';

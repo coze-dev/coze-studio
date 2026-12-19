@@ -15,9 +15,9 @@
  */
 
 import { expect, describe, test, vi } from 'vitest';
-import { Layout } from '@coze-studio/open-chat/types';
+import { Layout } from '@newcoze/open-chat/types';
 
-import { type CozeChatOptions } from '@/types/client';
+import { type NewcozeChatOptions } from '@/types/client';
 
 import { AuthClient } from '../auth';
 import type * as ClientModule from '..';
@@ -47,7 +47,7 @@ const config = {
   },
 };
 
-const config2: CozeChatOptions = {
+const config2: NewcozeChatOptions = {
   config: {
     bot_id: testBotId,
   },
@@ -61,7 +61,7 @@ const config2: CozeChatOptions = {
     title: '历史学教授',
   },
 };
-const config3: CozeChatOptions = {
+const config3: NewcozeChatOptions = {
   config: {
     bot_id: testBotId,
   },
@@ -74,7 +74,7 @@ const config3: CozeChatOptions = {
   },
 };
 
-const config4: CozeChatOptions = {
+const config4: NewcozeChatOptions = {
   config: {
     bot_id: testBotId,
   },

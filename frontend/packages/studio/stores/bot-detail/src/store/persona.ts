@@ -20,8 +20,8 @@ import { produce } from 'immer';
 import {
   type BotInfoForUpdate,
   type GetDraftBotInfoAgwData,
-} from '@coze-arch/bot-api/playground_api';
-import { type BotPrompt, PromptType } from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-api/playground_api';
+import { type BotPrompt, PromptType } from '@newcoze-arch/bot-api/developer_api';
 
 import {
   type SetterAction,

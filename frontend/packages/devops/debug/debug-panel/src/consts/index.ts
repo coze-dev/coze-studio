@@ -37,4 +37,4 @@ export const QUERY_FILTER_DEBOUNCE_TIME = 300;
 /**
  * Debug station location information localStorage key
  */
-export const DEBUG_PANEL_LAYOUT_KEY = 'coze_debug_panel_layout_config';
+export const DEBUG_PANEL_LAYOUT_KEY = 'newcoze_debug_panel_layout_config';

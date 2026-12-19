@@ -19,14 +19,14 @@ import { useEffect, useRef } from 'react';
 import { useShallow } from 'zustand/react/shallow';
 import { defer } from 'lodash-es';
 import classNames from 'classnames';
-import { type GrabPosition, type SelectionData } from '@coze-common/text-grab';
-import { useGrab } from '@coze-common/text-grab';
-import { NO_MESSAGE_ID_MARK } from '@coze-common/chat-uikit';
+import { type GrabPosition, type SelectionData } from '@newcoze-common/text-grab';
+import { useGrab } from '@newcoze-common/text-grab';
+import { NO_MESSAGE_ID_MARK } from '@newcoze-common/chat-uikit';
 import {
   PluginName,
   useWriteablePlugin,
   type MessageListFloatSlot,
-} from '@coze-common/chat-area';
+} from '@newcoze-common/chat-area';
 
 import { QuoteButton } from '../quote-button';
 import { MenuList, type MenuListRef } from '../menu-list';

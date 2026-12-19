@@ -26,7 +26,7 @@ export const PUBLIC_SPACE_ID = '999999';
 /** BOT_USER_INPUT variable name */
 export const BOT_USER_INPUT = 'BOT_USER_INPUT';
 
-/** USER_INPUT parameters, the new version BOT_USER_INPUT parameters, the same function as BOT_USER_INPUT, Coze2.0 Chatflow requirements are introduced */
+/** USER_INPUT parameters, the new version BOT_USER_INPUT parameters, the same function as BOT_USER_INPUT, Newcoze2.0 Chatflow requirements are introduced */
 export const USER_INPUT = 'USER_INPUT';
 
 /** CONVERSATION_NAME variable name, start node session name imported parameter */

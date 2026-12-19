@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type IFormSchema } from '@coze-workflow/test-run-next';
+import { type IFormSchema } from '@newcoze-workflow/test-run-next';
 
 export const visitNodeLeaf = (
   properties: IFormSchema['properties'],

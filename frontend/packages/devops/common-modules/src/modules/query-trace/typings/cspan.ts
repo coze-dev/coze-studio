@@ -56,7 +56,7 @@ import {
   type AttrBWCallFlow,
   type AttrBWConnector,
   type AttrHook,
-} from '@coze-arch/bot-api/ob_query_api';
+} from '@newcoze-arch/bot-api/ob_query_api';
 
 type CSpanCommonProp = Pick<
   Span,

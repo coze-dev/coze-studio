@@ -17,10 +17,10 @@
 import { useNavigate } from 'react-router-dom';
 import React, { useMemo, useState } from 'react';
 
-import { useDataCallbacks } from '@coze-data/knowledge-stores';
-import { type DatabaseTabs } from '@coze-data/database-v2-base/types';
-import { I18n } from '@coze-arch/i18n';
-import { MemoryApi } from '@coze-arch/bot-api';
+import { useDataCallbacks } from '@newcoze-data/knowledge-stores';
+import { type DatabaseTabs } from '@newcoze-data/database-v2-base/types';
+import { I18n } from '@newcoze-arch/i18n';
+import { MemoryApi } from '@newcoze-arch/bot-api';
 import { Toast } from '@coze-arch/coze-design';
 
 import { DatabaseDetail } from '../../components/database-detail';

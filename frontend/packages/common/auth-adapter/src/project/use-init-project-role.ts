@@ -17,7 +17,7 @@
 import { useEffect } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
-import { useProjectAuthStore, ProjectRoleType } from '@coze-common/auth';
+import { useProjectAuthStore, ProjectRoleType } from '@newcoze-common/auth';
 
 export function useInitProjectRole(spaceId: string, projectId: string) {
   const { setIsReady, setRoles, isReady } = useProjectAuthStore(

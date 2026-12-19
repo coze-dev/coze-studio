@@ -16,12 +16,12 @@
 
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { renderHook } from '@testing-library/react-hooks';
-import { ProjectRoleType, useProjectAuthStore } from '@coze-common/auth';
+import { ProjectRoleType, useProjectAuthStore } from '@newcoze-common/auth';
 
 import { useInitProjectRole } from '../../src/project/use-init-project-role';
 
 // Mock the auth store
-vi.mock('@coze-common/auth', () => ({
+vi.mock('@newcoze-common/auth', () => ({
   useProjectAuthStore: vi.fn(),
   ProjectRoleType: {
     Owner: 'owner',

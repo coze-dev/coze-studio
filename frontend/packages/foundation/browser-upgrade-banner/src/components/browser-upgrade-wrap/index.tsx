@@ -23,8 +23,8 @@ import {
 } from 'react';
 
 import classNames from 'classnames';
-import { reporter } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
+import { reporter } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozCross } from '@coze-arch/coze-design/icons';
 
 import { testLowVersionBrowse } from '../../utils';

@@ -17,11 +17,11 @@
 import { useState, useMemo, useEffect } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
-import { useKnowledgeStore } from '@coze-data/knowledge-stores';
-import { type ILevelSegment } from '@coze-data/knowledge-stores';
-import { useTosContent } from '@coze-data/knowledge-common-hooks';
-import { withTitle } from '@coze-data/knowledge-common-components/text-knowledge-editor/scenes/level';
-import { ChunkType, type DocumentInfo } from '@coze-arch/bot-api/knowledge';
+import { useKnowledgeStore } from '@newcoze-data/knowledge-stores';
+import { type ILevelSegment } from '@newcoze-data/knowledge-stores';
+import { useTosContent } from '@newcoze-data/knowledge-common-hooks';
+import { withTitle } from '@newcoze-data/knowledge-common-components/text-knowledge-editor/scenes/level';
+import { ChunkType, type DocumentInfo } from '@newcoze-arch/bot-api/knowledge';
 
 import { createLevelDocumentChunkByLevelSegment } from '../../utils/document-utils';
 

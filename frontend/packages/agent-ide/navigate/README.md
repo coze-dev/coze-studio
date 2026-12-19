@@ -1,4 +1,4 @@
-# @coze-agent-ide/navigate
+# @newcoze-agent-ide/navigate
 
 > Project template for react component with storybook.
 

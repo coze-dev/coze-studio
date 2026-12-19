@@ -21,13 +21,14 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/coze-dev/coze-studio/backend/infra/imagex"
-	"github.com/coze-dev/coze-studio/backend/infra/storage"
-	"github.com/coze-dev/coze-studio/backend/infra/storage/impl/minio"
-	"github.com/coze-dev/coze-studio/backend/infra/storage/impl/s3"
-	"github.com/coze-dev/coze-studio/backend/infra/storage/impl/tos"
-	"github.com/coze-dev/coze-studio/backend/pkg/envkey"
-	"github.com/coze-dev/coze-studio/backend/types/consts"
+	"github.com/newcoze/newcoze/backend/infra/imagex"
+	"github.com/newcoze/newcoze/backend/infra/storage"
+	"github.com/newcoze/newcoze/backend/infra/storage/impl/localfs"
+	"github.com/newcoze/newcoze/backend/infra/storage/impl/minio"
+	"github.com/newcoze/newcoze/backend/infra/storage/impl/s3"
+	"github.com/newcoze/newcoze/backend/infra/storage/impl/tos"
+	"github.com/newcoze/newcoze/backend/pkg/envkey"
+	"github.com/newcoze/newcoze/backend/types/consts"
 )
 
 type Storage = storage.Storage
@@ -53,7 +54,9 @@ func New(ctx context.Context) (Storage, error) {
 			os.Getenv(consts.TOSEndpoint),
 			os.Getenv(consts.TOSRegion),
 		)
-	case "s3":
+	case "s3", "oss":
+		// "oss" is an alias for an S3-compatible OSS endpoint (e.g. Alibaba
+		// Cloud OSS S3-compatible API, MinIO, or AWS S3).
 		return s3.New(
 			ctx,
 			os.Getenv(consts.S3AccessKey),
@@ -61,6 +64,16 @@ func New(ctx context.Context) (Storage, error) {
 			os.Getenv(consts.StorageBucket),
 			os.Getenv(consts.S3Endpoint),
 			os.Getenv(consts.S3Region),
+		)
+	case "localfs":
+		// High-availability local/NFS shared filesystem fallback. All
+		// instances must mount the same shared directory and share
+		// LOCALFS_URL_SECRET so signed URLs validate on any instance.
+		return localfs.New(
+			ctx,
+			os.Getenv("LOCALFS_ROOT"),
+			os.Getenv("LOCALFS_URL_SECRET"),
+			os.Getenv("LOCALFS_URL_BASE"),
 		)
 	}
 
@@ -88,7 +101,7 @@ func NewImagex(ctx context.Context) (imagex.ImageX, error) {
 			os.Getenv(consts.TOSEndpoint),
 			os.Getenv(consts.TOSRegion),
 		)
-	case "s3":
+	case "s3", "oss":
 		return s3.NewStorageImagex(
 			ctx,
 			os.Getenv(consts.S3AccessKey),
@@ -97,6 +110,8 @@ func NewImagex(ctx context.Context) (imagex.ImageX, error) {
 			os.Getenv(consts.S3Endpoint),
 			os.Getenv(consts.S3Region),
 		)
+	case "localfs":
+		return localfs.NewStorageImagex(ctx)
 	}
 	return nil, fmt.Errorf("unknown storage type: %s", storageType)
 }

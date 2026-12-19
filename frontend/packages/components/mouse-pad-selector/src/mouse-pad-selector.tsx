@@ -17,13 +17,13 @@
 import React, { type CSSProperties, useState } from 'react';
 
 import cls from 'classnames';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozArrowDown,
   IconCozMouse,
   IconCozTablet,
 } from '@coze-arch/coze-design/icons';
-import { Popover, Typography } from '@coze-arch/bot-semi';
+import { Popover, Typography } from '@newcoze-arch/bot-semi';
 
 import { PadIcon } from './icons/pad';
 import { MouseIcon } from './icons/mouse';

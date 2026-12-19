@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 /* eslint-disable complexity */
 import { useNavigate } from 'react-router-dom';
 import { useMemo } from 'react';
@@ -23,14 +23,14 @@ import classNames from 'classnames';
 import {
   useKnowledgeParams,
   useKnowledgeStore,
-} from '@coze-data/knowledge-stores';
-import { UnitType } from '@coze-data/knowledge-resource-processor-core';
-import { useEditKnowledgeModal } from '@coze-data/knowledge-modal-adapter';
-import { KnowledgeE2e } from '@coze-data/e2e';
-import { I18n } from '@coze-arch/i18n';
-import { useFlags } from '@coze-arch/bot-flags';
-import { FormatType, type Dataset } from '@coze-arch/bot-api/knowledge';
-import { KnowledgeApi } from '@coze-arch/bot-api';
+} from '@newcoze-data/knowledge-stores';
+import { UnitType } from '@newcoze-data/knowledge-resource-processor-core';
+import { useEditKnowledgeModal } from '@newcoze-data/knowledge-modal-adapter';
+import { KnowledgeE2e } from '@newcoze-data/e2e';
+import { I18n } from '@newcoze-arch/i18n';
+import { useFlags } from '@newcoze-arch/bot-flags';
+import { FormatType, type Dataset } from '@newcoze-arch/bot-api/knowledge';
+import { KnowledgeApi } from '@newcoze-arch/bot-api';
 import {
   IconCozArrowLeft,
   IconCozEdit,

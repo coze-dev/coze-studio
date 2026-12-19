@@ -30,11 +30,12 @@ import (
 	"github.com/aws/aws-sdk-go-v2/service/s3"
 	"github.com/aws/aws-sdk-go-v2/service/s3/types"
 
-	"github.com/coze-dev/coze-studio/backend/infra/storage"
-	"github.com/coze-dev/coze-studio/backend/infra/storage/impl/internal/fileutil"
-	"github.com/coze-dev/coze-studio/backend/pkg/goutil"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
-	"github.com/coze-dev/coze-studio/backend/pkg/taskgroup"
+	"github.com/newcoze/newcoze/backend/infra/storage"
+	"github.com/newcoze/newcoze/backend/infra/storage/impl/internal/fileutil"
+	"github.com/newcoze/newcoze/backend/pkg/envkey"
+	"github.com/newcoze/newcoze/backend/pkg/goutil"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/pkg/taskgroup"
 )
 
 type s3Client struct {
@@ -61,18 +62,25 @@ func getS3Client(ctx context.Context, ak, sk, bucketName, endpoint, region strin
 			Source:            aws.EndpointSourceCustom,
 		}, nil
 	})
+	signingRegion := region
+	if signingRegion == "" {
+		signingRegion = "auto"
+	}
 	cfg, err := config.LoadDefaultConfig(
 		ctx,
 		config.WithCredentialsProvider(creds),
 		config.WithEndpointResolverWithOptions(customResolver),
-		config.WithRegion("auto"),
+		config.WithRegion(signingRegion),
 	)
 	if err != nil {
 		return nil, fmt.Errorf("init config failed, bucketName: %s, endpoint: %s, region: %s, err: %v", bucketName, endpoint, region, err)
 	}
 
+	// S3_FORCE_PATH_STYLE enables path-style addressing (required by some
+	// S3/OSS-compatible endpoints such as MinIO or Alibaba Cloud OSS).
+	usePathStyle := envkey.GetBoolD("S3_FORCE_PATH_STYLE", false)
 	c := s3.NewFromConfig(cfg, func(o *s3.Options) {
-		o.UsePathStyle = false // virtual-host mode
+		o.UsePathStyle = usePathStyle
 		o.RequestChecksumCalculation = aws.RequestChecksumCalculationWhenRequired
 	})
 
@@ -81,11 +89,15 @@ func getS3Client(ctx context.Context, ak, sk, bucketName, endpoint, region strin
 		bucketName: bucketName,
 	}
 
-	err = t.CheckAndCreateBucket(ctx)
-	if err != nil {
-		return nil, err
+	// In production the bucket usually already exists and the credentials may
+	// not be allowed to create buckets; S3_SKIP_BUCKET_CHECK=true skips the
+	// HeadBucket/CreateBucket probe.
+	if !envkey.GetBoolD("S3_SKIP_BUCKET_CHECK", false) {
+		err = t.CheckAndCreateBucket(ctx)
+		if err != nil {
+			return nil, err
+		}
 	}
-
 	return t, nil
 }
 

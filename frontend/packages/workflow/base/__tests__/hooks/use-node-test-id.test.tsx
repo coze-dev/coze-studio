@@ -25,7 +25,7 @@ vi.mock('@flowgram-adapter/free-layout-editor', () => ({
   useCurrentEntity: () => mockUseCurrentEntity(),
 }));
 
-// Mock @coze-arch/bot-error
+// Mock @newcoze-arch/bot-error
 class MockCustomError extends Error {
   code: string;
   constructor(message: string, code: string) {
@@ -35,7 +35,7 @@ class MockCustomError extends Error {
   }
 }
 
-vi.mock('@coze-arch/bot-error', () => ({
+vi.mock('@newcoze-arch/bot-error', () => ({
   CustomError: vi
     .fn()
     .mockImplementation(

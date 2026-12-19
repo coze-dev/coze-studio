@@ -17,7 +17,7 @@
 import { forwardRef, useEffect, useRef, useState } from 'react';
 
 import { useThrottleFn } from 'ahooks';
-import { type AudioRecordProps, Layout } from '@coze-common/chat-uikit-shared';
+import { type AudioRecordProps, Layout } from '@newcoze-common/chat-uikit-shared';
 
 import { type AudioWaveProps } from './audio-wave/type';
 import { AudioWave } from './audio-wave';

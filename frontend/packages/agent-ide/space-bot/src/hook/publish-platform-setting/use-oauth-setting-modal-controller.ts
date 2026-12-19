@@ -15,11 +15,11 @@
  */
 
 import { useMemoizedFn, useRequest } from 'ahooks';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { reporter } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
-import { type UpdateOauthConfigRequest } from '@coze-arch/bot-api/connector_api';
-import { connectorApi } from '@coze-arch/bot-api';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { reporter } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
+import { type UpdateOauthConfigRequest } from '@newcoze-arch/bot-api/connector_api';
+import { connectorApi } from '@newcoze-arch/bot-api';
 
 import { type IActionTarget } from './use-custom-platform-controller';
 
@@ -54,11 +54,11 @@ const useOauthSettingModalController = (
 
   const oauthModalDesc = oauthFormConfig?.schema_area?.description
     ? oauthFormConfig?.schema_area?.description
-    : I18n.t('coze_custom_publish_platform_43');
+    : I18n.t('newcoze_custom_publish_platform_43');
 
   const oauthModalTitle = oauthFormConfig?.schema_area?.title_text
     ? oauthFormConfig?.schema_area?.title_text
-    : I18n.t('coze_custom_publish_platform_42');
+    : I18n.t('newcoze_custom_publish_platform_42');
 
   const { runAsync, loading: isUpdateOauthConfigLoading } = useRequest(
     async (values: UpdateOauthConfigRequest) => {

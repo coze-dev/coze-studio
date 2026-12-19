@@ -19,12 +19,12 @@ import {
   type ContentType,
   type VerboseMsgType,
   type MessageSource,
-} from '@coze-common/chat-core';
+} from '@newcoze-common/chat-core';
 import {
   type AgentType,
   type UserLabel,
-} from '@coze-arch/bot-api/developer_api';
-import { type MentionList } from '@coze-common/chat-uikit-shared';
+} from '@newcoze-arch/bot-api/developer_api';
+import { type MentionList } from '@newcoze-common/chat-uikit-shared';
 
 /*  eslint-disable @typescript-eslint/naming-convention -- internal properties don't need to start with _ what to start with? */
 interface ExtraMessageFields {

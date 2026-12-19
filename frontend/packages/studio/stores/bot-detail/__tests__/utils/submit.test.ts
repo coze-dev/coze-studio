@@ -15,19 +15,19 @@
  */
 
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
-import { I18n } from '@coze-arch/i18n';
-import { UIToast } from '@coze-arch/bot-semi';
+import { I18n } from '@newcoze-arch/i18n';
+import { UIToast } from '@newcoze-arch/bot-semi';
 
 import { hasBraces, verifyBracesAndToast } from '../../src/utils/submit';
 
 // Analog UIToast and I18n
-vi.mock('@coze-arch/bot-semi', () => ({
+vi.mock('@newcoze-arch/bot-semi', () => ({
   UIToast: {
     warning: vi.fn(),
   },
 }));
 
-vi.mock('@coze-arch/i18n', () => ({
+vi.mock('@newcoze-arch/i18n', () => ({
   I18n: {
     t: vi.fn(key => {
       if (key === 'bot_prompt_bracket_error') {

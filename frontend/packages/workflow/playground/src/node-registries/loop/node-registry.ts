@@ -21,12 +21,12 @@ import type {
 import {
   DEFAULT_NODE_META_PATH,
   DEFAULT_OUTPUTS_PATH,
-} from '@coze-workflow/nodes';
+} from '@newcoze-workflow/nodes';
 import {
   StandardNodeType,
   type WorkflowNodeJSON,
   type WorkflowNodeRegistry,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import { type NodeTestMeta } from '@/test-run-kit';
 

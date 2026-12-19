@@ -14,5 +14,5 @@
  * limitations under the License.
  */
 
-export * from '@coze-arch/idl/intelligence_api';
-export { default as default } from '@coze-arch/idl/intelligence_api';
+export * from '@newcoze-arch/idl/intelligence_api';
+export { default as default } from '@newcoze-arch/idl/intelligence_api';

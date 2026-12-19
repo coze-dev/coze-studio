@@ -19,7 +19,7 @@ import {
   type BizCtx,
   ComponentType,
   TrafficScene,
-} from '@coze-arch/bot-api/debugger_api';
+} from '@newcoze-arch/bot-api/debugger_api';
 
 import { type BasicMockSetInfo } from '@/interface';
 import { useInitialGetEnabledMockSet } from '@/hooks/use-get-mockset';
@@ -32,11 +32,11 @@ vi.mock('@/const', () => ({
   },
 }));
 
-vi.mock('@coze-arch/bot-utils', () => ({
+vi.mock('@newcoze-arch/bot-utils', () => ({
   safeJSONParse: JSON.parse,
 }));
 
-vi.mock('@coze-arch/logger', () => ({
+vi.mock('@newcoze-arch/logger', () => ({
   logger: {
     createLoggerWith: vi.fn(),
     error: vi.fn(),
@@ -47,7 +47,7 @@ vi.mock('@coze-arch/logger', () => ({
   },
 }));
 
-vi.mock('@coze-arch/bot-api', () => ({
+vi.mock('@newcoze-arch/bot-api', () => ({
   debuggerApi: {
     MGetMockSetBinding: vi.fn().mockResolvedValue({
       code: 0,
@@ -57,14 +57,14 @@ vi.mock('@coze-arch/bot-api', () => ({
           mockSetID: '1',
           mockSubject: {
             componentID: 'tool1',
-            componentType: ComponentType.CozeTool,
+            componentType: ComponentType.NewcozeTool,
             parentComponentID: 'plugin1',
-            parentComponentType: ComponentType.CozePlugin,
+            parentComponentType: ComponentType.NewcozePlugin,
           },
           bizCtx: {
             bizSpaceID: '1',
             trafficCallerID: '1',
-            trafficScene: TrafficScene.CozeSingleAgentDebug,
+            trafficScene: TrafficScene.NewcozeSingleAgentDebug,
             connectorID: '1',
             connectorUID: '2',
           },
@@ -76,9 +76,9 @@ vi.mock('@coze-arch/bot-api', () => ({
           name: 'test-detail',
           mockSubject: {
             componentID: 'tool1',
-            componentType: ComponentType.CozeTool,
+            componentType: ComponentType.NewcozeTool,
             parentComponentID: 'plugin1',
-            parentComponentType: ComponentType.CozePlugin,
+            parentComponentType: ComponentType.NewcozePlugin,
           },
         },
       },
@@ -96,14 +96,14 @@ describe('mock-set-hooks', () => {
     const TEST_BIZ_CTX1: BizCtx = {
       bizSpaceID: '1',
       trafficCallerID: '1',
-      trafficScene: TrafficScene.CozeSingleAgentDebug,
+      trafficScene: TrafficScene.NewcozeSingleAgentDebug,
     };
 
     const TEST_MOCK_SUBJECT = {
       componentID: 'tool1',
-      componentType: ComponentType.CozeTool,
+      componentType: ComponentType.NewcozeTool,
       parentComponentID: 'plugin1',
-      parentComponentType: ComponentType.CozePlugin,
+      parentComponentType: ComponentType.NewcozePlugin,
     };
 
     const singleAgentToolItem: BasicMockSetInfo = {

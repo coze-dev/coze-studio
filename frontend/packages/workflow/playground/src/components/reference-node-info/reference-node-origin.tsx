@@ -19,7 +19,7 @@
  */
 
 import { type FlowNodeEntity } from '@flowgram-adapter/free-layout-editor';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozStore, IconCozTray } from '@coze-arch/coze-design/icons';
 import { IconButton, Tooltip } from '@coze-arch/coze-design';
 
@@ -32,12 +32,12 @@ interface ReferenceNodeOriginProps {
 export const ReferenceNodeOrigin: React.FC<ReferenceNodeOriginProps> = ({
   node,
 }) => {
-  const { isFromStore, isFromLibrary, isFromCozeCnStore } = useNodeOrigin(node);
+  const { isFromStore, isFromLibrary, isFromNewcozeCnStore } = useNodeOrigin(node);
 
-  if (isFromCozeCnStore) {
+  if (isFromNewcozeCnStore) {
     return (
       <Tooltip
-        content={I18n.t('workflow_node_from_cn_store') || 'From coze.cn store'}
+        content={I18n.t('workflow_node_from_cn_store') || 'From newcoze.com store'}
       >
         <IconButton icon={<IconCozStore />} size="mini" color="secondary" />
       </Tooltip>

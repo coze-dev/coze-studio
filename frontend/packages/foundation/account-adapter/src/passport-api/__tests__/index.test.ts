@@ -15,12 +15,12 @@
  */
 
 import { vi, describe, it, expect, beforeEach } from 'vitest';
-import { passport } from '@coze-studio/api-schema';
+import { passport } from '@newcoze/api-schema';
 import { passportApi } from '../index';
 
 // Simulated passport API
-vi.mock('@coze-studio/api-schema/passport', () => ({}));
-vi.mock('@coze-studio/api-schema', () => ({
+vi.mock('@newcoze/api-schema/passport', () => ({}));
+vi.mock('@newcoze/api-schema', () => ({
   passport: {
     PassportAccountInfoV2: vi.fn(),
     PassportWebLogoutGet: vi.fn(),
@@ -29,7 +29,7 @@ vi.mock('@coze-studio/api-schema', () => ({
     UserUpdateProfile: vi.fn(),
   },
 }));
-vi.mock('@coze-foundation/account-base', () => ({
+vi.mock('@newcoze-foundation/account-base', () => ({
   resetUserStore: vi.fn(),
 }));
 

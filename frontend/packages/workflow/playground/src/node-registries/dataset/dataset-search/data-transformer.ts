@@ -16,7 +16,7 @@
 
 import { nanoid } from 'nanoid';
 import { isNil, set } from 'lodash-es';
-import { BlockInput, ViewVariableType } from '@coze-workflow/base';
+import { BlockInput, ViewVariableType } from '@newcoze-workflow/base';
 
 export function transformOnInit(value) {
   // New drag-in node initialization

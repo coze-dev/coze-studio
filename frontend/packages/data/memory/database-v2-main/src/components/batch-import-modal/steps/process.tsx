@@ -17,17 +17,17 @@
 import { useState, useEffect, useMemo } from 'react';
 
 import { useRequest } from 'ahooks';
-import { type UnitItem } from '@coze-data/knowledge-resource-processor-core';
+import { type UnitItem } from '@newcoze-data/knowledge-resource-processor-core';
 import {
   type ProcessProgressItemProps,
   ProcessStatus,
-} from '@coze-data/knowledge-resource-processor-base/types';
-import { ProcessProgressItem } from '@coze-data/knowledge-resource-processor-base';
-import { I18n, type I18nKeysNoOptionsType } from '@coze-arch/i18n';
-import { formatBytes } from '@coze-arch/bot-utils';
-import { IconUploadXLS } from '@coze-arch/bot-icons';
-import { type TableType, type TableSheet } from '@coze-arch/bot-api/memory';
-import { MemoryApi } from '@coze-arch/bot-api';
+} from '@newcoze-data/knowledge-resource-processor-base/types';
+import { ProcessProgressItem } from '@newcoze-data/knowledge-resource-processor-base';
+import { I18n, type I18nKeysNoOptionsType } from '@newcoze-arch/i18n';
+import { formatBytes } from '@newcoze-arch/bot-utils';
+import { IconUploadXLS } from '@newcoze-arch/bot-icons';
+import { type TableType, type TableSheet } from '@newcoze-arch/bot-api/memory';
+import { MemoryApi } from '@newcoze-arch/bot-api';
 import { Typography } from '@coze-arch/coze-design';
 
 type ProcessProps = Pick<

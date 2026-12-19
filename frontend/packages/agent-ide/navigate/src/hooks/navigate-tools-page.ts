@@ -14,17 +14,17 @@
  * limitations under the License.
  */
 
-import { type WorkFlowModalModeProps } from '@coze-workflow/components';
-import { useBotPageStore } from '@coze-agent-ide/space-bot/store';
-import { useCurrentNodeId } from '@coze-agent-ide/space-bot/hook';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
-import { type DynamicParams } from '@coze-arch/bot-typings/teamspace';
+import { type WorkFlowModalModeProps } from '@newcoze-workflow/components';
+import { useBotPageStore } from '@newcoze-agent-ide/space-bot/store';
+import { useCurrentNodeId } from '@newcoze-agent-ide/space-bot/hook';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
+import { type DynamicParams } from '@newcoze-arch/bot-typings/teamspace';
 import {
   SceneType,
   usePageJumpService,
   type WorkflowModalState,
-} from '@coze-arch/bot-hooks';
-import { BotMode } from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-hooks';
+import { BotMode } from '@newcoze-arch/bot-api/developer_api';
 import { useParams } from 'react-router-dom';
 
 export function useNavigateWorkflowEditPage(

@@ -1,6 +1,6 @@
-# @coze-arch/postcss-config
+# @newcoze-arch/postcss-config
 
-A shared PostCSS configuration for Coze architecture projects that provides a standardized set of PostCSS plugins for modern CSS preprocessing and Tailwind CSS integration.
+A shared PostCSS configuration for Newcoze architecture projects that provides a standardized set of PostCSS plugins for modern CSS preprocessing and Tailwind CSS integration.
 
 ## Features
 
@@ -17,7 +17,7 @@ A shared PostCSS configuration for Coze architecture projects that provides a st
 
 ```bash
 # Install as a workspace dependency
-npm install @coze-arch/postcss-config@workspace:*
+npm install @newcoze-arch/postcss-config@workspace:*
 
 # Update rush dependencies
 rush update
@@ -28,13 +28,13 @@ rush update
 Create a `postcss.config.js` file in your project root:
 
 ```javascript
-module.exports = require('@coze-arch/postcss-config');
+module.exports = require('@newcoze-arch/postcss-config');
 ```
 
 Or extend the configuration:
 
 ```javascript
-const baseConfig = require('@coze-arch/postcss-config');
+const baseConfig = require('@newcoze-arch/postcss-config');
 
 module.exports = {
   ...baseConfig,
@@ -73,7 +73,7 @@ module.exports = {
 // vite.config.js
 export default {
   css: {
-    postcss: require('@coze-arch/postcss-config'),
+    postcss: require('@newcoze-arch/postcss-config'),
   },
 };
 ```
@@ -84,7 +84,7 @@ export default {
 // rsbuild.config.js
 export default {
   tools: {
-    postcss: require('@coze-arch/postcss-config'),
+    postcss: require('@newcoze-arch/postcss-config'),
   },
 };
 ```
@@ -139,7 +139,7 @@ The package exports a PostCSS configuration object with the following plugins:
 #### Adding Custom Plugins
 
 ```javascript
-const baseConfig = require('@coze-arch/postcss-config');
+const baseConfig = require('@newcoze-arch/postcss-config');
 
 module.exports = {
   ...baseConfig,
@@ -158,7 +158,7 @@ module.exports = {
 #### Plugin Order Customization
 
 ```javascript
-const baseConfig = require('@coze-arch/postcss-config');
+const baseConfig = require('@newcoze-arch/postcss-config');
 
 module.exports = {
   plugins: {
@@ -216,10 +216,10 @@ rush build
 
 ### Development Dependencies
 
-- **@coze-arch/eslint-config**: Shared ESLint configuration
-- **@coze-arch/ts-config**: Shared TypeScript configuration
+- **@newcoze-arch/eslint-config**: Shared ESLint configuration
+- **@newcoze-arch/ts-config**: Shared TypeScript configuration
 - **@types/node**: Node.js type definitions
 
 ## License
 
-Internal use within Coze architecture projects.
+Internal use within Newcoze architecture projects.

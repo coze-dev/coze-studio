@@ -17,7 +17,7 @@
 import { type ReactCropperElement } from 'react-cropper';
 import { useState, useRef, createRef } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   Modal,
   Upload,
@@ -25,7 +25,7 @@ import {
   type UploadProps,
   type FileItem,
 } from '@coze-arch/coze-design';
-import { type BackgroundImageInfo } from '@coze-arch/bot-api/workflow_api';
+import { type BackgroundImageInfo } from '@newcoze-arch/bot-api/workflow_api';
 
 import { checkImageWidthAndHeight, getPictureValue } from './utils';
 import { useSubmitCroppedImage } from './use-submit-cropped-image';

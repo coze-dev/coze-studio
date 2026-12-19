@@ -14,29 +14,29 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { useParams, useNavigate } from 'react-router-dom';
 import React, { type FC, useState, useEffect } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
-import { useBotSkillStore } from '@coze-studio/bot-detail-store/bot-skill';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
-import { saveTableMemory } from '@coze-studio/bot-detail-store';
-import { DataErrorBoundary, DataNamespace } from '@coze-data/reporter';
-import { SelectDatabaseModal } from '@coze-data/database-v2';
-import { I18n } from '@coze-arch/i18n';
-import { OpenBlockEvent } from '@coze-arch/bot-utils';
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
-import { Image, Typography } from '@coze-arch/bot-semi';
-import { useDefaultExPandCheck } from '@coze-arch/bot-hooks';
-import { MemoryApi } from '@coze-arch/bot-api';
-import { SkillKeyEnum } from '@coze-agent-ide/tool-config';
+import { useBotSkillStore } from '@newcoze/bot-detail-store/bot-skill';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
+import { saveTableMemory } from '@newcoze/bot-detail-store';
+import { DataErrorBoundary, DataNamespace } from '@newcoze-data/reporter';
+import { SelectDatabaseModal } from '@newcoze-data/database-v2';
+import { I18n } from '@newcoze-arch/i18n';
+import { OpenBlockEvent } from '@newcoze-arch/bot-utils';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
+import { Image, Typography } from '@newcoze-arch/bot-semi';
+import { useDefaultExPandCheck } from '@newcoze-arch/bot-hooks';
+import { MemoryApi } from '@newcoze-arch/bot-api';
+import { SkillKeyEnum } from '@newcoze-agent-ide/tool-config';
 import {
   AddButton,
   ToolContentBlock,
   useToolValidData,
   type ToolEntryCommonProps,
-} from '@coze-agent-ide/tool';
+} from '@newcoze-agent-ide/tool';
 import { Toast } from '@coze-arch/coze-design';
 
 import tableExample from '../../assets/image/table-memory/table-example.png';

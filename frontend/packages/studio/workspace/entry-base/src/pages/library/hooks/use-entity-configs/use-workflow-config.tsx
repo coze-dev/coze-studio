@@ -14,10 +14,10 @@
  * limitations under the License.
  */
 
-import { useWorkflowResourceAction } from '@coze-workflow/components';
-import { useUserInfo } from '@coze-foundation/account-adapter';
-import { ResType, WorkflowMode } from '@coze-arch/idl/plugin_develop';
-import { I18n } from '@coze-arch/i18n';
+import { useWorkflowResourceAction } from '@newcoze-workflow/components';
+import { useUserInfo } from '@newcoze-foundation/account-adapter';
+import { ResType, WorkflowMode } from '@newcoze-arch/idl/plugin_develop';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozChat, IconCozWorkflow } from '@coze-arch/coze-design/icons';
 import { Menu, Tag } from '@coze-arch/coze-design';
 

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { useIsResponsiveByRouteConfig } from '@coze-arch/bot-hooks-base';
+import { useIsResponsiveByRouteConfig } from '@newcoze-arch/bot-hooks-base';
 
 /** @deprecated - maintenance via routing configuration */
 export const useIsResponsive = () => useIsResponsiveByRouteConfig();

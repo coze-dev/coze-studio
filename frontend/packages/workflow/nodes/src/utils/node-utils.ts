@@ -21,7 +21,7 @@ import {
 } from '@flowgram-adapter/free-layout-editor';
 import { FlowNodeBaseType } from '@flowgram-adapter/free-layout-editor';
 import { nanoid } from '@flowgram-adapter/free-layout-editor';
-import { variableUtils } from '@coze-workflow/variable';
+import { variableUtils } from '@newcoze-workflow/variable';
 import {
   type InputValueVO,
   type LiteralExpression,
@@ -32,8 +32,8 @@ import {
   ViewVariableType,
   type BatchVOInputList,
   type ValueExpression,
-} from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { settingOnErrorInit, settingOnErrorSave } from '../setting-on-error';
 import {

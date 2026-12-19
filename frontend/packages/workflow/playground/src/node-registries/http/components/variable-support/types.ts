@@ -16,7 +16,7 @@
 
 import type { EditorAPI } from '@coze-editor/editor/preset-universal';
 import type { Tree } from '@coze-arch/coze-design';
-import type { TreeNodeData } from '@coze-arch/bot-semi/Tree';
+import type { TreeNodeData } from '@newcoze-arch/bot-semi/Tree';
 
 export interface VariableWithNodeInfo {
   expressionPath: {

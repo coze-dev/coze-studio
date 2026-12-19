@@ -18,9 +18,9 @@ import {
   getAllowEntitySortList,
   defaultEntityAreaSort,
   entityUrlMap,
-} from '@coze-community/components/search-input/config.js';
-import { I18n } from '@coze-arch/i18n';
-import { ProductEntityType } from '@coze-arch/bot-api/product_api';
+} from '@newcoze-community/components/search-input/config.js';
+import { I18n } from '@newcoze-arch/i18n';
+import { ProductEntityType } from '@newcoze-arch/bot-api/product_api';
 
 import {
   type ValidEntityType,

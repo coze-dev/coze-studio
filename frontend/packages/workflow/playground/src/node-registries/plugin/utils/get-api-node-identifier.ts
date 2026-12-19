@@ -15,8 +15,8 @@
  */
 
 import { isNil } from 'lodash-es';
-import { type ApiNodeIdentifier } from '@coze-workflow/nodes';
-import { BlockInput } from '@coze-workflow/base';
+import { type ApiNodeIdentifier } from '@newcoze-workflow/nodes';
+import { BlockInput } from '@newcoze-workflow/base';
 
 export function getApiNodeIdentifier(
   apiParam: BlockInput[],

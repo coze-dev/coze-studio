@@ -16,24 +16,24 @@
 
 import { type MutableRefObject, useEffect, useState, Fragment } from 'react';
 
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info'; // Keep if botId is needed directly
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info'; // Keep if botId is needed directly
 import {
   PictureUpload,
   type UploadValue,
-} from '@coze-common/biz-components/picture-upload';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-common/biz-components/picture-upload';
+import { I18n } from '@newcoze-arch/i18n';
 import { Modal } from '@coze-arch/coze-design';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
 import {
   FileBizType,
   IconType,
   type DraftBot,
-} from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-api/developer_api';
 import {
   useAgentPersistence,
   useAgentFormManagement,
   AgentInfoForm,
-} from '@coze-agent-ide/space-bot/hook';
+} from '@newcoze-agent-ide/space-bot/hook';
 export interface CreateAgentEntityProps {
   onBefore?: () => void;
   onError?: () => void;

@@ -1,10 +1,10 @@
-# @coze-studio/bot-detail-store
+# @newcoze/bot-detail-store
 
 bot detail store
 
 ## Overview
 
-This package is part of the Coze Studio monorepo and provides state management functionality. It includes hook, store, manager and more.
+This package is part of the Newcoze monorepo and provides state management functionality. It includes hook, store, manager and more.
 
 ## Getting Started
 
@@ -15,7 +15,7 @@ Add this package to your `package.json`:
 ```json
 {
   "dependencies": {
-    "@coze-studio/bot-detail-store": "workspace:*"
+    "@newcoze/bot-detail-store": "workspace:*"
   }
 }
 ```
@@ -29,7 +29,7 @@ rush update
 ### Usage
 
 ```typescript
-import { /* exported functions/components */ } from '@coze-studio/bot-detail-store';
+import { /* exported functions/components */ } from '@newcoze/bot-detail-store';
 
 // Example usage
 // TODO: Add specific usage examples
@@ -100,7 +100,7 @@ This package is built with:
 
 ## Contributing
 
-This package is part of the Coze Studio monorepo. Please follow the monorepo contribution guidelines.
+This package is part of the Newcoze monorepo. Please follow the monorepo contribution guidelines.
 
 ## License
 

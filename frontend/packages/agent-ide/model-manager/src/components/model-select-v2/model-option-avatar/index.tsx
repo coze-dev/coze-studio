@@ -17,7 +17,7 @@
 import { type ReactNode } from 'react';
 
 import cls from 'classnames';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozRoleFill,
   IconCozLightbulbFill,
@@ -32,7 +32,7 @@ import {
   IconCozWrenchFill,
 } from '@coze-arch/coze-design/icons';
 import { Avatar, Tooltip } from '@coze-arch/coze-design';
-import { type Model, ModelTagValue } from '@coze-arch/bot-api/developer_api';
+import { type Model, ModelTagValue } from '@newcoze-arch/bot-api/developer_api';
 
 export function ModelOptionAvatar({ model }: { model: Model }) {
   return (

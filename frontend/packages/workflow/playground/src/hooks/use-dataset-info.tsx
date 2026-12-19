@@ -16,8 +16,8 @@
 
 import { useState, useEffect, useCallback, useRef } from 'react';
 
-import { MessageBizType } from '@coze-arch/idl/workflow_api';
-import { type Dataset } from '@coze-arch/bot-api/knowledge';
+import { MessageBizType } from '@newcoze-arch/idl/workflow_api';
+import { type Dataset } from '@newcoze-arch/bot-api/knowledge';
 import { type Disposable } from '@flowgram-adapter/common';
 
 import { useGlobalState } from './use-global-state';

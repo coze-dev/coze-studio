@@ -18,8 +18,8 @@ import { useQuery } from '@tanstack/react-query';
 import {
   IntelligenceStatus,
   IntelligenceType,
-} from '@coze-arch/idl/intelligence_api';
-import { intelligenceApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/idl/intelligence_api';
+import { intelligenceApi } from '@newcoze-arch/bot-api';
 
 interface QueryProps {
   spaceId: string;

@@ -21,13 +21,13 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/base"
-	"github.com/coze-dev/coze-studio/backend/api/model/data/database/table"
-	model "github.com/coze-dev/coze-studio/backend/crossdomain/database/model"
-	"github.com/coze-dev/coze-studio/backend/domain/memory/database/entity"
-	database "github.com/coze-dev/coze-studio/backend/domain/memory/database/service"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/slices"
+	"github.com/newcoze/newcoze/backend/api/model/base"
+	"github.com/newcoze/newcoze/backend/api/model/data/database/table"
+	model "github.com/newcoze/newcoze/backend/crossdomain/database/model"
+	"github.com/newcoze/newcoze/backend/domain/memory/database/entity"
+	database "github.com/newcoze/newcoze/backend/domain/memory/database/service"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/pkg/lang/slices"
 )
 
 func convertAddDatabase(req *table.AddDatabaseRequest) *database.CreateDatabaseRequest {

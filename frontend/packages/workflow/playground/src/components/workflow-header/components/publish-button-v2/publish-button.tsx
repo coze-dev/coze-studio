@@ -16,9 +16,9 @@
 
 import { useState } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Toast } from '@coze-arch/coze-design';
-import { type PublishWorkflowRequest } from '@coze-arch/bot-api/workflow_api';
+import { type PublishWorkflowRequest } from '@newcoze-arch/bot-api/workflow_api';
 
 import { useGlobalState, useWorkflowOperation } from '@/hooks';
 

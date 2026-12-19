@@ -14,5 +14,5 @@
  * limitations under the License.
  */
 
-export * from '@coze-arch/idl/notify_api';
-export { default as default } from '@coze-arch/idl/notify_api';
+export * from '@newcoze-arch/idl/notify_api';
+export { default as default } from '@newcoze-arch/idl/notify_api';

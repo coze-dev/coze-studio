@@ -17,11 +17,11 @@
 import { type FC } from 'react';
 
 import classnames from 'classnames';
-import { DataNamespace, dataReporter } from '@coze-data/reporter';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
-import { type ColumnProps } from '@coze-arch/bot-semi/Table';
-import { UITable } from '@coze-arch/bot-semi';
+import { DataNamespace, dataReporter } from '@newcoze-data/reporter';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
+import { type ColumnProps } from '@newcoze-arch/bot-semi/Table';
+import { UITable } from '@newcoze-arch/bot-semi';
 
 import { useStepStore } from '../../store/step';
 import { useInitialConfigStore } from '../../store/initial-config';

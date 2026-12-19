@@ -20,8 +20,8 @@ import {
   isBatchSpanType,
   type CSPanBatch,
   type CSpan,
-} from '@coze-devops/common-modules/query-trace';
-import { SpanType } from '@coze-arch/bot-api/ob_query_api';
+} from '@newcoze-devops/common-modules/query-trace';
+import { SpanType } from '@newcoze-arch/bot-api/ob_query_api';
 
 import { fieldHandlers } from '../utils/field-item';
 import {

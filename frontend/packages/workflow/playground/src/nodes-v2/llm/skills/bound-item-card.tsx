@@ -17,10 +17,10 @@
 import { type FC, type ReactNode } from 'react';
 
 import copy from 'copy-to-clipboard';
-import { type APIParameter } from '@coze-workflow/base/api';
-import { REPORT_EVENTS as ReportEventNames } from '@coze-arch/report-events';
-import { I18n } from '@coze-arch/i18n';
-import { CustomError } from '@coze-arch/bot-error';
+import { type APIParameter } from '@newcoze-workflow/base/api';
+import { REPORT_EVENTS as ReportEventNames } from '@newcoze-arch/report-events';
+import { I18n } from '@newcoze-arch/i18n';
+import { CustomError } from '@newcoze-arch/bot-error';
 import { IconCozCopy, IconCozInfoCircle } from '@coze-arch/coze-design/icons';
 import { Tag, Toast } from '@coze-arch/coze-design';
 

@@ -16,7 +16,7 @@
 
 import { useContext, createContext, type MouseEvent } from 'react';
 
-import { type NodePanelSearchType } from '@coze-arch/bot-api/workflow_api';
+import { type NodePanelSearchType } from '@newcoze-arch/bot-api/workflow_api';
 
 import { type UnionNodeTemplate } from '@/typing';
 interface NodePanelContextType {

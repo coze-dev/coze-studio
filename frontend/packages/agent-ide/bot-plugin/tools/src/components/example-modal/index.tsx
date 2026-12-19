@@ -16,9 +16,9 @@
 
 import { useState, type FC } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
-import { UIModal } from '@coze-arch/bot-semi';
-import { type PluginAPIInfo } from '@coze-arch/bot-api/plugin_develop';
+import { I18n } from '@newcoze-arch/i18n';
+import { UIModal } from '@newcoze-arch/bot-semi';
+import { type PluginAPIInfo } from '@newcoze-arch/bot-api/plugin_develop';
 
 import { STATUS } from '../plugin_modal/types/modal';
 import { Debug } from '../plugin_modal/debug';

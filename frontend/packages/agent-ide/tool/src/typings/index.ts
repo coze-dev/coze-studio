@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type ToolKey } from '@coze-agent-ide/tool-config';
+import { type ToolKey } from '@newcoze-agent-ide/tool-config';
 
 export type Nullable<T> = {
   [P in keyof T]: T[P] | null;

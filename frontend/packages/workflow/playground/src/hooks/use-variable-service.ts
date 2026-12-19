@@ -15,7 +15,7 @@
  */
 
 import { useService } from '@flowgram-adapter/free-layout-editor';
-import { WorkflowVariableService } from '@coze-workflow/variable';
+import { WorkflowVariableService } from '@newcoze-workflow/variable';
 
 export function useVariableService() {
   const variableService = useService<WorkflowVariableService>(

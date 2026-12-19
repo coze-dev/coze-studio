@@ -17,7 +17,7 @@
 import { useMemo } from 'react';
 
 import classNames from 'classnames';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Tag } from '@coze-arch/coze-design';
 import { IconSpin } from '@douyinfe/semi-icons';
 
@@ -130,7 +130,7 @@ export const CropperCover: React.FC<CropperCoverProps> = ({
               const notHasBackground = loading || !hasUrl;
               const background = notHasBackground
                 ? index === 1
-                  ? '#4E40E5'
+                  ? '#234BF2'
                   : '#F4F4F6'
                 : index === 1
                 ? 'rgba(6, 7, 9, 0.24)'
@@ -149,7 +149,7 @@ export const CropperCover: React.FC<CropperCoverProps> = ({
                         'text-white': !notHasBackground,
                       })}
                     >
-                      {index === 1 ? 'Glory' : 'Coze'}
+                      {index === 1 ? 'Glory' : 'Newcoze'}
                     </div>
                     <BubbleContent
                       width={item.width}

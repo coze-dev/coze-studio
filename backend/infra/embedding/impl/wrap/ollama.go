@@ -21,7 +21,7 @@ import (
 
 	"github.com/cloudwego/eino-ext/components/embedding/ollama"
 
-	contract "github.com/coze-dev/coze-studio/backend/infra/embedding"
+	contract "github.com/newcoze/newcoze/backend/infra/embedding"
 )
 
 func NewOllamaEmbedder(ctx context.Context, config *ollama.EmbeddingConfig, dimensions int64, batchSize int) (contract.Embedder, error) {

@@ -16,9 +16,9 @@
 
 import { useMemo } from 'react';
 
-import { gotoDebugFlow } from '@coze-workflow/test-run-shared';
-import { I18n } from '@coze-arch/i18n';
-import { type Span } from '@coze-arch/bot-api/workflow_api';
+import { gotoDebugFlow } from '@newcoze-workflow/test-run-shared';
+import { I18n } from '@newcoze-arch/i18n';
+import { type Span } from '@newcoze-arch/bot-api/workflow_api';
 import { IconCozExit } from '@coze-arch/coze-design/icons';
 import {
   Typography,

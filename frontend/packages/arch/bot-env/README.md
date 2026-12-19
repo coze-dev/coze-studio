@@ -1,4 +1,4 @@
-# @coze-arch/bot-env
+# @newcoze-arch/bot-env
 
 > A TypeScript-based environment variable management system for the bot-studio monorepo, providing compile-time type safety and runtime environment configuration.
 
@@ -18,7 +18,7 @@
 
 ```bash
 # Install the package
-rush add -p @coze-arch/bot-env
+rush add -p @newcoze-arch/bot-env
 
 # Update dependencies
 rush update
@@ -28,7 +28,7 @@ rush update
 
 ```typescript
 // Import compile-time environment variables
-import { GLOBAL_ENVS } from '@coze-arch/bot-env';
+import { GLOBAL_ENVS } from '@newcoze-arch/bot-env';
 
 // Access environment variables with full type safety
 console.log(GLOBAL_ENVS.REGION); // 'cn' | 'sg' | 'va'
@@ -36,7 +36,7 @@ console.log(GLOBAL_ENVS.IS_PROD); // boolean
 console.log(GLOBAL_ENVS.BUILD_TYPE); // 'local' | 'online' | 'offline' | 'test'
 
 // Import runtime environment utilities
-import { runtimeEnv } from '@coze-arch/bot-env/runtime';
+import { runtimeEnv } from '@newcoze-arch/bot-env/runtime';
 
 // Access runtime environment information
 console.log(runtimeEnv.isPPE); // boolean
@@ -46,7 +46,7 @@ console.log(runtimeEnv.isPPE); // boolean
 
 ```typescript
 // Import TypeScript declarations
-/// <reference types="@coze-arch/bot-env/typings" />
+/// <reference types="@newcoze-arch/bot-env/typings" />
 
 // All environment variables are available as global constants
 declare const REGION: 'cn' | 'sg' | 'va';
@@ -82,7 +82,7 @@ The main export containing all environment variables organized by category:
 #### Configuration Variables
 - `CDN`: Content delivery network URL
 - `UPLOAD_CDN`: Upload CDN configuration
-- `COZE_DOMAIN`: Coze service domain
+- `NEWCOZE_DOMAIN`: Newcoze service domain
 - `APP_ID`: Application identifier
 - `APP_KEY`: Application key
 - Various service-specific configurations
@@ -90,7 +90,7 @@ The main export containing all environment variables organized by category:
 ### Runtime Environment
 
 ```typescript
-import { runtimeEnv } from '@coze-arch/bot-env/runtime';
+import { runtimeEnv } from '@newcoze-arch/bot-env/runtime';
 
 // Runtime environment detection
 runtimeEnv.isPPE // boolean - Production-like environment detection
@@ -99,7 +99,7 @@ runtimeEnv.isPPE // boolean - Production-like environment detection
 ### Build Scripts
 
 ```typescript
-import { build } from '@coze-arch/bot-env/build';
+import { build } from '@newcoze-arch/bot-env/build';
 
 // Generate TypeScript declarations from environment configuration
 build();
@@ -123,7 +123,7 @@ scripts/
 
 ### Environment Configuration
 
-This package acts as a wrapper around `@coze-studio/bot-env-adapter`, which provides the actual environment configuration logic. The adapter package includes:
+This package acts as a wrapper around `@newcoze/bot-env-adapter`, which provides the actual environment configuration logic. The adapter package includes:
 
 - **Base configuration**: Core environment variables like region, build type, and deployment flags
 - **Feature flags**: Toggle switches for various application features
@@ -164,31 +164,31 @@ const API_ENDPOINT = extractEnvValue<string>({
 
 ```bash
 # Run tests
-rush test -t @coze-arch/bot-env
+rush test -t @newcoze-arch/bot-env
 
 # Run tests with coverage
-rush test:cov -t @coze-arch/bot-env
+rush test:cov -t @newcoze-arch/bot-env
 ```
 
 ### Building
 
 ```bash
 # Build the package
-rush build -t @coze-arch/bot-env
+rush build -t @newcoze-arch/bot-env
 
 # Generate type definitions
-rush build:types -t @coze-arch/bot-env
+rush build:types -t @newcoze-arch/bot-env
 ```
 
 ## Dependencies
 
 ### Runtime Dependencies
-- `@coze-studio/bot-env-adapter`: Core environment configuration adapter
+- `@newcoze/bot-env-adapter`: Core environment configuration adapter
 
 ### Development Dependencies
-- `@coze-arch/eslint-config`: ESLint configuration
-- `@coze-arch/ts-config`: TypeScript configuration
-- `@coze-arch/vitest-config`: Vitest testing configuration
+- `@newcoze-arch/eslint-config`: ESLint configuration
+- `@newcoze-arch/ts-config`: TypeScript configuration
+- `@newcoze-arch/vitest-config`: Vitest testing configuration
 - `ts-morph`: TypeScript AST manipulation for type generation
 - `sucrase`: Fast TypeScript/JSX compiler
 - `vitest`: Testing framework

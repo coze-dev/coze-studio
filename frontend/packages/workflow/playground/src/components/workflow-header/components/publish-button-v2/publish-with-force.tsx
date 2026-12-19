@@ -16,7 +16,7 @@
 
 import { useEffect } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { ForcePushPopover, useForcePush } from '../force-push-popover';
 import { BasePublishButton } from './base-publish-button';

@@ -17,10 +17,10 @@
 import React from 'react';
 
 import { type FlowNodeEntity } from '@flowgram-adapter/free-layout-editor';
-import { FormBaseGroupCollapse } from '@coze-workflow/test-run-next';
-import { LogDetail } from '@coze-workflow/test-run';
-import { type NodeResult } from '@coze-workflow/base/api';
-import { I18n } from '@coze-arch/i18n';
+import { FormBaseGroupCollapse } from '@newcoze-workflow/test-run-next';
+import { LogDetail } from '@newcoze-workflow/test-run';
+import { type NodeResult } from '@newcoze-workflow/base/api';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { useOpenWorkflow } from '@/test-run-kit';
 import { useGlobalState } from '@/hooks';

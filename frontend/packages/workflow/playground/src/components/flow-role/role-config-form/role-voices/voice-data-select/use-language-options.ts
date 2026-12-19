@@ -17,7 +17,7 @@
 import { useState } from 'react';
 
 import { useRequest } from 'ahooks';
-import { PlaygroundApi } from '@coze-arch/bot-api';
+import { PlaygroundApi } from '@newcoze-arch/bot-api';
 
 export interface LanguageOption {
   languageCode: string;

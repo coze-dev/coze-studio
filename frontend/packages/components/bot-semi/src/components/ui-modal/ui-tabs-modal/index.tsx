@@ -17,7 +17,7 @@
 import { ReactNode } from 'react';
 
 import classNames from 'classnames';
-import type { TabPaneProps, TabsProps } from '@douyinfe/semi-ui/lib/es/tabs';
+import type { TabPaneProps, TabsProps } from '@douyinfe/semi-ui/lib/cjs/tabs';
 import { Tabs, TabPane } from '@douyinfe/semi-ui';
 import { IconClose } from '@douyinfe/semi-icons';
 

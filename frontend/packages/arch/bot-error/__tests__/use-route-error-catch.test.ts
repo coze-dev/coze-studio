@@ -19,7 +19,7 @@ import { renderHook } from '@testing-library/react-hooks';
 import { sendCertainError } from '../src/certain-error';
 import { CustomError, useRouteErrorCatch } from '../src';
 
-vi.mock('@coze-arch/logger', () => ({
+vi.mock('@newcoze-arch/logger', () => ({
   logger: {
     info: vi.fn(),
     createLoggerWith: vi.fn(() => ({

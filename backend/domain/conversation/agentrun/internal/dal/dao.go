@@ -24,12 +24,12 @@ import (
 
 	"gorm.io/gorm"
 
-	"github.com/coze-dev/coze-studio/backend/domain/conversation/agentrun/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/conversation/agentrun/internal/dal/model"
-	"github.com/coze-dev/coze-studio/backend/domain/conversation/agentrun/internal/dal/query"
-	"github.com/coze-dev/coze-studio/backend/infra/idgen"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/slices"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/domain/conversation/agentrun/entity"
+	"github.com/newcoze/newcoze/backend/domain/conversation/agentrun/internal/dal/model"
+	"github.com/newcoze/newcoze/backend/domain/conversation/agentrun/internal/dal/query"
+	"github.com/newcoze/newcoze/backend/infra/idgen"
+	"github.com/newcoze/newcoze/backend/pkg/lang/slices"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
 )
 
 type RunRecordDAO struct {
@@ -171,7 +171,7 @@ func (dao *RunRecordDAO) buildCreatePO(ctx context.Context, runMeta *entity.Agen
 		ChatRequest:    string(reqOrigin),
 		UserID:         runMeta.UserID,
 		CreatedAt:      timeNow,
-		CreatorID:      runMeta.CozeUID,
+		CreatorID:      runMeta.NewcozeUID,
 	}, nil
 }
 

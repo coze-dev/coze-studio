@@ -70,7 +70,7 @@ export const NodeHeader = withValidation<NodeHeaderProps>(
       <NodeHeaderComponent
         title={title}
         subTitle={subTitle}
-        // If it is the new version of coze2.0 node rendering, hide the description.
+        // If it is the new version of newcoze2.0 node rendering, hide the description.
         description={description}
         logo={icon}
         onTitleChange={newTitle => {

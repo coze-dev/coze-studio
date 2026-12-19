@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozCopy } from '@coze-arch/coze-design/icons';
 import { IconButton, Space, Tooltip, Typography } from '@coze-arch/coze-design';
 

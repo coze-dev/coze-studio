@@ -23,7 +23,7 @@ import * as common from './common';
 
 export type Int64 = string | number;
 
-export enum CozeBotInfoType {
+export enum NewcozeBotInfoType {
   /** 草稿 bot */
   DraftBot = 1,
   /** 商店 bot */
@@ -37,8 +37,8 @@ export enum EvalTargetRunStatus {
 }
 
 export enum EvalTargetType {
-  /** CozeBot */
-  CozeBot = 1,
+  /** NewcozeBot */
+  NewcozeBot = 1,
   /** Prompt */
   FornaxPrompt = 2,
 }
@@ -57,11 +57,11 @@ export enum SubmitStatus {
   Submitted = 2,
 }
 
-/** Coze2.0Bot */
-export interface CozeBot {
+/** Newcoze2.0Bot */
+export interface NewcozeBot {
   bot_id?: Int64;
   bot_version?: string;
-  bot_info_type?: CozeBotInfoType;
+  bot_info_type?: NewcozeBotInfoType;
   model_info?: ModelInfo;
   /** DTO使用，不存数据库 */
   bot_name?: string;
@@ -111,8 +111,8 @@ export interface EvalTargetContent {
   /** 输出schema */
   output_schemas?: Array<common.ArgsSchema>;
   /** 101-200 EvalTarget类型
-EvalTargetType=0 时，传参此字段。 评测对象为 CozeBot 时, 需要设置 CozeBot 信息 */
-  coze_bot?: CozeBot;
+EvalTargetType=0 时，传参此字段。 评测对象为 NewcozeBot 时, 需要设置 NewcozeBot 信息 */
+  newcoze_bot?: NewcozeBot;
   /** EvalTargetType=1 时，传参此字段。 评测对象为 EvalPrompt 时, 需要设置 Prompt 信息 */
   prompt?: EvalPrompt;
 }

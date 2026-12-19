@@ -16,8 +16,8 @@
 
 import { type ReactNode, type FC } from 'react';
 
-import { type TextMixItem } from '@coze-common/chat-core';
-import { type GetBotInfo, type IMessage } from '@coze-common/chat-uikit-shared';
+import { type TextMixItem } from '@newcoze-common/chat-core';
+import { type GetBotInfo, type IMessage } from '@newcoze-common/chat-uikit-shared';
 
 import { PlainTextContent } from '../plain-text-content';
 import { typeSafeMessageBoxInnerVariants } from '../../../variants/message-box-inner-variants';

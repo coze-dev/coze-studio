@@ -20,20 +20,20 @@ import { useRequest } from 'ahooks';
 import {
   getUpdateIntervalOptions,
   DocumentUpdateInterval,
-  useDataModalWithCoze,
-} from '@coze-data/utils';
-import { DataNamespace, dataReporter } from '@coze-data/reporter';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { I18n } from '@coze-arch/i18n';
-import { type FormState } from '@coze-arch/bot-semi/Form';
-import { CustomError } from '@coze-arch/bot-error';
-import { DocumentUpdateType } from '@coze-arch/bot-api/memory';
+  useDataModalWithNewcoze,
+} from '@newcoze-data/utils';
+import { DataNamespace, dataReporter } from '@newcoze-data/reporter';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { I18n } from '@newcoze-arch/i18n';
+import { type FormState } from '@newcoze-arch/bot-semi/Form';
+import { CustomError } from '@newcoze-arch/bot-error';
+import { DocumentUpdateType } from '@newcoze-arch/bot-api/memory';
 import {
   type FormatType,
   type DocumentSource,
   UpdateType,
-} from '@coze-arch/bot-api/knowledge';
-import { KnowledgeApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/knowledge';
+import { KnowledgeApi } from '@newcoze-arch/bot-api';
 import { Form, FormSelect } from '@coze-arch/coze-design';
 
 import { DATA_REFACTOR_CLASS_NAME } from '../constant';
@@ -96,7 +96,7 @@ export const useUpdateFrequencyModal = (
     },
   );
 
-  const { modal, open, close } = useDataModalWithCoze({
+  const { modal, open, close } = useDataModalWithNewcoze({
     title: I18n.t('datasets_segment_Update'),
     centered: true,
     cancelText: I18n.t('Cancel'),

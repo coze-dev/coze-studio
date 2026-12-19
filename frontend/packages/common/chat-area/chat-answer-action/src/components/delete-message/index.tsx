@@ -21,8 +21,8 @@ import {
   useDeleteMessageGroup,
   useIsDeleteMessageLock,
   useMessageBoxContext,
-} from '@coze-common/chat-area';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-common/chat-area';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozTrashCan } from '@coze-arch/coze-design/icons';
 import { IconButton, Tooltip } from '@coze-arch/coze-design';
 

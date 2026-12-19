@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-/// <reference types='@coze-arch/bot-typings' />
-/// <reference types='@coze-arch/bot-env/typings' />
+/// <reference types='@newcoze-arch/bot-typings' />
+/// <reference types='@newcoze-arch/bot-env/typings' />
 
 declare const IS_DEV_MODE: boolean;
 

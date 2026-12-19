@@ -14,30 +14,30 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/no-deep-relative-import */
+/* eslint-disable @newcoze-arch/no-deep-relative-import */
 import classNames from 'classnames';
-import { useModelStore } from '@coze-studio/bot-detail-store/model';
-import { ShortcutToolConfig } from '@coze-common/chat-area-plugins-chat-shortcuts/shortcut-tool';
-import { I18n } from '@coze-arch/i18n';
-import { LayoutContext, PlacementEnum } from '@coze-arch/bot-hooks';
-import { FormatType } from '@coze-arch/bot-api/knowledge';
-import { BotMode, WorkflowMode } from '@coze-arch/bot-api/developer_api';
+import { useModelStore } from '@newcoze/bot-detail-store/model';
+import { ShortcutToolConfig } from '@newcoze-common/chat-area-plugins-chat-shortcuts/shortcut-tool';
+import { I18n } from '@newcoze-arch/i18n';
+import { LayoutContext, PlacementEnum } from '@newcoze-arch/bot-hooks';
+import { FormatType } from '@newcoze-arch/bot-api/knowledge';
+import { BotMode, WorkflowMode } from '@newcoze-arch/bot-api/developer_api';
 import {
   WorkflowCard,
   WorkflowModalFrom,
-} from '@coze-agent-ide/workflow-card-adapter';
-import { ToolGroupKey } from '@coze-agent-ide/tool-config';
-import { GroupingContainer, ToolKey, ToolView } from '@coze-agent-ide/tool';
-import { useDataSetArea } from '@coze-agent-ide/space-bot/hook';
+} from '@newcoze-agent-ide/workflow-card-adapter';
+import { ToolGroupKey } from '@newcoze-agent-ide/tool-config';
+import { GroupingContainer, ToolKey, ToolView } from '@newcoze-agent-ide/tool';
+import { useDataSetArea } from '@newcoze-agent-ide/space-bot/hook';
 import {
   ChatBackground,
   DataMemory,
   Setting as DataSetSetting,
   settingAreaScrollId,
   SuggestionBlock,
-} from '@coze-agent-ide/space-bot/component';
-import { PluginApisArea } from '@coze-agent-ide/plugin-area-adapter';
-import { OnboardingMessage } from '@coze-agent-ide/onboarding-message-adapter';
+} from '@newcoze-agent-ide/space-bot/component';
+import { PluginApisArea } from '@newcoze-agent-ide/plugin-area-adapter';
+import { OnboardingMessage } from '@newcoze-agent-ide/onboarding-message-adapter';
 
 import s from '../../../../index.module.less';
 import { SkillsModal } from '../../../../components/shortcut-skills-modal';

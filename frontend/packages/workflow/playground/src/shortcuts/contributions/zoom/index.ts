@@ -20,7 +20,7 @@ import { WorkflowCommands } from '@flowgram-adapter/free-layout-editor';
 import type {
   WorkflowShortcutsContribution,
   WorkflowShortcutsRegistry,
-} from '@coze-workflow/render';
+} from '@newcoze-workflow/render';
 
 import { safeFn } from '../../utils';
 

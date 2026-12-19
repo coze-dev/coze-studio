@@ -21,22 +21,22 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/conversation/common"
+	"github.com/newcoze/newcoze/backend/api/model/conversation/common"
 
-	crossconversation "github.com/coze-dev/coze-studio/backend/crossdomain/conversation"
-	workflowModel "github.com/coze-dev/coze-studio/backend/crossdomain/workflow/model"
-	conventity "github.com/coze-dev/coze-studio/backend/domain/conversation/conversation/entity"
+	crossconversation "github.com/newcoze/newcoze/backend/crossdomain/conversation"
+	workflowModel "github.com/newcoze/newcoze/backend/crossdomain/workflow/model"
+	conventity "github.com/newcoze/newcoze/backend/domain/conversation/conversation/entity"
 
-	"github.com/coze-dev/coze-studio/backend/domain/workflow"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/entity/vo"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/internal/canvas/convert"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/internal/execute"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/internal/nodes"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/internal/schema"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ternary"
-	"github.com/coze-dev/coze-studio/backend/types/errno"
+	"github.com/newcoze/newcoze/backend/domain/workflow"
+	"github.com/newcoze/newcoze/backend/domain/workflow/entity"
+	"github.com/newcoze/newcoze/backend/domain/workflow/entity/vo"
+	"github.com/newcoze/newcoze/backend/domain/workflow/internal/canvas/convert"
+	"github.com/newcoze/newcoze/backend/domain/workflow/internal/execute"
+	"github.com/newcoze/newcoze/backend/domain/workflow/internal/nodes"
+	"github.com/newcoze/newcoze/backend/domain/workflow/internal/schema"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ternary"
+	"github.com/newcoze/newcoze/backend/types/errno"
 )
 
 type CreateConversationConfig struct{}

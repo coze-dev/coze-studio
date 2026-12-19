@@ -17,7 +17,7 @@
 import { type ReactNode } from 'react';
 
 import { isObject } from 'lodash-es';
-import type { TreeNodeData } from '@coze-arch/bot-semi/Tree';
+import type { TreeNodeData } from '@newcoze-arch/bot-semi/Tree';
 
 export enum TreeNodeType {
   FILE_TEXT = 2,

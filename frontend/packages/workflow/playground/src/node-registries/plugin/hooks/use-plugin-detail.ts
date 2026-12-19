@@ -15,8 +15,8 @@
  */
 
 import { useQuery } from '@tanstack/react-query';
-import { ProductEntityType } from '@coze-arch/bot-api/product_api';
-import { ProductApi } from '@coze-arch/bot-api';
+import { ProductEntityType } from '@newcoze-arch/bot-api/product_api';
+import { ProductApi } from '@newcoze-arch/bot-api';
 
 interface Params {
   pluginId: string;

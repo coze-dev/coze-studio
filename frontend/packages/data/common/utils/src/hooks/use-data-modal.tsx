@@ -24,8 +24,8 @@ import {
   Modal,
   type ModalProps,
 } from '@coze-arch/coze-design';
-import { type UseModalReturnValue } from '@coze-arch/bot-semi/src/components/ui-modal';
-import { type UseModalParams, useModal } from '@coze-arch/bot-semi';
+import { type UseModalReturnValue } from '@newcoze-arch/bot-semi/src/components/ui-modal';
+import { type UseModalParams, useModal } from '@newcoze-arch/bot-semi';
 
 import styles from './index.module.less';
 export const useDataModal = (params: UseModalParams): UseModalReturnValue => {
@@ -38,7 +38,7 @@ export const useDataModal = (params: UseModalParams): UseModalReturnValue => {
   return modal;
 };
 
-export type UseModalParamsCoze = Omit<ModalProps, 'visible'> & {
+export type UseModalParamsNewcoze = Omit<ModalProps, 'visible'> & {
   hideOkButton?: boolean;
   hideCancelButton?: boolean;
   showCloseIcon?: boolean;
@@ -47,12 +47,12 @@ export type UseModalParamsCoze = Omit<ModalProps, 'visible'> & {
   // okButtonColor?: ButtonColor;
 };
 
-export const useDataModalWithCoze = ({
+export const useDataModalWithNewcoze = ({
   // type = 'info',
   centered = true,
   // height = 'fit-content',
   ...params
-}: UseModalParamsCoze): UseModalReturnValue & {
+}: UseModalParamsNewcoze): UseModalReturnValue & {
   canOk: boolean;
   enableOk: () => void;
   disableOk: () => void;

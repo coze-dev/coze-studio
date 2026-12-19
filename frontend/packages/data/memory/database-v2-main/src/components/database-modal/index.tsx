@@ -15,30 +15,30 @@
  */
 
 /* eslint-disable max-lines */
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 /* eslint-disable max-lines-per-function */
 
 import { useRef, useMemo, useEffect, useState } from 'react';
 
 import { nanoid } from 'nanoid';
 import { useLocalStorageState } from 'ahooks';
-import { type DatabaseInfo } from '@coze-studio/bot-detail-store';
-import { DataNamespace, dataReporter } from '@coze-data/reporter';
-import { BotE2e } from '@coze-data/e2e';
+import { type DatabaseInfo } from '@newcoze/bot-detail-store';
+import { DataNamespace, dataReporter } from '@newcoze-data/reporter';
+import { BotE2e } from '@newcoze-data/e2e';
 import {
   CreateType,
   type NL2DBInfo,
   type OnSave,
-} from '@coze-data/database-v2-base/types';
-import { TEMPLATE_INFO } from '@coze-data/database-v2-base/constants';
+} from '@newcoze-data/database-v2-base/types';
+import { TEMPLATE_INFO } from '@newcoze-data/database-v2-base/constants';
 import {
   DatabaseTableStructure,
   type DatabaseTableStructureRef,
-} from '@coze-data/database-v2-base/components/database-table-structure';
-import { FormDatabaseModeSelect } from '@coze-data/database-v2-adapter/components/database-mode-select';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { I18n, getUnReactiveLanguage } from '@coze-arch/i18n';
-import { sendTeaEvent, EVENT_NAMES } from '@coze-arch/bot-tea';
+} from '@newcoze-data/database-v2-base/components/database-table-structure';
+import { FormDatabaseModeSelect } from '@newcoze-data/database-v2-adapter/components/database-mode-select';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { I18n, getUnReactiveLanguage } from '@newcoze-arch/i18n';
+import { sendTeaEvent, EVENT_NAMES } from '@newcoze-arch/bot-tea';
 import {
   Button,
   Image,
@@ -50,15 +50,15 @@ import {
   Modal,
   Form,
   Toast,
-} from '@coze-arch/bot-semi';
-import { IconWarningSize24 } from '@coze-arch/bot-icons';
+} from '@newcoze-arch/bot-semi';
+import { IconWarningSize24 } from '@newcoze-arch/bot-icons';
 import {
   BotTableRWMode,
   type RecommendDataModelResponse,
   SceneType,
   FieldItemType,
-} from '@coze-arch/bot-api/memory';
-import { MemoryApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/memory';
+import { MemoryApi } from '@newcoze-arch/bot-api';
 import {
   IconCozWarning as IconAlertTriangle,
   IconCozCross as IconClose,

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { FILE_TYPE_CONFIG } from '@coze-common/chat-core/shared/const';
+import { FILE_TYPE_CONFIG } from '@newcoze-common/chat-core/shared/const';
 
 const BYTES = 1024;
 export const MAX_FILE_MBYTE = 500;

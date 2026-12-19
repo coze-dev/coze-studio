@@ -22,7 +22,7 @@ export {
   type ViewVariableMeta,
   ViewVariableTreeNode,
   ViewVariableType,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 export * from './node';
 export * from './playground-context';
 export * from './form-value-to-dto';

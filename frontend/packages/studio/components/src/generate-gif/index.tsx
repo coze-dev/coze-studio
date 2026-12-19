@@ -18,13 +18,13 @@ import { useParams } from 'react-router-dom';
 import { type CSSProperties, useMemo } from 'react';
 
 import classNames from 'classnames';
-import { avatarBackgroundWebSocket } from '@coze-studio/bot-detail-store';
-import { logger } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
-import { type DynamicParams } from '@coze-arch/bot-typings/teamspace';
-import { PicType } from '@coze-arch/bot-api/playground_api';
-import { PlaygroundApi } from '@coze-arch/bot-api';
-import webSocketManager from '@coze-common/websocket-manager-adapter';
+import { avatarBackgroundWebSocket } from '@newcoze/bot-detail-store';
+import { logger } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
+import { type DynamicParams } from '@newcoze-arch/bot-typings/teamspace';
+import { PicType } from '@newcoze-arch/bot-api/playground_api';
+import { PlaygroundApi } from '@newcoze-arch/bot-api';
+import webSocketManager from '@newcoze-common/websocket-manager-adapter';
 import { TextArea } from '@coze-arch/coze-design';
 
 import { type ImageItem } from '../image-list';

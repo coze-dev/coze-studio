@@ -68,7 +68,7 @@ export enum BotSpecies {
   /** bot种类
 从flow创建 */
   Default = 0,
-  /** 从coze创建 */
+  /** 从newcoze创建 */
   Function = 1,
 }
 
@@ -168,12 +168,12 @@ export enum KnowledgeShowSourceMode {
 }
 
 export enum KnowledgeType {
-  Coze = 0,
+  Newcoze = 0,
   Volcano = 1,
 }
 
 export enum KnowledgeTypeMode {
-  Coze = 0,
+  Newcoze = 0,
   Volcano = 1,
 }
 
@@ -295,7 +295,7 @@ export enum ParamSource {
 }
 
 export enum PluginFrom {
-  /** 插件来源 opencoze 使用 */
+  /** 插件来源 newcoze 使用 */
   Default = 0,
   FromSaas = 1,
 }
@@ -357,7 +357,7 @@ export enum Scene {
   Default = 0,
   Explore = 1,
   BotStore = 2,
-  CozeHome = 3,
+  NewcozeHome = 3,
   Playground = 4,
   /** 评测平台 */
   Evaluation = 5,
@@ -420,7 +420,7 @@ export enum TimeCapsuleMode {
 }
 
 export enum TimeCapsuleType {
-  CozeOldTimeCapsule = 0,
+  NewcozeOldTimeCapsule = 0,
   VolcanoTimeCapsule = 1,
 }
 
@@ -943,7 +943,7 @@ export interface KnowledgeInfo {
   id?: string;
   /** 知识库名称 */
   name?: string;
-  /** coze or 火山知识库 */
+  /** newcoze or 火山知识库 */
   type?: KnowledgeType;
   /** 火山侧知识服务信息 */
   volcano_dataset_service_info?: VolcanoDatasetService;
@@ -1015,7 +1015,7 @@ export interface MultiAgentInfo {
 }
 
 export interface OnboardingInfo {
-  /** 对应 Coze Opening Dialog
+  /** 对应 Newcoze Opening Dialog
 开场白 */
   prologue?: string;
   /** 建议问题 */
@@ -1100,7 +1100,7 @@ export interface SubmitToolOutputs {
 
 /** suggest */
 export interface SuggestReplyInfo {
-  /** 对应 Coze Auto-Suggestion
+  /** 对应 Newcoze Auto-Suggestion
 建议问题模型 */
   suggest_reply_mode?: SuggestReplyMode;
   /** 用户自定义建议问题 */
@@ -1133,7 +1133,7 @@ export interface TabValue {
 }
 
 export interface TaskInfo {
-  /** coze 上的 Scheduled Tasks
+  /** newcoze 上的 Scheduled Tasks
 用户开启task任务 */
   user_task_allowed?: boolean;
   /** 允许预设任务 */
@@ -1278,7 +1278,7 @@ export interface VoiceprintRecognitionConfig {
 
 /** tts Voices */
 export interface VoicesInfo {
-  /** 对应 Coze Voices
+  /** 对应 Newcoze Voices
 是否开启声音 true:禁用  false:开启 */
   muted?: boolean;
   /** 多语音音色配置 */

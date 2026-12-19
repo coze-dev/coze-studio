@@ -23,9 +23,9 @@ import (
 	"io"
 	"net/http"
 
-	"github.com/coze-dev/coze-studio/backend/infra/document/ocr"
-	"github.com/coze-dev/coze-studio/backend/pkg/errorx"
-	"github.com/coze-dev/coze-studio/backend/types/errno"
+	"github.com/newcoze/newcoze/backend/infra/document/ocr"
+	"github.com/newcoze/newcoze/backend/pkg/errorx"
+	"github.com/newcoze/newcoze/backend/types/errno"
 )
 
 type Config struct {
@@ -126,7 +126,7 @@ func (o *ppocrImpl) makeRequest(reqBody map[string]interface{}) ([]string, error
 		return nil, errorx.WrapByCode(err, errno.ErrKnowledgeNonRetryableCode)
 	}
 	req.Header.Set("Content-Type", "application/json")
-	req.Header.Set("Client-Platform", "coze")
+	req.Header.Set("Client-Platform", "newcoze")
 
 	resp, err := o.config.Client.Do(req)
 	if err != nil {

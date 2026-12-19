@@ -26,13 +26,13 @@ import {
 import cls from 'classnames';
 import { useEditor } from '@coze-editor/editor/react';
 import { type EditorAPI } from '@coze-editor/editor/preset-prompt';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozArrowRightFill } from '@coze-arch/coze-design/icons';
 import { Tabs, TabPane, Button } from '@coze-arch/coze-design';
 import {
   insertToNewline,
   type PromptContextInfo,
-} from '@coze-common/prompt-kit-base/shared';
+} from '@newcoze-common/prompt-kit-base/shared';
 
 import { RecommendCardLoading } from '../recommend-card/card-loading';
 import { ViewAll, RecommendCard } from '../recommend-card';
@@ -43,7 +43,7 @@ import { EmptyRecommend } from './empty';
 
 import styles from './index.module.less';
 
-import '@coze-common/prompt-kit-base/shared/css';
+import '@newcoze-common/prompt-kit-base/shared/css';
 import { LeftScrollButton, RightScrollButton } from './scroll-button';
 const LIMIT_LIBRARY_SIZE = 6;
 
@@ -88,7 +88,7 @@ interface RecommendPannelProps {
   onDeletePrompt?: (info: ActionExtraInfo) => void;
   ref: ForwardedRef<RecommendPannelRef>;
 }
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 export const Index = (props: RecommendPannelProps) => {
   const domRef = useRef<HTMLDivElement | null>(null);
   const {

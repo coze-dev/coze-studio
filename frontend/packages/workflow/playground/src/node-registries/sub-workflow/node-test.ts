@@ -15,14 +15,14 @@
  */
 
 import { FlowNodeFormData } from '@flowgram-adapter/free-layout-editor';
-import { WorkflowNodeData } from '@coze-workflow/nodes';
+import { WorkflowNodeData } from '@newcoze-workflow/nodes';
 import {
   CONVERSATION_NAME,
   type StandardNodeType,
   ValueExpression,
-} from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
-import { WorkflowMode } from '@coze-arch/bot-api/workflow_api';
+} from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
+import { WorkflowMode } from '@newcoze-arch/bot-api/workflow_api';
 
 import {
   generateParametersToProperties,

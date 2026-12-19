@@ -1,4 +1,4 @@
-# @coze-studio/workspace-adapter
+# @newcoze/workspace-adapter
 
 > Project template for react component with storybook.
 

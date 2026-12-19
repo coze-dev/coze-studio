@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type MessageBoxTheme } from '@coze-common/chat-uikit';
-import { ContentType } from '@coze-common/chat-core';
+import { type MessageBoxTheme } from '@newcoze-common/chat-uikit';
+import { ContentType } from '@newcoze-common/chat-core';
 
 import { type Message } from '../../store/types';
 import { type PreferenceContextInterface } from '../../context/preference/types';

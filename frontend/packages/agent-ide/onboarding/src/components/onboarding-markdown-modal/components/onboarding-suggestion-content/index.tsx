@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type SuggestQuestionMessage } from '@coze-studio/bot-detail-store';
-import { type BotEditorOnboardingSuggestion } from '@coze-agent-ide/bot-editor-context-store';
+import { type SuggestQuestionMessage } from '@newcoze/bot-detail-store';
+import { type BotEditorOnboardingSuggestion } from '@newcoze-agent-ide/bot-editor-context-store';
 
 import { OnboardingSuggestion } from '../../../onboarding-suggestion';
 

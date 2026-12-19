@@ -21,7 +21,7 @@ import {
   type FooterControlProp,
   type FooterBtnProps,
   type FooterPrefixType,
-} from '@coze-data/knowledge-resource-processor-core';
+} from '@newcoze-data/knowledge-resource-processor-core';
 import { Button, Tooltip } from '@coze-arch/coze-design';
 
 import styles from './index.module.less';

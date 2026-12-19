@@ -74,5 +74,5 @@ export {
 
 export { useTextResegmentModal } from './text-resegment-modal';
 export { useEditUnitNameModal } from './edit-unit-name-modal';
-export { FilterKnowledgeType } from '@coze-data/utils';
+export { FilterKnowledgeType } from '@newcoze-data/utils';
 export { useSetAppendFrequencyModal } from './set-append-frequency-modal';

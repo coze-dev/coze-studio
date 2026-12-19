@@ -510,8 +510,8 @@ export interface ModelFilter {
   modelVendors?: Array<string>;
   /** 名称关键字 */
   name?: string;
-  /** coze空间id */
-  cozeSpaceID?: Int64;
+  /** newcoze空间id */
+  newcozeSpaceID?: Int64;
 }
 
 export interface OApiGetSftTaskRequest {
@@ -574,7 +574,7 @@ export interface SaaSListModelRequest {
   limit?: number;
   /** 筛选项 */
   Filter?: ModelFilter;
-  /** 因为coze暂时给不了rpc接口，所以后端需要拿到cookie去请求coze的前端接口 */
+  /** 因为newcoze暂时给不了rpc接口，所以后端需要拿到cookie去请求newcoze的前端接口 */
   cookie?: string;
 }
 

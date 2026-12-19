@@ -28,7 +28,7 @@ import {
   ValueExpressionType,
   ViewVariableType,
   WorkflowVariableService,
-} from '@coze-workflow/variable';
+} from '@newcoze-workflow/variable';
 
 interface InputParameterWithType {
   name: string;

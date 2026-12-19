@@ -16,5 +16,5 @@
 
 import { WebChatClient } from '@/client';
 
-window.CozeWebSDK = window.CozeWebSDK || {};
-window.CozeWebSDK.WebChatClient = WebChatClient;
+window.NewcozeWebSDK = window.NewcozeWebSDK || {};
+window.NewcozeWebSDK.WebChatClient = WebChatClient;

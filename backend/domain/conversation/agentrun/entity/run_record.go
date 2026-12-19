@@ -19,12 +19,12 @@ package entity
 import (
 	"github.com/cloudwego/eino/schema"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/conversation/common"
-	message2 "github.com/coze-dev/coze-studio/backend/api/model/conversation/message"
-	singleagent "github.com/coze-dev/coze-studio/backend/crossdomain/agent/model"
-	agentrun "github.com/coze-dev/coze-studio/backend/crossdomain/agentrun/model"
-	message "github.com/coze-dev/coze-studio/backend/crossdomain/message/model"
-	"github.com/coze-dev/coze-studio/backend/domain/conversation/agentrun/internal/dal/model"
+	"github.com/newcoze/newcoze/backend/api/model/conversation/common"
+	message2 "github.com/newcoze/newcoze/backend/api/model/conversation/message"
+	singleagent "github.com/newcoze/newcoze/backend/crossdomain/agent/model"
+	agentrun "github.com/newcoze/newcoze/backend/crossdomain/agentrun/model"
+	message "github.com/newcoze/newcoze/backend/crossdomain/message/model"
+	"github.com/newcoze/newcoze/backend/domain/conversation/agentrun/internal/dal/model"
 )
 
 type RunRecord = model.RunRecord
@@ -113,7 +113,7 @@ type AgentRunMeta struct {
 	SectionID          int64                    `json:"section_id"`
 	Name               string                   `json:"name"`
 	UserID             string                   `json:"user_id"`
-	CozeUID            int64                    `json:"coze_uid"`
+	NewcozeUID            int64                    `json:"newcoze_uid"`
 	AgentID            int64                    `json:"agent_id"`
 	ContentType        message.ContentType      `json:"content_type"`
 	Content            []*message.InputMetaData `json:"content"`

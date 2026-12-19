@@ -16,7 +16,7 @@
 
 import React from 'react';
 
-import { IconMobileCollect, IconMobileCollectFill } from '@coze-arch/bot-icons';
+import { IconMobileCollect, IconMobileCollectFill } from '@newcoze-arch/bot-icons';
 
 export const FavoriteIconMobile = (props: { isFavorite?: boolean }) => {
   const { isFavorite } = props;

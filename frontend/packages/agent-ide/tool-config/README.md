@@ -1,4 +1,4 @@
-# @coze-agent-ide/tool-config
+# @newcoze-agent-ide/tool-config
 Tool 区域配置文件
 
 ## Features

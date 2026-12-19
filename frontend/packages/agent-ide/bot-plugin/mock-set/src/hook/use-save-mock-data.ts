@@ -15,21 +15,21 @@
  */
 
 import { useRequest } from 'ahooks';
-import { withSlardarIdButton } from '@coze-studio/bot-utils';
-import { logger } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
+import { withSlardarIdButton } from '@newcoze/bot-utils';
+import { logger } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   EVENT_NAMES,
   type PluginMockSetCommonParams,
   sendTeaEvent,
-} from '@coze-arch/bot-tea';
-import { Toast } from '@coze-arch/bot-semi';
+} from '@newcoze-arch/bot-tea';
+import { Toast } from '@newcoze-arch/bot-semi';
 import {
   type MockRule,
   ResponseExpectType,
   type BizCtx,
-} from '@coze-arch/bot-api/debugger_api';
-import { debuggerApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/debugger_api';
+import { debuggerApi } from '@newcoze-arch/bot-api';
 enum ResType {
   SUCCESS = 'success',
   FAIL = 'fail',

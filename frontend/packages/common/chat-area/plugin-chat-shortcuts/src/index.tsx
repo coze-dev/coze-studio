@@ -23,7 +23,7 @@ export { ComponentsTable } from './shortcut-tool/shortcut-edit/components-table'
 export {
   ShortCutCommand,
   getStrictShortcuts,
-} from '@coze-agent-ide/tool-config';
+} from '@newcoze-agent-ide/tool-config';
 
 export type {
   OnBeforeSendTemplateShortcutParams,

@@ -16,16 +16,16 @@
 
 import { useState, useEffect } from 'react';
 
-import { workflowApi } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+import { workflowApi } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozBinding } from '@coze-arch/coze-design/icons';
 import { IconButton, Tooltip } from '@coze-arch/coze-design';
 import {
   WorkflowStorageType,
   type DependencyTree,
-} from '@coze-arch/bot-api/workflow_api';
+} from '@newcoze-arch/bot-api/workflow_api';
 import { useService } from '@flowgram-adapter/free-layout-editor';
-import { isDepEmpty } from '@coze-common/resource-tree';
+import { isDepEmpty } from '@newcoze-common/resource-tree';
 
 import { WorkflowSaveService } from '@/services';
 import { useSpaceId } from '@/hooks/use-space-id';

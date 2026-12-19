@@ -17,7 +17,7 @@
 import {
   PromptReferenceType,
   type PromptReferenceInfo,
-} from '@coze-arch/idl/playground_api';
+} from '@newcoze-arch/idl/playground_api';
 
 export type LibraryType =
   | 'plugin'

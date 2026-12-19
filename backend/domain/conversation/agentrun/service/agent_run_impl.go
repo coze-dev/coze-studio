@@ -23,12 +23,12 @@ import (
 
 	"github.com/cloudwego/eino/schema"
 
-	"github.com/coze-dev/coze-studio/backend/domain/conversation/agentrun/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/conversation/agentrun/internal"
-	"github.com/coze-dev/coze-studio/backend/domain/conversation/agentrun/repository"
-	"github.com/coze-dev/coze-studio/backend/infra/imagex"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
-	"github.com/coze-dev/coze-studio/backend/pkg/safego"
+	"github.com/newcoze/newcoze/backend/domain/conversation/agentrun/entity"
+	"github.com/newcoze/newcoze/backend/domain/conversation/agentrun/internal"
+	"github.com/newcoze/newcoze/backend/domain/conversation/agentrun/repository"
+	"github.com/newcoze/newcoze/backend/infra/imagex"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/pkg/safego"
 )
 
 type runImpl struct {

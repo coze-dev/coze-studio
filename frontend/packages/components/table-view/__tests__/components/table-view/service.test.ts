@@ -15,7 +15,7 @@
  */
 
 import { describe, expect, test, vi, beforeEach, afterEach } from 'vitest';
-import { CustomError } from '@coze-arch/bot-error';
+import { CustomError } from '@newcoze-arch/bot-error';
 
 import { colWidthCacheService } from '../../../src/components/table-view/service';
 
@@ -33,7 +33,7 @@ Object.defineProperty(window, 'localStorage', {
 });
 
 // Simulate CustomError
-vi.mock('@coze-arch/bot-error', () => {
+vi.mock('@newcoze-arch/bot-error', () => {
   const mockCustomError = vi.fn().mockImplementation((event, message) => {
     const error = new Error(message);
     error.name = 'CustomError';

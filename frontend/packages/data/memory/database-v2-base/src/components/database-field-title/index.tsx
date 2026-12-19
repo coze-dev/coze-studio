@@ -16,7 +16,7 @@
 
 import { type ReactNode } from 'react';
 
-import { type FieldItemType } from '@coze-arch/bot-api/developer_api';
+import { type FieldItemType } from '@newcoze-arch/bot-api/developer_api';
 import { IconCozInfoCircle } from '@coze-arch/coze-design/icons';
 import { Tag, Tooltip, Typography } from '@coze-arch/coze-design';
 

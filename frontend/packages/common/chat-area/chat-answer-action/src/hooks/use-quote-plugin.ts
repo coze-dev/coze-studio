@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type GrabPluginBizContext } from '@coze-common/chat-area-plugin-message-grab';
-import { PluginName, useWriteablePlugin } from '@coze-common/chat-area';
+import { type GrabPluginBizContext } from '@newcoze-common/chat-area-plugin-message-grab';
+import { PluginName, useWriteablePlugin } from '@newcoze-common/chat-area';
 
 export const useQuotePlugin = () => {
   try {

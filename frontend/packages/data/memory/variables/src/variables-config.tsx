@@ -19,8 +19,8 @@ import React, { useEffect, useRef } from 'react';
 import { useShallow } from 'zustand/react/shallow';
 import cls from 'classnames';
 import { IllustrationNoContent } from '@douyinfe/semi-illustrations';
-import { I18n } from '@coze-arch/i18n';
-import { VariableChannel } from '@coze-arch/bot-api/memory';
+import { I18n } from '@newcoze-arch/i18n';
+import { VariableChannel } from '@newcoze-arch/bot-api/memory';
 import { IconCozCross } from '@coze-arch/coze-design/icons';
 import {
   Button,

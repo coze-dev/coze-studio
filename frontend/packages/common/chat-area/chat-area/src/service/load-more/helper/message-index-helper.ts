@@ -17,13 +17,13 @@
 import {
   type GetHistoryMessageResponse,
   LoadDirection,
-} from '@coze-common/chat-core';
+} from '@newcoze-common/chat-core';
 import {
   compareInt64,
   getIsDiffWithinRange,
   getReportError,
   updateOnlyDefined,
-} from '@coze-common/chat-area-utils';
+} from '@newcoze-common/chat-area-utils';
 
 import {
   type CommonLoadIndex,

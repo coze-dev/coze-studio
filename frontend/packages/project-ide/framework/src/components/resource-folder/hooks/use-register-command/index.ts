@@ -16,7 +16,7 @@
 
 import { useEffect, useRef } from 'react';
 
-import { CommandRegistry, useIDEService } from '@coze-project-ide/client';
+import { CommandRegistry, useIDEService } from '@newcoze-project-ide/client';
 
 import { ContextMenuConfigMap } from '../use-right-click-panel/constant';
 import {

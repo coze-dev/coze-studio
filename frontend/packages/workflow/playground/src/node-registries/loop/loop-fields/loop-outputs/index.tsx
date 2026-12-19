@@ -17,8 +17,8 @@
 /* eslint-disable @typescript-eslint/consistent-type-assertions */
 import { type FC } from 'react';
 
-import { type InputValueVO } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+import { type InputValueVO } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { LoopOutputsField as LoopOutputsCommonField } from '@/node-registries/common/fields';
 

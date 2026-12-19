@@ -1,10 +1,10 @@
-# @coze-arch/idl2ts-helper
+# @newcoze-arch/idl2ts-helper
 
-@coze-arch/idl2ts-helper
+@newcoze-arch/idl2ts-helper
 
 ## Overview
 
-This package is part of the Coze Studio monorepo and provides utilities functionality. It serves as a core component in the Coze ecosystem.
+This package is part of the Newcoze monorepo and provides utilities functionality. It serves as a core component in the Newcoze ecosystem.
 
 ## Getting Started
 
@@ -15,7 +15,7 @@ Add this package to your `package.json`:
 ```json
 {
   "dependencies": {
-    "@coze-arch/idl2ts-helper": "workspace:*"
+    "@newcoze-arch/idl2ts-helper": "workspace:*"
   }
 }
 ```
@@ -29,7 +29,7 @@ rush update
 ### Usage
 
 ```typescript
-import { /* exported functions/components */ } from '@coze-arch/idl2ts-helper';
+import { /* exported functions/components */ } from '@newcoze-arch/idl2ts-helper';
 
 // Example usage
 // TODO: Add specific usage examples
@@ -37,7 +37,7 @@ import { /* exported functions/components */ } from '@coze-arch/idl2ts-helper';
 
 ## Features
 
-- Core functionality for Coze Studio
+- Core functionality for Newcoze
 - TypeScript support
 - Modern ES modules
 
@@ -65,7 +65,7 @@ This package is built with:
 
 ## Contributing
 
-This package is part of the Coze Studio monorepo. Please follow the monorepo contribution guidelines.
+This package is part of the Newcoze monorepo. Please follow the monorepo contribution guidelines.
 
 ## License
 

@@ -14,14 +14,14 @@
  * limitations under the License.
  */
 
-import { type WorkFlowItemType } from '@coze-studio/bot-detail-store';
+import { type WorkFlowItemType } from '@newcoze/bot-detail-store';
 import {
   type ToolParams,
   type PluginFrom,
-} from '@coze-arch/bot-api/playground_api';
-import { type Dataset } from '@coze-arch/bot-api/knowledge';
-import type { PluginApi } from '@coze-arch/bot-api/developer_api';
-import type { ShortCutCommand } from '@coze-agent-ide/tool-config';
+} from '@newcoze-arch/bot-api/playground_api';
+import { type Dataset } from '@newcoze-arch/bot-api/knowledge';
+import type { PluginApi } from '@newcoze-arch/bot-api/developer_api';
+import type { ShortCutCommand } from '@newcoze-agent-ide/tool-config';
 
 export enum OpenModeType {
   OnlyOnceAdd = 'only_once_add',

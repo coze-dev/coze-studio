@@ -23,9 +23,9 @@ import {
   MINIMAL_INTENT_ITEMS,
   STANDARD_INTENT_ITEMS,
   INTENT_NODE_MODE,
-} from '@coze-workflow/nodes';
-import { useNodeTestId } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/nodes';
+import { useNodeTestId } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozPlus } from '@coze-arch/coze-design/icons';
 import { IconButton, Tooltip } from '@coze-arch/coze-design';
 

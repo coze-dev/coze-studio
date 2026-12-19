@@ -14,12 +14,12 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/no-deep-relative-import */
+/* eslint-disable @newcoze-arch/no-deep-relative-import */
 import React, { useCallback, useMemo } from 'react';
 
 import cls from 'classnames';
 import { type FlowNodeEntity } from '@flowgram-adapter/free-layout-editor';
-import { LogDetail, type WorkflowLinkLogData } from '@coze-workflow/test-run';
+import { LogDetail, type WorkflowLinkLogData } from '@newcoze-workflow/test-run';
 
 import { ExecuteLogId } from '../execute-log-id';
 import { ImgLogV2 } from '../../img-log-v2';

@@ -19,12 +19,13 @@ package dal
 import (
 	"context"
 	"errors"
+	"strings"
 	"time"
 
 	"gorm.io/gorm"
 
-	"github.com/coze-dev/coze-studio/backend/domain/user/internal/dal/model"
-	"github.com/coze-dev/coze-studio/backend/domain/user/internal/dal/query"
+	"github.com/newcoze/newcoze/backend/domain/user/internal/dal/model"
+	"github.com/newcoze/newcoze/backend/domain/user/internal/dal/query"
 )
 
 func NewUserDAO(db *gorm.DB) *UserDAO {
@@ -37,8 +38,12 @@ type UserDAO struct {
 	query *query.Query
 }
 
+func normalizeEmail(email string) string {
+	return strings.ToLower(strings.TrimSpace(email))
+}
+
 func (dao *UserDAO) GetUsersByEmail(ctx context.Context, email string) (*model.User, bool, error) {
-	user, err := dao.query.User.WithContext(ctx).Where(dao.query.User.Email.Eq(email)).First()
+	user, err := dao.query.User.WithContext(ctx).Where(dao.query.User.Email.Eq(normalizeEmail(email))).First()
 	if errors.Is(err, gorm.ErrRecordNotFound) {
 		return nil, false, nil
 	}
@@ -72,7 +77,7 @@ func (dao *UserDAO) ClearSessionKey(ctx context.Context, userID int64) error {
 
 func (dao *UserDAO) UpdatePassword(ctx context.Context, email, password string) error {
 	_, err := dao.query.User.WithContext(ctx).Where(
-		dao.query.User.Email.Eq(email),
+		dao.query.User.Email.Eq(normalizeEmail(email)),
 	).Updates(map[string]interface{}{
 		"password":    password,
 		"session_key": "", // clear session key

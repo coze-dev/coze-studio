@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 
 export const MAX_FILE_SIZE = 20 * 1024 * 1024;
 export const getFileSizeReachLimitI18n = () =>

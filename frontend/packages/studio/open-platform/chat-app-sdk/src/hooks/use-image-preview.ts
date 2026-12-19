@@ -19,7 +19,7 @@ import { useCallback, useEffect } from 'react';
 import {
   type PostMessage,
   PostMessageEvent,
-} from '@coze-studio/open-chat/types';
+} from '@newcoze/open-chat/types';
 
 import { postMessageUtil } from '@/types/post';
 import { useGlobalStore } from '@/store';

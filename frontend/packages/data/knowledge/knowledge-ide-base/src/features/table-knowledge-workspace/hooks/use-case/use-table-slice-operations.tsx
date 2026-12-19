@@ -15,10 +15,10 @@
  */
 
 import { cloneDeep } from 'lodash-es';
-import { useKnowledgeStore } from '@coze-data/knowledge-stores';
-import { transSliceContentOutput } from '@coze-data/knowledge-modal-base';
-import { type TableViewRecord } from '@coze-common/table-view';
-import { ColumnType } from '@coze-arch/bot-api/knowledge';
+import { useKnowledgeStore } from '@newcoze-data/knowledge-stores';
+import { transSliceContentOutput } from '@newcoze-data/knowledge-modal-base';
+import { type TableViewRecord } from '@newcoze-common/table-view';
+import { ColumnType } from '@newcoze-arch/bot-api/knowledge';
 
 import { type DatasetDataScrollList, updateSlice } from '@/service';
 

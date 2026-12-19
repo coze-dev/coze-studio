@@ -16,7 +16,7 @@
 
 import React from 'react';
 
-import { type RefExpression } from '@coze-workflow/base';
+import { type RefExpression } from '@newcoze-workflow/base';
 
 import { NodeInputName } from '@/nodes-v2/components/node-input-name';
 

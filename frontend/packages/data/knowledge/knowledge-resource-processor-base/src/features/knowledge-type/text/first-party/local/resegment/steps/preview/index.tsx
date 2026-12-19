@@ -14,20 +14,20 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { useEffect, useMemo, type FC } from 'react';
 
 import classNames from 'classnames';
 import { useRequest } from 'ahooks';
-import { useKnowledgeParams } from '@coze-data/knowledge-stores';
+import { useKnowledgeParams } from '@newcoze-data/knowledge-stores';
 import {
   FooterBtnStatus,
   type ContentProps,
-} from '@coze-data/knowledge-resource-processor-core';
-import { KnowledgeE2e } from '@coze-data/e2e';
-import { ReviewStatus } from '@coze-arch/idl/knowledge';
-import { I18n } from '@coze-arch/i18n';
-import { KnowledgeApi } from '@coze-arch/bot-api';
+} from '@newcoze-data/knowledge-resource-processor-core';
+import { KnowledgeE2e } from '@newcoze-data/e2e';
+import { ReviewStatus } from '@newcoze-arch/idl/knowledge';
+import { I18n } from '@newcoze-arch/i18n';
+import { KnowledgeApi } from '@newcoze-arch/bot-api';
 import { Toast } from '@coze-arch/coze-design';
 
 import { PreProcessRule, SegmentMode, SeperatorType } from '@/types';

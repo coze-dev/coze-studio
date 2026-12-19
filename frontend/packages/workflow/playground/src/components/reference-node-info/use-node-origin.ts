@@ -17,9 +17,9 @@
 import { useMemo } from 'react';
 
 import { type FlowNodeEntity } from '@flowgram-adapter/free-layout-editor';
-import { WorkflowNodeData } from '@coze-workflow/nodes';
-import { type StandardNodeType } from '@coze-workflow/base';
-import { PluginFrom } from '@coze-arch/bot-api/playground_api';
+import { WorkflowNodeData } from '@newcoze-workflow/nodes';
+import { type StandardNodeType } from '@newcoze-workflow/base';
+import { PluginFrom } from '@newcoze-arch/bot-api/playground_api';
 
 import { isApiNode, isSubWorkflowNode } from '@/services/node-version-service';
 
@@ -51,7 +51,7 @@ export const useNodeOrigin = (node: FlowNodeEntity) => {
    */
   const apiData = nodeData.getNodeData<StandardNodeType.Api>();
   const isFromStore = isApi && !isFromProject && !!apiData.pluginProductStatus;
-  const isFromCozeCnStore =
+  const isFromNewcozeCnStore =
     isApi && !isFromProject && apiData.plugin_from === PluginFrom.FromSaas;
 
   /**
@@ -65,6 +65,6 @@ export const useNodeOrigin = (node: FlowNodeEntity) => {
     isApi,
     isFromStore,
     isFromLibrary,
-    isFromCozeCnStore,
+    isFromNewcozeCnStore,
   };
 };

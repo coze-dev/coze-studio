@@ -19,12 +19,12 @@ import { type ReactNode } from 'react';
 import {
   useDeleteUnitModal,
   useUpdateFrequencyModal,
-} from '@coze-data/knowledge-modal-base';
+} from '@newcoze-data/knowledge-modal-base';
 import {
   type FormatType,
   type DocumentSource,
   type UpdateType,
-} from '@coze-arch/bot-api/knowledge';
+} from '@newcoze-arch/bot-api/knowledge';
 
 export interface UseModalsProps {
   docId?: string;

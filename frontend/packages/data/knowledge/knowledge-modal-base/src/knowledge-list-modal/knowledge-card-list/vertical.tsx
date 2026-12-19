@@ -20,10 +20,10 @@ import { unix } from 'dayjs';
 import cs from 'classnames';
 import { useBoolean } from 'ahooks';
 import { IconSpin } from '@douyinfe/semi-icons';
-import { BotE2e } from '@coze-data/e2e';
-import { I18n } from '@coze-arch/i18n';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { type ButtonProps } from '@coze-arch/bot-semi/Button';
+import { BotE2e } from '@newcoze-data/e2e';
+import { I18n } from '@newcoze-arch/i18n';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { type ButtonProps } from '@newcoze-arch/bot-semi/Button';
 import {
   UITag,
   UIButton,
@@ -31,15 +31,15 @@ import {
   Space,
   Avatar,
   Popover,
-} from '@coze-arch/bot-semi';
-import { IconNote } from '@coze-arch/bot-icons';
+} from '@newcoze-arch/bot-semi';
+import { IconNote } from '@newcoze-arch/bot-icons';
 import {
   OrderField,
   type Dataset,
   DatasetStatus,
   StorageLocation,
-} from '@coze-arch/bot-api/knowledge';
-import { SpaceType } from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-api/knowledge';
+import { SpaceType } from '@newcoze-arch/bot-api/developer_api';
 
 import { getEllipsisCount, formatBytes } from '../../utils';
 import { FilePopover } from './components';

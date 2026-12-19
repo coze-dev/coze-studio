@@ -18,7 +18,7 @@ import { useEffect, useState } from 'react';
 
 import { nanoid } from 'nanoid';
 import { useUpdateEffect } from 'ahooks';
-import { patPermissionApi } from '@coze-arch/bot-api';
+import { patPermissionApi } from '@newcoze-arch/bot-api';
 
 import { type StudioChatProviderProps } from '@/types/props';
 import { OpenApiSource } from '@/types/open';
@@ -29,7 +29,7 @@ import { getConnectorId } from '../helper/get-connector-id';
 
 const getToken = async () => {
   try {
-    const res = await patPermissionApi.ImpersonateCozeUser({});
+    const res = await patPermissionApi.ImpersonateNewcozeUser({});
     return res.data?.access_token ?? '';
   } catch (_err) {
     return '';

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type FreeGrabModalHierarchyAction } from '@coze-agent-ide/bot-editor-context-store';
+import { type FreeGrabModalHierarchyAction } from '@newcoze-agent-ide/bot-editor-context-store';
 
 export interface ModalHierarchyServiceConstructor {
   registerModal: FreeGrabModalHierarchyAction['registerModal'];

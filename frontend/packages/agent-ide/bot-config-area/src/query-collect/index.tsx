@@ -17,15 +17,15 @@
 import { type FC, useEffect, useRef, useState } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
-import { CollapsibleIconButton } from '@coze-studio/components/collapsible-icon-button';
-import { updateQueryCollect } from '@coze-studio/bot-detail-store/save-manager';
-import { useQueryCollectStore } from '@coze-studio/bot-detail-store/query-collect';
-import { useBotDetailIsReadonly } from '@coze-studio/bot-detail-store';
-import { I18n } from '@coze-arch/i18n';
+import { CollapsibleIconButton } from '@newcoze/components/collapsible-icon-button';
+import { updateQueryCollect } from '@newcoze/bot-detail-store/save-manager';
+import { useQueryCollectStore } from '@newcoze/bot-detail-store/query-collect';
+import { useBotDetailIsReadonly } from '@newcoze/bot-detail-store';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   useGenerateLink,
   useGetUserQueryCollectOption,
-} from '@coze-agent-ide/space-bot/hook';
+} from '@newcoze-agent-ide/space-bot/hook';
 import { IconCozEye } from '@coze-arch/coze-design/icons';
 import { Modal, Switch, Form, type FormApi } from '@coze-arch/coze-design';
 
@@ -37,7 +37,7 @@ import s from './index.module.less';
 
 const itemKey = Symbol.for('QueryCollect');
 
-// eslint-disable-next-line @coze-arch/max-line-per-function
+// eslint-disable-next-line @newcoze-arch/max-line-per-function
 export const QueryCollect: FC = () => {
   const { privatePolicy, isCollect, setQueryCollect } = useQueryCollectStore(
     useShallow($store => ({

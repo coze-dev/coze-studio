@@ -18,8 +18,8 @@ import {
   ValueExpressionType,
   type LiteralExpression,
   ViewVariableType,
-} from '@coze-workflow/base';
-import { getFlags } from '@coze-arch/bot-flags';
+} from '@newcoze-workflow/base';
+import { getFlags } from '@newcoze-arch/bot-flags';
 
 import { type FormData, type DTODataWhenInit } from './types';
 import { OUTPUTS } from './constants';

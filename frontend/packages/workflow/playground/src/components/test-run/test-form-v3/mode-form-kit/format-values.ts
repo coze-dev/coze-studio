@@ -20,8 +20,8 @@ import {
   type IFormSchema,
   safeJsonParse,
   TestFormFieldName,
-} from '@coze-workflow/test-run-next';
-import { ViewVariableType } from '@coze-workflow/base';
+} from '@newcoze-workflow/test-run-next';
+import { ViewVariableType } from '@newcoze-workflow/base';
 
 import { visitNodeLeaf } from './visit-node-leaf';
 import { getFileInfo } from './file-info';

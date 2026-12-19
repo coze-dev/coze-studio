@@ -17,11 +17,11 @@
 import { useRef, type CSSProperties } from 'react';
 
 import cls from 'classnames';
-import { I18n } from '@coze-arch/i18n';
-import { Tooltip, UIButton } from '@coze-arch/bot-semi';
-import { IconEffects, IconStopOutlined } from '@coze-arch/bot-icons';
-import { useFlags } from '@coze-arch/bot-flags';
-import { debuggerApi } from '@coze-arch/bot-api';
+import { I18n } from '@newcoze-arch/i18n';
+import { Tooltip, UIButton } from '@newcoze-arch/bot-semi';
+import { IconEffects, IconStopOutlined } from '@newcoze-arch/bot-icons';
+import { useFlags } from '@newcoze-arch/bot-flags';
+import { debuggerApi } from '@newcoze-arch/bot-api';
 
 import { type NodeFormSchema } from '../../types';
 import { useInnerStore } from '../../store';

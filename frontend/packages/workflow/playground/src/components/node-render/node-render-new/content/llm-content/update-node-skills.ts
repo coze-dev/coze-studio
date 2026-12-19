@@ -22,11 +22,11 @@ import {
   type LLMNodeDataWorkflowSkill,
   type LLMNodeDataPluginSkill,
   type LLMNodeDataDatasetSkill,
-} from '@coze-workflow/nodes';
+} from '@newcoze-workflow/nodes';
 import {
   type GetLLMNodeFCSettingDetailResponse,
   type StandardNodeType,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import { type BoundSkills } from '@/nodes-v2/llm/skills/types';
 

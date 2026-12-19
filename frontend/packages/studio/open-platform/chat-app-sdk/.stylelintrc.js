@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-const { defineConfig } = require('@coze-arch/stylelint-config');
+const { defineConfig } = require('@newcoze-arch/stylelint-config');
 
 module.exports = defineConfig({
   extends: [],

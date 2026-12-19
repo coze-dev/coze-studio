@@ -1,10 +1,10 @@
-# @coze-project-ide/view
+# @newcoze-project-ide/view
 
-A ide features package for the Coze Studio monorepo
+A ide features package for the Newcoze monorepo
 
 ## Overview
 
-This package is part of the Coze Studio monorepo and provides ide features functionality. It includes component, hook, store and more.
+This package is part of the Newcoze monorepo and provides ide features functionality. It includes component, hook, store and more.
 
 ## Getting Started
 
@@ -15,7 +15,7 @@ Add this package to your `package.json`:
 ```json
 {
   "dependencies": {
-    "@coze-project-ide/view": "workspace:*"
+    "@newcoze-project-ide/view": "workspace:*"
   }
 }
 ```
@@ -29,7 +29,7 @@ rush update
 ### Usage
 
 ```typescript
-import { /* exported functions/components */ } from '@coze-project-ide/view';
+import { /* exported functions/components */ } from '@newcoze-project-ide/view';
 
 // Example usage
 // TODO: Add specific usage examples
@@ -82,7 +82,7 @@ This package is built with:
 
 ## Contributing
 
-This package is part of the Coze Studio monorepo. Please follow the monorepo contribution guidelines.
+This package is part of the Newcoze monorepo. Please follow the monorepo contribution guidelines.
 
 ## License
 

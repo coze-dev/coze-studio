@@ -17,24 +17,24 @@
 import { type ComponentProps, type PropsWithChildren } from 'react';
 
 import classNames from 'classnames';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   parseMarkdownToGrabNode,
   GrabElementType,
-} from '@coze-common/text-grab';
-import { messageSource, type MessageContent } from '@coze-common/chat-core';
+} from '@newcoze-common/text-grab';
+import { messageSource, type MessageContent } from '@newcoze-common/chat-core';
 import {
   safeAsyncThrow,
   typeSafeJsonParseEnhanced,
-} from '@coze-common/chat-area-utils';
-import { type GrabPluginBizContext } from '@coze-common/chat-area-plugin-message-grab';
+} from '@newcoze-common/chat-area-utils';
+import { type GrabPluginBizContext } from '@newcoze-common/chat-area-plugin-message-grab';
 import {
   getIsImageMessage,
   ContentType,
   getIsTextMessage,
   useMessageBoxContext,
   type WriteableChatAreaPlugin,
-} from '@coze-common/chat-area';
+} from '@newcoze-common/chat-area';
 import { IconCozQuotation } from '@coze-arch/coze-design/icons';
 import { IconButton, Tooltip } from '@coze-arch/coze-design';
 

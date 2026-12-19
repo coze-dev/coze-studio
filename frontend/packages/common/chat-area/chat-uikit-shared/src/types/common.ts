@@ -16,7 +16,7 @@
 
 import { type ForwardRefExoticComponent, type RefAttributes } from 'react';
 
-import type { ContentType, Message } from '@coze-common/chat-core';
+import type { ContentType, Message } from '@newcoze-common/chat-core';
 import { type IconProps } from '@douyinfe/semi-icons';
 
 import {

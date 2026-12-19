@@ -23,10 +23,10 @@ import (
 
 	"gorm.io/gorm"
 
-	"github.com/coze-dev/coze-studio/backend/domain/template/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/template/internal/dal/model"
-	"github.com/coze-dev/coze-studio/backend/domain/template/internal/dal/query"
-	"github.com/coze-dev/coze-studio/backend/infra/idgen"
+	"github.com/newcoze/newcoze/backend/domain/template/entity"
+	"github.com/newcoze/newcoze/backend/domain/template/internal/dal/model"
+	"github.com/newcoze/newcoze/backend/domain/template/internal/dal/query"
+	"github.com/newcoze/newcoze/backend/infra/idgen"
 )
 
 var (

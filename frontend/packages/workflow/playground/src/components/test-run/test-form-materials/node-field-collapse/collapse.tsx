@@ -14,15 +14,15 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/no-batch-import-or-export */
+/* eslint-disable @newcoze-arch/no-batch-import-or-export */
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import {
   useFormSchema,
   useTestRunFormStore,
   FormBaseGroupCollapse,
   useForm,
-} from '@coze-workflow/test-run-next';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/test-run-next';
+import { I18n } from '@newcoze-arch/i18n';
 
 import * as ModeFormKit from '../../test-form-v3/mode-form-kit';
 import { ModeSwitch } from './node-switch';

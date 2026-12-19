@@ -19,7 +19,7 @@ package repository
 import (
 	"context"
 
-	"github.com/coze-dev/coze-studio/backend/domain/app/entity"
+	"github.com/newcoze/newcoze/backend/domain/app/entity"
 )
 
 type AppRepository interface {

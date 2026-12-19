@@ -15,9 +15,9 @@
  */
 
 import { merge } from 'lodash-es';
-import { ContentType, messageSource } from '@coze-common/chat-core';
-import { type Reporter } from '@coze-arch/logger';
-import { type ChatMessage } from '@coze-arch/bot-api/developer_api';
+import { ContentType, messageSource } from '@newcoze-common/chat-core';
+import { type Reporter } from '@newcoze-arch/logger';
+import { type ChatMessage } from '@newcoze-arch/bot-api/developer_api';
 
 import { safeJSONParse } from '../../utils/safe-json-parse';
 import { modifyFileMessagePercentAndStatus } from '../../utils/modify-file-message-percent-and-status';

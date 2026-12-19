@@ -25,26 +25,26 @@ import React, {
 import {
   useCreateWorkflowModal,
   WorkflowModalFrom,
-} from '@coze-workflow/components';
+} from '@newcoze-workflow/components';
 import {
   type ResourceFolderProps,
   type ResourceType,
   useProjectId,
   useSpaceId,
-} from '@coze-project-ide/framework';
+} from '@newcoze-project-ide/framework';
 import {
   BizResourceContextMenuBtnType,
   type BizResourceType,
   BizResourceTypeEnum,
-  type ResourceFolderCozeProps,
+  type ResourceFolderNewcozeProps,
   useOpenResource,
   usePrimarySidebarStore,
-} from '@coze-project-ide/biz-components';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-project-ide/biz-components';
+import { I18n } from '@newcoze-arch/i18n';
 import { Toast } from '@coze-arch/coze-design';
-import { WorkflowMode } from '@coze-arch/bot-api/workflow_api';
-import { ResourceCopyScene } from '@coze-arch/bot-api/plugin_develop';
-import { workflowApi } from '@coze-arch/bot-api';
+import { WorkflowMode } from '@newcoze-arch/bot-api/workflow_api';
+import { ResourceCopyScene } from '@newcoze-arch/bot-api/plugin_develop';
+import { workflowApi } from '@newcoze-arch/bot-api';
 
 import { WORKFLOW_SUB_TYPE_ICON_MAP } from '@/constants';
 import { WorkflowTooltip } from '@/components';
@@ -54,7 +54,7 @@ import { useNameValidators } from './use-name-validators';
 import { useImportLibraryWorkflow } from './use-import-library-workflow';
 import { useChangeFlowMode } from './use-change-flow-mode';
 type UseWorkflowResourceReturn = Pick<
-  ResourceFolderCozeProps,
+  ResourceFolderNewcozeProps,
   | 'onCustomCreate'
   | 'onDelete'
   | 'onChangeName'
@@ -63,7 +63,7 @@ type UseWorkflowResourceReturn = Pick<
   | 'iconRender'
 > & { modals: ReactNode };
 
-// eslint-disable-next-line @coze-arch/max-line-per-function
+// eslint-disable-next-line @newcoze-arch/max-line-per-function
 export const useWorkflowResource = (): UseWorkflowResourceReturn => {
   const refetch = usePrimarySidebarStore(state => state.refetch);
   const spaceId = useSpaceId();
@@ -99,7 +99,7 @@ export const useWorkflowResource = (): UseWorkflowResourceReturn => {
     },
   });
 
-  const onCustomCreate: ResourceFolderCozeProps['onCustomCreate'] = (
+  const onCustomCreate: ResourceFolderNewcozeProps['onCustomCreate'] = (
     resourceType,
     subType,
   ) => {
@@ -241,11 +241,11 @@ export const useWorkflowResource = (): UseWorkflowResourceReturn => {
           subType: WorkflowMode.ChatFlow,
           tooltip: <WorkflowTooltip flowMode={WorkflowMode.ChatFlow} />,
         },
-      ].filter(Boolean) as ResourceFolderCozeProps['createResourceConfig'],
+      ].filter(Boolean) as ResourceFolderNewcozeProps['createResourceConfig'],
     [],
   );
 
-  const iconRender: ResourceFolderCozeProps['iconRender'] = useMemo(
+  const iconRender: ResourceFolderNewcozeProps['iconRender'] = useMemo(
     () =>
       ({ resource }) => (
         <>

@@ -20,28 +20,28 @@ import (
 	"context"
 	"encoding/json"
 
-	"github.com/coze-dev/coze-studio/backend/domain/user/entity"
-	"github.com/coze-dev/coze-studio/backend/pkg/errorx"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
-	"github.com/coze-dev/coze-studio/backend/pkg/saasapi"
-	"github.com/coze-dev/coze-studio/backend/types/errno"
+	"github.com/newcoze/newcoze/backend/domain/user/entity"
+	"github.com/newcoze/newcoze/backend/pkg/errorx"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/pkg/saasapi"
+	"github.com/newcoze/newcoze/backend/types/errno"
 )
 
-// CozeUserService provides user-related API operations
-type CozeUserService struct {
-	client *saasapi.CozeAPIClient
+// NewcozeUserService provides user-related API operations
+type NewcozeUserService struct {
+	client *saasapi.NewcozeAPIClient
 }
 
-// NewCozeUserService creates a new user service
-func NewCozeUserService() *CozeUserService {
-	return &CozeUserService{
-		client: saasapi.NewCozeAPIClient(),
+// NewNewcozeUserService creates a new user service
+func NewNewcozeUserService() *NewcozeUserService {
+	return &NewcozeUserService{
+		client: saasapi.NewNewcozeAPIClient(),
 	}
 }
 
 // GetUserInfo calls the /v1/users/me endpoint
-func (s *CozeUserService) GetUserInfo(ctx context.Context) (*entity.SaasUserData, error) {
+func (s *NewcozeUserService) GetUserInfo(ctx context.Context) (*entity.SaasUserData, error) {
 	resp, err := s.client.Get(ctx, "/v1/users/me")
 	if err != nil {
 		logs.CtxErrorf(ctx, "failed to call GetUserInfo API: %v", err)
@@ -65,7 +65,7 @@ func (s *CozeUserService) GetUserInfo(ctx context.Context) (*entity.SaasUserData
 	}, nil
 }
 
-func (s *CozeUserService) GetEnterpriseBenefit(ctx context.Context, req *entity.GetEnterpriseBenefitRequest) (*entity.UserBenefit, error) {
+func (s *NewcozeUserService) GetEnterpriseBenefit(ctx context.Context, req *entity.GetEnterpriseBenefitRequest) (*entity.UserBenefit, error) {
 
 	queryParams := make(map[string]interface{})
 	if req.BenefitType != nil {
@@ -110,7 +110,7 @@ func (s *CozeUserService) GetEnterpriseBenefit(ctx context.Context, req *entity.
 	return userBenefit, nil
 }
 
-func (s *CozeUserService) GetUserBenefit(ctx context.Context) (*entity.UserBenefit, error) {
+func (s *NewcozeUserService) GetUserBenefit(ctx context.Context) (*entity.UserBenefit, error) {
 
 	req := &entity.GetEnterpriseBenefitRequest{
 		BenefitType: ptr.Of(string(entity.BenefitTypeCallToolLimit) + "," + string(entity.BenefitTypeAPIRunQPS)),
@@ -124,19 +124,19 @@ func (s *CozeUserService) GetUserBenefit(ctx context.Context) (*entity.UserBenef
 	return benefit, nil
 }
 
-var cozeUserService *CozeUserService
+var newcozeUserService *NewcozeUserService
 
-func getCozeUserService() *CozeUserService {
-	if cozeUserService == nil {
-		cozeUserService = NewCozeUserService()
+func getNewcozeUserService() *NewcozeUserService {
+	if newcozeUserService == nil {
+		newcozeUserService = NewNewcozeUserService()
 	}
-	return cozeUserService
+	return newcozeUserService
 }
 
 func (u *userImpl) GetSaasUserInfo(ctx context.Context) (*entity.SaasUserData, error) {
-	return getCozeUserService().GetUserInfo(ctx)
+	return getNewcozeUserService().GetUserInfo(ctx)
 }
 
 func (u *userImpl) GetUserBenefit(ctx context.Context) (*entity.UserBenefit, error) {
-	return getCozeUserService().GetUserBenefit(ctx)
+	return getNewcozeUserService().GetUserBenefit(ctx)
 }

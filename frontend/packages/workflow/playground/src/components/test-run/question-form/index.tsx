@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { QuestionForm as QuestionFormCore } from '@coze-workflow/test-run';
-import { EventType } from '@coze-arch/bot-api/workflow_api';
+import { QuestionForm as QuestionFormCore } from '@newcoze-workflow/test-run';
+import { EventType } from '@newcoze-arch/bot-api/workflow_api';
 
 import { useExecStateEntity, useGlobalState } from '@/hooks';
 

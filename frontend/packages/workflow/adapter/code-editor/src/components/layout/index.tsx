@@ -16,7 +16,7 @@
 
 import React, { useMemo, type ReactNode } from 'react';
 
-import { concatTestId, useNodeTestId } from '@coze-workflow/base';
+import { concatTestId, useNodeTestId } from '@newcoze-workflow/base';
 import {
   IconCozCodeFill,
   IconCozPlayCircle,
@@ -36,7 +36,7 @@ import { type EditorProps, type LanguageType } from '../../interface';
 
 import style from './style.module.less';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 
 const HELP_DOCUMENT_LINK = IS_OVERSEA
   ? '/docs/guides/code_node?_lang=en'

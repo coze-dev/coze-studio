@@ -14,12 +14,12 @@
  * limitations under the License.
  */
 
-import { variableUtils } from '@coze-workflow/variable';
+import { variableUtils } from '@newcoze-workflow/variable';
 import {
   type DTODefine,
   type VariableMetaDTO,
   ViewVariableType,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 export const getInputTypeBase = (inputType: ViewVariableType) => {
   const viewType = ViewVariableType.getLabel(inputType);

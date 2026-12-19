@@ -15,10 +15,10 @@
  */
 
 import classNames from 'classnames';
-import { I18n } from '@coze-arch/i18n';
-import { type TextProps } from '@coze-arch/bot-semi/Typography';
-import { Typography } from '@coze-arch/bot-semi';
-import { IconCopy } from '@coze-arch/bot-icons';
+import { I18n } from '@newcoze-arch/i18n';
+import { type TextProps } from '@newcoze-arch/bot-semi/Typography';
+import { Typography } from '@newcoze-arch/bot-semi';
+import { IconCopy } from '@newcoze-arch/bot-icons';
 import { IconTick } from '@douyinfe/semi-icons';
 
 import { textWithFallback } from '../../../utils';

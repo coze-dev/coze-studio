@@ -16,8 +16,8 @@
 
 import { useMemo, type FC } from 'react';
 
-import { SettingOnErrorProcessType } from '@coze-workflow/nodes';
-import { I18n } from '@coze-arch/i18n';
+import { SettingOnErrorProcessType } from '@newcoze-workflow/nodes';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { JsonEditorAdapter } from '@/components/test-run/test-form-materials/json-editor/new';
 

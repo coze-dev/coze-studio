@@ -35,9 +35,9 @@ import {
   ValueExpressionType,
   variableUtils,
   ViewVariableType,
-} from '@coze-workflow/variable';
-import { concatTestId } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/variable';
+import { concatTestId } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozPlus, IconCozMinus } from '@coze-arch/coze-design/icons';
 import { IconButton } from '@coze-arch/coze-design';
 

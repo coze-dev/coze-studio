@@ -1409,7 +1409,7 @@ export default class ProductApiService<T> {
   /**
    * GET /api/marketplace/product/listing_price_range
    *
-   * 商品价格区间（插件商业化需求引入 - 上架时只能按 Coze 定义的价格区间定价）
+   * 商品价格区间（插件商业化需求引入 - 上架时只能按 Newcoze 定义的价格区间定价）
    */
   PublicGetListingPriceRange(
     req?: public_api.GetListingPriceRangeRequest,

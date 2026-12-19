@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type VoiceConfig } from '@coze-arch/bot-api/workflow_api';
+import { type VoiceConfig } from '@newcoze-arch/bot-api/workflow_api';
 
 export interface VoiceValue {
   language?: string;

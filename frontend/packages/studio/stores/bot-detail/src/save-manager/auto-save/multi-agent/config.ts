@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { DebounceTime, type HostedObserverConfig } from '@coze-studio/autosave';
+import { DebounceTime, type HostedObserverConfig } from '@newcoze/autosave';
 
 import { ItemTypeExtra } from '../../types';
 import type { Agent } from '../../../types/agent';

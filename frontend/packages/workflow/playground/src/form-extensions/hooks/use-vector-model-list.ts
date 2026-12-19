@@ -16,7 +16,7 @@
 
 import { useEffect, useState } from 'react';
 
-import { KnowledgeApi } from '@coze-arch/bot-api';
+import { KnowledgeApi } from '@newcoze-arch/bot-api';
 
 interface ModelInfo {
   name?: string;

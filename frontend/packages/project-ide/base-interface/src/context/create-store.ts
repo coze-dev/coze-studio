@@ -21,7 +21,7 @@ import {
   type User,
   type IntelligenceBasicInfo,
   type IntelligencePublishInfo,
-} from '@coze-arch/bot-api/intelligence_api';
+} from '@newcoze-arch/bot-api/intelligence_api';
 
 interface CreateStoreOptions {
   spaceId: string;

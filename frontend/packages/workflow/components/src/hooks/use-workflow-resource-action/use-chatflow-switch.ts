@@ -14,11 +14,11 @@
  * limitations under the License.
  */
 
-import { workflowApi } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+import { workflowApi } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 import { Toast } from '@coze-arch/coze-design';
-import { WorkflowMode } from '@coze-arch/bot-api/workflow_api';
-import { type ResourceInfo } from '@coze-arch/bot-api/plugin_develop';
+import { WorkflowMode } from '@newcoze-arch/bot-api/workflow_api';
+import { type ResourceInfo } from '@newcoze-arch/bot-api/plugin_develop';
 export const useChatflowSwitch = ({
   spaceId,
   refreshPage,

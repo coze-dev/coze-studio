@@ -18,7 +18,7 @@
 import {
   ViewVariableType,
   type ViewVariableTreeNode,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 // Different types of meta generate default values for JSON
 const getDefaultValue = (type: ViewVariableType) => {

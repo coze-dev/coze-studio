@@ -3,7 +3,7 @@
 /frontend/ @Tecvan-fe @fanlv @junwen-lee
 /common/ @Tecvan-fe @fanlv  @junwen-lee
 
-/frontend/apps/coze-studio/ @Tecvan-fe @evan-crash @duwenhan2byte
+/frontend/apps/newcoze/ @Tecvan-fe @evan-crash @duwenhan2byte
 /frontend/packages/agent-ide/agent-publish/ @Hezi-crypto @duwenhan2byte @catee @evan-crash @haozhenfei @catee
 /frontend/packages/agent-ide/commons/ @Hezi-crypto @duwenhan2byte @catee @evan-crash @haozhenfei
 /frontend/packages/arch/bot-api/ @Tecvan-fe
@@ -111,7 +111,7 @@
 /frontend/packages/arch/report-tti/ @duwenhan2byte
 /frontend/packages/data/memory/database-creator/ @haozhenfei @catee @Hezi-crypto
 /frontend/packages/arch/hooks/ @Tecvan-fe @evan-crash
-/frontend/packages/common/coze-mitt/ @evan-crash @duwenhan2byte
+/frontend/packages/common/newcoze-mitt/ @evan-crash @duwenhan2byte
 /frontend/packages/common/editor-plugins/ @haozhenfei @stream-pipe @Hezi-crypto
 /frontend/packages/common/md-editor-adapter/ @haozhenfei @Hezi-crypto @catee
 /frontend/packages/common/prompt-kit/main/ @haozhenfei @Hezi-crypto @catee

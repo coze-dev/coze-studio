@@ -19,7 +19,7 @@ import classNames from 'classnames';
 import {
   ThinkingPlaceholder,
   MessageBox as UIKitMessageBox,
-} from '@coze-common/chat-uikit';
+} from '@newcoze-common/chat-uikit';
 
 import { getThinkingPlaceholderTheme } from '../../utils/components/get-thinking-placeholder-theme';
 import { useShowBackGround } from '../../hooks/public/use-show-bgackground';

@@ -19,7 +19,7 @@ import {
   TOOL_KEY_TO_API_STATUS_KEY_MAP,
   type AbilityKey,
   type SkillKeyEnum,
-} from '@coze-agent-ide/tool-config';
+} from '@newcoze-agent-ide/tool-config';
 
 /**
  * 'Capability module primary key 'to'interface-defined attribute name' function

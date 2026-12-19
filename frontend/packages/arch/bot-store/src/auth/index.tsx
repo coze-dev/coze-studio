@@ -14,26 +14,26 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { devtools } from 'zustand/middleware';
 import { create } from 'zustand';
 import { uniqBy, isObject } from 'lodash-es';
-import { reporter } from '@coze-arch/logger';
-import { CustomError } from '@coze-arch/bot-error';
-import { type Creator } from '@coze-arch/bot-api/playground_api';
+import { reporter } from '@newcoze-arch/logger';
+import { CustomError } from '@newcoze-arch/bot-error';
+import { type Creator } from '@newcoze-arch/bot-api/playground_api';
 import {
   type ResourceIdentifier,
   ResourceType,
   PrincipalType,
-} from '@coze-arch/bot-api/permission_authz';
-import { type CollaboratorType } from '@coze-arch/bot-api/pat_permission_api';
+} from '@newcoze-arch/bot-api/permission_authz';
+import { type CollaboratorType } from '@newcoze-arch/bot-api/pat_permission_api';
 import {
   PlaygroundApi,
   patPermissionApi,
   workflowApi,
   intelligenceApi,
   type BotAPIRequestConfig,
-} from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api';
 
 interface AuthStoreState {
   /* Two layer map
@@ -99,7 +99,7 @@ const defaultState: AuthStoreState = {
 };
 
 export const useAuthStore = create<AuthStoreState & AuthStoreAction>()(
-  // eslint-disable-next-line @coze-arch/zustand/devtools-config, max-lines-per-function
+  // eslint-disable-next-line @newcoze-arch/zustand/devtools-config, max-lines-per-function
   devtools((set, get) => ({
     ...defaultState,
     getCachedCollaborators: resource =>

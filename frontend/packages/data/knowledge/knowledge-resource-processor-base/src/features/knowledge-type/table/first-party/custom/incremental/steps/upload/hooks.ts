@@ -16,9 +16,9 @@
 
 import { useCallback, useRef, useState, useEffect } from 'react';
 
-import { type TableDataItem } from '@coze-data/knowledge-modal-base';
-import { type TableViewRecord } from '@coze-common/table-view';
-import { type DocTableColumn } from '@coze-arch/bot-api/memory';
+import { type TableDataItem } from '@newcoze-data/knowledge-modal-base';
+import { type TableViewRecord } from '@newcoze-common/table-view';
+import { type DocTableColumn } from '@newcoze-arch/bot-api/memory';
 
 import { transformTableData } from './utils';
 

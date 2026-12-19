@@ -17,7 +17,9 @@
 import { useRef, useMemo, useEffect } from 'react';
 
 import cls from 'classnames';
-import BigNumber, { type BigNumber as IBigNumber } from 'bignumber.js';
+import BigNumber from 'bignumber.js';
+
+type IBigNumber = InstanceType<typeof BigNumber>;
 import { IconCozArrowDown, IconCozArrowUp } from '@coze-arch/coze-design/icons';
 import { Input, type InputProps } from '@coze-arch/coze-design';
 

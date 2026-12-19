@@ -18,21 +18,21 @@ import { useNavigate } from 'react-router-dom';
 import React, { type FC } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
-import { useIsPublishRecordReady } from '@coze-studio/publish-manage-hooks';
-import { usePageRuntimeStore } from '@coze-studio/bot-detail-store/page-runtime';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
-import { useBotDetailIsReadonly } from '@coze-studio/bot-detail-store';
-import MORE_PLATFORM_ICON from '@coze-common/assets/image/more-platform-icon.jpg';
-import { I18n } from '@coze-arch/i18n';
-import { Divider } from '@coze-arch/bot-semi';
-import { IconMenuLogo } from '@coze-arch/bot-icons';
-import { useFlags } from '@coze-arch/bot-flags';
-import { IntelligenceType } from '@coze-arch/bot-api/intelligence_api';
+import { useIsPublishRecordReady } from '@newcoze/publish-manage-hooks';
+import { usePageRuntimeStore } from '@newcoze/bot-detail-store/page-runtime';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
+import { useBotDetailIsReadonly } from '@newcoze/bot-detail-store';
+import MORE_PLATFORM_ICON from '@newcoze-common/assets/image/more-platform-icon.jpg';
+import { I18n } from '@newcoze-arch/i18n';
+import { Divider } from '@newcoze-arch/bot-semi';
+import { IconMenuLogo } from '@newcoze-arch/bot-icons';
+import { useFlags } from '@newcoze-arch/bot-flags';
+import { IntelligenceType } from '@newcoze-arch/bot-api/intelligence_api';
 import {
   BotMarketStatus,
   ConnectorDynamicStatus,
   type ConnectorInfo,
-} from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-api/developer_api';
 import {
   IconCozArrowRightFill,
   IconCozMore,
@@ -87,7 +87,7 @@ const LinkMenu = (props: {
   );
 };
 
-// eslint-disable-next-line complexity, @coze-arch/max-line-per-function
+// eslint-disable-next-line complexity, @newcoze-arch/max-line-per-function
 export const MoreMenuButton: FC = () => {
   const { hasPublish, connectors, version, botId, spaceId, botMarketStatus } =
     useBotInfoStore(

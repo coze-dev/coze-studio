@@ -16,16 +16,16 @@
 
 /* eslint-disable complexity */
 /* eslint-disable max-lines */
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 /* eslint-disable max-lines-per-function */
 
 import { useCallback, useRef, useState, type FC, type RefObject } from 'react';
 
 import classNames from 'classnames';
 import { useKeyPress } from 'ahooks';
-import { SizeSelect, Text } from '@coze-workflow/components';
-import { ViewVariableType } from '@coze-workflow/base/types';
-import { I18n } from '@coze-arch/i18n';
+import { SizeSelect, Text } from '@newcoze-workflow/components';
+import { ViewVariableType } from '@newcoze-workflow/base/types';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozAlignBottom,
   IconCozAlignCenterHorizontal,

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { InputComponentType } from '@coze-arch/bot-api/connector_api';
+import { InputComponentType } from '@newcoze-arch/bot-api/connector_api';
 
 import { type BaseOutputStructLineType } from '../types';
 

@@ -25,10 +25,10 @@ import {
 } from 'react';
 
 import { useUpdate } from 'ahooks';
-import type { FormApi } from '@coze-arch/bot-semi/Form';
-import { Space, Form } from '@coze-arch/bot-semi';
-import { type ApiError } from '@coze-arch/bot-http';
-import { type SchemaAreaInfo } from '@coze-arch/bot-api/developer_api';
+import type { FormApi } from '@newcoze-arch/bot-semi/Form';
+import { Space, Form } from '@newcoze-arch/bot-semi';
+import { type ApiError } from '@newcoze-arch/bot-http';
+import { type SchemaAreaInfo } from '@newcoze-arch/bot-api/developer_api';
 
 import { type FormActions, type TFormData } from '../types';
 import { ConnectorField } from '../connector-field';

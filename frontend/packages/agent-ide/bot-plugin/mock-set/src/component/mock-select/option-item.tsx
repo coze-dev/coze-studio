@@ -17,10 +17,10 @@
 import { useState, type CSSProperties } from 'react';
 
 import classNames from 'classnames';
-import { Typography, UIIconButton } from '@coze-arch/bot-semi';
-import { IconDeleteOutline, IconEdit } from '@coze-arch/bot-icons';
+import { Typography, UIIconButton } from '@newcoze-arch/bot-semi';
+import { IconDeleteOutline, IconEdit } from '@newcoze-arch/bot-icons';
 import { IconEyeOpened, IconUploadError } from '@douyinfe/semi-icons';
-import { MockSetStatus } from '@coze-studio/mockset-shared';
+import { MockSetStatus } from '@newcoze/mockset-shared';
 
 import styles from './option-item.module.less';
 

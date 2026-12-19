@@ -1,4 +1,4 @@
-# @coze-common/chat-area-plugin-reasoning
+# @newcoze-common/chat-area-plugin-reasoning
 
 > Project template for react component with storybook.
 

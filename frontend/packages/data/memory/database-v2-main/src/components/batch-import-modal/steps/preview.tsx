@@ -20,16 +20,16 @@ import { useRequest } from 'ahooks';
 import {
   type TableInfo,
   type TableSettings,
-} from '@coze-data/knowledge-resource-processor-base/types';
-import { TablePreview } from '@coze-data/knowledge-resource-processor-base/components/table-format';
+} from '@newcoze-data/knowledge-resource-processor-base/types';
+import { TablePreview } from '@newcoze-data/knowledge-resource-processor-base/components/table-format';
 import {
   type TableSheet,
   type DocTableColumn,
   TableDataType,
-} from '@coze-arch/bot-api/memory';
-import { ColumnType } from '@coze-arch/bot-api/knowledge';
-import { FieldItemType } from '@coze-arch/bot-api/developer_api';
-import { MemoryApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/memory';
+import { ColumnType } from '@newcoze-arch/bot-api/knowledge';
+import { FieldItemType } from '@newcoze-arch/bot-api/developer_api';
+import { MemoryApi } from '@newcoze-arch/bot-api';
 import { Spin } from '@coze-arch/coze-design';
 
 import { type TableFieldData } from '../../database-table-data/type';

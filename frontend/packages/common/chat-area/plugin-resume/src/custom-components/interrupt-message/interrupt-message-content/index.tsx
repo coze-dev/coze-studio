@@ -19,10 +19,10 @@ import {
   PluginName,
   useWriteablePlugin,
   type Message,
-} from '@coze-common/chat-area';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-common/chat-area';
+import { I18n } from '@newcoze-arch/i18n';
 import { Button } from '@coze-arch/coze-design';
-import { Space } from '@coze-arch/bot-semi';
+import { Space } from '@newcoze-arch/bot-semi';
 
 import { useGetPosition } from '../../../hooks/use-get-position';
 

@@ -16,18 +16,18 @@
 
 import { useCallback, useMemo } from 'react';
 
-import { useClearHistory } from '@coze-workflow/history';
-import { WorkflowExecStatus } from '@coze-workflow/base/types';
+import { useClearHistory } from '@newcoze-workflow/history';
+import { WorkflowExecStatus } from '@newcoze-workflow/base/types';
 import {
   workflowApi,
   OperateType,
   WorkFlowDevStatus,
   VCSCanvasType,
-} from '@coze-workflow/base/api';
-import { reporter } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
-import { sendTeaEvent, EVENT_NAMES } from '@coze-arch/bot-tea';
-import { UIButton } from '@coze-arch/bot-semi';
+} from '@newcoze-workflow/base/api';
+import { reporter } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
+import { sendTeaEvent, EVENT_NAMES } from '@newcoze-arch/bot-tea';
+import { UIButton } from '@newcoze-arch/bot-semi';
 import { Toast, Tooltip } from '@coze-arch/coze-design';
 
 import { getWorkflowHeaderTestId } from '../utils';

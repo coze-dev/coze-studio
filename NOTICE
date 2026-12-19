@@ -1,0 +1,47 @@
+Newcoze (纽扣) — a modified fork of Coze Studio
+
+This repository is a modified fork of Coze Studio
+(https://github.com/coze-dev/coze-studio), licensed under the Apache License,
+Version 2.0 (see LICENSE-APACHE).
+
+Original copyright: Copyright 2025 coze-dev Authors.
+
+Modifications in this fork include:
+
+1. Rebranding. The product, packages, binaries, containers, configuration and
+   documentation are renamed to "Newcoze" / "纽扣"; the canonical domain is
+   newcoze.com and the Go module path is github.com/newcoze/newcoze/backend.
+   The brand colour was replaced with the Newcoze blue ramp (primary #2B5CFF)
+   and the original logo was replaced with a newly drawn button mark: a
+   dimensional button whose four holes and thread form a flow line rotated 45°
+   (the primary mark), plus a flat single-colour variant kept for favicons,
+   very small sizes and single-colour printing.
+   Source-file licence headers keep the original "Copyright 2025 coze-dev
+   Authors" notice.
+
+2. Data plane. Replacing the original MySQL / Redis / Elasticsearch / Milvus /
+   NSQ data plane with a PostgreSQL-only data plane (pgvector vector store,
+   pg_trgm search, PostgreSQL-backed event queue, ID segments, search side
+   tables and cache fallback), making Redis a required dependency for cache and
+   workflow checkpoints, adding docx/doc to PDF preview conversion, and
+   corresponding build/deployment configuration changes.
+
+3. Fixes in the workflow canvas and node submission path (form state
+   isolation on submit, tolerance for empty input-parameter slots in legacy
+   drafts, and empty block-output references in node type conversion).
+
+Copyright headers
+-----------------
+
+Files that already existed in the upstream project keep their original
+"Copyright 2025 coze-dev Authors" notice, as required by section 4(c) of the
+Apache License 2.0; those headers are never rewritten. Source files newly
+created in this fork carry "Copyright 2026 newcoze Authors" under the same
+Apache-2.0 licence. The pre-commit hook
+(scripts/hooks/add-license-header.sh) applies this rule: files newly added to
+the repository get the Newcoze header, every other file keeps the coze-dev
+header.
+
+"Coze" and related names or logos are trademarks of their respective owners.
+This fork is not affiliated with or endorsed by the original project or its
+maintainers.

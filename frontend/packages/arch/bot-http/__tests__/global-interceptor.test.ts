@@ -16,7 +16,7 @@
 
 import MockAdapter from 'axios-mock-adapter';
 
-vi.mock('@coze-arch/logger', () => ({
+vi.mock('@newcoze-arch/logger', () => ({
   logger: {
     info: vi.fn(),
     persist: {
@@ -30,7 +30,7 @@ vi.mock('../src/eventbus', () => ({
   APIErrorEvent: {
     UNAUTHORIZED: 'unauthorized',
     COUNTRY_RESTRICTED: 'countryRestricted',
-    COZE_TOKEN_INSUFFICIENT: 'cozeTokenInsufficient',
+    NEWCOZE_TOKEN_INSUFFICIENT: 'newcozeTokenInsufficient',
   },
 }));
 vi.mock('../src/api-error', async () => {
@@ -42,7 +42,7 @@ vi.mock('../src/api-error', async () => {
   };
 });
 
-vi.mock('@coze-arch/web-context', () => ({
+vi.mock('@newcoze-arch/web-context', () => ({
   redirect: vi.fn(),
 }));
 

@@ -22,7 +22,7 @@ import {
   type TraceAdvanceInfo,
   SpanStatus,
   SpanCategory,
-} from '@coze-arch/bot-api/ob_query_api';
+} from '@newcoze-arch/bot-api/ob_query_api';
 
 import { spans2CSpans } from '../utils/cspan-transform';
 import {

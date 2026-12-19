@@ -17,9 +17,9 @@
 import { createContext, type PropsWithChildren, useContext } from 'react';
 
 import { isUndefined, merge, omitBy } from 'lodash-es';
-import { Layout } from '@coze-common/chat-uikit-shared';
-import { type MakeValueUndefinable } from '@coze-common/chat-area-utils';
-import { SuggestedQuestionsShowMode } from '@coze-arch/bot-api/developer_api';
+import { Layout } from '@newcoze-common/chat-uikit-shared';
+import { type MakeValueUndefinable } from '@newcoze-common/chat-area-utils';
+import { SuggestedQuestionsShowMode } from '@newcoze-arch/bot-api/developer_api';
 
 import {
   type PreferenceContextInterface,

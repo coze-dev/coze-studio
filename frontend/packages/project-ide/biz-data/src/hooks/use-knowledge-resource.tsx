@@ -22,20 +22,20 @@ import {
   useProjectId,
   useSpaceId,
   useIDENavigate,
-} from '@coze-project-ide/framework';
+} from '@newcoze-project-ide/framework';
 import {
   BizResourceContextMenuBtnType,
   type BizResourceType,
   BizResourceTypeEnum,
-  type ResourceFolderCozeProps,
+  type ResourceFolderNewcozeProps,
   // useOpenResource,
   usePrimarySidebarStore,
-} from '@coze-project-ide/biz-components';
-import { useCreateKnowledgeModalV2 } from '@coze-data/knowledge-modal-adapter';
-import { I18n } from '@coze-arch/i18n';
-import { ResourceCopyScene } from '@coze-arch/bot-api/plugin_develop';
-import { DatasetStatus } from '@coze-arch/bot-api/knowledge';
-import { KnowledgeApi } from '@coze-arch/bot-api';
+} from '@newcoze-project-ide/biz-components';
+import { useCreateKnowledgeModalV2 } from '@newcoze-data/knowledge-modal-adapter';
+import { I18n } from '@newcoze-arch/i18n';
+import { ResourceCopyScene } from '@newcoze-arch/bot-api/plugin_develop';
+import { DatasetStatus } from '@newcoze-arch/bot-api/knowledge';
+import { KnowledgeApi } from '@newcoze-arch/bot-api';
 import { Toast } from '@coze-arch/coze-design';
 
 import { useResourceOperation } from './use-resource-operation';
@@ -43,7 +43,7 @@ import { useResourceOperation } from './use-resource-operation';
 // import { useImportLibraryKnowledge } from './use-import-library-knowledge';
 
 type UseKnowledgeResourceReturn = Pick<
-  ResourceFolderCozeProps,
+  ResourceFolderNewcozeProps,
   | 'onCustomCreate'
   | 'onDelete'
   | 'onChangeName'
@@ -96,7 +96,7 @@ const useKnowledgeResource = (): UseKnowledgeResourceReturn => {
     }
   };
 
-  const onCustomCreate: ResourceFolderCozeProps['onCustomCreate'] = () => {
+  const onCustomCreate: ResourceFolderNewcozeProps['onCustomCreate'] = () => {
     openCreateKnowledgeModal();
   };
 

@@ -47,7 +47,7 @@ export enum FrontierMessageBiz {
   EditorPic = 5,
 }
 
-export interface CozeChatMessage {
+export interface NewcozeChatMessage {
   role?: string;
   type?: string;
   content?: string;
@@ -55,7 +55,7 @@ export interface CozeChatMessage {
   message_id?: string;
   reply_id?: string;
   section_id?: string;
-  extra_info?: CozeChatMessageExtraInfo;
+  extra_info?: NewcozeChatMessageExtraInfo;
   /** 正常、打断状态 拉消息列表时使用，chat运行时没有这个字段 */
   status?: string;
   /** 打断位置 */
@@ -63,7 +63,7 @@ export interface CozeChatMessage {
   sender_id?: string;
 }
 
-export interface CozeChatMessageExtraInfo {
+export interface NewcozeChatMessageExtraInfo {
   local_message_id?: string;
   input_tokens?: string;
   output_tokens?: string;
@@ -92,7 +92,7 @@ export interface DebugTaskPayload {
   bot_id?: string;
   task_id?: string;
   conversation_id?: string;
-  message_list?: Array<CozeChatMessage>;
+  message_list?: Array<NewcozeChatMessage>;
 }
 
 /** Bot 编辑页消息 */
@@ -112,7 +112,7 @@ generated id */
 export interface MessageNotifyMessage {
   /** 二级消息类型 */
   message_type: string;
-  /** coze场景，home/store/debug */
+  /** newcoze场景，home/store/debug */
   scene: string;
   /** 消息内容（JSON 格式的字符串) */
   payload: string;

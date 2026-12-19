@@ -19,7 +19,7 @@ import { createContext, type FC, useContext, useState } from 'react';
 import { nanoid } from 'nanoid';
 import { produce } from 'immer';
 import classnames from 'classnames';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozInfoCircle } from '@coze-arch/coze-design/icons';
 import {
   Button,
@@ -35,7 +35,7 @@ import {
 import {
   InputComponentType,
   type InputTypeInfo,
-} from '@coze-arch/bot-api/connector_api';
+} from '@newcoze-arch/bot-api/connector_api';
 
 import { getIsSelectType } from '../../validate/utils';
 import { validateSingleInputFieldControl } from '../../validate';
@@ -82,7 +82,7 @@ const getInputConfig = (storeState: ConfigStoreState, id: string) => {
 
 export const BaseInputFieldLine: FC<{
   data: InputConfigFe;
-  // eslint-disable-next-line @coze-arch/max-line-per-function -- rat rat me, I am also very helpless
+  // eslint-disable-next-line @newcoze-arch/max-line-per-function -- rat rat me, I am also very helpless
 }> = ({ data: { _id: id } }) => {
   const { onChange, inputFieldsSelectorList, inputOptions, onToggleError } =
     useContext(InputLineCommonContext);

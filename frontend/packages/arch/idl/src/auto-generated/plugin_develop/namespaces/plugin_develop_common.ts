@@ -127,7 +127,7 @@ export enum CardStatus {
 }
 
 export enum CreationMethod {
-  COZE = 0,
+  NEWCOZE = 0,
   IDE = 1,
 }
 
@@ -612,7 +612,7 @@ export interface commonParamSchema {
   value?: string;
 }
 
-export interface CozeCardInfo {
+export interface NewcozeCardInfo {
   card_id?: string;
   draft_card_id?: string;
   name?: string;
@@ -1033,11 +1033,11 @@ export interface PublishedPluginListData {
 }
 
 export interface QueryCardDetailData {
-  card_detail?: CozeCardInfo;
+  card_detail?: NewcozeCardInfo;
 }
 
 export interface QueryCardListData {
-  card_list?: Array<CozeCardInfo>;
+  card_list?: Array<NewcozeCardInfo>;
   total?: Int64;
 }
 

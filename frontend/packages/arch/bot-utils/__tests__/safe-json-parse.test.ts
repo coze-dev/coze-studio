@@ -15,11 +15,11 @@
  */
 
 import { expect, it } from 'vitest';
-import { logger } from '@coze-arch/logger';
+import { logger } from '@newcoze-arch/logger';
 
 import { safeJSONParse, typeSafeJSONParse } from '../src/safe-json-parse';
 
-vi.mock('@coze-arch/logger', () => ({
+vi.mock('@newcoze-arch/logger', () => ({
   logger: {
     persist: {
       error: vi.fn(),

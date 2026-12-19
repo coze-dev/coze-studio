@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { useParams } from 'react-router-dom';
 import {
   type ForwardedRef,
@@ -34,26 +34,26 @@ import {
   type PublishResultInfo,
   STORE_CONNECTOR_ID,
   getPublishResult,
-} from '@coze-agent-ide/space-bot';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-agent-ide/space-bot';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozEmpty,
   IconCozInfoCircleFill,
 } from '@coze-arch/coze-design/icons';
 import { Tooltip } from '@coze-arch/coze-design';
-import { type DynamicParams } from '@coze-arch/bot-typings/teamspace';
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { Form, Space, TextArea } from '@coze-arch/bot-semi';
+import { type DynamicParams } from '@newcoze-arch/bot-typings/teamspace';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { Form, Space, TextArea } from '@newcoze-arch/bot-semi';
 import {
   AllowPublishStatus,
   type ConnectorBrandInfo,
   Publish,
   type PublishConnectorInfo,
   SpaceType,
-} from '@coze-arch/bot-api/developer_api';
-import { type BotMonetizationConfigData } from '@coze-arch/bot-api/benefit';
-import { PublishTermService } from '@coze-agent-ide/agent-ide-commons';
+} from '@newcoze-arch/bot-api/developer_api';
+import { type BotMonetizationConfigData } from '@newcoze-arch/bot-api/benefit';
+import { PublishTermService } from '@newcoze-agent-ide/agent-ide-commons';
 
 import { TableCollection } from './table-collection';
 import { useConnectorsPublish } from './hooks/use-connectors-publish';
@@ -213,7 +213,7 @@ export const PublishTable = forwardRef(
               <div className="coz-fg-hglt-yellow cursor-pointer text-[12px] font-[500]">
                 <Space spacing={2}>
                   <IconCozInfoCircleFill />
-                  <div>{I18n.t('coze_cost_sharing')}</div>
+                  <div>{I18n.t('newcoze_cost_sharing')}</div>
                 </Space>
               </div>
             </Tooltip>

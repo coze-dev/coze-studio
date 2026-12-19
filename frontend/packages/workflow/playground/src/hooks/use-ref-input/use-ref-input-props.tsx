@@ -23,12 +23,12 @@ import { useService } from '@flowgram-adapter/free-layout-editor';
 import {
   WorkflowVariableService,
   useVariableTypeChange,
-} from '@coze-workflow/variable';
+} from '@newcoze-workflow/variable';
 import {
   ValueExpressionType,
   type ValueExpression,
   type ViewVariableType,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import { useNodeAvailableVariablesWithNode } from '@/form-extensions/hooks';
 import { feedbackStatus2ValidateStatus } from '@/form-extensions/components/utils';

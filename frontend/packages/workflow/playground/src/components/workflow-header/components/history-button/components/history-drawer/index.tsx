@@ -14,12 +14,12 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/no-deep-relative-import */
+/* eslint-disable @newcoze-arch/no-deep-relative-import */
 import { type FC, useState, useEffect, useMemo } from 'react';
 
-import { WorkflowCommitList } from '@coze-workflow/components';
-import { OperateType } from '@coze-workflow/base/api';
-import { I18n } from '@coze-arch/i18n';
+import { WorkflowCommitList } from '@newcoze-workflow/components';
+import { OperateType } from '@newcoze-workflow/base/api';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   Button,
   IconButton,
@@ -27,8 +27,8 @@ import {
   SideSheet,
   Select,
 } from '@coze-arch/coze-design';
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
-import { IconCloseNoCycle } from '@coze-arch/bot-icons';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
+import { IconCloseNoCycle } from '@newcoze-arch/bot-icons';
 import { useNavigate } from 'react-router-dom';
 
 import { useFloatLayoutService } from '@/hooks';

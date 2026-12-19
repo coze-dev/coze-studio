@@ -23,7 +23,7 @@ import {
   genAst,
   getOutputName,
   getRelativePath,
-} from '@coze-arch/idl2ts-helper';
+} from '@newcoze-arch/idl2ts-helper';
 import type t from '@babel/types';
 
 import { type Options } from './types';

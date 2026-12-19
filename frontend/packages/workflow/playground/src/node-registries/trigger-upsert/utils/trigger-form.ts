@@ -22,10 +22,10 @@ import {
   ValueExpression,
   ValueExpressionType,
   type OutputValueVO,
-} from '@coze-workflow/base/types';
-import { TriggerSetType, TriggerStatus } from '@coze-workflow/base/api';
-import { workflowApi } from '@coze-workflow/base';
-import { logger } from '@coze-arch/logger';
+} from '@newcoze-workflow/base/types';
+import { TriggerSetType, TriggerStatus } from '@newcoze-workflow/base/api';
+import { workflowApi } from '@newcoze-workflow/base';
+import { logger } from '@newcoze-arch/logger';
 
 import { CronJobType, TriggerForm } from '../types';
 

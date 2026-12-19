@@ -15,7 +15,7 @@
  */
 
 import type { WorkflowNodeEntity } from '@flowgram-adapter/free-layout-editor';
-import { StandardNodeType } from '@coze-workflow/base';
+import { StandardNodeType } from '@newcoze-workflow/base';
 
 /** Is there a system node? */
 export const hasSystemNodes = (nodes: WorkflowNodeEntity[]): boolean =>

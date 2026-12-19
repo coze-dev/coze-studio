@@ -17,12 +17,12 @@
 import { useState } from 'react';
 
 import classNames from 'classnames';
-import { withSlardarIdButton } from '@coze-studio/bot-utils';
-import { I18n } from '@coze-arch/i18n';
+import { withSlardarIdButton } from '@newcoze/bot-utils';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozImage, IconCozUpload } from '@coze-arch/coze-design/icons';
 import { Button, Image, Popover, Toast, Upload } from '@coze-arch/coze-design';
-import { FileBizType } from '@coze-arch/bot-api/developer_api';
-import { customUploadRequest } from '@coze-common/biz-components/picture-upload';
+import { FileBizType } from '@newcoze-arch/bot-api/developer_api';
+import { customUploadRequest } from '@newcoze-common/biz-components/picture-upload';
 
 import { type ImageItem, ImageList } from '../image-list';
 

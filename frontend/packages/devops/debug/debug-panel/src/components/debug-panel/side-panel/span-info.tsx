@@ -19,13 +19,13 @@ import { useMemo } from 'react';
 import {
   useSpanTransform,
   type CSpan,
-} from '@coze-devops/common-modules/query-trace';
-import { Divider } from '@coze-arch/bot-semi';
+} from '@newcoze-devops/common-modules/query-trace';
+import { Divider } from '@newcoze-arch/bot-semi';
 import {
   type TraceAdvanceInfo,
   type Span,
   SpanStatus,
-} from '@coze-arch/bot-api/ob_query_api';
+} from '@newcoze-arch/bot-api/ob_query_api';
 
 import { PanelDetail } from '../detail';
 import { PanelChart } from '../chart';

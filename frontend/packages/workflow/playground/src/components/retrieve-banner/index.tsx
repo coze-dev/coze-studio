@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Banner } from '@coze-arch/coze-design';
-import { Typography } from '@coze-arch/bot-semi';
+import { Typography } from '@newcoze-arch/bot-semi';
 
 import { useRetrieve } from './use-retrieve';
 

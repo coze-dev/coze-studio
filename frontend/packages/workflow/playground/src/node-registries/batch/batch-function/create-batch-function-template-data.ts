@@ -15,9 +15,9 @@
  */
 
 import type { WorkflowNodeEntity } from '@flowgram-adapter/free-layout-editor';
-import { type NodeData, WorkflowNodeData } from '@coze-workflow/nodes';
-import type { BasicStandardNodeTypes } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+import { type NodeData, WorkflowNodeData } from '@newcoze-workflow/nodes';
+import type { BasicStandardNodeTypes } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 
 /** Synchronize node template data */
 export const createBatchFunctionTemplateData = (

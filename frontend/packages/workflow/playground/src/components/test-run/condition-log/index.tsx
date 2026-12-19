@@ -16,7 +16,7 @@
 
 import React from 'react';
 
-import { JsonViewer } from '@coze-common/json-viewer';
+import { JsonViewer } from '@newcoze-common/json-viewer';
 
 import { type ConditionLog as ConditionLogType } from '../types';
 

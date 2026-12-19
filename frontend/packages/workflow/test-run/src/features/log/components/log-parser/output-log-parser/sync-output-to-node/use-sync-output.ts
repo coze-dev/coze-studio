@@ -21,7 +21,7 @@ import {
   type ViewVariableTreeNode,
   type ViewVariableType,
   type ValueExpression,
-} from '@coze-workflow/variable';
+} from '@newcoze-workflow/variable';
 
 export type InputParams = Array<{
   name: string;

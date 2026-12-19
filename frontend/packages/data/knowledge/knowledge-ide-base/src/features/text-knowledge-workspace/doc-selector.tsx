@@ -14,16 +14,16 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { useMemo, useState } from 'react';
 
 import classNames from 'classnames';
 import { useDebounceFn } from 'ahooks';
-import { KnowledgeE2e } from '@coze-data/e2e';
-import { logger } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
-import { type OptionProps } from '@coze-arch/bot-semi/Select';
-import { type FormatType } from '@coze-arch/bot-api/knowledge';
+import { KnowledgeE2e } from '@newcoze-data/e2e';
+import { logger } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
+import { type OptionProps } from '@newcoze-arch/bot-semi/Select';
+import { type FormatType } from '@newcoze-arch/bot-api/knowledge';
 import {
   // IconCozArrowDownFill,
   IconCozEdit,
@@ -85,7 +85,7 @@ export const DocSelector = ({
           (op?.text as string)?.match(regx),
       );
       return newOptions;
-      // eslint-disable-next-line @coze-arch/use-error-in-catch
+      // eslint-disable-next-line @newcoze-arch/use-error-in-catch
     } catch (e) {
       return options;
     }

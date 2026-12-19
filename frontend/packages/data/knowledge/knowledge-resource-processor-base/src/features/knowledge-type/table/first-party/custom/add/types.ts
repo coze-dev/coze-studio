@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type ContentProps } from '@coze-data/knowledge-resource-processor-core';
+import { type ContentProps } from '@newcoze-data/knowledge-resource-processor-core';
 
 import {
   type UploadTableAction,

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type HostedObserverConfig } from '@coze-studio/autosave';
+import { type HostedObserverConfig } from '@newcoze/autosave';
 
 import { type BotSkillStore } from '@/store/bot-skill';
 import { type BizKey, type ScopeStateType } from '@/save-manager/types';

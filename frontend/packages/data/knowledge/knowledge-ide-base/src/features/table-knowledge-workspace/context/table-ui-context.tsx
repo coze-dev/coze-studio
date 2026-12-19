@@ -17,7 +17,7 @@
 import { createContext, useContext } from 'react';
 import { type MutableRefObject } from 'react';
 
-import { type TableViewMethods } from '@coze-common/table-view';
+import { type TableViewMethods } from '@newcoze-common/table-view';
 
 // Context related to table UI
 interface TableUIContextType {

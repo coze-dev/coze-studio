@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-import { userStoreService } from '@coze-studio/user-store';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
-import { useBotDetailIsReadonly } from '@coze-studio/bot-detail-store';
+import { userStoreService } from '@newcoze/user-store';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
+import { useBotDetailIsReadonly } from '@newcoze/bot-detail-store';
 
 /**
  * Is the bot paid configuration editable?

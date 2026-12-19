@@ -17,7 +17,7 @@
 import {
   type ResourceActionAuth,
   type Workflow,
-} from '@coze-workflow/base/api';
+} from '@newcoze-workflow/base/api';
 
 interface Auth {
   authInfo: ResourceActionAuth;

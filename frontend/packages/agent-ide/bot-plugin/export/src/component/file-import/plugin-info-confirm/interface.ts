@@ -18,8 +18,8 @@ import {
   type RegisterPluginMetaRequest,
   type AuthorizationType,
   type commonParamSchema,
-} from '@coze-arch/bot-api/developer_api';
-import { type UploadValue } from '@coze-common/biz-components';
+} from '@newcoze-arch/bot-api/developer_api';
+import { type UploadValue } from '@newcoze-common/biz-components';
 
 export interface ConfirmFormProps
   extends Omit<RegisterPluginMetaRequest, 'auth_type'> {

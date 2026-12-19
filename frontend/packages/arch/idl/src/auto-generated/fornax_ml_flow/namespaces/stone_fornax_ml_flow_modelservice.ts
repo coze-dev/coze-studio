@@ -25,7 +25,7 @@ import * as ml_flow_domain_model from './ml_flow_domain_model';
 export type Int64 = string | number;
 
 export interface GetModelFilterParamsRequest {
-  /** 因为coze暂时给不了rpc接口，所以后端需要拿到cookie去请求coze的前端接口 */
+  /** 因为newcoze暂时给不了rpc接口，所以后端需要拿到cookie去请求newcoze的前端接口 */
   cookie?: string;
   base?: base.Base;
 }
@@ -40,11 +40,11 @@ export interface GetModelFilterParamsResponse {
 }
 
 export interface GetModelRequest {
-  /** 本期只支持BotEngine(等于llm gateway等于coze) */
+  /** 本期只支持BotEngine(等于llm gateway等于newcoze) */
   provider?: ml_flow_domain_model.Provider;
   providerModelID?: string;
   spaceID?: Int64;
-  /** 因为coze暂时给不了rpc接口，所以后端需要拿到cookie去请求coze的前端接口 */
+  /** 因为newcoze暂时给不了rpc接口，所以后端需要拿到cookie去请求newcoze的前端接口 */
   cookie?: string;
   base?: base.Base;
 }
@@ -72,9 +72,9 @@ export interface ListModelRequest {
   limit?: number;
   /** 筛选项 */
   filter?: ModelFilter;
-  /** coze空间id */
+  /** newcoze空间id */
   spaceID?: Int64;
-  /** 因为coze暂时给不了rpc接口，所以后端需要拿到cookie去请求coze的前端接口 */
+  /** 因为newcoze暂时给不了rpc接口，所以后端需要拿到cookie去请求newcoze的前端接口 */
   cookie?: string;
   base?: base.Base;
 }

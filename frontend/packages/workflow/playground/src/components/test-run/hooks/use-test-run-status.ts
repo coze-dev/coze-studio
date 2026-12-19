@@ -16,7 +16,7 @@
 
 import { useMemo, useState } from 'react';
 
-import { WorkflowExecStatus } from '@coze-workflow/base';
+import { WorkflowExecStatus } from '@newcoze-workflow/base';
 import { useEntity } from '@flowgram-adapter/free-layout-editor';
 
 import {

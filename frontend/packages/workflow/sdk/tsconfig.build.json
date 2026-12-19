@@ -1,5 +1,5 @@
 {
-  "extends": "@coze-arch/ts-config/tsconfig.web.json",
+  "extends": "@newcoze-arch/ts-config/tsconfig.web.json",
   "compilerOptions": {
     "baseUrl": "./",
     "paths": {},
@@ -16,22 +16,22 @@
   "include": ["src"],
   "references": [
     {
-      "path": "../base/tsconfig.build.json"
+      "path": "..\\..\\..\\config\\eslint-config\\tsconfig.build.json"
     },
     {
-      "path": "../components/tsconfig.build.json"
+      "path": "..\\..\\..\\config\\stylelint-config\\tsconfig.build.json"
     },
     {
-      "path": "../../../config/eslint-config/tsconfig.build.json"
+      "path": "..\\..\\..\\config\\ts-config\\tsconfig.build.json"
     },
     {
-      "path": "../../../config/stylelint-config/tsconfig.build.json"
+      "path": "..\\..\\..\\config\\vitest-config\\tsconfig.build.json"
     },
     {
-      "path": "../../../config/ts-config/tsconfig.build.json"
+      "path": "..\\base\\tsconfig.build.json"
     },
     {
-      "path": "../../../config/vitest-config/tsconfig.build.json"
+      "path": "..\\components\\tsconfig.build.json"
     }
   ],
   "$schema": "https://json.schemastore.org/tsconfig"

@@ -15,7 +15,7 @@
  */
 
 import { nanoid } from 'nanoid';
-import { ViewVariableType } from '@coze-workflow/variable';
+import { ViewVariableType } from '@newcoze-workflow/variable';
 
 export const CONDITION_PATH = 'condition';
 export const ELSE_PATH = 'else';

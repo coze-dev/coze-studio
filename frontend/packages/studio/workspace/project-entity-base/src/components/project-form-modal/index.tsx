@@ -16,10 +16,10 @@
 
 import { useRef, useState, Suspense, lazy } from 'react';
 
-import { SpaceFormSelect } from '@coze-studio/components';
-import { type AuditData } from '@coze-arch/idl/intelligence_api';
-import { I18n } from '@coze-arch/i18n';
-import { type RenderAutoGenerateParams } from '@coze-common/biz-components/picture-upload';
+import { SpaceFormSelect } from '@newcoze/components';
+import { type AuditData } from '@newcoze-arch/idl/intelligence_api';
+import { I18n } from '@newcoze-arch/i18n';
+import { type RenderAutoGenerateParams } from '@newcoze-common/biz-components/picture-upload';
 import { type FormApi, Modal, type ModalProps } from '@coze-arch/coze-design';
 
 import {

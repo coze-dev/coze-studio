@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type WriteableAppLifeCycleServiceGenerator } from '@coze-common/chat-area';
+import { type WriteableAppLifeCycleServiceGenerator } from '@newcoze-common/chat-area';
 
 import { type PluginBizContext } from '../../types/biz-context';
 

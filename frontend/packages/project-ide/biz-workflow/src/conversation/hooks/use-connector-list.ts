@@ -17,21 +17,21 @@
 import { useEffect, useState, useMemo } from 'react';
 
 import { useMemoizedFn } from 'ahooks';
-import { I18n } from '@coze-arch/i18n';
-import { CreateEnv } from '@coze-arch/bot-api/workflow_api';
-import { intelligenceApi } from '@coze-arch/bot-api';
+import { I18n } from '@newcoze-arch/i18n';
+import { CreateEnv } from '@newcoze-arch/bot-api/workflow_api';
+import { intelligenceApi } from '@newcoze-arch/bot-api';
 import {
   useProjectId,
   useListenMessageEvent,
   CONVERSATION_URI,
   type MessageEvent,
-} from '@coze-project-ide/framework';
+} from '@newcoze-project-ide/framework';
 
 import {
   DEFAULT_CONNECTOR,
   DEBUG_CONNECTOR_ID,
-  COZE_CONNECTOR_ID,
-  COZE_CONNECTOR_IDS,
+  NEWCOZE_CONNECTOR_ID,
+  NEWCOZE_CONNECTOR_IDS,
   ALLOW_CONNECTORS,
 } from '../constants';
 
@@ -60,19 +60,19 @@ export const useConnectorList = () => {
       project_id: projectId,
     });
     const data = res.data || [];
-    let noCoze = true;
+    let noNewcoze = true;
     const next = data
       .reduce((prev, current) => {
         if (!current.id) {
           return prev;
         }
-        if (COZE_CONNECTOR_IDS.includes(current.id)) {
-          if (noCoze) {
+        if (NEWCOZE_CONNECTOR_IDS.includes(current.id)) {
+          if (noNewcoze) {
             prev.push({
-              connectorId: COZE_CONNECTOR_ID,
+              connectorId: NEWCOZE_CONNECTOR_ID,
               connectorName: I18n.t('platform_name'),
             });
-            noCoze = false;
+            noNewcoze = false;
           }
         } else {
           prev.push({

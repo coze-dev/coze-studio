@@ -25,7 +25,7 @@ import {
 import { FlowNodeFormData } from '@flowgram-adapter/free-layout-editor';
 import { type FlowNodeEntity } from '@flowgram-adapter/free-layout-editor';
 import { Disposable, DisposableCollection } from '@flowgram-adapter/common';
-import { type ViewVariableMeta } from '@coze-workflow/base/types';
+import { type ViewVariableMeta } from '@newcoze-workflow/base/types';
 
 import { WorkflowVariableFacade } from './workflow-variable-facade';
 import { traverseUpdateRefExpressionByRename } from './utils/traverse-refs';
@@ -33,7 +33,7 @@ import { getByNamePath } from './utils/name-path';
 import { type GetKeyPathCtx, type WorkflowVariableField } from './types';
 
 /**
- * Engine internal interface, wrapping variable appearance interface for Coze Workflow
+ * Engine internal interface, wrapping variable appearance interface for Newcoze Workflow
  */
 @injectable()
 export class WorkflowVariableFacadeService {

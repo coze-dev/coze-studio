@@ -16,9 +16,9 @@
 
 import { type FC, createContext, useContext, useEffect } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Input, Select } from '@coze-arch/coze-design';
-import { type OutputTypeInfo } from '@coze-arch/bot-api/connector_api';
+import { type OutputTypeInfo } from '@newcoze-arch/bot-api/connector_api';
 
 import { getIsNumberOutput, getIsTextOutput } from '../../validate/utils';
 import { type BaseOutputStructLineType } from '../../types';
@@ -57,7 +57,7 @@ const getOutputFieldConfig = (storeState: ConfigStoreState, id: string) => {
 
 export const BaseOutputStructLine: FC<{
   data: BaseOutputStructLineType;
-  // eslint-disable-next-line @coze-arch/max-line-per-function -- /
+  // eslint-disable-next-line @newcoze-arch/max-line-per-function -- /
 }> = ({ data: { _id: id } }) => {
   const { list, onChange, getShowRequireWarn, onToggleError } = useContext(
     OutputLineCommonContext,

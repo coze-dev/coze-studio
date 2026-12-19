@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type SelectProps } from '@coze-arch/bot-semi/Select';
-import { UIFormSelect } from '@coze-arch/bot-semi';
+import { type SelectProps } from '@newcoze-arch/bot-semi/Select';
+import { UIFormSelect } from '@newcoze-arch/bot-semi';
 
 import { type DSLFormFieldCommonProps, type DSLComponent } from '../types';
 import { LabelWithDescription } from '../label-with-desc';

@@ -24,8 +24,8 @@ import classNames from 'classnames';
 import {
   VARIABLE_TYPE_ALIAS_MAP,
   type ViewVariableType,
-} from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozArrowDown,
   IconCozArrowRight,

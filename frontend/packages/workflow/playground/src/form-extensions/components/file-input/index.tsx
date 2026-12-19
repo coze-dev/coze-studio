@@ -20,8 +20,8 @@ import classNames from 'classnames';
 import {
   type LiteralExpression,
   type ViewVariableType,
-} from '@coze-workflow/base';
-import { type SelectProps } from '@coze-arch/bot-semi/Select';
+} from '@newcoze-workflow/base';
+import { type SelectProps } from '@newcoze-arch/bot-semi/Select';
 
 import { UploadProvider, useUploadContext } from './upload-context';
 import { SingleInputNew, MultipleInputNew } from './components';

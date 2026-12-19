@@ -17,12 +17,12 @@
 /* eslint-disable max-params */
 import { useState } from 'react';
 
-import { useDataModal } from '@coze-data/utils';
+import { useDataModal } from '@newcoze-data/utils';
 import {
   KnowledgeParamsStoreProvider,
   type IKnowledgeParams,
   type PluginNavType,
-} from '@coze-data/knowledge-stores';
+} from '@newcoze-data/knowledge-stores';
 
 import styles from './index.module.less';
 

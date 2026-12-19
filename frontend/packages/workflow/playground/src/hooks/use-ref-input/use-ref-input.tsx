@@ -21,7 +21,7 @@ import { type FlowNodeEntity } from '@flowgram-adapter/free-layout-editor';
 import {
   type ValueExpression,
   type ViewVariableType,
-} from '@coze-workflow/base/types';
+} from '@newcoze-workflow/base/types';
 import { type TreeSelectProps } from '@coze-arch/coze-design';
 
 import {

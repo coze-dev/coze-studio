@@ -14,12 +14,12 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import React, { useCallback, useRef } from 'react';
 
 import isNumber from 'lodash-es/isNumber';
 import classNames from 'classnames';
-import { type RenderFullLabelProps } from '@coze-arch/bot-semi/Tree';
+import { type RenderFullLabelProps } from '@newcoze-arch/bot-semi/Tree';
 
 import { PARAM_TYPE_ALIAS_MAP, type ParamTypeAlias } from '../../types';
 import useConfig from '../../hooks/use-config';

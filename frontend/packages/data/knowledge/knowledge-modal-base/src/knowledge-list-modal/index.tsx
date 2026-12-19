@@ -17,16 +17,16 @@
 import { useState } from 'react';
 
 import classNames from 'classnames';
-import { FilterKnowledgeType } from '@coze-data/utils';
-import { type UnitType } from '@coze-data/knowledge-resource-processor-core';
-import { I18n } from '@coze-arch/i18n';
+import { FilterKnowledgeType } from '@newcoze-data/utils';
+import { type UnitType } from '@newcoze-data/knowledge-resource-processor-core';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   type UIModalProps,
   UICompositionModal,
   UICompositionModalSider,
   UICompositionModalMain,
-} from '@coze-arch/bot-semi';
-import { type Dataset } from '@coze-arch/bot-api/knowledge';
+} from '@newcoze-arch/bot-semi';
+import { type Dataset } from '@newcoze-arch/bot-api/knowledge';
 
 import { DATA_REFACTOR_CLASS_NAME } from '@/constant';
 

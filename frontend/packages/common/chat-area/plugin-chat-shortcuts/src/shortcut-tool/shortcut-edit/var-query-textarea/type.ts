@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type TreeNodeData } from '@coze-arch/bot-semi/Tree';
-import { type InputType } from '@coze-arch/bot-api/playground_api';
+import { type TreeNodeData } from '@newcoze-arch/bot-semi/Tree';
+import { type InputType } from '@newcoze-arch/bot-api/playground_api';
 
 export interface VarTreeNode extends TreeNodeData {
   varInputType?: InputType;

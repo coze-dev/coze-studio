@@ -16,8 +16,8 @@
 
 import { type FC } from 'react';
 
-import { type ConditionLogic } from '@coze-workflow/base';
-import { type ConditionType } from '@coze-arch/idl/workflow_api';
+import { type ConditionLogic } from '@newcoze-workflow/base';
+import { type ConditionType } from '@newcoze-arch/idl/workflow_api';
 import {
   IconCozEqual,
   IconCozEqualSlash,

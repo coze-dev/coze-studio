@@ -23,12 +23,12 @@ import {
   WorkflowNodeData,
   getSortedInputParameters,
   nodeUtils,
-} from '@coze-workflow/nodes';
+} from '@newcoze-workflow/nodes';
 import {
   StandardNodeType,
   ValueExpressionType,
   type WorkflowDetailInfoData,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import { type WorkflowPlaygroundContext } from '@/workflow-playground-context';
 import { type NodeMeta } from '@/typing';

@@ -17,9 +17,9 @@
 import { type FC, useState } from 'react';
 
 import dayjs from 'dayjs';
-import { I18n } from '@coze-arch/i18n';
-import { Card, CardGroup, Typography, Image } from '@coze-arch/bot-semi';
-import { type FileVO } from '@coze-arch/bot-api/filebox';
+import { I18n } from '@newcoze-arch/i18n';
+import { Card, CardGroup, Typography, Image } from '@newcoze-arch/bot-semi';
+import { type FileVO } from '@newcoze-arch/bot-api/filebox';
 
 import { type FileBoxListProps, FileBoxListType } from '../types';
 import { type Result } from '../hooks/use-file-list';

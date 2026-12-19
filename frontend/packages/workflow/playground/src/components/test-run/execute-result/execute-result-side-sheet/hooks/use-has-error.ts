@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/no-deep-relative-import */
+/* eslint-disable @newcoze-arch/no-deep-relative-import */
 import { useExecStateEntity } from '../../../../../hooks';
 import { useNodeErrorList } from './use-node-error-list';
 import { useLineErrorList } from './use-line-error-list';

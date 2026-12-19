@@ -22,7 +22,7 @@ import type {
   I18nOptionsMap,
   I18nKeysHasOptionsType,
   I18nKeysNoOptionsType,
-} from '@coze-studio/studio-i18n-resource-adapter';
+} from '@newcoze/studio-i18n-resource-adapter';
 
 import {
   type Intl,

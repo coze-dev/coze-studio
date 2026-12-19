@@ -16,7 +16,7 @@
 
 import { type ComponentProps } from 'react';
 
-import { EnumImageModel } from '@coze-workflow/setters';
+import { EnumImageModel } from '@newcoze-workflow/setters';
 
 import { withField, useField } from '@/form';
 

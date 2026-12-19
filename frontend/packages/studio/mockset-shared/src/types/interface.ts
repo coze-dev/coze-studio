@@ -19,12 +19,12 @@ import { type CSSProperties } from 'react';
 import {
   type OptionProps,
   type optionRenderProps,
-} from '@coze-arch/bot-semi/Select';
+} from '@newcoze-arch/bot-semi/Select';
 import {
   type BizCtx,
   type MockSet,
   type ComponentSubject,
-} from '@coze-arch/bot-api/debugger_api';
+} from '@newcoze-arch/bot-api/debugger_api';
 
 export interface BizCtxInfo
   extends Omit<BizCtx, 'connectorID' | 'connectorUID' | 'ext'> {

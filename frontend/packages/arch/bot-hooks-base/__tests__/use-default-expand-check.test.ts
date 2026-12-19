@@ -18,22 +18,22 @@ import { describe, it, expect, vi } from 'vitest';
 import { renderHook } from '@testing-library/react';
 
 // Mock dependencies
-vi.mock('@coze-studio/bot-detail-store', () => ({
+vi.mock('@newcoze/bot-detail-store', () => ({
   useBotDetailIsReadonly: vi.fn(),
 }));
 
-vi.mock('@coze-studio/bot-detail-store/page-runtime', () => ({
+vi.mock('@newcoze/bot-detail-store/page-runtime', () => ({
   usePageRuntimeStore: vi.fn(),
 }));
 
-vi.mock('@coze-arch/bot-utils', () => ({
+vi.mock('@newcoze-arch/bot-utils', () => ({
   skillKeyToApiStatusKeyTransformer: vi.fn(),
 }));
 
-import { usePageRuntimeStore } from '@coze-studio/bot-detail-store/page-runtime';
-import { useBotDetailIsReadonly } from '@coze-studio/bot-detail-store';
-import { skillKeyToApiStatusKeyTransformer } from '@coze-arch/bot-utils';
-import { TabStatus } from '@coze-arch/bot-api/developer_api';
+import { usePageRuntimeStore } from '@newcoze/bot-detail-store/page-runtime';
+import { useBotDetailIsReadonly } from '@newcoze/bot-detail-store';
+import { skillKeyToApiStatusKeyTransformer } from '@newcoze-arch/bot-utils';
+import { TabStatus } from '@newcoze-arch/bot-api/developer_api';
 
 import { useDefaultExPandCheck } from '../src/use-default-expand-check';
 

@@ -22,11 +22,11 @@ import (
 
 	// Add this import to fix the undefined issue with gen. Expr
 
-	"github.com/coze-dev/coze-studio/backend/domain/agent/singleagent/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/agent/singleagent/internal/dal/model"
-	"github.com/coze-dev/coze-studio/backend/domain/agent/singleagent/internal/dal/query"
-	"github.com/coze-dev/coze-studio/backend/pkg/errorx"
-	"github.com/coze-dev/coze-studio/backend/types/errno"
+	"github.com/newcoze/newcoze/backend/domain/agent/singleagent/entity"
+	"github.com/newcoze/newcoze/backend/domain/agent/singleagent/internal/dal/model"
+	"github.com/newcoze/newcoze/backend/domain/agent/singleagent/internal/dal/query"
+	"github.com/newcoze/newcoze/backend/pkg/errorx"
+	"github.com/newcoze/newcoze/backend/types/errno"
 )
 
 // List method: paging query publishing records pageIndex starts at 1

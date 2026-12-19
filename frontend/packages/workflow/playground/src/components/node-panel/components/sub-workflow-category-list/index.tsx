@@ -18,7 +18,7 @@ import { type FC, type MouseEvent } from 'react';
 
 import semver from 'semver';
 import { cloneDeep, get, set } from 'lodash-es';
-import { type StandardNodeType } from '@coze-workflow/base';
+import { type StandardNodeType } from '@newcoze-workflow/base';
 
 import { getWorkflowVersionByPluginId } from '@/utils';
 import {

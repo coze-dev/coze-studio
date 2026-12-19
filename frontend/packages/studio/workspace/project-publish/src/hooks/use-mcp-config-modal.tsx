@@ -15,7 +15,7 @@
  */
 
 /* eslint-disable complexity */
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { useParams } from 'react-router-dom';
 import { useState, useRef } from 'react';
 
@@ -26,12 +26,12 @@ import {
   CheckType,
   WorkflowMode,
   type Workflow,
-} from '@coze-arch/idl/workflow_api';
+} from '@newcoze-arch/idl/workflow_api';
 import {
   type PublishConnectorInfo,
   ConnectorConfigStatus,
-} from '@coze-arch/idl/intelligence_api';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-arch/idl/intelligence_api';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozInfoCircle, IconCozEmpty } from '@coze-arch/coze-design/icons';
 import {
   Modal,
@@ -43,8 +43,8 @@ import {
   Space,
   EmptyState,
 } from '@coze-arch/coze-design';
-import { type DynamicParams } from '@coze-arch/bot-typings/teamspace';
-import { workflowApi } from '@coze-arch/bot-api';
+import { type DynamicParams } from '@newcoze-arch/bot-typings/teamspace';
+import { workflowApi } from '@newcoze-arch/bot-api';
 
 import { useProjectPublishStore } from '@/store';
 

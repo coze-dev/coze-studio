@@ -36,14 +36,14 @@ import {
   type WorkflowNodeEntity,
   type WorkflowNodeMeta,
 } from '@flowgram-adapter/free-layout-editor';
-import { WorkflowNodeData, type NodeData } from '@coze-workflow/nodes';
+import { WorkflowNodeData, type NodeData } from '@newcoze-workflow/nodes';
 import {
   ENCAPSULATE_SHORTCUTS,
   EncapsulateService,
-} from '@coze-workflow/feature-encapsulate';
-import { StandardNodeType } from '@coze-workflow/base/types';
-import { useNodeTestId } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/feature-encapsulate';
+import { StandardNodeType } from '@newcoze-workflow/base/types';
+import { useNodeTestId } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozMore,
   IconCozTrigger,
@@ -57,7 +57,7 @@ import {
   Tag,
   Divider,
 } from '@coze-arch/coze-design';
-import { PluginType } from '@coze-arch/bot-api/developer_api';
+import { PluginType } from '@newcoze-arch/bot-api/developer_api';
 
 import { useNodeSideSheetStore } from '@/hooks/use-node-side-sheet-store';
 

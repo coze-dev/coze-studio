@@ -18,7 +18,7 @@ import {
   useIDEService,
   ShortcutsService,
   CommandRegistry,
-} from '@coze-project-ide/client';
+} from '@newcoze-project-ide/client';
 
 export const useShortcuts = (commandId: string) => {
   const commandRegistry = useIDEService<CommandRegistry>(CommandRegistry);

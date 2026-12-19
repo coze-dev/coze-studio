@@ -17,7 +17,7 @@
 import { type ReactNode, type FC } from 'react';
 
 import classNames from 'classnames';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozInfoCircle } from '@coze-arch/coze-design/icons';
 import { Tooltip, Typography, Space } from '@coze-arch/coze-design';
 
@@ -33,7 +33,7 @@ export const LinkDocs: FC<{ text?: string; onClick?: () => void }> = ({
       onClick?.();
     }}
   >
-    {text ? text : I18n.t('coze_api_instru')}
+    {text ? text : I18n.t('newcoze_api_instru')}
   </Typography.Text>
 );
 

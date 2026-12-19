@@ -22,7 +22,7 @@ import type {
   GetDocumentTableInfoResponse,
   Int64,
   common,
-} from '@coze-arch/bot-api/memory';
+} from '@newcoze-arch/bot-api/memory';
 
 import { type TableSettingFormFields } from '../constants';
 

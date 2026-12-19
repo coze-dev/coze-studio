@@ -15,11 +15,11 @@
  */
 
 import { vi, describe, it, expect, beforeEach, type Mock } from 'vitest';
-import { DeveloperApi, PlaygroundApi } from '@coze-arch/bot-api';
+import { DeveloperApi, PlaygroundApi } from '@newcoze-arch/bot-api';
 
 import { useUserStore, defaultState } from '../user';
 
-vi.mock('@coze-arch/bot-api', () => ({
+vi.mock('@newcoze-arch/bot-api', () => ({
   DeveloperApi: {
     GetUserAuthList: vi.fn(),
   },

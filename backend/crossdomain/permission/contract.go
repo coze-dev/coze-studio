@@ -19,7 +19,7 @@ package permission
 import (
 	"context"
 
-	"github.com/coze-dev/coze-studio/backend/crossdomain/permission/model"
+	"github.com/newcoze/newcoze/backend/crossdomain/permission/model"
 )
 
 var defaultSVC Permission

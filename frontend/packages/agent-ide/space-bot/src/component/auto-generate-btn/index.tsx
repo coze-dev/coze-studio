@@ -16,11 +16,11 @@
 
 import { useEffect } from 'react';
 
-import { useBotDetailIsReadonly } from '@coze-studio/bot-detail-store';
-import { I18n } from '@coze-arch/i18n';
+import { useBotDetailIsReadonly } from '@newcoze/bot-detail-store';
+import { I18n } from '@newcoze-arch/i18n';
 import { Tooltip } from '@coze-arch/coze-design';
-import { Popconfirm, UIIconButton } from '@coze-arch/bot-semi';
-import { IconStopOutlined, IconAuto } from '@coze-arch/bot-icons';
+import { Popconfirm, UIIconButton } from '@newcoze-arch/bot-semi';
+import { IconStopOutlined, IconAuto } from '@newcoze-arch/bot-icons';
 
 import commonStyles from '../../assets/styles/index.module.less';
 

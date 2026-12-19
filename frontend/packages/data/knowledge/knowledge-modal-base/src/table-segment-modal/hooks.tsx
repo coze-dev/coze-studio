@@ -14,16 +14,16 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { useEffect, useMemo, useRef, useState } from 'react';
 
 import { useRequest } from 'ahooks';
-import { DataNamespace, dataReporter } from '@coze-data/reporter';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { I18n } from '@coze-arch/i18n';
-import { CustomError } from '@coze-arch/bot-error';
-import { type DocTableColumn, ColumnType } from '@coze-arch/bot-api/memory';
-import { KnowledgeApi } from '@coze-arch/bot-api';
+import { DataNamespace, dataReporter } from '@newcoze-data/reporter';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { I18n } from '@newcoze-arch/i18n';
+import { CustomError } from '@newcoze-arch/bot-error';
+import { type DocTableColumn, ColumnType } from '@newcoze-arch/bot-api/memory';
+import { KnowledgeApi } from '@newcoze-arch/bot-api';
 
 import { transSliceContentOutput } from '../utils';
 import { TableSegmentModal } from './modal';

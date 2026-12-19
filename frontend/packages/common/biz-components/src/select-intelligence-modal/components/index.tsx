@@ -16,8 +16,8 @@
 
 import React, { useRef, useState } from 'react';
 
-import { type IntelligenceData } from '@coze-arch/idl/intelligence_api';
-import { I18n } from '@coze-arch/i18n';
+import { type IntelligenceData } from '@newcoze-arch/idl/intelligence_api';
+import { I18n } from '@newcoze-arch/i18n';
 import { Modal, Search } from '@coze-arch/coze-design';
 
 import { useIntelligenceSearch } from '../hooks/use-case/use-intelligence-search';

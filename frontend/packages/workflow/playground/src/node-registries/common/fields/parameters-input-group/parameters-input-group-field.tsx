@@ -22,8 +22,8 @@ import {
 import {
   type ViewVariableType,
   type InputTypeValueVO,
-} from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { useReadonly } from '@/nodes-v2/hooks/use-readonly';
 import InputLabel from '@/nodes-v2/components/input-label';

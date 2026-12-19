@@ -26,4 +26,4 @@ export {
 
 export type { NodeTestMeta, WorkflowNodeEntity } from './types';
 
-export { generateField, type IFormSchema } from '@coze-workflow/test-run-next';
+export { generateField, type IFormSchema } from '@newcoze-workflow/test-run-next';

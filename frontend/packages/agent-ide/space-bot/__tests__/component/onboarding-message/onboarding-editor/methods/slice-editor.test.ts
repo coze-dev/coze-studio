@@ -17,7 +17,7 @@
 import { sliceEditor } from '@/component/onboarding-message/onboarding-editor/method/slice-editor';
 
 // Vi.mock needs to be at the top because it will be promoted
-vi.mock('@coze-common/md-editor-adapter', () => ({
+vi.mock('@newcoze-common/md-editor-adapter', () => ({
   ZoneDelta: vi.fn().mockImplementation(() => ({
     retain: vi.fn().mockReturnThis(),
     delete: vi.fn().mockReturnThis(),
@@ -25,7 +25,7 @@ vi.mock('@coze-common/md-editor-adapter', () => ({
 }));
 
 // Import the simulated ZoneDelta
-import { ZoneDelta } from '@coze-common/md-editor-adapter';
+import { ZoneDelta } from '@newcoze-common/md-editor-adapter';
 
 describe('sliceEditor', () => {
   let editorRef;

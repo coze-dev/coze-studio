@@ -16,7 +16,7 @@
 
 import { useState, useEffect, type MutableRefObject } from 'react';
 
-import { type Tree } from '@coze-arch/bot-semi';
+import { type Tree } from '@newcoze-arch/bot-semi';
 
 import { generateUniqueId, getSearchValue, useLatest } from '../../shared';
 import { type ExpressionEditorTreeNode } from '../../core';

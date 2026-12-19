@@ -16,7 +16,7 @@
 
 import { useEffect, useMemo, useState } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   Checkbox,
   CheckboxGroup,
@@ -26,10 +26,10 @@ import {
 import {
   DocumentSource,
   type DocumentInfo,
-} from '@coze-arch/bot-api/knowledge';
+} from '@newcoze-arch/bot-api/knowledge';
 /* eslint-disable no-restricted-imports */
-import { getUpdateIntervalOptions } from '@coze-data/utils';
-import { KnowledgeE2e } from '@coze-data/e2e';
+import { getUpdateIntervalOptions } from '@newcoze-data/utils';
+import { KnowledgeE2e } from '@newcoze-data/e2e';
 import { type CheckboxEvent } from '@douyinfe/semi-ui/lib/es/checkbox';
 
 import { ICON_MAP } from './const';

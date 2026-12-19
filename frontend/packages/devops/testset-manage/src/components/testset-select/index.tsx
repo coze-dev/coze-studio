@@ -19,14 +19,14 @@ import { type CSSProperties, useState, useRef, useEffect } from 'react';
 import { debounce } from 'lodash-es';
 import cls from 'classnames';
 import { useInViewport } from 'ahooks';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   type RenderSingleSelectedItemFn,
   type SelectProps,
-} from '@coze-arch/bot-semi/Select';
-import { Select, UIModal } from '@coze-arch/bot-semi';
-import { IconSearchInput } from '@coze-arch/bot-icons';
-import { debuggerApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-semi/Select';
+import { Select, UIModal } from '@newcoze-arch/bot-semi';
+import { IconSearchInput } from '@newcoze-arch/bot-icons';
+import { debuggerApi } from '@newcoze-arch/bot-api';
 
 import {
   TestsetEditSideSheet,
@@ -76,7 +76,7 @@ function getOptionKey({ caseBase, schemaIncompatible }: TestsetData) {
  * </TestsetManageProvider>
  * ```
  */
-// eslint-disable-next-line @coze-arch/max-line-per-function -- complicated!
+// eslint-disable-next-line @newcoze-arch/max-line-per-function -- complicated!
 export function TestsetSelect({
   testset,
   placeholder = I18n.t('workflow_debug_testset_placeholder'),

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type DependencyTree } from '@coze-arch/bot-api/workflow_api';
+import { type DependencyTree } from '@newcoze-arch/bot-api/workflow_api';
 
 export const isDepEmpty = (data?: DependencyTree) => {
   if (!data) {

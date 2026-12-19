@@ -15,24 +15,24 @@
  */
 
 import { get } from 'lodash-es';
-import { useKnowledgeParams } from '@coze-data/knowledge-stores';
-import { DataNamespace, dataReporter } from '@coze-data/reporter';
+import { useKnowledgeParams } from '@newcoze-data/knowledge-stores';
+import { DataNamespace, dataReporter } from '@newcoze-data/reporter';
 import {
   type UnitItem,
   OptType,
   UploadStatus,
   type CreateUnitStatus,
   UnitType,
-} from '@coze-data/knowledge-resource-processor-core';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { I18n } from '@coze-arch/i18n';
-import { CustomError } from '@coze-arch/bot-error';
+} from '@newcoze-data/knowledge-resource-processor-core';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { I18n } from '@newcoze-arch/i18n';
+import { CustomError } from '@newcoze-arch/bot-error';
 import {
   type DocumentInfo,
   DocumentStatus,
   type DocumentProgress,
-} from '@coze-arch/bot-api/knowledge';
-import { type UploadFileData } from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-api/knowledge';
+import { type UploadFileData } from '@newcoze-arch/bot-api/developer_api';
 import { Toast } from '@coze-arch/coze-design';
 
 import { SUCCESSFUL_UPLOAD_PROGRESS } from '../constants';

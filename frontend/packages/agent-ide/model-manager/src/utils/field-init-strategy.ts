@@ -15,11 +15,11 @@
  */
 
 import type { DataField, Form, GeneralField } from '@formily/core';
-import { I18n, type I18nKeysNoOptionsType } from '@coze-arch/i18n';
+import { I18n, type I18nKeysNoOptionsType } from '@newcoze-arch/i18n';
 import {
   ModelStyle,
   type ModelParameter,
-} from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-api/developer_api';
 
 import { type FormilyCoreType } from '../context/formily-context/type';
 

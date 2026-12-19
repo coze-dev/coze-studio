@@ -23,15 +23,15 @@ import {
 } from 'react';
 
 import classNames from 'classnames';
-import { I18n } from '@coze-arch/i18n';
-import { Toast } from '@coze-arch/bot-semi';
-import { MAX_SUBMIT_LENGTH, calcStringSize } from '@coze-studio/mockset-shared';
+import { I18n } from '@newcoze-arch/i18n';
+import { Toast } from '@newcoze-arch/bot-semi';
+import { MAX_SUBMIT_LENGTH, calcStringSize } from '@newcoze/mockset-shared';
 import {
   type EditorActions,
   MockDataEditor,
   type MockDataEditorMarkerInfo,
   type MockDataEditorProps,
-} from '@coze-studio/mockset-editor';
+} from '@newcoze/mockset-editor';
 
 import s from './index.module.less';
 

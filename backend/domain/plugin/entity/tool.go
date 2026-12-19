@@ -17,7 +17,7 @@
 package entity
 
 import (
-	"github.com/coze-dev/coze-studio/backend/crossdomain/plugin/model"
+	"github.com/newcoze/newcoze/backend/crossdomain/plugin/model"
 )
 
 type ToolInfo = model.ToolInfo

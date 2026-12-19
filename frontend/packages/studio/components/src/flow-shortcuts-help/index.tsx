@@ -16,10 +16,10 @@
 
 import React, { type ReactNode } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
-import { getIsIPad } from '@coze-arch/bot-utils';
-import { Divider, Typography, Tag } from '@coze-arch/bot-semi';
-import { IconCloseNoCycle } from '@coze-arch/bot-icons';
+import { I18n } from '@newcoze-arch/i18n';
+import { getIsIPad } from '@newcoze-arch/bot-utils';
+import { Divider, Typography, Tag } from '@newcoze-arch/bot-semi';
+import { IconCloseNoCycle } from '@newcoze-arch/bot-icons';
 
 import { SHORTCUTS } from './constants';
 

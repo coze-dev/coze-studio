@@ -15,7 +15,7 @@
  */
 
 import { useMutation } from '@tanstack/react-query';
-import { workflowApi } from '@coze-workflow/base/api';
+import { workflowApi } from '@newcoze-workflow/base/api';
 
 import { useGlobalState } from '@/hooks';
 

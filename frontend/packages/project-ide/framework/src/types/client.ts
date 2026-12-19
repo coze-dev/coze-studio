@@ -19,7 +19,7 @@ import { type ReactElement } from 'react';
 import {
   type CommandRegistry,
   type ReactWidget,
-} from '@coze-project-ide/client';
+} from '@newcoze-project-ide/client';
 
 import { type ProjectIDEWidget } from '@/widgets/project-ide-widget';
 

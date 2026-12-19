@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-import { ResType } from '@coze-arch/bot-api/plugin_develop';
+import { ResType } from '@newcoze-arch/bot-api/plugin_develop';
 
-import { BizResourceTypeEnum } from '@/resource-folder-coze/type';
+import { BizResourceTypeEnum } from '@/resource-folder-newcoze/type';
 
 export const resTypeDTOToVO = (
   resType?: ResType,

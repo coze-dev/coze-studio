@@ -23,7 +23,7 @@ import '@testing-library/jest-dom';
 import { ImageRender } from '../../../src/components/renders/image-render';
 
 // simulated dependency
-vi.mock('@coze-arch/bot-semi', () => ({
+vi.mock('@newcoze-arch/bot-semi', () => ({
   Image: ({ src, fallback, placeholder, onClick, preview, ...props }: any) => {
     if (!src) {
       return fallback || <div data-testid="fallback" />;
@@ -45,7 +45,7 @@ vi.mock('@coze-arch/bot-semi', () => ({
   },
 }));
 
-vi.mock('@coze-arch/bot-icons', () => ({
+vi.mock('@newcoze-arch/bot-icons', () => ({
   IconImageFailOutlined: ({ className, onClick }: any) => (
     <div
       data-testid="image-fail-icon"

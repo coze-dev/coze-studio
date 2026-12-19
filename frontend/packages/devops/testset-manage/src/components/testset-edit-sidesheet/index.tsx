@@ -18,8 +18,8 @@ import { useEffect, useRef, useState } from 'react';
 
 import { cloneDeep } from 'lodash-es';
 import { useRequest } from 'ahooks';
-import { I18n } from '@coze-arch/i18n';
-import { type FormApi } from '@coze-arch/bot-semi/Form';
+import { I18n } from '@newcoze-arch/i18n';
+import { type FormApi } from '@newcoze-arch/bot-semi/Form';
 import {
   UIButton,
   Form,
@@ -27,8 +27,8 @@ import {
   SideSheet,
   Spin,
   Tooltip,
-} from '@coze-arch/bot-semi';
-import { debuggerApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-semi';
+import { debuggerApi } from '@newcoze-arch/bot-api';
 
 import { SideSheetTitle } from '../sidesheet-title';
 import {
@@ -107,7 +107,7 @@ interface TestsetFormValue {
   [key: string]: any;
 }
 
-// eslint-disable-next-line @coze-arch/max-line-per-function -- form function component
+// eslint-disable-next-line @newcoze-arch/max-line-per-function -- form function component
 export function TestsetEditSideSheet({
   visible,
   mode,

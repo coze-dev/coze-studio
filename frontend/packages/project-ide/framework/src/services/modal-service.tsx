@@ -14,20 +14,20 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/use-error-in-catch */
+/* eslint-disable @newcoze-arch/use-error-in-catch */
 import { inject, injectable } from 'inversify';
-import { Emitter, type Event } from '@coze-project-ide/client';
-import { OptionsService } from '@coze-project-ide/base-adapter';
-import { I18n } from '@coze-arch/i18n';
-import { sleep } from '@coze-arch/bot-utils';
+import { Emitter, type Event } from '@newcoze-project-ide/client';
+import { OptionsService } from '@newcoze-project-ide/base-adapter';
+import { I18n } from '@newcoze-arch/i18n';
+import { sleep } from '@newcoze-arch/bot-utils';
 import {
   type ResourceCopyDispatchRequest,
   type ResourceCopyScene,
   type ResourceCopyTaskDetail,
   ResType,
   TaskStatus,
-} from '@coze-arch/bot-api/plugin_develop';
-import { PluginDevelopApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/plugin_develop';
+import { PluginDevelopApi } from '@newcoze-arch/bot-api';
 
 export enum ModalType {
   RESOURCE = 'resource',

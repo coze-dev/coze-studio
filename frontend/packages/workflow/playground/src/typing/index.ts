@@ -24,24 +24,24 @@ import type {
   StandardNodeType,
   GenerationDiversity,
   WorkflowNodeRegistry,
-} from '@coze-workflow/base/types';
+} from '@newcoze-workflow/base/types';
 import {
   type GetWorkFlowProcessData,
   type OperateType,
   type NodeTemplate as ServerNodeTemplate,
-} from '@coze-workflow/base/api';
-import { type ResponseFormat } from '@coze-workflow/base';
-import type { WsMessageProps } from '@coze-project-ide/framework/src/types';
+} from '@newcoze-workflow/base/api';
+import { type ResponseFormat } from '@newcoze-workflow/base';
+import type { WsMessageProps } from '@newcoze-project-ide/framework/src/types';
 import type {
   User,
   IntelligenceBasicInfo,
   IntelligencePublishInfo,
-} from '@coze-arch/idl/intelligence_api';
+} from '@newcoze-arch/idl/intelligence_api';
 import {
   type PluginCategory,
   type PluginAPINode,
   type NodePanelSearchType,
-} from '@coze-arch/bot-api/workflow_api';
+} from '@newcoze-arch/bot-api/workflow_api';
 // import {
 //   type PluginParameter,
 //   type DebugExample,
@@ -49,7 +49,7 @@ import {
 //   DebugExampleStatus,
 //   PluginInfo,
 //   PluginApi,
-// } from '@coze-arch/bot-api/plugin_develop';
+// } from '@newcoze-arch/bot-api/plugin_develop';
 
 import { type TestRunInstanceCallback } from '../hooks/use-test-run';
 import {

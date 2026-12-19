@@ -16,8 +16,8 @@
 
 import React from 'react';
 
-import { I18n } from '@coze-arch/i18n';
-import { type NodeEvent } from '@coze-arch/bot-api/workflow_api';
+import { I18n } from '@newcoze-arch/i18n';
+import { type NodeEvent } from '@newcoze-arch/bot-api/workflow_api';
 
 import { SchemaForm } from '../schema-form';
 import { NodeEventInfo } from '../../../../components';

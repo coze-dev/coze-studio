@@ -14,10 +14,10 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/no-deep-relative-import */
+/* eslint-disable @newcoze-arch/no-deep-relative-import */
 import { useDeepCompareEffect } from 'ahooks';
-import { NodeExeStatus } from '@coze-workflow/base/api';
-import { I18n } from '@coze-arch/i18n';
+import { NodeExeStatus } from '@newcoze-workflow/base/api';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { useScrollToError } from '../hooks/use-scroll-to-error';
 import { useNodeErrorList } from '../hooks/use-node-error-list';

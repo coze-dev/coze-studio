@@ -14,15 +14,15 @@
  * limitations under the License.
  */
 
-import { ModalI18nKey } from '@coze-workflow/components/workflow-modal';
+import { ModalI18nKey } from '@newcoze-workflow/components/workflow-modal';
 import {
   WorkflowModalFrom,
   useOpenWorkflowDetail,
   useWorkflowModal,
   type BotPluginWorkFlowItem,
-} from '@coze-workflow/components';
-import { WorkflowMode } from '@coze-arch/idl/developer_api';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/components';
+import { WorkflowMode } from '@newcoze-arch/idl/developer_api';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozPlus } from '@coze-arch/coze-design/icons';
 import { IconButton } from '@coze-arch/coze-design';
 

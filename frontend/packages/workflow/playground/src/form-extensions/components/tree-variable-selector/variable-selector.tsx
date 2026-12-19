@@ -28,13 +28,13 @@ import {
   isGlobalVariableKey,
   useVariableRename,
   useWorkflowVariableByKeyPath,
-} from '@coze-workflow/variable';
-import { type ViewVariableType } from '@coze-workflow/variable';
-import { type WithCustomStyle } from '@coze-workflow/base/types';
-import { I18n } from '@coze-arch/i18n';
-import { usePersistCallback, useUpdateEffect } from '@coze-arch/hooks';
-import { type TreeSelectProps } from '@coze-arch/bot-semi/TreeSelect';
-import { type TreeNodeData } from '@coze-arch/bot-semi/Tree';
+} from '@newcoze-workflow/variable';
+import { type ViewVariableType } from '@newcoze-workflow/variable';
+import { type WithCustomStyle } from '@newcoze-workflow/base/types';
+import { I18n } from '@newcoze-arch/i18n';
+import { usePersistCallback, useUpdateEffect } from '@newcoze-arch/hooks';
+import { type TreeSelectProps } from '@newcoze-arch/bot-semi/TreeSelect';
+import { type TreeNodeData } from '@newcoze-arch/bot-semi/Tree';
 import { IconCozVariables } from '@coze-arch/coze-design/icons';
 
 import useGlobalVariableCache from '@/form-extensions/components/tree-variable-selector/use-global-variable-cache';

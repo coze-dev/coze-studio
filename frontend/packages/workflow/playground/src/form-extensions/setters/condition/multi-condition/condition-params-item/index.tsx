@@ -14,20 +14,20 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/no-deep-relative-import */
+/* eslint-disable @newcoze-arch/no-deep-relative-import */
 import React, { useMemo } from 'react';
 
 import classNames from 'classnames';
 import { useService } from '@flowgram-adapter/free-layout-editor';
 import { useCurrentEntity } from '@flowgram-adapter/free-layout-editor';
-import { useVariableTypeChange } from '@coze-workflow/variable';
+import { useVariableTypeChange } from '@newcoze-workflow/variable';
 import {
   WorkflowVariableService,
   type RefExpression,
   type ValueExpression,
   ValueExpressionType,
-} from '@coze-workflow/variable';
-import { useNodeTestId } from '@coze-workflow/base';
+} from '@newcoze-workflow/variable';
+import { useNodeTestId } from '@newcoze-workflow/base';
 
 import { type ValueExpressionInputProps } from '@/form-extensions/components/value-expression-input';
 

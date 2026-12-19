@@ -20,8 +20,8 @@ import { useRequest } from 'ahooks';
 import {
   type GenerateUserQueryCollectPolicyRequest,
   type GetUserQueryCollectOptionData,
-} from '@coze-arch/bot-api/playground_api';
-import { PlaygroundApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/playground_api';
+import { PlaygroundApi } from '@newcoze-arch/bot-api';
 
 export const useGenerateLink = () => {
   const [link, setLink] = useState('');

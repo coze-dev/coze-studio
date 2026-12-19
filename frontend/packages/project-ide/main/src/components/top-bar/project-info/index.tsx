@@ -16,14 +16,14 @@
 
 import React, { useCallback } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
-import { useProjectAuth, EProjectPermission } from '@coze-common/auth';
-import { useUpdateProjectModal } from '@coze-studio/project-entity-adapter';
+import { I18n } from '@newcoze-arch/i18n';
+import { useProjectAuth, EProjectPermission } from '@newcoze-common/auth';
+import { useUpdateProjectModal } from '@newcoze/project-entity-adapter';
 import {
   useSpaceId,
   useProjectId,
   useCommitVersion,
-} from '@coze-project-ide/framework';
+} from '@newcoze-project-ide/framework';
 import {
   IconCozEdit,
   IconCozCheckMarkCircleFillPalette,

@@ -18,7 +18,7 @@ import {
   useCurrentEntity,
   useService,
 } from '@flowgram-adapter/free-layout-editor';
-import { WorkflowVariableFacadeService } from '@coze-workflow/variable';
+import { WorkflowVariableFacadeService } from '@newcoze-workflow/variable';
 
 /**
  * Get the variable and verify the scope of the variable

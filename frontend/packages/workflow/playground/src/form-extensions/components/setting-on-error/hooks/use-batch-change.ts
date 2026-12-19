@@ -15,7 +15,7 @@
  */
 
 import { useUpdateEffect } from 'ahooks';
-import { SettingOnErrorProcessType } from '@coze-workflow/nodes';
+import { SettingOnErrorProcessType } from '@newcoze-workflow/nodes';
 
 import { type SettingOnErrorProps } from '../types';
 

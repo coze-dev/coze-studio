@@ -22,8 +22,8 @@ type PluginType string
 
 const (
 	PluginTypeOfCloud  PluginType = "openapi"
-	PluginTypeOfMCP    PluginType = "coze-studio-mcp"
-	PluginTypeOfCustom PluginType = "coze-studio-custom"
+	PluginTypeOfMCP    PluginType = "newcoze-mcp"
+	PluginTypeOfCustom PluginType = "newcoze-custom"
 )
 
 type AuthzType string

@@ -18,7 +18,7 @@ import {
   GenPicStatus,
   PicType,
   type GetPicTaskData,
-} from '@coze-arch/idl/playground_api';
+} from '@newcoze-arch/idl/playground_api';
 
 import {
   type GenerateBackGroundModal,

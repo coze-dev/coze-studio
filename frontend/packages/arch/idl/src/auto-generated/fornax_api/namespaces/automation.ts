@@ -91,7 +91,7 @@ export enum FilterLogicOp {
 
 export enum ObjectType {
   Undefined = 0,
-  CozeBot = 1,
+  NewcozeBot = 1,
   FornaxPSM = 2,
   Prompt = 3,
   Doubao = 4,
@@ -236,7 +236,7 @@ export interface EvalRuleConfig {
 export interface Rule {
   /** 任务对象类型 */
   objectType?: ObjectType;
-  /** 任务对象唯一键，对应 cozeBot 和 fornax psm 的 appUID */
+  /** 任务对象唯一键，对应 newcozeBot 和 fornax psm 的 appUID */
   objectUID?: string;
   objectName?: string;
   /** 通过 filter 指定任务对象的其他信息。如 fornax psm 的 env+cluster */

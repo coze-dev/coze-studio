@@ -20,7 +20,7 @@ import {
   type Program,
   on,
   after,
-} from '@coze-arch/idl2ts-plugin';
+} from '@newcoze-arch/idl2ts-plugin';
 import {
   type IParseResultItem,
   type EnumDefinition,
@@ -58,7 +58,7 @@ import {
   getFieldsAlias,
   getBaseTypeConverts,
   getRelativePath,
-} from '@coze-arch/idl2ts-helper';
+} from '@newcoze-arch/idl2ts-helper';
 import * as t from '@babel/types';
 import template from '@babel/template';
 

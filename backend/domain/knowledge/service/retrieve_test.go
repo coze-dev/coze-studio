@@ -19,29 +19,25 @@ package service
 import (
 	"context"
 	"errors"
-	"os"
-	"strings"
 	"testing"
 
 	"github.com/cloudwego/eino/schema"
 	"github.com/stretchr/testify/assert"
 	"go.uber.org/mock/gomock"
-	"gorm.io/driver/mysql"
-	"gorm.io/gorm"
-
-	"github.com/coze-dev/coze-studio/backend/domain/knowledge/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/knowledge/internal/dal/model"
-	"github.com/coze-dev/coze-studio/backend/domain/knowledge/repository"
-	"github.com/coze-dev/coze-studio/backend/infra/document"
-	"github.com/coze-dev/coze-studio/backend/infra/document/nl2sql"
-	"github.com/coze-dev/coze-studio/backend/infra/rdb"
-	rdb_entity "github.com/coze-dev/coze-studio/backend/infra/rdb/entity"
-	"github.com/coze-dev/coze-studio/backend/infra/sqlparser"
-	sqlparserImpl "github.com/coze-dev/coze-studio/backend/infra/sqlparser/impl/sqlparser"
-	mock "github.com/coze-dev/coze-studio/backend/internal/mock/infra/nl2sql_mock"
-	mock_db "github.com/coze-dev/coze-studio/backend/internal/mock/infra/rdb"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/sets"
+	"github.com/newcoze/newcoze/backend/domain/knowledge/entity"
+	"github.com/newcoze/newcoze/backend/domain/knowledge/internal/dal/model"
+	"github.com/newcoze/newcoze/backend/domain/knowledge/repository"
+	"github.com/newcoze/newcoze/backend/infra/document"
+	"github.com/newcoze/newcoze/backend/infra/document/nl2sql"
+	ormPostgres "github.com/newcoze/newcoze/backend/infra/orm/impl/postgres"
+	"github.com/newcoze/newcoze/backend/infra/rdb"
+	rdb_entity "github.com/newcoze/newcoze/backend/infra/rdb/entity"
+	"github.com/newcoze/newcoze/backend/infra/sqlparser"
+	sqlparserImpl "github.com/newcoze/newcoze/backend/infra/sqlparser/impl/sqlparser"
+	mock "github.com/newcoze/newcoze/backend/internal/mock/infra/nl2sql_mock"
+	mock_db "github.com/newcoze/newcoze/backend/internal/mock/infra/rdb"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/pkg/lang/sets"
 )
 
 func TestAddSliceIdColumn(t *testing.T) {
@@ -198,11 +194,7 @@ func TestPackResults(t *testing.T) {
 	svc := knowledgeSVC{}
 	ctx := context.Background()
 	svc.packResults(ctx, []*schema.Document{})
-	dsn := "root:root@tcp(127.0.0.1:3306)/opencoze?charset=utf8mb4&parseTime=True&loc=Local"
-	if os.Getenv("CI_JOB_NAME") != "" {
-		dsn = strings.ReplaceAll(dsn, "127.0.0.1", "mysql")
-	}
-	gormDB, err := gorm.Open(mysql.Open(dsn))
+	gormDB, err := ormPostgres.New()
 	assert.Equal(t, nil, err)
 	svc.knowledgeRepo = repository.NewKnowledgeDAO(gormDB)
 	svc.documentRepo = repository.NewKnowledgeDocumentDAO(gormDB)

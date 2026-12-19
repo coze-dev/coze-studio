@@ -1,5 +1,5 @@
 {
-  "name": "@coze-data/e2e",
+  "name": "@newcoze-data/e2e",
   "version": "0.0.1",
   "description": "e2e打标",
   "license": "Apache-2.0",
@@ -12,9 +12,9 @@
   },
   "dependencies": {},
   "devDependencies": {
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/stylelint-config": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/stylelint-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
     "stylelint": "^15.11.0"
   }
 }

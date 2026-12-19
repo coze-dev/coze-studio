@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type IPlugin } from '@coze-arch/idl2ts-generator';
+import { type IPlugin } from '@newcoze-arch/idl2ts-generator';
 
 export interface ApiConfig {
   // IDL entrance

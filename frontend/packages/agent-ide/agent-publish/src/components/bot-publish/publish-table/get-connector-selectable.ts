@@ -14,14 +14,14 @@
  * limitations under the License.
  */
 
-import { type PublisherBotInfo } from '@coze-agent-ide/space-bot';
+import { type PublisherBotInfo } from '@newcoze-agent-ide/space-bot';
 import {
   BotConnectorStatus,
   ConfigStatus,
   UserAuthStatus,
   type PublishConnectorInfo,
   BindType,
-} from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-api/developer_api';
 
 const getAuthAndConfigSelectable = (item: PublishConnectorInfo) =>
   Boolean(

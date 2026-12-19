@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import React, {
   useState,
   useMemo,
@@ -26,16 +26,16 @@ import React, {
 
 import classNames from 'classnames';
 import { useDebounceFn } from 'ahooks';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { useTheme } from '@coze-arch/coze-design';
 import {
   type RowSelectionProps,
   type TableProps,
   type OnCellReturnObject,
   type VirtualizedOnScrollArgs,
-} from '@coze-arch/bot-semi/Table';
-import { UIEmpty, UITable } from '@coze-arch/bot-semi';
-import { AutoSizer } from '@coze-common/virtual-list';
+} from '@newcoze-arch/bot-semi/Table';
+import { UIEmpty, UITable } from '@newcoze-arch/bot-semi';
+import { AutoSizer } from '@newcoze-common/virtual-list';
 import { IllustrationNoResult } from '@douyinfe/semi-illustrations';
 
 import {

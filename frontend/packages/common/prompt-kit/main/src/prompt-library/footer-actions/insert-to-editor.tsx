@@ -15,8 +15,8 @@
  */
 
 import { type EditorAPI } from '@coze-editor/editor/preset-prompt';
-import { insertToNewline } from '@coze-common/prompt-kit-base/shared';
-import { I18n } from '@coze-arch/i18n';
+import { insertToNewline } from '@newcoze-common/prompt-kit-base/shared';
+import { I18n } from '@newcoze-arch/i18n';
 import { Button } from '@coze-arch/coze-design';
 
 export const InsertToEditor = (props: {

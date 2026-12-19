@@ -22,10 +22,10 @@ import {
   WorkflowMode,
   isGeneralWorkflow,
   type BindBizType,
-} from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
-import { useFlags } from '@coze-arch/bot-flags';
-import { CustomError } from '@coze-arch/bot-error';
+} from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
+import { useFlags } from '@newcoze-arch/bot-flags';
+import { CustomError } from '@newcoze-arch/bot-error';
 
 import { DataSourceType, WorkflowModalFrom } from '@/workflow-modal';
 import { CreateWorkflowModal, type RuleItem } from '@/workflow-edit';

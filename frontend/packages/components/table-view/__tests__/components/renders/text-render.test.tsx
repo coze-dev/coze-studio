@@ -47,7 +47,7 @@ vi.mock('@coze-arch/coze-design', () => ({
   ),
 }));
 
-vi.mock('@coze-arch/bot-semi', () => ({
+vi.mock('@newcoze-arch/bot-semi', () => ({
   Tooltip: ({ content, children }: any) => (
     <div data-testid="tooltip" data-content={content}>
       {children}
@@ -55,7 +55,7 @@ vi.mock('@coze-arch/bot-semi', () => ({
   ),
 }));
 
-vi.mock('@coze-arch/bot-icons', () => ({
+vi.mock('@newcoze-arch/bot-icons', () => ({
   IconToastError: () => <div data-testid="error-icon" />,
 }));
 

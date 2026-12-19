@@ -15,12 +15,12 @@
  */
 
 import copy from 'copy-to-clipboard';
-import { useDataNavigate } from '@coze-data/knowledge-stores';
-import { REPORT_EVENTS as ReportEventNames } from '@coze-arch/report-events';
-import { I18n } from '@coze-arch/i18n';
-import { UIIconButton, Typography, Toast, Avatar } from '@coze-arch/bot-semi';
-import { CustomError } from '@coze-arch/bot-error';
-import { type Dataset } from '@coze-arch/bot-api/knowledge';
+import { useDataNavigate } from '@newcoze-data/knowledge-stores';
+import { REPORT_EVENTS as ReportEventNames } from '@newcoze-arch/report-events';
+import { I18n } from '@newcoze-arch/i18n';
+import { UIIconButton, Typography, Toast, Avatar } from '@newcoze-arch/bot-semi';
+import { CustomError } from '@newcoze-arch/bot-error';
+import { type Dataset } from '@newcoze-arch/bot-api/knowledge';
 import { IconCozCopy, IconCozMinusCircle } from '@coze-arch/coze-design/icons';
 import { Tooltip } from '@coze-arch/coze-design';
 

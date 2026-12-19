@@ -19,9 +19,9 @@ import React, { useEffect, useState, useCallback } from 'react';
 import { isEqual } from 'lodash-es';
 import update from 'immutability-helper';
 import { useCurrentEntity } from '@flowgram-adapter/free-layout-editor';
-import { useAutoSyncRenameData } from '@coze-workflow/variable';
-import { useNodeTestId } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+import { useAutoSyncRenameData } from '@newcoze-workflow/variable';
+import { useNodeTestId } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { CONDITION_PATH } from '@/node-registries/if/constants';
 import { useNodeRenderData, useUpdateSortedPortLines } from '@/hooks';

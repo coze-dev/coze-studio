@@ -14,5 +14,5 @@
  * limitations under the License.
  */
 
-export * from '@coze-arch/idl/dp_manage';
-export { default as default } from '@coze-arch/idl/dp_manage';
+export * from '@newcoze-arch/idl/dp_manage';
+export { default as default } from '@newcoze-arch/idl/dp_manage';

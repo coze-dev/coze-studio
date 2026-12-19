@@ -16,20 +16,20 @@
 
 import { useRef, useState, useMemo } from 'react';
 
-import { userStoreService } from '@coze-studio/user-store';
-import { type DatabaseInfo } from '@coze-studio/bot-detail-store';
-import { useDataNavigate } from '@coze-data/knowledge-stores';
-import { ModalMode } from '@coze-data/database-v2-base/components/base-info-modal';
-import { useDatabaseCreateTableModal } from '@coze-data/database-v2-adapter/components/create-table-modal';
+import { userStoreService } from '@newcoze/user-store';
+import { type DatabaseInfo } from '@newcoze/bot-detail-store';
+import { useDataNavigate } from '@newcoze-data/knowledge-stores';
+import { ModalMode } from '@newcoze-data/database-v2-base/components/base-info-modal';
+import { useDatabaseCreateTableModal } from '@newcoze-data/database-v2-adapter/components/create-table-modal';
 import {
   useDatabaseInfoModal,
   type FormData,
-} from '@coze-data/database-v2-adapter/components/base-info-modal';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
+} from '@newcoze-data/database-v2-adapter/components/base-info-modal';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
 import {
   BotTableRWMode,
   type SingleDatabaseResponse,
-} from '@coze-arch/bot-api/memory';
+} from '@newcoze-arch/bot-api/memory';
 
 export const enum Step {
   BASE_INFO = 0,

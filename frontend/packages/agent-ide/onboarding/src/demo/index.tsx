@@ -17,7 +17,7 @@
 import React, { useEffect } from 'react';
 
 import { nanoid } from 'nanoid';
-import { useBotSkillStore } from '@coze-studio/bot-detail-store/bot-skill';
+import { useBotSkillStore } from '@newcoze/bot-detail-store/bot-skill';
 
 import { OnboardingMarkdownModal } from '../components/onboarding-markdown-modal';
 

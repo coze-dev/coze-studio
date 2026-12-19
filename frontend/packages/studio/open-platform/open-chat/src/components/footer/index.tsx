@@ -17,8 +17,8 @@
 import { type FC, Fragment } from 'react';
 
 import cls from 'classnames';
-import { cozeOfficialHost } from '@coze-studio/open-env-adapter';
-import { I18n } from '@coze-arch/i18n';
+import { newcozeOfficialHost } from '@newcoze/open-env-adapter';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { type FooterConfig } from '@/types/client';
 
@@ -30,7 +30,7 @@ const getDefaultText = () =>
       <a
         key="web_sdk_official_banner"
         className={styles.link}
-        href={cozeOfficialHost}
+        href={newcozeOfficialHost}
         target="_blank"
       >
         {I18n.t('web_sdk_official_banner_link')}

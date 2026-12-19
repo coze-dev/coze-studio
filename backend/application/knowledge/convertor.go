@@ -25,16 +25,16 @@ import (
 	"strings"
 	"time"
 
-	dataset "github.com/coze-dev/coze-studio/backend/api/model/data/knowledge"
-	"github.com/coze-dev/coze-studio/backend/application/upload"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/knowledge/model"
-	"github.com/coze-dev/coze-studio/backend/domain/knowledge/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/knowledge/service"
-	"github.com/coze-dev/coze-studio/backend/infra/document"
-	"github.com/coze-dev/coze-studio/backend/infra/document/parser"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/slices"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
+	dataset "github.com/newcoze/newcoze/backend/api/model/data/knowledge"
+	"github.com/newcoze/newcoze/backend/application/upload"
+	"github.com/newcoze/newcoze/backend/crossdomain/knowledge/model"
+	"github.com/newcoze/newcoze/backend/domain/knowledge/entity"
+	"github.com/newcoze/newcoze/backend/domain/knowledge/service"
+	"github.com/newcoze/newcoze/backend/infra/document"
+	"github.com/newcoze/newcoze/backend/infra/document/parser"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/pkg/lang/slices"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
 )
 
 func assertValAs(typ document.TableColumnType, val string) (*document.ColumnData, error) {
@@ -291,7 +291,7 @@ func convertDocument2Model(documentEntity *entity.Document) *dataset.DocumentInf
 		SpaceID:               ptr.Of(documentEntity.SpaceID),
 		EditableAppendContent: nil,
 		FilterStrategy:        filterStrategy,
-		PreviewTosURL:         &documentEntity.URL,
+		PreviewTosURL:         previewTosURL(documentEntity),
 		ChunkStrategy:         chunkStrategy,
 		ParsingStrategy:       parseStrategy,
 	}
@@ -775,4 +775,16 @@ func convertFormatType2Entity(tp dataset.FormatType) model.DocumentType {
 	default:
 		return model.DocumentTypeUnknown
 	}
+}
+
+func previewTosURL(documentEntity *entity.Document) *string {
+	if documentEntity.PreviewURL != "" {
+		return &documentEntity.PreviewURL
+	}
+	// docx/doc previews are rendered by react-pdf and require a converted PDF.
+	// Do not fall back to the original Office file URL when the PDF is missing.
+	if ext := strings.ToLower(strings.TrimPrefix(string(documentEntity.FileExtension), ".")); ext == "docx" || ext == "doc" {
+		return ptr.Of("")
+	}
+	return &documentEntity.URL
 }

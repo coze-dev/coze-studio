@@ -15,8 +15,8 @@
  */
 
 import { nanoid } from 'nanoid';
-import { ViewVariableType } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+import { ViewVariableType } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { OutputsField as BaseOutputsField } from '@/node-registries/common/fields/outputs';
 import { type FieldProps } from '@/form';

@@ -19,14 +19,14 @@ import { useMemo } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
 import classNames from 'classnames';
-import { MonetizePublishInfo } from '@coze-studio/components/monetize';
+import { MonetizePublishInfo } from '@newcoze/components/monetize';
 import {
   ConnectorClassification,
   type PublishConnectorInfo,
-} from '@coze-arch/idl/intelligence_api';
-import { I18n } from '@coze-arch/i18n';
-import { type DynamicParams } from '@coze-arch/bot-typings/teamspace';
-import { PublishTermService } from '@coze-agent-ide/agent-ide-commons';
+} from '@newcoze-arch/idl/intelligence_api';
+import { I18n } from '@newcoze-arch/i18n';
+import { type DynamicParams } from '@newcoze-arch/bot-typings/teamspace';
+import { PublishTermService } from '@newcoze-agent-ide/agent-ide-commons';
 import { IconCozEmpty } from '@coze-arch/coze-design/icons';
 import { Form } from '@coze-arch/coze-design';
 
@@ -59,7 +59,7 @@ const getTermServiceData = (connectorList: PublishConnectorInfo[]) =>
       user_agreement: i.user_agreement,
     }));
 
-// eslint-disable-next-line @coze-arch/max-line-per-function
+// eslint-disable-next-line @newcoze-arch/max-line-per-function
 export function PublishConnectors() {
   const { project_id = '' } = useParams<DynamicParams>();
 

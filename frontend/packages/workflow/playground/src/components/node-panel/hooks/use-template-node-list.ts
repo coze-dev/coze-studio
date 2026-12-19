@@ -22,8 +22,8 @@ import {
 import {
   getEnabledNodeTypes,
   useSupportImageflowNodesQuery,
-} from '@coze-workflow/base-adapter';
-import { StandardNodeType } from '@coze-workflow/base';
+} from '@newcoze-workflow/base-adapter';
+import { StandardNodeType } from '@newcoze-workflow/base';
 
 import { WorkflowPlaygroundContext } from '@/workflow-playground-context';
 import { type NodeCategory } from '@/typing';

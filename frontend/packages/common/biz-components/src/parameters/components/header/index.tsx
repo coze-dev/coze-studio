@@ -17,7 +17,7 @@
 import React from 'react';
 
 import cx from 'classnames';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 
 import useConfig from '../../hooks/use-config';
 import {

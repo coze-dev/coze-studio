@@ -19,10 +19,10 @@ package vo
 import (
 	"fmt"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/app/bot_common"
-	"github.com/coze-dev/coze-studio/backend/api/model/workflow"
-	"github.com/coze-dev/coze-studio/backend/pkg/i18n"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ternary"
+	"github.com/newcoze/newcoze/backend/api/model/app/bot_common"
+	"github.com/newcoze/newcoze/backend/api/model/workflow"
+	"github.com/newcoze/newcoze/backend/pkg/i18n"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ternary"
 )
 
 // Canvas is the definition of FRONTEND schema for a workflow.
@@ -62,7 +62,7 @@ type Node struct {
 	// Version is the version of this node type's schema.
 	Version string `json:"version,omitempty"`
 
-	parent *Node // if this node is within a composite node, coze will set this. No need to set manually
+	parent *Node // if this node is within a composite node, newcoze will set this. No need to set manually
 }
 
 func (n *Node) SetParent(parent *Node) {

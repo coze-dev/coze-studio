@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { devtools, subscribeWithSelector } from 'zustand/middleware';
 import { create } from 'zustand';
 import { nanoid } from 'nanoid';
@@ -24,7 +24,7 @@ import {
   type project_memory as ProjectMemory,
   type VariableChannel,
   VariableType,
-} from '@coze-arch/bot-api/memory';
+} from '@newcoze-arch/bot-api/memory';
 
 import { traverse } from '../../utils/traverse';
 import { type ViewVariableType, ObjectLikeTypes } from './types';

@@ -27,7 +27,7 @@ import {
   type ViewVariableTreeNode,
   type BatchVOInputList,
   type RefExpression,
-} from '@coze-workflow/base/types';
+} from '@newcoze-workflow/base/types';
 
 import { createExtendBaseType } from '../extend-ast/extend-base-type';
 import { createRefExpression } from '../extend-ast/custom-key-path-expression';

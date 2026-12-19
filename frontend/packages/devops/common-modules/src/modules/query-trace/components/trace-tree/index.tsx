@@ -17,7 +17,7 @@
 import { type FC, useEffect, useMemo, useState } from 'react';
 
 import classNames from 'classnames';
-import { SceneType, usePageJumpService } from '@coze-arch/bot-hooks';
+import { SceneType, usePageJumpService } from '@newcoze-arch/bot-hooks';
 
 import Tree, { type TreeNode } from '../tree';
 import { getSpanDataByTraceId } from '../../utils/cspan-graph';

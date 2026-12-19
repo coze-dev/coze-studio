@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
-import { Toast } from '@coze-arch/bot-semi';
-import { MultiAgentSessionType } from '@coze-arch/bot-api/playground_api';
+import { I18n } from '@newcoze-arch/i18n';
+import { Toast } from '@newcoze-arch/bot-semi';
+import { MultiAgentSessionType } from '@newcoze-arch/bot-api/playground_api';
 
 import { useMultiAgentStore } from '../store/multi-agent';
 import { useManuallySwitchAgentStore } from '../store/manually-switch-agent-store';

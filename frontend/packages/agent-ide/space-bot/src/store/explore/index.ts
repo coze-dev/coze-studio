@@ -16,8 +16,8 @@
 
 import { devtools } from 'zustand/middleware';
 import { create } from 'zustand';
-import { I18n } from '@coze-arch/i18n';
-import { type ExploreBotCategory } from '@coze-arch/bot-api/developer_api';
+import { I18n } from '@newcoze-arch/i18n';
+import { type ExploreBotCategory } from '@newcoze-arch/bot-api/developer_api';
 
 interface ExploreStore {
   selectedCategory: ExploreBotCategory;

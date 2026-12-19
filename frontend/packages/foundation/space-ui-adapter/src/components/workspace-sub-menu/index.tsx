@@ -14,10 +14,10 @@
  * limitations under the License.
  */
 
-import { WorkspaceSubMenu as BaseWorkspaceSubMenu } from '@coze-foundation/space-ui-base';
-import { useSpaceStore } from '@coze-foundation/space-store';
-import { I18n } from '@coze-arch/i18n';
-import { useRouteConfig } from '@coze-arch/bot-hooks';
+import { WorkspaceSubMenu as BaseWorkspaceSubMenu } from '@newcoze-foundation/space-ui-base';
+import { useSpaceStore } from '@newcoze-foundation/space-store';
+import { I18n } from '@newcoze-arch/i18n';
+import { useRouteConfig } from '@newcoze-arch/bot-hooks';
 import {
   IconCozBot,
   IconCozBotFill,

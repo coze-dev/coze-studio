@@ -14,10 +14,10 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozPencilPaper } from '@coze-arch/coze-design/icons';
-import { UnitType } from '@coze-data/knowledge-resource-processor-core';
-import { KnowledgeE2e } from '@coze-data/e2e';
+import { UnitType } from '@newcoze-data/knowledge-resource-processor-core';
+import { KnowledgeE2e } from '@newcoze-data/e2e';
 
 import { type ImportKnowledgeRadioSourceModule } from '../module';
 import { KnowledgeSourceRadio } from '@/components/knowledge-source-radio';

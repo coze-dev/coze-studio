@@ -19,8 +19,8 @@ package dto
 import (
 	"github.com/getkin/kin-openapi/openapi3"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/plugin_develop/common"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/plugin/model"
+	"github.com/newcoze/newcoze/backend/api/model/plugin_develop/common"
+	"github.com/newcoze/newcoze/backend/crossdomain/plugin/model"
 )
 
 type CreateDraftToolsWithCodeRequest struct {
@@ -43,7 +43,7 @@ type UpdateDraftToolRequest struct {
 	Method       *string
 	Parameters   openapi3.Parameters
 	RequestBody  *openapi3.RequestBodyRef
-	Responses    openapi3.Responses
+	Responses    *openapi3.Responses
 	Disabled     *bool
 	SaveExample  *bool
 	DebugExample *common.DebugExample
@@ -68,7 +68,7 @@ type UpdateBotDefaultParamsRequest struct {
 	ToolName     string
 	Parameters   openapi3.Parameters
 	RequestBody  *openapi3.RequestBodyRef
-	Responses    openapi3.Responses
+	Responses    *openapi3.Responses
 	PluginFormat *common.PluginDataFormat
 }
 type UniqueToolAPI struct {

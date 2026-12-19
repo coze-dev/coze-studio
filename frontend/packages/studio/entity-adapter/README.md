@@ -1,4 +1,4 @@
-# @coze-studio/entity-adapter
+# @newcoze/entity-adapter
 
 > Project template for react component with storybook.
 

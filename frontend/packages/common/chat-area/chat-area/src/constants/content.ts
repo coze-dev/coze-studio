@@ -14,11 +14,11 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   ContentBoxType,
   type IContentConfigs,
-} from '@coze-common/chat-uikit-shared';
+} from '@newcoze-common/chat-uikit-shared';
 
 import { FileStatus } from '../store/types';
 

@@ -14,4 +14,4 @@
  * limitations under the License.
  */
 
-/// <reference types='@coze-studio/bot-env-adapter/typings' />
+/// <reference types='@newcoze/bot-env-adapter/typings' />

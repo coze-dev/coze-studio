@@ -18,8 +18,8 @@ import { useParams } from 'react-router-dom';
 import React, { type FC, type PropsWithChildren } from 'react';
 
 import { useCreation } from 'ahooks';
-import { logger as rawLogger, LoggerContext } from '@coze-arch/logger';
-import { type DynamicParams } from '@coze-arch/bot-typings/teamspace';
+import { logger as rawLogger, LoggerContext } from '@newcoze-arch/logger';
+import { type DynamicParams } from '@newcoze-arch/bot-typings/teamspace';
 
 const botDebugLogger = rawLogger.createLoggerWith({
   ctx: {

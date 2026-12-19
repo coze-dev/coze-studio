@@ -15,7 +15,7 @@
  */
 
 import { inject, injectable } from 'inversify';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   type ViewContribution,
   type ViewOptionRegisterService,
@@ -33,7 +33,7 @@ import {
   Command,
   ViewRenderer,
   type ReactWidget,
-} from '@coze-project-ide/client';
+} from '@newcoze-project-ide/client';
 
 import { ProjectIDEWidget } from '@/widgets/project-ide-widget';
 import { PrimarySidebarWidget } from '@/widgets/primary-sidebar-widget';

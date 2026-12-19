@@ -17,10 +17,10 @@
 import { type CSSProperties, useState, useEffect } from 'react';
 
 import classNames from 'classnames';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { AIButton, Tooltip } from '@coze-arch/coze-design';
-import { PicType } from '@coze-arch/bot-api/playground_api';
-import { PlaygroundApi } from '@coze-arch/bot-api';
+import { PicType } from '@newcoze-arch/bot-api/playground_api';
+import { PlaygroundApi } from '@newcoze-arch/bot-api';
 
 import s from './index.module.less';
 
@@ -97,7 +97,7 @@ export const GenerateButton: React.FC<GenerateButtonProps> = ({
           setExceedImageGenCountLimit(true);
         }
       }
-      // eslint-disable-next-line @coze-arch/no-empty-catch
+      // eslint-disable-next-line @newcoze-arch/no-empty-catch
     } catch (error) {
       // empty
     }

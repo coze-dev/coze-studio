@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { URI } from '@coze-project-ide/core';
+import { URI } from '@newcoze-project-ide/core';
 
 import { LayoutPanelType } from '../types';
 import { BOTTOM_PANEL_ID, MAIN_PANEL_ID } from './area-id';

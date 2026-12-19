@@ -14,5 +14,5 @@
  * limitations under the License.
  */
 
-export * from '@coze-arch/idl/evaluation_lite';
-export { default as default } from '@coze-arch/idl/evaluation_lite';
+export * from '@newcoze-arch/idl/evaluation_lite';
+export { default as default } from '@newcoze-arch/idl/evaluation_lite';

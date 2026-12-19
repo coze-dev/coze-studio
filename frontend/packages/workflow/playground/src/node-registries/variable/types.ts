@@ -18,7 +18,7 @@ import type {
   InputValueVO,
   NodeDataDTO,
   OutputValueVO,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 export interface FormData {
   nodeMeta: NodeDataDTO['nodeMeta'];

@@ -17,22 +17,22 @@
 import { type FC, Suspense, lazy } from 'react';
 
 import { nanoid } from 'nanoid';
-import { WorkflowBatchService } from '@coze-workflow/variable';
+import { WorkflowBatchService } from '@newcoze-workflow/variable';
 import {
   ResponseFormat,
   useNodeTestId,
   ViewVariableType,
   type ViewVariableTreeNode,
-} from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
-import { IconInfo } from '@coze-arch/bot-icons';
+} from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
+import { IconInfo } from '@newcoze-arch/bot-icons';
 import { Select, Tooltip } from '@coze-arch/coze-design';
 
 import { type TreeNodeCustomData } from '../custom-tree-node/type';
 
-// @Coze-arch/bot-md-box-adapter/lazy lazy is md-box's own lazy, mainly lazy to load large packages like mathfull, here our own lazy is for lazy md-box entire package
+// @Newcoze-arch/bot-md-box-adapter/lazy lazy is md-box's own lazy, mainly lazy to load large packages like mathfull, here our own lazy is for lazy md-box entire package
 const LazyMdBox = lazy(async () => {
-  const { MdBoxLazy } = await import('@coze-arch/bot-md-box-adapter/lazy');
+  const { MdBoxLazy } = await import('@newcoze-arch/bot-md-box-adapter/lazy');
   return {
     default: MdBoxLazy,
   };

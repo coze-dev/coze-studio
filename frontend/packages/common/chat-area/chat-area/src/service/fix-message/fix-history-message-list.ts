@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type Reporter } from '@coze-arch/logger';
-import { type ChatMessage } from '@coze-arch/bot-api/developer_api';
+import { type Reporter } from '@newcoze-arch/logger';
+import { type ChatMessage } from '@newcoze-arch/bot-api/developer_api';
 
 import { getShouldDropMessage } from '../ignore-message';
 import { type IgnoreMessageType } from '../../context/chat-area-context/type';

@@ -20,7 +20,7 @@ import {
   FileboxInfoMode,
   BotTableRWMode,
   DefaultUserInputType,
-} from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-api/developer_api';
 
 import { useBotDetailStoreSet } from '../../src/store/index';
 import {

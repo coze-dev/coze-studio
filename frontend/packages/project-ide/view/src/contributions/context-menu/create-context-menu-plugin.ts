@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { definePluginCreator } from '@coze-project-ide/core';
+import { definePluginCreator } from '@newcoze-project-ide/core';
 
 import { ContextMenuContainerModule } from './context-menu-container-module';
 

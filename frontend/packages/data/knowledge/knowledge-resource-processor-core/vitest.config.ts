@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { defineConfig } from '@coze-arch/vitest-config';
+import { defineConfig } from '@newcoze-arch/vitest-config';
 
 export default defineConfig(
   {

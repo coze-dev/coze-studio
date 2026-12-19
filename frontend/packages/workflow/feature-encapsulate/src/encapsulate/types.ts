@@ -21,7 +21,7 @@ import {
   type WorkflowNodeJSON,
 } from '@flowgram-adapter/free-layout-editor';
 import { type Event } from '@flowgram-adapter/common';
-import { type WorkflowVariable } from '@coze-workflow/variable';
+import { type WorkflowVariable } from '@newcoze-workflow/variable';
 
 import { type EncapsulateValidateResult } from '../validate';
 

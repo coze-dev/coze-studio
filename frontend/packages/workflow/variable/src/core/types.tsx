@@ -16,7 +16,7 @@
 
 import { type BaseVariableField } from '@flowgram-adapter/free-layout-editor';
 import { type FlowNodeEntity } from '@flowgram-adapter/free-layout-editor';
-import { type ViewVariableMeta } from '@coze-workflow/base/types';
+import { type ViewVariableMeta } from '@newcoze-workflow/base/types';
 
 export enum ExtendASTKind {
   Image = 'Image',

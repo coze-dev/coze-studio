@@ -16,9 +16,9 @@
 
 import { useState } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Popover } from '@coze-arch/coze-design';
-import { FIRST_GUIDE_KEY_PREFIX } from '@coze-agent-ide/chat-background-shared';
+import { FIRST_GUIDE_KEY_PREFIX } from '@newcoze-agent-ide/chat-background-shared';
 
 interface CropperGuideProps {
   userId: string;

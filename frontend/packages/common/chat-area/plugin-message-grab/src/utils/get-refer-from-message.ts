@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { ContentType, type Message } from '@coze-common/chat-area';
+import { ContentType, type Message } from '@newcoze-common/chat-area';
 
 export const getReferFromMessage = (message: Message<ContentType>) => {
   if (message.content_type === ContentType.Mix) {

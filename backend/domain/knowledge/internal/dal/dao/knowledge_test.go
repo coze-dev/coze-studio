@@ -25,9 +25,9 @@ import (
 	"github.com/stretchr/testify/suite"
 	"gorm.io/gorm"
 
-	"github.com/coze-dev/coze-studio/backend/domain/knowledge/internal/dal/model"
-	"github.com/coze-dev/coze-studio/backend/domain/knowledge/internal/dal/query"
-	"github.com/coze-dev/coze-studio/backend/internal/mock/infra/orm"
+	"github.com/newcoze/newcoze/backend/domain/knowledge/internal/dal/model"
+	"github.com/newcoze/newcoze/backend/domain/knowledge/internal/dal/query"
+	"github.com/newcoze/newcoze/backend/internal/mock/infra/orm"
 )
 
 func TestKnowledgeSuite(t *testing.T) {

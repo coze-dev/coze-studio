@@ -29,7 +29,7 @@ vi.mock('../setting-on-error', () => ({
 }));
 
 // Mock I18n.t
-vi.mock('@coze-arch/i18n', () => ({
+vi.mock('@newcoze-arch/i18n', () => ({
   I18n: {
     t: vi.fn(key => key),
   },

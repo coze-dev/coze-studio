@@ -17,7 +17,7 @@
 import {
   type ConditionOperator,
   type DatabaseConditionRight,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import { ConditionTag, ExpressionDisplay } from '../../components/condition';
 

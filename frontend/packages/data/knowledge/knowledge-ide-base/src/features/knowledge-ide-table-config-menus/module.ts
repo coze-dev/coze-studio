@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import type { DocumentInfo } from '@coze-arch/bot-api/knowledge';
+import type { DocumentInfo } from '@newcoze-arch/bot-api/knowledge';
 export interface TableConfigMenuModuleProps {
   documentInfo: DocumentInfo;
   reload?: () => void;

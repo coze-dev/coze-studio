@@ -16,7 +16,7 @@
 
 import { useState } from 'react';
 
-import { type DiffContentMeta } from '@coze-workflow/base/api';
+import { type DiffContentMeta } from '@newcoze-workflow/base/api';
 import {
   Typography,
   UITag,
@@ -25,8 +25,8 @@ import {
   Select,
   Space,
   Spin,
-} from '@coze-arch/bot-semi';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-arch/bot-semi';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { useMerge } from '../use-merge';
 import {

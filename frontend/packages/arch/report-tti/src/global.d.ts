@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/// <reference types='@coze-arch/bot-typings' />
+/// <reference types='@newcoze-arch/bot-typings' />
 
 declare interface Window {
   // This global method is injected when running e2e

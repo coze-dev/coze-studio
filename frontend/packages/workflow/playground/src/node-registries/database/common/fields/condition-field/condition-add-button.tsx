@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type DatabaseCondition, useNodeTestId } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+import { type DatabaseCondition, useNodeTestId } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozPlus } from '@coze-arch/coze-design/icons';
 import { Button } from '@coze-arch/coze-design';
 

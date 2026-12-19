@@ -14,13 +14,13 @@
  * limitations under the License.
  */
 
-const { defineConfig } = require('@coze-arch/eslint-config');
+const { defineConfig } = require('@newcoze-arch/eslint-config');
 
 module.exports = defineConfig({
   packageRoot: __dirname,
   preset: 'web',
   rules: {
-    '@coze-arch/max-line-per-function': [
+    '@newcoze-arch/max-line-per-function': [
       'error',
       {
         max: 300,

@@ -16,9 +16,9 @@
 
 import { useState } from 'react';
 
-import { getOpenSDKUrl } from '@coze-studio/open-env-adapter';
-import { I18n } from '@coze-arch/i18n';
-import { MdBoxLazy } from '@coze-arch/bot-md-box-adapter/lazy';
+import { getOpenSDKUrl } from '@newcoze/open-env-adapter';
+import { I18n } from '@newcoze-arch/i18n';
+import { MdBoxLazy } from '@newcoze-arch/bot-md-box-adapter/lazy';
 import { Button, Modal, Typography } from '@coze-arch/coze-design';
 
 import s from './index.module.less';
@@ -41,7 +41,7 @@ var webSdkScript = document.createElement('script');
 webSdkScript.src = '${getOpenSDKUrl(version)}';
 document.head.appendChild(webSdkScript);
 webSdkScript.onload = function () {
-  new CozeWebSDK.WebChatClient({
+  new NewcozeWebSDK.WebChatClient({
     "config": {
       "type": "app",
       "appInfo": {

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type InputValueVO } from '@coze-workflow/base';
+import { type InputValueVO } from '@newcoze-workflow/base';
 
 import { isVisionInput } from './is-vision-input';
 

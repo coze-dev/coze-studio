@@ -20,10 +20,10 @@ import {
   workflowApi,
   UserBehaviorType,
   AuthType,
-} from '@coze-workflow/base/api';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/base/api';
+import { I18n } from '@newcoze-arch/i18n';
 
-// eslint-disable-next-line @coze-arch/no-deep-relative-import
+// eslint-disable-next-line @newcoze-arch/no-deep-relative-import
 import { useGlobalState } from '../../../../hooks';
 import { CollaborationCloseIntroduction } from './introduction';
 

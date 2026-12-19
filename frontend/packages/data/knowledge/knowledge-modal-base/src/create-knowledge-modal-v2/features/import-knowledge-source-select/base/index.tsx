@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { FormatType } from '@coze-arch/bot-api/knowledge';
+import { FormatType } from '@newcoze-arch/bot-api/knowledge';
 
 import { type ImportKnowledgeSourceSelectModule } from '../module';
 import { TextKnowledgeSourceSelect } from './text-knowledge-source-select';

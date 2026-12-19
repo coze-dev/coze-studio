@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { ContentType, type Message } from '@coze-common/chat-core';
+import { ContentType, type Message } from '@newcoze-common/chat-core';
 
 import {
   type WaitingStore,
@@ -25,7 +25,7 @@ import {
   WaitingPhase,
 } from '../src/store/waiting';
 
-vi.mock('@coze-common/chat-core', () => ({
+vi.mock('@newcoze-common/chat-core', () => ({
   ContentType: vi.fn(),
   VerboseMsgType: {
     /** jump node */
@@ -46,16 +46,16 @@ vi.mock('@coze-common/chat-core', () => ({
     HOOK_CALL: 'hook_call',
   },
   Scene: {
-    CozeHome: 3,
+    NewcozeHome: 3,
   },
   messageSource: vi.fn(),
 }));
 
-vi.mock('@coze-common/chat-uikit', () => ({
+vi.mock('@newcoze-common/chat-uikit', () => ({
   MentionList: vi.fn(),
 }));
 
-vi.mock('@coze-arch/bot-md-box-adapter', () => ({
+vi.mock('@newcoze-arch/bot-md-box-adapter', () => ({
   MdBoxLazy: vi.fn(),
 }));
 

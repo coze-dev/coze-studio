@@ -33,7 +33,7 @@ export enum AuthorizationType {
 }
 
 export enum CreationMethod {
-  COZE = 0,
+  NEWCOZE = 0,
   IDE = 1,
 }
 

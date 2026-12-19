@@ -1,6 +1,6 @@
 {
   "$schema": "https://json.schemastore.org/tsconfig",
-  "extends": "@coze-arch/ts-config/tsconfig.node.json",
+  "extends": "@newcoze-arch/ts-config/tsconfig.node.json",
   "compilerOptions": {
     "types": [],
     "rootDir": "./src",
@@ -10,34 +10,34 @@
   "include": ["src"],
   "references": [
     {
-      "path": "../../arch/bot-api/tsconfig.build.json"
+      "path": "..\\..\\..\\config\\eslint-config\\tsconfig.build.json"
     },
     {
-      "path": "../../arch/bot-space-api/tsconfig.build.json"
+      "path": "..\\..\\..\\config\\ts-config\\tsconfig.build.json"
     },
     {
-      "path": "../../arch/bot-typings/tsconfig.build.json"
+      "path": "..\\..\\..\\config\\vitest-config\\tsconfig.build.json"
     },
     {
-      "path": "../../arch/foundation-sdk/tsconfig.build.json"
+      "path": "..\\..\\arch\\bot-api\\tsconfig.build.json"
     },
     {
-      "path": "../../arch/idl/tsconfig.build.json"
+      "path": "..\\..\\arch\\bot-space-api\\tsconfig.build.json"
     },
     {
-      "path": "../../arch/logger/tsconfig.build.json"
+      "path": "..\\..\\arch\\bot-typings\\tsconfig.build.json"
     },
     {
-      "path": "../../arch/report-events/tsconfig.build.json"
+      "path": "..\\..\\arch\\foundation-sdk\\tsconfig.build.json"
     },
     {
-      "path": "../../../config/eslint-config/tsconfig.build.json"
+      "path": "..\\..\\arch\\idl\\tsconfig.build.json"
     },
     {
-      "path": "../../../config/ts-config/tsconfig.build.json"
+      "path": "..\\..\\arch\\logger\\tsconfig.build.json"
     },
     {
-      "path": "../../../config/vitest-config/tsconfig.build.json"
+      "path": "..\\..\\arch\\report-events\\tsconfig.build.json"
     }
   ]
 }

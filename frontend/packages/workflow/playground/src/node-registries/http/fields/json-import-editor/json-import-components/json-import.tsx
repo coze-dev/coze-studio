@@ -17,7 +17,7 @@
 import React from 'react';
 
 import classNames from 'classnames';
-import { useNodeTestId } from '@coze-workflow/base';
+import { useNodeTestId } from '@newcoze-workflow/base';
 import { IconCozEdit } from '@coze-arch/coze-design/icons';
 import { IconButton, Tooltip } from '@coze-arch/coze-design';
 

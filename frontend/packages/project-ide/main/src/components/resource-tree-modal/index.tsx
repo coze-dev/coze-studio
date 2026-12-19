@@ -22,21 +22,21 @@ import {
   useSpaceId,
   useProjectId,
   useCommitVersion,
-} from '@coze-project-ide/framework';
+} from '@newcoze-project-ide/framework';
 import {
   useWorkflowResource,
   ResourceRefTooltip,
-} from '@coze-project-ide/biz-workflow';
+} from '@newcoze-project-ide/biz-workflow';
 import {
   useResourceList,
   usePrimarySidebarStore,
-} from '@coze-project-ide/biz-components';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-project-ide/biz-components';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   WorkflowStorageType,
   type DependencyTree,
-} from '@coze-arch/bot-api/workflow_api';
-import { workflowApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/workflow_api';
+import { workflowApi } from '@newcoze-arch/bot-api';
 import { IconCozCross, IconCozInfoCircle } from '@coze-arch/coze-design/icons';
 import {
   Modal,

@@ -15,7 +15,7 @@
  */
 
 /* eslint-disable @typescript-eslint/prefer-literal-enum-member */
-import { SyntaxType } from '@coze-arch/idl-parser';
+import { SyntaxType } from '@newcoze-arch/idl-parser';
 
 export enum BaseSyntaxType {
   ByteKeyword = SyntaxType.ByteKeyword,

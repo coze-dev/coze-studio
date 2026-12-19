@@ -19,24 +19,24 @@
 /* eslint-disable max-lines-per-function */
 /* eslint-disable complexity */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { type FC, useEffect, useState, Fragment } from 'react';
 
 import { useRequest } from 'ahooks';
-import { useBenefitBasic, UserLevel } from '@coze-studio/premium-store-adapter';
+import { useBenefitBasic, UserLevel } from '@newcoze/premium-store-adapter';
 import {
-  CLOUD_PLUGIN_COZE,
+  CLOUD_PLUGIN_NEWCOZE,
   doGetCreationMethodTips,
   extInfoText,
   locationOption,
   authOptionsPlaceholder,
   grantTypeOptions,
   type PluginInfoProps,
-} from '@coze-studio/plugin-shared';
-import { useCurrentEnterpriseInfo } from '@coze-foundation/enterprise-store-adapter';
-import { PictureUpload } from '@coze-common/biz-components/picture-upload';
-import { logger } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze/plugin-shared';
+import { useCurrentEnterpriseInfo } from '@newcoze-foundation/enterprise-store-adapter';
+import { PictureUpload } from '@newcoze-common/biz-components/picture-upload';
+import { logger } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozPlus, IconCozTrashCan } from '@coze-arch/coze-design/icons';
 import {
   Cascader,
@@ -51,15 +51,15 @@ import {
   Typography,
   withField,
 } from '@coze-arch/coze-design';
-import { safeJSONParse } from '@coze-arch/bot-utils';
-import { useFlags } from '@coze-arch/bot-flags';
+import { safeJSONParse } from '@newcoze-arch/bot-utils';
+import { useFlags } from '@newcoze-arch/bot-flags';
 import {
   type PrivateLink,
   type commonParamSchema,
-} from '@coze-arch/bot-api/plugin_develop';
-import { FileBizType, IconType } from '@coze-arch/bot-api/developer_api';
-import { DeveloperApi, PluginDevelopApi } from '@coze-arch/bot-api';
-import { InfoPopover } from '@coze-agent-ide/bot-plugin-tools/infoPopover';
+} from '@newcoze-arch/bot-api/plugin_develop';
+import { FileBizType, IconType } from '@newcoze-arch/bot-api/developer_api';
+import { DeveloperApi, PluginDevelopApi } from '@newcoze-arch/bot-api';
+import { InfoPopover } from '@newcoze-agent-ide/bot-plugin-tools/infoPopover';
 
 import {
   findAuthTypeItemV2,
@@ -80,7 +80,7 @@ const FormCascader = withField(Cascader);
 const getOptionList = () => [
   {
     label: I18n.t('plugin_creation_method_cloud_plugin_use_existing_services'),
-    value: CLOUD_PLUGIN_COZE,
+    value: CLOUD_PLUGIN_NEWCOZE,
   },
 ];
 
@@ -239,7 +239,7 @@ export const PluginForm: FC<{
     setAuthType(0);
     setAuthType(0);
     setExtItems([]);
-    setHeaderList([{ name: 'User-Agent', value: 'Coze/1.0' }]);
+    setHeaderList([{ name: 'User-Agent', value: 'Newcoze/1.0' }]);
     setIsValidCheckResult(true);
     setPluginTypeCreationMethod(undefined);
   };
@@ -262,7 +262,7 @@ export const PluginForm: FC<{
     setHeaderList(list => list.map((item, i) => (i === index ? header : item)));
   };
 
-  const renderPluginCoze = () => {
+  const renderPluginNewcoze = () => {
     let authTypeInitValue = [0];
     if (!editInfo) {
       authTypeInitValue = [0];
@@ -703,8 +703,8 @@ export const PluginForm: FC<{
         </Form.Slot>
       </>
 
-      {pluginTypeCreationMethod === CLOUD_PLUGIN_COZE
-        ? renderPluginCoze()
+      {pluginTypeCreationMethod === CLOUD_PLUGIN_NEWCOZE
+        ? renderPluginNewcoze()
         : null}
     </Form>
   );

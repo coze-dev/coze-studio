@@ -18,7 +18,7 @@ import path from 'path';
 
 import prettier, { type Options } from 'prettier';
 import fs from 'fs-extra';
-import { SyntaxType } from '@coze-arch/idl-parser';
+import { SyntaxType } from '@newcoze-arch/idl-parser';
 import { type Program, type File, type Node } from '@babel/types';
 import * as t from '@babel/types';
 import template from '@babel/template';

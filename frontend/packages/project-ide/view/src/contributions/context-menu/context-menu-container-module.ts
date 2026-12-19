@@ -16,7 +16,7 @@
 
 import { ContainerModule } from 'inversify';
 import { bindContributions } from '@flowgram-adapter/common';
-import { LifecycleContribution } from '@coze-project-ide/core';
+import { LifecycleContribution } from '@newcoze-project-ide/core';
 
 import { MenuService, MenuRegistry } from './menu-registry';
 import { Menu, MenuFactory } from './menu';

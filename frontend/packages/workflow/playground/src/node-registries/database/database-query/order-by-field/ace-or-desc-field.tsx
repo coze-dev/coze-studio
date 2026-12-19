@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { ViewVariableType, useNodeTestId } from '@coze-workflow/base';
+import { ViewVariableType, useNodeTestId } from '@newcoze-workflow/base';
 import { SingleSelect } from '@coze-arch/coze-design';
 
 import { withField, useField } from '@/form';

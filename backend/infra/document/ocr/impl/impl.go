@@ -20,11 +20,11 @@ import (
 
 	"github.com/volcengine/volc-sdk-golang/service/visual"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/admin/config"
-	"github.com/coze-dev/coze-studio/backend/infra/document/ocr"
-	"github.com/coze-dev/coze-studio/backend/infra/document/ocr/impl/ppocr"
-	"github.com/coze-dev/coze-studio/backend/infra/document/ocr/impl/veocr"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/api/model/admin/config"
+	"github.com/newcoze/newcoze/backend/infra/document/ocr"
+	"github.com/newcoze/newcoze/backend/infra/document/ocr/impl/ppocr"
+	"github.com/newcoze/newcoze/backend/infra/document/ocr/impl/veocr"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
 )
 
 type OCR = ocr.OCR

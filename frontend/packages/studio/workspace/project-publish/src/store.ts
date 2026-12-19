@@ -23,8 +23,8 @@ import {
   type PublishRecordDetail,
   type PublishProjectData,
   type ConnectorUnionInfo,
-} from '@coze-arch/idl/intelligence_api';
-import { type BotMonetizationConfigData } from '@coze-arch/bot-api/benefit';
+} from '@newcoze-arch/idl/intelligence_api';
+import { type BotMonetizationConfigData } from '@newcoze-arch/bot-api/benefit';
 
 import { setterActionFactory, type SetterAction } from './utils/setter-factory';
 import { WEB_SDK_CONNECTOR_ID } from './utils/constants';

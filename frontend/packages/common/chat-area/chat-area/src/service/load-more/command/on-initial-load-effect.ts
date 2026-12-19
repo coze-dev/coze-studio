@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { compute } from '@coze-common/chat-area-utils';
+import { compute } from '@newcoze-common/chat-area-utils';
 
 import {
   LoadAsyncEffect,

@@ -16,9 +16,9 @@
 
 import { useState } from 'react';
 
-import { localStorageService } from '@coze-foundation/local-storage';
+import { localStorageService } from '@newcoze-foundation/local-storage';
 
-const SESSION_HIDDEN_KEY = 'coze-home-session-area-hidden-key';
+const SESSION_HIDDEN_KEY = 'newcoze-home-session-area-hidden-key';
 
 export const useHiddenSession = (key: string) => {
   const [isSessionHidden, setIsSessionHidden] = useState(isKeyExist(key));

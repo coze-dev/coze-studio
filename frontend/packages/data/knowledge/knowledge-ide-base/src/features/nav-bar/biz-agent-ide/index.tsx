@@ -15,7 +15,7 @@
  */
 
 import { useShallow } from 'zustand/react/shallow';
-import { useKnowledgeStore } from '@coze-data/knowledge-stores';
+import { useKnowledgeStore } from '@newcoze-data/knowledge-stores';
 
 import { NavBarActionButton } from '@/features/nav-bar-action-button';
 import { BizAgentIdeImportKnowledgeSourceButton } from '@/features/import-knowledge-source-button/biz-agent-ide';

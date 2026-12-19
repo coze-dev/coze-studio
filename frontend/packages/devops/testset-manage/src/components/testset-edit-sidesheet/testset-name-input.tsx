@@ -16,9 +16,9 @@
 
 import { type ChangeEvent, type FocusEvent } from 'react';
 
-import { type InputProps } from '@coze-arch/bot-semi/Input';
-import { type CommonFieldProps } from '@coze-arch/bot-semi/Form';
-import { withField, UIInput } from '@coze-arch/bot-semi';
+import { type InputProps } from '@newcoze-arch/bot-semi/Input';
+import { type CommonFieldProps } from '@newcoze-arch/bot-semi/Form';
+import { withField, UIInput } from '@newcoze-arch/bot-semi';
 
 import s from './testset-name-input.module.less';
 

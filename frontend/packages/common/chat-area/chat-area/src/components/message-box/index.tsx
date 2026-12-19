@@ -17,7 +17,7 @@
 import { memo } from 'react';
 
 import { shallow } from 'zustand/vanilla/shallow';
-import { ContentType } from '@coze-common/chat-core';
+import { ContentType } from '@newcoze-common/chat-core';
 
 import { BuildInSendMessageBox } from '../send-message-box';
 import { BuildInReceiveMessageBox } from '../receive-message-box';
@@ -44,7 +44,7 @@ import styles from './index.module.less';
 
 // TODO: Here, distinguish between the user's message and the model's message component
 
-// eslint-disable-next-line @coze-arch/max-line-per-function -- TODO will split it later.
+// eslint-disable-next-line @newcoze-arch/max-line-per-function -- TODO will split it later.
 export const MessageBox: React.FC = memo(() => {
   const { configs, reporter } = useChatAreaContext();
 

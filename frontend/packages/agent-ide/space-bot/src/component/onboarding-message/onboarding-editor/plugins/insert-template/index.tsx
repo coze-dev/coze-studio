@@ -14,13 +14,13 @@
  * limitations under the License.
  */
 
-import { ZoneDelta } from '@coze-common/md-editor-adapter';
+import { ZoneDelta } from '@newcoze-common/md-editor-adapter';
 import {
   Plugin,
   type Editor,
   type IRenderContext,
   Text,
-} from '@coze-common/md-editor-adapter';
+} from '@newcoze-common/md-editor-adapter';
 
 export class InsertTemplate extends Plugin {
   private readonly template: string;

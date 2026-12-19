@@ -22,12 +22,12 @@ import (
 
 	"github.com/getkin/kin-openapi/openapi3"
 
-	common "github.com/coze-dev/coze-studio/backend/api/model/plugin_develop/common"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/plugin/consts"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/plugin/convert"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/plugin/model"
-	"github.com/coze-dev/coze-studio/backend/pkg/errorx"
-	"github.com/coze-dev/coze-studio/backend/types/errno"
+	common "github.com/newcoze/newcoze/backend/api/model/plugin_develop/common"
+	"github.com/newcoze/newcoze/backend/crossdomain/plugin/consts"
+	"github.com/newcoze/newcoze/backend/crossdomain/plugin/convert"
+	"github.com/newcoze/newcoze/backend/crossdomain/plugin/model"
+	"github.com/newcoze/newcoze/backend/pkg/errorx"
+	"github.com/newcoze/newcoze/backend/types/errno"
 )
 
 func APIParamsToOpenapiOperation(reqParams, respParams []*common.APIParameter) (*openapi3.Operation, error) {
@@ -62,7 +62,7 @@ func APIParamsToOpenapiOperation(reqParams, respParams []*common.APIParameter) (
 			mType = &openapi3.MediaType{
 				Schema: &openapi3.SchemaRef{
 					Value: &openapi3.Schema{
-						Type:       openapi3.TypeObject,
+						Type:       &openapi3.Types{openapi3.TypeObject},
 						Properties: map[string]*openapi3.SchemaRef{},
 					},
 				},
@@ -103,22 +103,20 @@ func APIParamsToOpenapiOperation(reqParams, respParams []*common.APIParameter) (
 	for _, apiParam := range respParams {
 		if !hasSetRespBody {
 			hasSetRespBody = true
-			op.Responses = map[string]*openapi3.ResponseRef{
-				strconv.Itoa(http.StatusOK): {
-					Value: &openapi3.Response{
-						Content: map[string]*openapi3.MediaType{
-							consts.MediaTypeJson: {
-								Schema: &openapi3.SchemaRef{
-									Value: &openapi3.Schema{
-										Type:       openapi3.TypeObject,
-										Properties: map[string]*openapi3.SchemaRef{},
-									},
+			op.Responses = openapi3.NewResponses(openapi3.WithStatus(http.StatusOK, &openapi3.ResponseRef{
+				Value: &openapi3.Response{
+					Content: map[string]*openapi3.MediaType{
+						consts.MediaTypeJson: {
+							Schema: &openapi3.SchemaRef{
+								Value: &openapi3.Schema{
+									Type:       &openapi3.Types{openapi3.TypeObject},
+									Properties: map[string]*openapi3.SchemaRef{},
 								},
 							},
 						},
 					},
 				},
-			}
+			}))
 		}
 
 		_apiParam, err := toOpenapi3Schema(apiParam)
@@ -126,7 +124,7 @@ func APIParamsToOpenapiOperation(reqParams, respParams []*common.APIParameter) (
 			return nil, err
 		}
 
-		resp, _ := op.Responses[strconv.Itoa(http.StatusOK)]
+		resp := op.Responses.Value(strconv.Itoa(http.StatusOK))
 		mType, _ := resp.Value.Content[consts.MediaTypeJson] // only support application/json
 		mType.Schema.Value.Properties[apiParam.Name] = &openapi3.SchemaRef{
 			Value: _apiParam,
@@ -157,7 +155,7 @@ func toOpenapiParameter(apiParam *common.APIParameter) (*openapi3.Parameter, err
 	}
 
 	paramSchema := &openapi3.Schema{
-		Type:    paramType,
+		Type:    &openapi3.Types{paramType},
 		Default: apiParam.GlobalDefault,
 		Extensions: map[string]interface{}{
 			consts.APISchemaExtendGlobalDisable: apiParam.GlobalDisable,
@@ -187,7 +185,7 @@ func toOpenapiParameter(apiParam *common.APIParameter) (*openapi3.Parameter, err
 		}
 
 		itemSchema := &openapi3.Schema{
-			Type:        arrayItemType,
+			Type:        &openapi3.Types{arrayItemType},
 			Description: arrayItem.Desc,
 			Extensions:  map[string]any{},
 		}
@@ -265,7 +263,7 @@ func toOpenapi3Schema(apiParam *common.APIParameter) (*openapi3.Schema, error) {
 
 	sc := &openapi3.Schema{
 		Description: apiParam.Desc,
-		Type:        paramType,
+		Type:        &openapi3.Types{paramType},
 		Extensions: map[string]interface{}{
 			consts.APISchemaExtendGlobalDisable: apiParam.GlobalDisable,
 		},

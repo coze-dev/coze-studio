@@ -16,8 +16,8 @@
 
 import { type Ref, forwardRef, type FC } from 'react';
 
-import { type ButtonProps } from '@coze-arch/bot-semi/Button';
-import { Button } from '@coze-arch/bot-semi';
+import { type ButtonProps } from '@newcoze-arch/bot-semi/Button';
+import { Button } from '@newcoze-arch/bot-semi';
 
 export type BotDebugButtonProps = ButtonProps & {
   readonly: boolean;

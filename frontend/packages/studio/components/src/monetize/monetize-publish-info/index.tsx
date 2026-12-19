@@ -15,11 +15,11 @@
  */
 
 import cls from 'classnames';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozInfoCircle } from '@coze-arch/coze-design/icons';
 import { Avatar, Tooltip } from '@coze-arch/coze-design';
-import { type PublishConnectorInfo } from '@coze-arch/bot-api/developer_api';
-import { type BotMonetizationConfigData } from '@coze-arch/bot-api/benefit';
+import { type PublishConnectorInfo } from '@newcoze-arch/bot-api/developer_api';
+import { type BotMonetizationConfigData } from '@newcoze-arch/bot-api/benefit';
 
 export function MonetizePublishInfo({
   className,

@@ -405,11 +405,11 @@ export interface CheckHookConfigResponse {
   BaseResp?: base.BaseResp;
 }
 
-export interface CozeIDEPluginFgRequest {
+export interface NewcozeIDEPluginFgRequest {
   Base?: base.Base;
 }
 
-export interface CozeIDEPluginFgResponse {
+export interface NewcozeIDEPluginFgResponse {
   enable_multi_version?: boolean;
   enable_gray?: boolean;
   code: number;

@@ -17,14 +17,14 @@
 import React, { forwardRef, useCallback, type ReactNode } from 'react';
 
 import cls from 'classnames';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozEdit,
   IconCozTrashCan,
   IconCozWarningCircle,
 } from '@coze-arch/coze-design/icons';
 import { Typography, IconButton, Tooltip } from '@coze-arch/coze-design';
-import { type CaseDataDetail } from '@coze-arch/bot-api/debugger_api';
+import { type CaseDataDetail } from '@newcoze-arch/bot-api/debugger_api';
 
 import styles from './select-item.module.less';
 

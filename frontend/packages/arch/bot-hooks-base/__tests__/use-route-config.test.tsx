@@ -16,7 +16,7 @@
 
 import { describe, it, expect, vi, type Mock } from 'vitest';
 import { renderHook } from '@testing-library/react';
-import { ScreenRange } from '@coze-arch/responsive-kit';
+import { ScreenRange } from '@newcoze-arch/responsive-kit';
 
 import { useRouteConfig } from '../src/use-route-config';
 

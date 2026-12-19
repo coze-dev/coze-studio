@@ -17,7 +17,7 @@
 import { useEffect, useRef, type FC } from 'react';
 
 import { useSize } from 'ahooks';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { type FabricSchema } from '../../typings';
 import { useFabricPreview } from '../../hooks';

@@ -14,48 +14,48 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { useNavigate } from 'react-router-dom';
 import { useState, useEffect, useMemo, useRef, type FC } from 'react';
 
 import queryString from 'query-string';
 import classNames from 'classnames';
-import { userStoreService } from '@coze-studio/user-store';
-import { logger } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
-import { useSpace } from '@coze-arch/foundation-sdk';
-import { renderHtmlTitle } from '@coze-arch/bot-utils';
+import { userStoreService } from '@newcoze/user-store';
+import { logger } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
+import { useSpace } from '@newcoze-arch/foundation-sdk';
+import { renderHtmlTitle } from '@newcoze-arch/bot-utils';
 import {
   EVENT_NAMES,
   sendTeaEvent,
   type ParamsTypeDefine,
-} from '@coze-arch/bot-tea';
-import { Space, UIButton, UILayout, Toast } from '@coze-arch/bot-semi';
+} from '@newcoze-arch/bot-tea';
+import { Space, UIButton, UILayout, Toast } from '@newcoze-arch/bot-semi';
 import {
   type PluginAPIInfo,
   SpaceType,
-} from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-api/developer_api';
 import {
   type ComponentSubject,
   ComponentType,
   type infra,
   type MockSet,
-} from '@coze-arch/bot-api/debugger_api';
-import { PluginDevelopApi, debuggerApi } from '@coze-arch/bot-api';
-import { getEnvironment } from '@coze-studio/mockset-shared';
-import { IconCloseNoCycle } from '@coze-arch/bot-icons';
-import { PageType, usePageJumpResponse } from '@coze-arch/bot-hooks';
+} from '@newcoze-arch/bot-api/debugger_api';
+import { PluginDevelopApi, debuggerApi } from '@newcoze-arch/bot-api';
+import { getEnvironment } from '@newcoze/mockset-shared';
+import { IconCloseNoCycle } from '@newcoze-arch/bot-icons';
+import { PageType, usePageJumpResponse } from '@newcoze-arch/bot-hooks';
 import {
   safeJSONParse,
   getUsedScene,
-} from '@coze-agent-ide/bot-plugin-mock-set/util';
-import { MockSetIntro } from '@coze-agent-ide/bot-plugin-mock-set/mock-set-intro';
-import { CONNECTOR_ID } from '@coze-agent-ide/bot-plugin-mock-set/mock-set/const';
-import { MockSetPageBreadcrumb } from '@coze-agent-ide/bot-plugin-mock-set/mock-data-page-breadcrumb';
+} from '@newcoze-agent-ide/bot-plugin-mock-set/util';
+import { MockSetIntro } from '@newcoze-agent-ide/bot-plugin-mock-set/mock-set-intro';
+import { CONNECTOR_ID } from '@newcoze-agent-ide/bot-plugin-mock-set/mock-set/const';
+import { MockSetPageBreadcrumb } from '@newcoze-agent-ide/bot-plugin-mock-set/mock-data-page-breadcrumb';
 import {
   MockDataList,
   type MockDataListActions,
-} from '@coze-agent-ide/bot-plugin-mock-set/mock-data-list';
+} from '@newcoze-agent-ide/bot-plugin-mock-set/mock-data-list';
 
 import s from './index.module.less';
 
@@ -134,9 +134,9 @@ const MockSetDetail: FC<{
 
   const mockSubject = useMemo(
     () => ({
-      componentType: ComponentType.CozeTool,
+      componentType: ComponentType.NewcozeTool,
       componentID: toolID,
-      parentComponentType: ComponentType.CozePlugin,
+      parentComponentType: ComponentType.NewcozePlugin,
       parentComponentID: pluginID,
     }),
     [toolID, pluginID],

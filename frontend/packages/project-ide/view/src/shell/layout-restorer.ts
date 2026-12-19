@@ -22,7 +22,7 @@ import {
   WindowService,
   logger,
   URI,
-} from '@coze-project-ide/core';
+} from '@newcoze-project-ide/core';
 
 import { WidgetManager } from '../widget-manager';
 import { type ReactWidget } from '../widget/react-widget';

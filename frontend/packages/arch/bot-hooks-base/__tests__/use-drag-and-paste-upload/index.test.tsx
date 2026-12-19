@@ -16,12 +16,12 @@
 
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import { renderHook, act } from '@testing-library/react';
-import { Toast } from '@coze-arch/bot-semi';
+import { Toast } from '@newcoze-arch/bot-semi';
 
 import { useDragAndPasteUpload } from '../../src/use-drag-and-paste-upload';
 
 // Mock dependencies
-vi.mock('@coze-arch/bot-semi', () => ({
+vi.mock('@newcoze-arch/bot-semi', () => ({
   Toast: {
     warning: vi.fn(),
   },

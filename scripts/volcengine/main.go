@@ -38,7 +38,7 @@ var (
 )
 
 const (
-	password = "Opencoze123"
+	password = "Newcoze123"
 )
 
 // MySQL

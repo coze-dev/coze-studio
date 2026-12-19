@@ -118,7 +118,7 @@ enum ProductUnlistType {
 }
 
 enum CreationMethod {
-    COZE = 0,
+    NEWCOZE = 0,
     IDE  = 1,
 }
 
@@ -150,7 +150,7 @@ enum AuthorizationType {
 enum ServiceAuthSubType {
     ApiKey             = 0,
 
-    // for opencoze
+    // for newcoze
     OAuthAuthorizationCode  = 4,
 }
 

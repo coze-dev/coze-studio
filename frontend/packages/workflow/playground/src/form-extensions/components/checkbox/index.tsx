@@ -16,7 +16,7 @@
 
 import React from 'react';
 
-import { useNodeTestId } from '@coze-workflow/base';
+import { useNodeTestId } from '@newcoze-workflow/base';
 import { IconCozInfoCircle } from '@coze-arch/coze-design/icons';
 import { Tooltip, Checkbox as SemiCheckbox } from '@coze-arch/coze-design';
 

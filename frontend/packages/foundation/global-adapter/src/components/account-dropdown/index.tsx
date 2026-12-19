@@ -16,10 +16,10 @@
 
 import { useState } from 'react';
 
-import { GlobalLayoutAccountDropdown } from '@coze-foundation/layout';
-import { useLogout } from '@coze-foundation/account-ui-adapter';
-import { I18n } from '@coze-arch/i18n';
-import { useUserInfo } from '@coze-arch/foundation-sdk';
+import { GlobalLayoutAccountDropdown } from '@newcoze-foundation/layout';
+import { useLogout } from '@newcoze-foundation/account-ui-adapter';
+import { I18n } from '@newcoze-arch/i18n';
+import { useUserInfo } from '@newcoze-arch/foundation-sdk';
 import { IconCozExit, IconCozSetting } from '@coze-arch/coze-design/icons';
 import { Dropdown } from '@coze-arch/coze-design';
 

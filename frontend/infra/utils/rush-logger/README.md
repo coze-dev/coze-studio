@@ -1,10 +1,10 @@
-# @coze-arch/rush-logger
+# @newcoze-arch/rush-logger
 
 rush logger
 
 ## Overview
 
-This package is part of the Coze Studio monorepo and provides utilities functionality. It includes logger.
+This package is part of the Newcoze monorepo and provides utilities functionality. It includes logger.
 
 ## Getting Started
 
@@ -15,7 +15,7 @@ Add this package to your `package.json`:
 ```json
 {
   "dependencies": {
-    "@coze-arch/rush-logger": "workspace:*"
+    "@newcoze-arch/rush-logger": "workspace:*"
   }
 }
 ```
@@ -29,7 +29,7 @@ rush update
 ### Usage
 
 ```typescript
-import { /* exported functions/components */ } from '@coze-arch/rush-logger';
+import { /* exported functions/components */ } from '@newcoze-arch/rush-logger';
 
 // Example usage
 // TODO: Add specific usage examples
@@ -60,7 +60,7 @@ This package is built with:
 
 ## Contributing
 
-This package is part of the Coze Studio monorepo. Please follow the monorepo contribution guidelines.
+This package is part of the Newcoze monorepo. Please follow the monorepo contribution guidelines.
 
 ## License
 

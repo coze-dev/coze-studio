@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type ApiNodeDetailDTO } from '@coze-workflow/nodes';
+import { type ApiNodeDetailDTO } from '@newcoze-workflow/nodes';
 import {
   type InputValueVO,
   type ViewVariableMeta,
@@ -23,8 +23,8 @@ import {
   type BatchVO,
   type BatchDTO,
   type ValueExpression,
-} from '@coze-workflow/base';
-import { type PluginFrom } from '@coze-arch/bot-api/playground_api';
+} from '@newcoze-workflow/base';
+import { type PluginFrom } from '@newcoze-arch/bot-api/playground_api';
 
 import type { NodeMeta, SettingOnErrorDTO, SettingOnErrorVO } from '@/typing';
 

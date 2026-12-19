@@ -18,13 +18,13 @@
 import { type FC } from 'react';
 
 import classNames from 'classnames';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozArrowRight,
   IconCozCheckMarkFill,
 } from '@coze-arch/coze-design/icons';
 import { Space, Typography } from '@coze-arch/coze-design';
-import { Modal } from '@coze-arch/bot-semi';
+import { Modal } from '@newcoze-arch/bot-semi';
 
 import { useAuthForApiTool } from '@/hooks/auth/use-auth-for-api-tool';
 

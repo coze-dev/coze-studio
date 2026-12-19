@@ -16,7 +16,7 @@
 
 import { type FC } from 'react';
 
-import { typeSafeJsonParse } from '@coze-common/chat-area-utils';
+import { typeSafeJsonParse } from '@newcoze-common/chat-area-utils';
 import { IconCozLoading } from '@coze-arch/coze-design/icons';
 import { Typography } from '@coze-arch/coze-design';
 

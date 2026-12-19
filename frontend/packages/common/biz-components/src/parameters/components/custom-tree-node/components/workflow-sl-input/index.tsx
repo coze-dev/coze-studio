@@ -26,9 +26,9 @@ import React, {
 import isNumber from 'lodash-es/isNumber';
 import cs from 'classnames';
 import { useReactive } from 'ahooks';
-import { type TooltipProps } from '@coze-arch/bot-semi/Tooltip';
-import { type InputProps } from '@coze-arch/bot-semi/Input';
-import { UIInput } from '@coze-arch/bot-semi';
+import { type TooltipProps } from '@newcoze-arch/bot-semi/Tooltip';
+import { type InputProps } from '@newcoze-arch/bot-semi/Input';
+import { UIInput } from '@newcoze-arch/bot-semi';
 
 import AutoSizeTooltip from '../auto-size-tooltip';
 

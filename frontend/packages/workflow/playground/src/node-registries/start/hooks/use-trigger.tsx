@@ -19,11 +19,11 @@ import { useCallback, useEffect, useMemo, useRef } from 'react';
 import { debounce } from 'lodash-es';
 import { useLatest } from 'ahooks';
 import { useService } from '@flowgram-adapter/free-layout-editor';
-import { TriggerForm } from '@coze-workflow/nodes';
+import { TriggerForm } from '@newcoze-workflow/nodes';
 import {
   ValueExpressionType,
   type ViewVariableTreeNode,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import { TriggerService } from '@/services';
 import { useGlobalState } from '@/hooks';

@@ -23,9 +23,9 @@ import React, {
 
 import cs from 'classnames';
 import { TextArea } from '@coze-arch/coze-design';
-import { sleep } from '@coze-arch/bot-utils';
-import { type TooltipProps } from '@coze-arch/bot-semi/Tooltip';
-import { type TextAreaProps } from '@coze-arch/bot-semi/Input';
+import { sleep } from '@newcoze-arch/bot-utils';
+import { type TooltipProps } from '@newcoze-arch/bot-semi/Tooltip';
+import { type TextAreaProps } from '@newcoze-arch/bot-semi/Input';
 
 import AutoSizeTooltip from '../auto-size-tooltip';
 

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { useKnowledgeStore } from '@coze-data/knowledge-stores';
+import { useKnowledgeStore } from '@newcoze-data/knowledge-stores';
 
 import { type ISliceInfo } from '@/types/slice';
 import { useCreateSlice as useCreateSliceService } from '@/service/slice';

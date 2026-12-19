@@ -19,7 +19,7 @@ import {
   definePluginCreator,
   type PluginCreator,
   CommandContribution,
-} from '@coze-project-ide/client';
+} from '@newcoze-project-ide/client';
 
 import { CloseConfirmContribution } from './close-confirm-contribution';
 

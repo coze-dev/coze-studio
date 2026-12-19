@@ -30,10 +30,10 @@ import (
 	"github.com/cloudwego/eino/components/document/parser"
 	"github.com/cloudwego/eino/schema"
 
-	"github.com/coze-dev/coze-studio/backend/infra/document/ocr"
-	contract "github.com/coze-dev/coze-studio/backend/infra/document/parser"
-	"github.com/coze-dev/coze-studio/backend/infra/document/parser/impl/builtin"
-	"github.com/coze-dev/coze-studio/backend/infra/storage"
+	"github.com/newcoze/newcoze/backend/infra/document/ocr"
+	contract "github.com/newcoze/newcoze/backend/infra/document/parser"
+	"github.com/newcoze/newcoze/backend/infra/document/parser/impl/builtin"
+	"github.com/newcoze/newcoze/backend/infra/storage"
 )
 
 type ppstructureParser struct {
@@ -124,7 +124,7 @@ func (p *ppstructureParser) Parse(ctx context.Context, reader io.Reader, opts ..
 		return nil, fmt.Errorf("[Parse] failed to create a new request, %w", err)
 	}
 	req.Header.Set("Content-Type", "application/json")
-	req.Header.Set("Client-Platform", "coze")
+	req.Header.Set("Client-Platform", "newcoze")
 
 	resp, err := p.apiConfig.Client.Do(req)
 	if err != nil {

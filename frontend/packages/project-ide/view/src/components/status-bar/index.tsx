@@ -20,7 +20,7 @@ import {
   LabelService,
   useIDEService,
   useStyling,
-} from '@coze-project-ide/core';
+} from '@newcoze-project-ide/core';
 
 import { type StatusBarItem } from '../../types/view';
 

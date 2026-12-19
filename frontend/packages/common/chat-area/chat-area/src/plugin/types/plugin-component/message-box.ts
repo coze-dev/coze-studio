@@ -16,7 +16,7 @@
 
 import { type ComponentType } from 'react';
 
-import { type MessageBoxProps as UiKitMessageBoxProps } from '@coze-common/chat-uikit';
+import { type MessageBoxProps as UiKitMessageBoxProps } from '@newcoze-common/chat-uikit';
 
 import { type Message } from '../../../store/types';
 import {

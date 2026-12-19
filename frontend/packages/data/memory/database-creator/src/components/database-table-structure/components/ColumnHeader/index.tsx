@@ -16,7 +16,7 @@
 
 import { type FC, type ReactNode } from 'react';
 
-import { Icon, Popover } from '@coze-arch/bot-semi';
+import { Icon, Popover } from '@newcoze-arch/bot-semi';
 
 import { ReactComponent as InfoSVG } from '../../../../assets/icon_info_outlined.svg';
 

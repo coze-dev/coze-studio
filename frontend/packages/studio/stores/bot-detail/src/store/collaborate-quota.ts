@@ -14,10 +14,10 @@
  * limitations under the License.
  */
 
-import { logger } from '@coze-arch/logger';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { SpaceType } from '@coze-arch/bot-api/developer_api';
-import { PlaygroundApi } from '@coze-arch/bot-api';
+import { logger } from '@newcoze-arch/logger';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { SpaceType } from '@newcoze-arch/bot-api/developer_api';
+import { PlaygroundApi } from '@newcoze-arch/bot-api';
 
 import { getBotDetailIsReadonly } from '../utils/get-read-only';
 import { useBotInfoStore } from '../store/bot-info';

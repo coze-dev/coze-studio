@@ -61,18 +61,18 @@ struct Scope {
     2: AccountPermission account_permission
 }
 
-struct ImpersonateCozeUserRequest {
+struct ImpersonateNewcozeUserRequest {
     1: i64 duration_seconds
     2: Scope scope
 }
 
-struct ImpersonateCozeUserResponse {
+struct ImpersonateNewcozeUserResponse {
     1: required i32 code
     2: required string msg
-    3: ImpersonateCozeUserResponseData data
+    3: ImpersonateNewcozeUserResponseData data
 }
 
-struct ImpersonateCozeUserResponseData {
+struct ImpersonateNewcozeUserResponseData {
     1: required string access_token
     2: required i64 expires_in
     3: required string token_type
@@ -101,7 +101,7 @@ service BotOpenApiService {
     
     OpenGetBotInfoResponse OpenGetBotInfo(1: OpenGetBotInfoRequest request)(api.get='/v1/bots/:bot_id', api.category="bot", api.tag="openapi", agw.preserve_base="true")
     
-    ImpersonateCozeUserResponse ImpersonateCozeUser (1: ImpersonateCozeUserRequest request) (api.post="/api/permission_api/coze_web_app/impersonate_coze_user")
+    ImpersonateNewcozeUserResponse ImpersonateNewcozeUser (1: ImpersonateNewcozeUserRequest request) (api.post="/api/permission_api/newcoze_web_app/impersonate_newcoze_user")
     
     // File related OpenAPI
     UploadFileOpenResponse UploadFileOpen(1: UploadFileOpenRequest request)(api.post = "/v1/files/upload", api.category="file", api.tag="openapi", agw.preserve_base="true")

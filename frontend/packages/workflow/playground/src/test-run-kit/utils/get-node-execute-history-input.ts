@@ -19,9 +19,9 @@ import {
   safeJsonParse,
   TestFormFieldName,
   stringifyFormValuesFromBacked,
-} from '@coze-workflow/test-run-next';
-import { workflowApi, StandardNodeType } from '@coze-workflow/base';
-import { NodeHistoryScene } from '@coze-arch/bot-api/workflow_api';
+} from '@newcoze-workflow/test-run-next';
+import { workflowApi, StandardNodeType } from '@newcoze-workflow/base';
+import { NodeHistoryScene } from '@newcoze-arch/bot-api/workflow_api';
 
 interface GetNodeExecuteHistoryInputOptions {
   workflowId: string;
@@ -56,7 +56,7 @@ export const getNodeExecuteHistoryInput = async (
         },
       };
     }
-    // eslint-disable-next-line @coze-arch/no-empty-catch
+    // eslint-disable-next-line @newcoze-arch/no-empty-catch
   } catch {
     //
   }

@@ -15,7 +15,7 @@
  */
 
 import omit from 'lodash-es/omit';
-import { type NodeDataDTO, type InputValueVO } from '@coze-workflow/base';
+import { type NodeDataDTO, type InputValueVO } from '@newcoze-workflow/base';
 
 interface FormData {
   inputParameters: InputValueVO[];

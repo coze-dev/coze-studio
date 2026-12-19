@@ -21,8 +21,8 @@ import { get, omit } from 'lodash-es';
 import {
   type IFormSchema,
   TestFormFieldName,
-} from '@coze-workflow/test-run-next';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/test-run-next';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozStopCircle } from '@coze-arch/coze-design/icons';
 import { AIButton } from '@coze-arch/coze-design';
 

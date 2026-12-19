@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { logger } from '@coze-arch/logger';
+import { logger } from '@newcoze-arch/logger';
 
 import { wait, ONE_SEC } from './utils/wait';
 import { isObject } from './utils/tools';

@@ -14,4 +14,4 @@
  * limitations under the License.
  */
 
-export { runtimeEnv } from '@coze-studio/bot-env-adapter/runtime';
+export { runtimeEnv } from '@newcoze/bot-env-adapter/runtime';

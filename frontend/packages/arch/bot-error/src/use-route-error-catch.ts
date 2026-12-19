@@ -16,7 +16,7 @@
 
 import { useEffect } from 'react';
 
-import { logger } from '@coze-arch/logger';
+import { logger } from '@newcoze-arch/logger';
 
 import { CustomError } from './custom-error';
 import { ReportEventNames } from './const';

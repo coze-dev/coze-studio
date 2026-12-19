@@ -19,7 +19,7 @@ import { type FC } from 'react';
 import classNames from 'classnames';
 import { IconCozSendFill } from '@coze-arch/coze-design/icons';
 import { IconButton } from '@coze-arch/coze-design';
-import { Layout, type SendButtonProps } from '@coze-common/chat-uikit-shared';
+import { Layout, type SendButtonProps } from '@newcoze-common/chat-uikit-shared';
 
 import { UIKitTooltip } from '../../../../common/tooltips';
 

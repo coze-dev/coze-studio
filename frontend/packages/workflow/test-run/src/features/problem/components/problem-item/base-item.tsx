@@ -18,7 +18,7 @@ import type React from 'react';
 import { useCallback } from 'react';
 
 import cls from 'classnames';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozInfoCircle } from '@coze-arch/coze-design/icons';
 import { Popover, Typography, Tag } from '@coze-arch/coze-design';
 

@@ -16,7 +16,7 @@
 
 import type { Dispatch, RefObject } from 'react';
 
-import type { Tree } from '@coze-arch/bot-semi';
+import type { Tree } from '@newcoze-arch/bot-semi';
 import type { SelectorBoxConfigEntity } from '@flowgram-adapter/free-layout-editor';
 import type { PlaygroundConfigEntity } from '@flowgram-adapter/free-layout-editor';
 

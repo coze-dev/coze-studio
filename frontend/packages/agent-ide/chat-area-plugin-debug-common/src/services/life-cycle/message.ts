@@ -14,19 +14,19 @@
  * limitations under the License.
  */
 
-import { useMultiAgentStore } from '@coze-studio/bot-detail-store/multi-agent';
-import { useManuallySwitchAgentStore } from '@coze-studio/bot-detail-store';
+import { useMultiAgentStore } from '@newcoze/bot-detail-store/multi-agent';
+import { useManuallySwitchAgentStore } from '@newcoze/bot-detail-store';
 import {
   CODE_JINJA_FORMAT_ERROR,
   type WriteableMessageLifeCycleServiceGenerator,
   parseErrorInfoFromErrorMessage,
   ChatBusinessErrorCode,
   getBotState,
-} from '@coze-common/chat-area';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-common/chat-area';
+import { I18n } from '@newcoze-arch/i18n';
 import { Toast } from '@coze-arch/coze-design';
-import { messageReportEvent } from '@coze-arch/bot-utils';
-import { CustomError } from '@coze-arch/bot-error';
+import { messageReportEvent } from '@newcoze-arch/bot-utils';
+import { CustomError } from '@newcoze-arch/bot-error';
 
 import {
   handleBotStateBeforeSendMessage,

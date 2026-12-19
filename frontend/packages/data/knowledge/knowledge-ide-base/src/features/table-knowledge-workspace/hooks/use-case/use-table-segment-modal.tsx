@@ -14,14 +14,14 @@
  * limitations under the License.
  */
 
-import { useKnowledgeStore } from '@coze-data/knowledge-stores';
+import { useKnowledgeStore } from '@newcoze-data/knowledge-stores';
 import {
   ModalActionType,
   useTableSegmentModal as useBaseTableSegmentModal,
-} from '@coze-data/knowledge-modal-base';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-data/knowledge-modal-base';
+import { I18n } from '@newcoze-arch/i18n';
 import { Toast } from '@coze-arch/coze-design';
-import { SliceStatus } from '@coze-arch/bot-api/knowledge';
+import { SliceStatus } from '@newcoze-arch/bot-api/knowledge';
 
 import { useTableData } from '../../context/table-data-context';
 import { useTableActions } from '../../context/table-actions-context';

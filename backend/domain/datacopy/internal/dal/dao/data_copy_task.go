@@ -22,8 +22,8 @@ import (
 	"gorm.io/gorm"
 	"gorm.io/gorm/clause"
 
-	"github.com/coze-dev/coze-studio/backend/domain/datacopy/internal/dal/model"
-	"github.com/coze-dev/coze-studio/backend/domain/datacopy/internal/dal/query"
+	"github.com/newcoze/newcoze/backend/domain/datacopy/internal/dal/model"
+	"github.com/newcoze/newcoze/backend/domain/datacopy/internal/dal/query"
 )
 
 type DataCopyTaskRepo interface {
@@ -56,8 +56,7 @@ func (dao *dataCopyTaskDAO) GetCopyTask(ctx context.Context, taskID string, orig
 func (dao *dataCopyTaskDAO) UpsertCopyTaskWithTX(ctx context.Context, task *model.DataCopyTask, tx *gorm.DB) error {
 	return tx.WithContext(ctx).Model(&model.DataCopyTask{}).Debug().Clauses(
 		clause.OnConflict{
-			// UpdateAll: true,
-			Columns: []clause.Column{},
+			UpdateAll: true,
 		},
 	).Create(task).Error
 }

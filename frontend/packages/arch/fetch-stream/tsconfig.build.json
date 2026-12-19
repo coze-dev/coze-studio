@@ -1,6 +1,6 @@
 {
   "$schema": "https://json.schemastore.org/tsconfig",
-  "extends": "@coze-arch/ts-config/tsconfig.node.json",
+  "extends": "@newcoze-arch/ts-config/tsconfig.node.json",
   "compilerOptions": {
     "types": [],
     "moduleResolution": "Node10",
@@ -15,13 +15,13 @@
   "include": ["src"],
   "references": [
     {
-      "path": "../../../config/eslint-config/tsconfig.build.json"
+      "path": "..\\..\\..\\config\\eslint-config\\tsconfig.build.json"
     },
     {
-      "path": "../../../config/ts-config/tsconfig.build.json"
+      "path": "..\\..\\..\\config\\ts-config\\tsconfig.build.json"
     },
     {
-      "path": "../../../config/vitest-config/tsconfig.build.json"
+      "path": "..\\..\\..\\config\\vitest-config\\tsconfig.build.json"
     }
   ]
 }

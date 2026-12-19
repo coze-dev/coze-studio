@@ -1,4 +1,4 @@
-# @coze-common/json-viewer
+# @newcoze-common/json-viewer
 
 > Project template for react component with storybook.
 

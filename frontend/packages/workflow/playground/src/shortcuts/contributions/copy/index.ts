@@ -29,10 +29,10 @@ import { Rectangle } from '@flowgram-adapter/common';
 import type {
   WorkflowShortcutsContribution,
   WorkflowShortcutsRegistry,
-} from '@coze-workflow/render';
-import { WorkflowNodeData } from '@coze-workflow/nodes';
-import type { StandardNodeType } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/render';
+import { WorkflowNodeData } from '@newcoze-workflow/nodes';
+import type { StandardNodeType } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 import { Toast } from '@coze-arch/coze-design';
 
 import { WorkflowGlobalStateEntity } from '@/typing';
@@ -216,7 +216,7 @@ export class WorkflowCopyShortcutsContribution
   ): Promise<WorkflowClipboardNodeJSON | undefined> {
     try {
       return await this.toNodeJSON(node);
-      // eslint-disable-next-line @coze-arch/use-error-in-catch -- ignore error
+      // eslint-disable-next-line @newcoze-arch/use-error-in-catch -- ignore error
     } catch (err) {
       return;
     }

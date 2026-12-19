@@ -18,7 +18,7 @@ import {
   getIsNotificationMessage,
   useLatestSectionId,
   useMessageBoxContext,
-} from '@coze-common/chat-area';
+} from '@newcoze-common/chat-area';
 
 export const useIsFinalAnswerMessageInLastGroup = () => {
   const { meta } = useMessageBoxContext();

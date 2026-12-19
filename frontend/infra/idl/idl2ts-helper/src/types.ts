@@ -41,9 +41,9 @@ import {
   type ConstValue,
   type Annotations,
   type UnifyDocument,
-} from '@coze-arch/idl-parser';
+} from '@newcoze-arch/idl-parser';
 
-export * from '@coze-arch/idl-parser';
+export * from '@newcoze-arch/idl-parser';
 
 export interface Deps {
   [path: string]: IParseResultItem;

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-// Centralized management of virtual list dependencies used in coze
+// Centralized management of virtual list dependencies used in newcoze
 
 export {
   FixedSizeList,

@@ -1,4 +1,4 @@
-# @coze-arch/eslint-plugin
+# @newcoze-arch/eslint-plugin
 
 A comprehensive ESLint plugin designed for Flow applications, providing essential linting rules for code quality, import management, and Zustand state management best practices.
 
@@ -27,7 +27,7 @@ A comprehensive ESLint plugin designed for Flow applications, providing essentia
 rush update
 
 # Or using pnpm in workspace
-pnpm add @coze-arch/eslint-plugin@workspace:*
+pnpm add @newcoze-arch/eslint-plugin@workspace:*
 ```
 
 ### Basic Usage
@@ -36,17 +36,17 @@ Add the plugin to your ESLint configuration:
 
 ```js
 // eslint.config.js
-import flowPlugin from '@coze-arch/eslint-plugin';
+import flowPlugin from '@newcoze-arch/eslint-plugin';
 
 export default [
   {
     plugins: {
-      '@coze-arch': flowPlugin,
+      '@newcoze-arch': flowPlugin,
     },
     rules: {
-      '@coze-arch/no-deep-relative-import': ['error', { max: 4 }],
-      '@coze-arch/max-line-per-function': ['error', { max: 150 }],
-      '@coze-arch/tsx-no-leaked-render': 'warn',
+      '@newcoze-arch/no-deep-relative-import': ['error', { max: 4 }],
+      '@newcoze-arch/max-line-per-function': ['error', { max: 150 }],
+      '@newcoze-arch/tsx-no-leaked-render': 'warn',
     },
   },
 ];
@@ -56,7 +56,7 @@ export default [
 
 ```js
 // eslint.config.js
-import flowPlugin from '@coze-arch/eslint-plugin';
+import flowPlugin from '@newcoze-arch/eslint-plugin';
 
 export default [
   ...flowPlugin.configs.recommended,
@@ -67,12 +67,12 @@ export default [
 
 ```js
 // eslint.config.js
-import zustandPlugin from '@coze-arch/eslint-plugin/zustand';
+import zustandPlugin from '@newcoze-arch/eslint-plugin/zustand';
 
 export default [
   {
     plugins: {
-      '@coze-arch/zustand': zustandPlugin,
+      '@newcoze-arch/zustand': zustandPlugin,
     },
     ...zustandPlugin.configs.recommended,
   },

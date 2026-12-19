@@ -14,13 +14,13 @@
  * limitations under the License.
  */
 
-// eslint-disable-next-line @coze-arch/no-pkg-dir-import
-import { type GetHistoryMessageProps } from '@coze-common/chat-core/src/message/types/message-manager';
+// eslint-disable-next-line @newcoze-arch/no-pkg-dir-import
+import { type GetHistoryMessageProps } from '@newcoze-common/chat-core/src/message/types/message-manager';
 import {
   type SendMessageOptions,
   type ContentType,
   type ChatCoreError,
-} from '@coze-common/chat-core';
+} from '@newcoze-common/chat-core';
 
 import { type MessageGroup, type Message } from '../../../store/types';
 import { type SendMessageFrom } from '../../../context/chat-area-context/chat-area-callback';

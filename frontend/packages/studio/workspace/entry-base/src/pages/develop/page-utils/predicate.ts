@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { SearchScope } from '@coze-arch/idl/intelligence_api';
+import { SearchScope } from '@newcoze-arch/idl/intelligence_api';
 
 import { DevelopCustomPublishStatus } from '../type';
 

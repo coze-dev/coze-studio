@@ -19,7 +19,7 @@ import { create } from 'zustand';
 import { nanoid } from 'nanoid';
 import { isEqual, uniqWith } from 'lodash-es';
 import { produce } from 'immer';
-import { withSlardarIdButton } from '@coze-studio/bot-utils';
+import { withSlardarIdButton } from '@newcoze/bot-utils';
 import {
   type BotOptionData,
   type bot_common,
@@ -27,18 +27,18 @@ import {
   type Agent as AgentFromPlayground,
   BotMode,
   type GetDraftBotInfoAgwData,
-} from '@coze-arch/idl/playground_api';
-import { I18n } from '@coze-arch/i18n';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { SpaceApiV2 } from '@coze-arch/bot-space-api';
-import { UIToast } from '@coze-arch/bot-semi';
+} from '@newcoze-arch/idl/playground_api';
+import { I18n } from '@newcoze-arch/i18n';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { SpaceApiV2 } from '@newcoze-arch/bot-space-api';
+import { UIToast } from '@newcoze-arch/bot-semi';
 import {
   AgentType,
   AgentVersionCompat,
   MultiAgentSessionType,
   type PluginApi,
-} from '@coze-arch/bot-api/developer_api';
-import { PlaygroundApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/developer_api';
+import { PlaygroundApi } from '@newcoze-arch/bot-api';
 import { LineType } from '@flowgram-adapter/free-layout-editor';
 import type { WorkflowEdgeJSON } from '@flowgram-adapter/free-layout-editor';
 import type { IPoint } from '@flowgram-adapter/common';
@@ -180,7 +180,7 @@ export interface MultiAgentAction {
 
 export const useMultiAgentStore = create<MultiAgentStore & MultiAgentAction>()(
   devtools(
-    // eslint-disable-next-line @coze-arch/max-line-per-function
+    // eslint-disable-next-line @newcoze-arch/max-line-per-function
     subscribeWithSelector((set, get) => ({
       ...getDefaultMultiAgentStore(),
       setMultiAgent: setterActionFactory<MultiAgentStore>(set),

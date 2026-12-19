@@ -18,11 +18,11 @@
 import { type FC, useEffect, useState, useMemo } from 'react';
 
 import { isNil, set, omit } from 'lodash-es';
-import { useNodeTestId } from '@coze-workflow/base';
-import { RewriteTips, RerankTips } from '@coze-common/biz-tooltip-ui';
-import { type Dataset, FormatType } from '@coze-arch/idl/knowledge';
-import { I18n } from '@coze-arch/i18n';
-import { IconWarningInfo } from '@coze-arch/bot-icons';
+import { useNodeTestId } from '@newcoze-workflow/base';
+import { RewriteTips, RerankTips } from '@newcoze-common/biz-tooltip-ui';
+import { type Dataset, FormatType } from '@newcoze-arch/idl/knowledge';
+import { I18n } from '@newcoze-arch/i18n';
+import { IconWarningInfo } from '@newcoze-arch/bot-icons';
 import { Popover } from '@coze-arch/coze-design';
 
 import { CheckboxWithLabel } from '../checkbox-with-label';

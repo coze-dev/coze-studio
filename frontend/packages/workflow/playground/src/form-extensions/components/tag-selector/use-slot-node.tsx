@@ -16,7 +16,7 @@
 
 import { useState, useRef, useEffect } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozPlus } from '@coze-arch/coze-design/icons';
 import { Typography, Input, Button } from '@coze-arch/coze-design';
 

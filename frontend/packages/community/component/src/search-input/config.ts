@@ -14,11 +14,11 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   ProductEntityType,
   type ProductInfo,
-} from '@coze-arch/bot-api/product_api';
+} from '@newcoze-arch/bot-api/product_api';
 
 export interface RecommendAreaRef {
   getResultList: () => ProductInfo[];
@@ -68,7 +68,7 @@ export const getEntityUrl = (
     case ProductEntityType.Plugin:
     case ProductEntityType.SaasPlugin:
       return id
-        ? `https://www.coze.cn/store/plugin/${id}${fromQuery}`
+        ? `https://www.newcoze.com/store/plugin/${id}${fromQuery}`
         : '/explore/plugin';
     default:
       return '#';

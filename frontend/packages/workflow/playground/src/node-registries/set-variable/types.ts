@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import type { RefExpression } from '@coze-workflow/base';
+import type { RefExpression } from '@newcoze-workflow/base';
 
 export interface SetVariableItem {
   left: RefExpression;

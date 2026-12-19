@@ -16,13 +16,13 @@
 
 import { type Mock } from 'vitest';
 import { renderHook } from '@testing-library/react-hooks';
-import { useUIModal } from '@coze-arch/bot-semi';
+import { useUIModal } from '@newcoze-arch/bot-semi';
 
-vi.mock('@coze-arch/bot-semi', () => ({
+vi.mock('@newcoze-arch/bot-semi', () => ({
   useUIModal: vi.fn(),
 }));
 
-vi.mock('@coze-arch/i18n', () => ({
+vi.mock('@newcoze-arch/i18n', () => ({
   I18n: {
     t: vi.fn(),
   },

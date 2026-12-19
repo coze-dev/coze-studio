@@ -21,7 +21,7 @@
 
 export type Int64 = string | number;
 
-export enum CozeBotInfoType {
+export enum NewcozeBotInfoType {
   /** 草稿 bot */
   DraftBot = 1,
   /** 商店 bot */
@@ -35,8 +35,8 @@ export enum EvalTargetRunStatus {
 }
 
 export enum EvalTargetType {
-  /** CozeBot */
-  CozeBot = 1,
+  /** NewcozeBot */
+  NewcozeBot = 1,
   /** Prompt */
   FornaxPrompt = 2,
 }

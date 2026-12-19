@@ -34,11 +34,11 @@ import {
   updateNodeById,
 } from '../../src/components/plugin_modal/utils';
 
-vi.mock('@coze-arch/i18n', () => ({
+vi.mock('@newcoze-arch/i18n', () => ({
   I18n: { t: vi.fn() },
 }));
 
-vi.mock('@coze-arch/bot-api/plugin_develop', () => ({
+vi.mock('@newcoze-arch/bot-api/plugin_develop', () => ({
   APIParameter: {},
   ParameterLocation: {},
   ParameterType: {

@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { useUserInfo } from '@coze-arch/foundation-sdk';
-import { type DynamicParams } from '@coze-arch/bot-typings/teamspace';
+import { useUserInfo } from '@newcoze-arch/foundation-sdk';
+import { type DynamicParams } from '@newcoze-arch/bot-typings/teamspace';
 import { useParams } from 'react-router-dom';
 
 import { publishAnchorService } from '@/service/connector-anchor';

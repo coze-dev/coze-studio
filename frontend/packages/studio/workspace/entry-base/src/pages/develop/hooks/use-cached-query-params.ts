@@ -18,9 +18,9 @@ import { useEffect, useState } from 'react';
 
 import { isObject, merge } from 'lodash-es';
 import { useDebounceFn, useUpdateEffect } from 'ahooks';
-import { safeJSONParse } from '@coze-agent-ide/space-bot/util';
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
-import { localStorageService } from '@coze-foundation/local-storage';
+import { safeJSONParse } from '@newcoze-agent-ide/space-bot/util';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
+import { localStorageService } from '@newcoze-foundation/local-storage';
 
 import { type FilterParamsType } from '../type';
 import { FILTER_PARAMS_DEFAULT } from '../develop-filter-options';

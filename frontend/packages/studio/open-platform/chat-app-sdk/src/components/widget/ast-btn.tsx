@@ -17,7 +17,7 @@
 import { type FC } from 'react';
 
 import cls from 'classnames';
-import { Layout } from '@coze-studio/open-chat/types';
+import { Layout } from '@newcoze/open-chat/types';
 
 import { getCssVars } from '@/util/style';
 import { type AstBtnProps } from '@/types/chat';
@@ -44,7 +44,7 @@ export const AstBtn: FC<AstBtnProps> = ({ position = 'fixed', client }) => {
   return (
     <div
       style={{ position, ...zIndexStyle }}
-      className={cls(styles['coze-ast-btn'], {
+      className={cls(styles['newcoze-ast-btn'], {
         [styles.mobile]: layout === Layout.MOBILE,
       })}
       onClick={e => {

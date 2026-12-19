@@ -17,10 +17,10 @@
 import React from 'react';
 
 import classNames from 'classnames';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozInfoCircle } from '@coze-arch/coze-design/icons';
 import { IconButton, Space, Tooltip } from '@coze-arch/coze-design';
-import { SliceStatus } from '@coze-arch/bot-api/knowledge';
+import { SliceStatus } from '@newcoze-arch/bot-api/knowledge';
 
 import { type Chunk } from '@/text-knowledge-editor/types/chunk';
 import { type HoverEditBarActionRegistry } from '@/text-knowledge-editor/features/hover-edit-bar-actions/registry';

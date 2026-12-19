@@ -20,13 +20,13 @@ import {
   type Scene,
   type PresetBot,
   type SendMessageOptions,
-} from '@coze-common/chat-core';
-import { type Reporter } from '@coze-arch/logger';
+} from '@newcoze-common/chat-core';
+import { type Reporter } from '@newcoze-arch/logger';
 import {
   type BackgroundImageInfo,
   type ChatMessage,
-} from '@coze-arch/bot-api/developer_api';
-import { type SendTextMessagePayload } from '@coze-common/chat-uikit-shared';
+} from '@newcoze-arch/bot-api/developer_api';
+import { type SendTextMessagePayload } from '@newcoze-common/chat-uikit-shared';
 
 import { type ProviderPassThroughPreference } from '../preference/types';
 import { type EventNames } from '../../utils/event-bus/uikit-event-bus';
@@ -212,7 +212,7 @@ export interface ChatAreaContext
 
 export interface ChatAreaProviderMethod {
   resetStateFullSite: () => void;
-  /** !!! The back door to the coze home, don't use it!!! */
+  /** !!! The back door to the newcoze home, don't use it!!! */
   updateSenderInfo: UpdateBotInfoByImmer;
   /**
    * !!! Added another back door and I'm dying

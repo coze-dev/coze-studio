@@ -17,11 +17,11 @@
 import React from 'react';
 
 import { useRequest } from 'ahooks';
-import { type DynamicParams } from '@coze-arch/bot-typings/teamspace';
-import { Spin } from '@coze-arch/bot-semi';
-import { useFlags } from '@coze-arch/bot-flags';
-import { Branch } from '@coze-arch/bot-api/dp_manage_api';
-import { dpManageApi } from '@coze-arch/bot-api';
+import { type DynamicParams } from '@newcoze-arch/bot-typings/teamspace';
+import { Spin } from '@newcoze-arch/bot-semi';
+import { useFlags } from '@newcoze-arch/bot-flags';
+import { Branch } from '@newcoze-arch/bot-api/dp_manage_api';
+import { dpManageApi } from '@newcoze-arch/bot-api';
 import { useParams } from 'react-router-dom';
 
 import { NewBotDiffView } from './new-diff-view';

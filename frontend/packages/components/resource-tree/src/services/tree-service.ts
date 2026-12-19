@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 /* eslint-disable max-params */
 /* eslint-disable complexity */
 import { nanoid } from 'nanoid';
@@ -29,7 +29,7 @@ import type {
   KnowledgeInfo,
   PluginVersionInfo,
   TableInfo,
-} from '@coze-arch/bot-api/workflow_api';
+} from '@newcoze-arch/bot-api/workflow_api';
 
 import {
   transformKnowledge,

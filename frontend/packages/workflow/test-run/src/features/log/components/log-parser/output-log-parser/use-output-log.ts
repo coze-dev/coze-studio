@@ -17,7 +17,7 @@
 import { useState, useMemo } from 'react';
 
 import { toString } from 'lodash-es';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { type OutputLog } from '../../../types';
 import { useTestRunReporterService } from '../../../../../hooks';

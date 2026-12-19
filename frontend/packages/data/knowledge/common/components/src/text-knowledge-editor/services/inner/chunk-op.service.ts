@@ -15,7 +15,7 @@
  */
 
 import { nanoid } from 'nanoid';
-import { SliceStatus } from '@coze-arch/bot-api/knowledge';
+import { SliceStatus } from '@newcoze-arch/bot-api/knowledge';
 
 import { type Chunk } from '@/text-knowledge-editor/types/chunk';
 

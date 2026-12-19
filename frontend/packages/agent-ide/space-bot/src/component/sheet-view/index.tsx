@@ -16,7 +16,7 @@
 
 import React, { type ReactNode, type PropsWithChildren } from 'react';
 
-import { BotMode } from '@coze-arch/bot-api/playground_api';
+import { BotMode } from '@newcoze-arch/bot-api/playground_api';
 
 import { SingleSheet, type SingleSheetProps } from './single-sheet';
 import { MultipleSheet, type MultipleSheetProps } from './multiple-sheet';

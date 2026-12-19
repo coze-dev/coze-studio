@@ -16,15 +16,15 @@
 
 import { useMemo, useContext } from 'react';
 
-import { KnowledgeParamsStoreContext } from '@coze-data/knowledge-stores/src/context';
+import { KnowledgeParamsStoreContext } from '@newcoze-data/knowledge-stores/src/context';
 import {
   type UnitItem,
   type ContentProps,
   FooterBtnStatus,
   UploadStatus,
-} from '@coze-data/knowledge-resource-processor-core';
-import { KnowledgeE2e } from '@coze-data/e2e';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-data/knowledge-resource-processor-core';
+import { KnowledgeE2e } from '@newcoze-data/e2e';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { useDocIdFromQuery } from '@/utils';
 import { TextLocalTaskList } from '@/features/upload-task-list';

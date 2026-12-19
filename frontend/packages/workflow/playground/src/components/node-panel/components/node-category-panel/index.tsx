@@ -16,7 +16,7 @@
 
 import { type PropsWithChildren } from 'react';
 
-import { concatTestId } from '@coze-workflow/base';
+import { concatTestId } from '@newcoze-workflow/base';
 import { Typography } from '@coze-arch/coze-design';
 
 import styles from './index.module.less';

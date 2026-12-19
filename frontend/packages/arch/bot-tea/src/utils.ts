@@ -15,11 +15,11 @@
  */
 
 import queryString from 'query-string';
-import { type EVENT_NAMES, type ParamsTypeDefine } from '@coze-arch/tea';
+import { type EVENT_NAMES, type ParamsTypeDefine } from '@newcoze-arch/tea';
 import {
   ProductEntityType,
   type ProductInfo,
-} from '@coze-arch/bot-api/product_api';
+} from '@newcoze-arch/bot-api/product_api';
 
 export function convertTemplateType(
   entityType?: ProductEntityType,

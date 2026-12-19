@@ -89,7 +89,7 @@ export enum FilterLogicOp {
 
 export enum ObjectType {
   Undefined = 0,
-  CozeBot = 1,
+  NewcozeBot = 1,
   FornaxPSM = 2,
   Prompt = 3,
   Doubao = 4,
@@ -140,13 +140,13 @@ export enum ValueKind {
 
 export interface AIObject {
   objectType?: ObjectType;
-  cozeBot?: CozeBotObject;
+  newcozeBot?: NewcozeBotObject;
   fornaxPSM?: FornaxPSMObject;
   doubao?: DoubaoObject;
 }
 
 /** AI Object */
-export interface CozeBotObject {
+export interface NewcozeBotObject {
   id?: string;
   name?: string;
   env?: string;

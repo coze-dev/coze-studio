@@ -21,9 +21,9 @@ import {
   isGrabTextNode,
   isGrabLink,
   isGrabImage,
-} from '@coze-common/text-grab';
-import { type GrabNode } from '@coze-common/text-grab';
-import { useShowBackGround } from '@coze-common/chat-area';
+} from '@newcoze-common/text-grab';
+import { type GrabNode } from '@newcoze-common/text-grab';
+import { useShowBackGround } from '@newcoze-common/chat-area';
 import { Image, ImagePreview } from '@coze-arch/coze-design';
 
 import { typeSafeQuoteNodeColorVariants } from '../variants';

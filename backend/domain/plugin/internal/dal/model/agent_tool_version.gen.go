@@ -20,7 +20,7 @@
 
 package model
 
-import "github.com/coze-dev/coze-studio/backend/crossdomain/plugin/model"
+import "github.com/newcoze/newcoze/backend/crossdomain/plugin/model"
 
 const TableNameAgentToolVersion = "agent_tool_version"
 
@@ -37,7 +37,7 @@ type AgentToolVersion struct {
 	Method       string                   `gorm:"column:method;not null;comment:HTTP Request Method" json:"method"`                                      // HTTP Request Method
 	Operation    *model.Openapi3Operation `gorm:"column:operation;comment:Tool Openapi Operation Schema;serializer:json" json:"operation"`               // Tool Openapi Operation Schema
 	CreatedAt    int64                    `gorm:"column:created_at;not null;autoCreateTime:milli;comment:Create Time in Milliseconds" json:"created_at"` // Create Time in Milliseconds
-	Source       int32                    `gorm:"column:source;not null;comment:tool source 1 coze saas 0 default" json:"source"`                        // tool source 1 coze saas 0 default
+	Source       int32                    `gorm:"column:source;not null;comment:tool source 1 newcoze saas 0 default" json:"source"`                        // tool source 1 newcoze saas 0 default
 }
 
 // TableName AgentToolVersion's table name

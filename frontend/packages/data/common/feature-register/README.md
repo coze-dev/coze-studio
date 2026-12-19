@@ -1,4 +1,4 @@
-# @coze-data/feature-register
+# @newcoze-data/feature-register
 
 > Project template for react component with storybook.
 

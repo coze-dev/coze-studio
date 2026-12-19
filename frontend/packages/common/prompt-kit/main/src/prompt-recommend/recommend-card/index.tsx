@@ -20,18 +20,18 @@ import cls from 'classnames';
 import { useEditor } from '@coze-editor/editor/react';
 import { type EditorAPI } from '@coze-editor/editor/preset-prompt';
 import { Popover, Button, Typography } from '@coze-arch/coze-design';
-import { PlaygroundApi } from '@coze-arch/bot-api';
-import { ThemeExtension } from '@coze-common/editor-plugins/theme';
-import { LibraryBlockWidget } from '@coze-common/editor-plugins/library-insert';
-import { InputSlotWidget } from '@coze-common/editor-plugins/input-slot';
+import { PlaygroundApi } from '@newcoze-arch/bot-api';
+import { ThemeExtension } from '@newcoze-common/editor-plugins/theme';
+import { LibraryBlockWidget } from '@newcoze-common/editor-plugins/library-insert';
+import { InputSlotWidget } from '@newcoze-common/editor-plugins/input-slot';
 import {
   PromptEditorRender,
   PromptEditorProvider,
-} from '@coze-common/prompt-kit-base/editor';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-common/prompt-kit-base/editor';
+import { I18n } from '@newcoze-arch/i18n';
 import { EditorView } from '@codemirror/view';
 
-import '@coze-common/prompt-kit-base/shared/css';
+import '@newcoze-common/prompt-kit-base/shared/css';
 
 interface RecommendCardProps {
   id: string;

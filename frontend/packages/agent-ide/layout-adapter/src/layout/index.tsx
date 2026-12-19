@@ -17,12 +17,12 @@
 import { Outlet } from 'react-router-dom';
 import { Suspense, lazy } from 'react';
 
-import { useBotRouteConfig } from '@coze-agent-ide/space-bot/hook';
-import { BotEditorLoggerContextProvider } from '@coze-agent-ide/space-bot/component';
+import { useBotRouteConfig } from '@newcoze-agent-ide/space-bot/hook';
+import { BotEditorLoggerContextProvider } from '@newcoze-agent-ide/space-bot/component';
 import {
   BotCreatorProvider,
   BotCreatorScene,
-} from '@coze-agent-ide/bot-creator-context';
+} from '@newcoze-agent-ide/bot-creator-context';
 
 const Layout = lazy(() =>
   import('./base').then(res => ({

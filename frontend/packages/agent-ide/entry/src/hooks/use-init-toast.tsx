@@ -17,10 +17,10 @@
 import { useEffect } from 'react';
 
 import queryString from 'query-string';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Toast, Space, Typography, Button } from '@coze-arch/coze-design';
-import { appendUrlParam } from '@coze-arch/bot-utils';
-import { ProductEntityType } from '@coze-arch/bot-api/product_api';
+import { appendUrlParam } from '@newcoze-arch/bot-utils';
+import { ProductEntityType } from '@newcoze-arch/bot-api/product_api';
 import { useNavigate } from 'react-router-dom';
 const { Text } = Typography;
 

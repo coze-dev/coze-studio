@@ -14,10 +14,10 @@
  * limitations under the License.
  */
 
-import { BotPageFromEnum } from '@coze-arch/bot-typings/common';
-import { SkillsPane } from '@coze-agent-ide/skills-pane-adapter';
-import { MemoryToolPane } from '@coze-agent-ide/memory-tool-pane-adapter';
-import { DebugToolList } from '@coze-agent-ide/debug-tool-list';
+import { BotPageFromEnum } from '@newcoze-arch/bot-typings/common';
+import { SkillsPane } from '@newcoze-agent-ide/skills-pane-adapter';
+import { MemoryToolPane } from '@newcoze-agent-ide/memory-tool-pane-adapter';
+import { DebugToolList } from '@newcoze-agent-ide/debug-tool-list';
 
 export interface SingleModeToolPaneListProps {
   pageFrom: BotPageFromEnum | undefined;

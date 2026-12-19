@@ -19,40 +19,45 @@ package service
 import (
 	"context"
 	"fmt"
-	"os"
 	"strconv"
-	"strings"
 	"testing"
 	"time"
 
 	"github.com/stretchr/testify/assert"
 	"go.uber.org/mock/gomock"
-	"gorm.io/driver/mysql"
 	"gorm.io/gorm"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/data/database/table"
-	database "github.com/coze-dev/coze-studio/backend/crossdomain/database/model"
-	entity2 "github.com/coze-dev/coze-studio/backend/domain/memory/database/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/memory/database/internal/dal"
-	"github.com/coze-dev/coze-studio/backend/domain/memory/database/repository"
-	"github.com/coze-dev/coze-studio/backend/infra/rdb"
-	rdb2 "github.com/coze-dev/coze-studio/backend/infra/rdb/impl/rdb"
-	"github.com/coze-dev/coze-studio/backend/infra/sqlparser"
-	sqlparserImpl "github.com/coze-dev/coze-studio/backend/infra/sqlparser/impl/sqlparser"
-	mock "github.com/coze-dev/coze-studio/backend/internal/mock/infra/idgen"
-	storageMock "github.com/coze-dev/coze-studio/backend/internal/mock/infra/storage"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/slices"
+	"github.com/newcoze/newcoze/backend/api/model/data/database/table"
+	database "github.com/newcoze/newcoze/backend/crossdomain/database/model"
+	entity2 "github.com/newcoze/newcoze/backend/domain/memory/database/entity"
+	"github.com/newcoze/newcoze/backend/domain/memory/database/internal/dal"
+	"github.com/newcoze/newcoze/backend/domain/memory/database/repository"
+	"github.com/newcoze/newcoze/backend/infra/orm/impl/postgres"
+	"github.com/newcoze/newcoze/backend/infra/rdb"
+	rdb2 "github.com/newcoze/newcoze/backend/infra/rdb/impl/rdb"
+	"github.com/newcoze/newcoze/backend/infra/sqlparser"
+	sqlparserImpl "github.com/newcoze/newcoze/backend/infra/sqlparser/impl/sqlparser"
+	mock "github.com/newcoze/newcoze/backend/internal/mock/infra/idgen"
+	storageMock "github.com/newcoze/newcoze/backend/internal/mock/infra/storage"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/pkg/lang/slices"
 )
 
-func setupTestEnv(t *testing.T) (*gorm.DB, rdb.RDB, *mock.MockIDGenerator, repository.DraftDAO, repository.OnlineDAO, Database) {
-	sqlparser.New = sqlparserImpl.NewSQLParser
-
-	dsn := "root:root@tcp(127.0.0.1:3306)/opencoze?charset=utf8mb4&parseTime=True&loc=Local"
-	if os.Getenv("CI_JOB_NAME") != "" {
-		dsn = strings.ReplaceAll(dsn, "127.0.0.1", "mysql")
+func recordString(v interface{}) string {
+	switch x := v.(type) {
+	case string:
+		return x
+	case []byte:
+		return string(x)
+	default:
+		return fmt.Sprint(x)
 	}
-	gormDB, err := gorm.Open(mysql.Open(dsn))
+}
+
+func setupTestEnv(t *testing.T) (*gorm.DB, rdb.RDB, *mock.MockIDGenerator, repository.DraftDAO, repository.OnlineDAO, Database) {
+	sqlparser.New = sqlparserImpl.NewPostgresSQLParser
+
+	gormDB, err := postgres.New()
 	assert.NoError(t, err)
 
 	ctrl := gomock.NewController(t)
@@ -74,7 +79,7 @@ func setupTestEnv(t *testing.T) (*gorm.DB, rdb.RDB, *mock.MockIDGenerator, repos
 		return ids, nil
 	}).AnyTimes()
 
-	rdbService := rdb2.NewService(gormDB, idGen)
+	rdbService := rdb2.NewPostgresService(gormDB, idGen)
 	draftDAO := dal.NewDraftDatabaseDAO(gormDB, idGen)
 	onlineDAO := dal.NewOnlineDatabaseDAO(gormDB, idGen)
 
@@ -94,13 +99,13 @@ func cleanupTestEnv(t *testing.T, db *gorm.DB, additionalTables ...string) {
 
 	daosToClean := []string{"online_database_info", "draft_database_info"}
 	for _, tableName := range daosToClean {
-		_, err := sqlDB.Exec(fmt.Sprintf("DELETE FROM `%s` WHERE 1=1", tableName))
+		_, err := sqlDB.Exec(fmt.Sprintf(`DELETE FROM "%s" WHERE 1=1`, tableName))
 		if err != nil {
 			t.Logf("Failed to clean table %s: %v", tableName, err)
 		}
 	}
 
-	rows, err := sqlDB.Query("SELECT table_name FROM information_schema.tables WHERE table_schema = DATABASE() AND table_name LIKE 'table_%'")
+	rows, err := sqlDB.Query("SELECT table_name FROM information_schema.tables WHERE table_schema = current_schema() AND table_name LIKE 'table_%'")
 	assert.NoError(t, err, "Failed to query tables")
 	defer rows.Close()
 
@@ -117,7 +122,7 @@ func cleanupTestEnv(t *testing.T, db *gorm.DB, additionalTables ...string) {
 	tablesToDrop = append(tablesToDrop, additionalTables...)
 
 	for _, tableName := range tablesToDrop {
-		_, err := sqlDB.Exec(fmt.Sprintf("DROP TABLE IF EXISTS `%s`", tableName))
+		_, err := sqlDB.Exec(fmt.Sprintf(`DROP TABLE IF EXISTS "%s"`, tableName))
 		if err != nil {
 			t.Logf("Failed to drop table %s: %v", tableName, err)
 		}
@@ -533,7 +538,7 @@ func TestExecuteSQLWithOperations(t *testing.T) {
 	assert.NotNil(t, selectResp)
 	assert.NotNil(t, selectResp.Records)
 	assert.True(t, len(selectResp.Records) == 2)
-	assert.Equal(t, string(selectResp.Records[0]["name"].([]uint8)), "Bob")
+	assert.Equal(t, recordString(selectResp.Records[0]["name"]), "Bob")
 	assert.NotNil(t, selectResp.Records[0][database.DefaultUidDisplayColName])
 	assert.NotNil(t, selectResp.Records[0][database.DefaultIDDisplayColName])
 	assert.NotNil(t, selectResp.Records[0][database.DefaultCreateTimeDisplayColName])
@@ -568,7 +573,7 @@ func TestExecuteSQLWithOperations(t *testing.T) {
 	assert.NotNil(t, selectNotNullResp)
 	assert.NotNil(t, selectNotNullResp.Records)
 	assert.True(t, len(selectNotNullResp.Records) == 2)
-	assert.Equal(t, string(selectNotNullResp.Records[0]["name"].([]uint8)), "Bob")
+	assert.Equal(t, recordString(selectNotNullResp.Records[0]["name"]), "Bob")
 
 	executeNullSelectReq := &ExecuteSQLRequest{
 		DatabaseID:      resp.Database.ID,
@@ -681,7 +686,7 @@ func TestExecuteSQLWithOperations(t *testing.T) {
 
 	assert.NoError(t, err)
 	assert.NotNil(t, selectWithOrOperationResp)
-	assert.Equal(t, string(selectWithOrOperationResp.Records[0]["name"].([]uint8)), "Alice")
+	assert.Equal(t, recordString(selectWithOrOperationResp.Records[0]["name"]), "Alice")
 	assert.True(t, len(selectWithOrOperationResp.Records) == 1)
 
 	updateRows := []*database.UpsertRow{
@@ -917,7 +922,7 @@ func TestDeleteDatabaseByAppID(t *testing.T) {
 	assert.NoError(t, err)
 	for _, tableName := range physicalTables {
 		var cnt int
-		err := sqlDB.QueryRow(fmt.Sprintf("SELECT COUNT(*) FROM information_schema.tables WHERE table_schema = DATABASE() AND table_name = '%s'", tableName)).Scan(&cnt)
+		err := sqlDB.QueryRow(fmt.Sprintf("SELECT COUNT(*) FROM information_schema.tables WHERE table_schema = current_schema() AND table_name = '%s'", tableName)).Scan(&cnt)
 		assert.NoError(t, err)
 		assert.Equal(t, 0, cnt, "physical table %s should be deleted", tableName)
 	}

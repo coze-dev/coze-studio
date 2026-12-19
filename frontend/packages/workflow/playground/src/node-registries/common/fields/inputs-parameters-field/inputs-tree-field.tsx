@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type InputValueVO } from '@coze-workflow/base';
+import { type InputValueVO } from '@newcoze-workflow/base';
 
 import { useReadonly } from '@/nodes-v2/hooks/use-readonly';
 import { type ValidationProps } from '@/nodes-v2/components/validation/with-validation';

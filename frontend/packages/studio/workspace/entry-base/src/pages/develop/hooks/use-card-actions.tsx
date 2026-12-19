@@ -18,12 +18,12 @@ import { type Dispatch, type SetStateAction } from 'react';
 
 import { cloneDeep, merge } from 'lodash-es';
 import { produce } from 'immer';
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
 import {
   type IntelligenceBasicInfo,
   type IntelligenceData,
-} from '@coze-arch/bot-api/intelligence_api';
-import { useCopyProjectModal } from '@coze-studio/project-entity-adapter';
+} from '@newcoze-arch/bot-api/intelligence_api';
+import { useCopyProjectModal } from '@newcoze/project-entity-adapter';
 
 import { type DraftIntelligenceList } from '../type';
 import { produceCopyIntelligenceData } from '../page-utils/copy';

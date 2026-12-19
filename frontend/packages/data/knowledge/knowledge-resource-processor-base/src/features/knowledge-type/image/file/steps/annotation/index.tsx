@@ -19,9 +19,9 @@ import { useMemo, type FC } from 'react';
 import {
   type ContentProps,
   FooterBtnStatus,
-} from '@coze-data/knowledge-resource-processor-core';
-import { KnowledgeE2e } from '@coze-data/e2e';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-data/knowledge-resource-processor-core';
+import { KnowledgeE2e } from '@newcoze-data/e2e';
+import { I18n } from '@newcoze-arch/i18n';
 import { Radio, RadioGroup } from '@coze-arch/coze-design';
 
 import { ImageAnnotationType, ImageFileAddStep } from '../../types';

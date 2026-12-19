@@ -15,8 +15,8 @@
  */
 
 import { inject, injectable } from 'inversify';
-import { Emitter } from '@coze-project-ide/client';
-import { type WsMessageProps } from '@coze-project-ide/base-interface';
+import { Emitter } from '@newcoze-project-ide/client';
+import { type WsMessageProps } from '@newcoze-project-ide/base-interface';
 
 import { OptionsService } from './options-service';
 

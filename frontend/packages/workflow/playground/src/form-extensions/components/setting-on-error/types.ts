@@ -18,9 +18,9 @@ import { type SetterComponentProps } from '@flowgram-adapter/free-layout-editor'
 import {
   type ViewVariableTreeNode,
   type SettingOnErrorValue,
-} from '@coze-workflow/nodes';
+} from '@newcoze-workflow/nodes';
 
-export { SettingOnErrorValue } from '@coze-workflow/nodes';
+export { SettingOnErrorValue } from '@newcoze-workflow/nodes';
 
 export interface SettingOnErrorProps extends Partial<SetterComponentProps> {
   value: SettingOnErrorValue;

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import i18n from '@coze-arch/i18n/intl';
+import i18n from '@newcoze-arch/i18n/intl';
 import { type CozeAPI } from '@coze/api';
 
 import { type IBuilderChatProps } from '../type';

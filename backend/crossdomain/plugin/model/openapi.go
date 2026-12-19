@@ -26,15 +26,31 @@ import (
 	"github.com/cloudwego/eino/schema"
 	"github.com/getkin/kin-openapi/openapi3"
 
-	"github.com/coze-dev/coze-studio/backend/crossdomain/plugin/consts"
-	"github.com/coze-dev/coze-studio/backend/pkg/errorx"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/slices"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
-	"github.com/coze-dev/coze-studio/backend/types/errno"
+	"github.com/newcoze/newcoze/backend/crossdomain/plugin/consts"
+	"github.com/newcoze/newcoze/backend/pkg/errorx"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/pkg/lang/slices"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/types/errno"
 )
 
 type Openapi3T openapi3.T
+
+// SchemaTypeName returns the single type of the schema, or "" if absent.
+func SchemaTypeName(sc *openapi3.Schema) string {
+	if sc == nil || sc.Type == nil || len(*sc.Type) != 1 {
+		return ""
+	}
+	return (*sc.Type)[0]
+}
+
+// SchemaTypeString returns all declared types of the schema joined by ",".
+func SchemaTypeString(sc *openapi3.Schema) string {
+	if sc == nil || sc.Type == nil {
+		return ""
+	}
+	return strings.Join(sc.Type.Slice(), ",")
+}
 
 func (ot Openapi3T) Validate(ctx context.Context) (err error) {
 	err = ptr.Of(openapi3.T(ot)).Validate(ctx)
@@ -75,7 +91,7 @@ func (ot Openapi3T) Validate(ctx context.Context) (err error) {
 			"server url '%s' is too long", serverURL))
 	}
 
-	for _, pathItem := range ot.Paths {
+	for _, pathItem := range ot.Paths.Map() {
 		for _, op := range pathItem.Operations() {
 			err = NewOpenapi3Operation(op).Validate(ctx)
 			if err != nil {
@@ -164,12 +180,12 @@ func (op *Openapi3Operation) ToEinoSchemaParameterInfo(ctx context.Context) (map
 		}
 
 		paramInfo := &schema.ParameterInfo{
-			Type:     convertType(sc.Type),
+			Type:     convertType(SchemaTypeName(sc)),
 			Desc:     sc.Description,
 			Required: isRequired,
 		}
 
-		switch sc.Type {
+		switch SchemaTypeName(sc) {
 		case openapi3.TypeObject:
 			required := slices.ToMap(sc.Required, func(e string) (string, bool) {
 				return e, true
@@ -203,7 +219,7 @@ func (op *Openapi3Operation) ToEinoSchemaParameterInfo(ctx context.Context) (map
 
 		default:
 			return nil, errorx.New(errno.ErrSearchInvalidParamCode, errorx.KVf(errno.PluginMsgKey,
-				"unsupported json type '%s'", sc.Type))
+				"unsupported json type '%s'", SchemaTypeString(sc)))
 		}
 
 		return paramInfo, nil
@@ -214,7 +230,7 @@ func (op *Openapi3Operation) ToEinoSchemaParameterInfo(ctx context.Context) (map
 	for _, prop := range op.Parameters {
 		paramVal := prop.Value
 		schemaVal := paramVal.Schema.Value
-		if schemaVal.Type == openapi3.TypeObject || schemaVal.Type == openapi3.TypeArray {
+		if schemaVal.Type.Is(openapi3.TypeObject) || schemaVal.Type.Is(openapi3.TypeArray) {
 			continue
 		}
 
@@ -223,7 +239,7 @@ func (op *Openapi3Operation) ToEinoSchemaParameterInfo(ctx context.Context) (map
 		}
 
 		paramInfo := &schema.ParameterInfo{
-			Type:     convertType(schemaVal.Type),
+			Type:     convertType(SchemaTypeName(schemaVal)),
 			Desc:     paramVal.Description,
 			Required: paramVal.Required,
 		}
@@ -307,11 +323,11 @@ func validateOpenapi3RequestBody(bodyRef *openapi3.RequestBodyRef) (err error) {
 	}
 
 	sc := mType.Schema.Value
-	if sc.Type == "" {
+	if SchemaTypeName(sc) == "" {
 		return errorx.New(errno.ErrPluginInvalidOpenapi3Doc, errorx.KV(errno.PluginMsgKey,
 			"request body only supports 'object' type"))
 	}
-	if sc.Type != openapi3.TypeObject {
+	if !sc.Type.Is(openapi3.TypeObject) {
 		return errorx.New(errno.ErrPluginInvalidOpenapi3Doc, errorx.KV(errno.PluginMsgKey,
 			"request body only supports 'object' type"))
 	}
@@ -342,15 +358,15 @@ func validateOpenapi3Parameters(params openapi3.Parameters) (err error) {
 		}
 
 		paramSchema := paramVal.Schema.Value
-		if paramSchema.Type == "" {
+		if SchemaTypeName(paramSchema) == "" {
 			return errorx.New(errno.ErrPluginInvalidOpenapi3Doc, errorx.KVf(errno.PluginMsgKey,
 				"the type of  parameter '%s' is required", paramVal.Name))
 		}
-		if paramSchema.Type == openapi3.TypeObject {
+		if paramSchema.Type.Is(openapi3.TypeObject) {
 			return errorx.New(errno.ErrPluginInvalidOpenapi3Doc, errorx.KVf(errno.PluginMsgKey,
 				"the type of parameter '%s' cannot be 'object'", paramVal.Name))
 		}
-		if paramVal.In == openapi3.ParameterInPath && paramSchema.Type == openapi3.TypeArray {
+		if paramVal.In == openapi3.ParameterInPath && paramSchema.Type.Is(openapi3.TypeArray) {
 			return errorx.New(errno.ErrPluginInvalidOpenapi3Doc, errorx.KVf(errno.PluginMsgKey,
 				"the type of parameter '%s' cannot be 'array'", paramVal.Name))
 		}
@@ -369,25 +385,25 @@ var mediaTypeArray = []string{
 	consts.MediaTypeYaml,
 }
 
-func validateOpenapi3Responses(responses openapi3.Responses) (err error) {
-	if len(responses) == 0 {
+func validateOpenapi3Responses(responses *openapi3.Responses) (err error) {
+	if responses == nil || responses.Len() == 0 {
 		return nil
 	}
 
 	// Default status not processed
 	// Only process' 200 'status
-	if len(responses) != 1 {
-		if len(responses) != 2 {
+	if responses.Len() != 1 {
+		if responses.Len() != 2 {
 			return errorx.New(errno.ErrPluginInvalidOpenapi3Doc, errorx.KV(errno.PluginMsgKey,
 				"response only supports '200' status"))
-		} else if _, ok := responses["default"]; !ok {
+		} else if responses.Value("default") == nil {
 			return errorx.New(errno.ErrPluginInvalidOpenapi3Doc, errorx.KV(errno.PluginMsgKey,
 				"response only supports '200' status"))
 		}
 	}
 
-	resp, ok := responses[strconv.Itoa(http.StatusOK)]
-	if !ok || resp == nil {
+	resp := responses.Value(strconv.Itoa(http.StatusOK))
+	if resp == nil {
 		return errorx.New(errno.ErrPluginInvalidOpenapi3Doc, errorx.KV(errno.PluginMsgKey,
 			"response only supports '200' status"))
 	}
@@ -411,11 +427,11 @@ func validateOpenapi3Responses(responses openapi3.Responses) (err error) {
 	}
 
 	sc := mType.Schema.Value
-	if sc.Type == "" {
+	if SchemaTypeName(sc) == "" {
 		return errorx.New(errno.ErrPluginInvalidOpenapi3Doc, errorx.KV(errno.PluginMsgKey,
 			"response body only supports 'object' type"))
 	}
-	if sc.Type != openapi3.TypeObject {
+	if !sc.Type.Is(openapi3.TypeObject) {
 		return errorx.New(errno.ErrPluginInvalidOpenapi3Doc, errorx.KV(errno.PluginMsgKey,
 			"response body only supports 'object' type"))
 	}

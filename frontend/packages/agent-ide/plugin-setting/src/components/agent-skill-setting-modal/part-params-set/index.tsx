@@ -19,11 +19,11 @@ import { type MutableRefObject, useMemo, useEffect, useState } from 'react';
 import { useShallow } from 'zustand/react/shallow';
 import classnames from 'classnames';
 import { useMemoizedFn, useSize } from 'ahooks';
-import { withSlardarIdButton } from '@coze-studio/bot-utils';
-import { logger } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
-import { type ColumnProps } from '@coze-arch/bot-semi/Table';
-import { type OptionProps } from '@coze-arch/bot-semi/Select';
+import { withSlardarIdButton } from '@newcoze/bot-utils';
+import { logger } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
+import { type ColumnProps } from '@newcoze-arch/bot-semi/Table';
+import { type OptionProps } from '@newcoze-arch/bot-semi/Select';
 import {
   Radio,
   RadioGroup,
@@ -32,30 +32,30 @@ import {
   Table,
   Tooltip,
   Typography,
-} from '@coze-arch/bot-semi';
+} from '@newcoze-arch/bot-semi';
 import {
   ParameterType,
   type APIParameter,
-} from '@coze-arch/bot-api/plugin_develop';
-import { MemoryApi } from '@coze-arch/bot-api';
-import { useBotSkillStore } from '@coze-studio/bot-detail-store/bot-skill';
-import { IconInfo } from '@coze-arch/bot-icons';
+} from '@newcoze-arch/bot-api/plugin_develop';
+import { MemoryApi } from '@newcoze-arch/bot-api';
+import { useBotSkillStore } from '@newcoze/bot-detail-store/bot-skill';
+import { IconInfo } from '@newcoze-arch/bot-icons';
 import {
   useParametersInSettingModalController,
   type SettingParamsProps,
-} from '@coze-agent-ide/bot-plugin-tools/useParametersInSettingModalController';
+} from '@newcoze-agent-ide/bot-plugin-tools/useParametersInSettingModalController';
 import {
   ROWKEY,
   childrenRecordName,
-} from '@coze-agent-ide/bot-plugin-tools/pluginModal/config';
-import { DefaultValueInput } from '@coze-agent-ide/bot-plugin-tools/defaultValueInput';
+} from '@newcoze-agent-ide/bot-plugin-tools/pluginModal/config';
+import { DefaultValueInput } from '@newcoze-agent-ide/bot-plugin-tools/defaultValueInput';
 import { Button, Toast } from '@coze-arch/coze-design';
 
 import s from './index.module.less';
 
 const GAP = 250;
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 // eslint-disable-next-line max-lines-per-function
 const PartParams = (
   props: SettingParamsProps & { contentRef: MutableRefObject<HTMLDivElement> },

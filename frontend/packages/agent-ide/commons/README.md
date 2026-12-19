@@ -1,4 +1,4 @@
-# @coze-agent-ide/agent-ide-commons
+# @newcoze-agent-ide/agent-ide-commons
 
 > Project template for react component with storybook.
 

@@ -21,7 +21,7 @@ export const Favicon = () => (
   <div className="relative flex items-center">
     <img
       src={FaviconBase}
-      className="w-[100px] h-[100px] rounded-[21px] border border-solid coz-stroke-plus"
+      className="w-[100px] h-[100px] rounded-full"
     />
     <img
       src={FaviconAddon}

@@ -17,24 +17,24 @@
 import { useEffect, useState } from 'react';
 
 import { useRequest } from 'ahooks';
-import { logger } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
+import { logger } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   EVENT_NAMES,
   type ParamsTypeDefine,
   sendTeaEvent,
-} from '@coze-arch/bot-tea';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { UIModal } from '@coze-arch/bot-semi';
-import { SpaceType } from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-tea';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { UIModal } from '@newcoze-arch/bot-semi';
+import { SpaceType } from '@newcoze-arch/bot-api/developer_api';
 import {
   type BizCtx,
   type MockSet,
   type ComponentSubject,
-} from '@coze-arch/bot-api/debugger_api';
-import { debuggerApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/debugger_api';
+import { debuggerApi } from '@newcoze-arch/bot-api';
 import { IconAlertCircle } from '@douyinfe/semi-icons';
-import { getEnvironment, getPluginInfo } from '@coze-studio/mockset-shared';
+import { getEnvironment, getPluginInfo } from '@newcoze/mockset-shared';
 
 export interface MockSetInfo {
   detail: MockSet;

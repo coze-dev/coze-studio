@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozInfoCircle } from '@coze-arch/coze-design/icons';
 import { InputNumber, Tooltip } from '@coze-arch/coze-design';
 
@@ -44,8 +44,8 @@ export function MonetizeFreeChatCount({
         </div>
         <div className="coz-fg-secondary text-base leading-[16px]">
           {freeCount > 5
-            ? I18n.t('coze_premium_credits_cycle_tip2')
-            : I18n.t('coze_premium_credits_cycle_tip3')}
+            ? I18n.t('newcoze_premium_credits_cycle_tip2')
+            : I18n.t('newcoze_premium_credits_cycle_tip3')}
         </div>
       </div>
 

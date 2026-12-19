@@ -19,8 +19,8 @@ import { type PropsWithChildren, memo } from 'react';
 import { useShallow } from 'zustand/react/shallow';
 import { isEqual } from 'lodash-es';
 import classNames from 'classnames';
-import { UIKitTooltip } from '@coze-common/chat-uikit';
-import { Checkbox } from '@coze-arch/bot-semi';
+import { UIKitTooltip } from '@newcoze-common/chat-uikit';
+import { Checkbox } from '@newcoze-arch/bot-semi';
 
 import { WaitGenerating } from '../../wait-generating';
 import { type ComponentTypesMap } from '../../types';

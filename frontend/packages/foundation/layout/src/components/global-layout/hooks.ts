@@ -16,12 +16,12 @@
 
 import { useEffect } from 'react';
 
-import { isMobile, setMobileBody, setPCBody } from '@coze-arch/bot-utils';
+import { isMobile, setMobileBody, setPCBody } from '@newcoze-arch/bot-utils';
 import {
   useIsResponsive,
   useIsResponsiveByRouteConfig,
   useRouteConfig,
-} from '@coze-arch/bot-hooks';
+} from '@newcoze-arch/bot-hooks';
 
 import { useSignMobileStore } from '../../store';
 import { useMobileTips } from '../../hooks';

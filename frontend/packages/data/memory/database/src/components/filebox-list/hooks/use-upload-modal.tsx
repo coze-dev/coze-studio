@@ -14,28 +14,28 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { useEffect, useState } from 'react';
 
-import { dataReporter, DataNamespace } from '@coze-data/reporter';
+import { dataReporter, DataNamespace } from '@newcoze-data/reporter';
 import {
   type UnitItem,
   UnitType,
   UploadStatus,
-} from '@coze-data/knowledge-resource-processor-core';
+} from '@newcoze-data/knowledge-resource-processor-core';
 import {
   UploadUnitFile,
   UploadUnitTable,
-} from '@coze-data/knowledge-resource-processor-base';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { I18n } from '@coze-arch/i18n';
-import { UIModal, UIToast } from '@coze-arch/bot-semi';
-import { fileboxApi } from '@coze-arch/bot-api';
+} from '@newcoze-data/knowledge-resource-processor-base';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { I18n } from '@newcoze-arch/i18n';
+import { UIModal, UIToast } from '@newcoze-arch/bot-semi';
+import { fileboxApi } from '@newcoze-arch/bot-api';
 
 import { FileBoxListType } from '../types';
 import s from '../index.module.less';
 import { prefixUri } from '../helpers/prefix-uri';
-import { COZE_CONNECTOR_ID } from '../const';
+import { NEWCOZE_CONNECTOR_ID } from '../const';
 import { useRetry } from './use-retry';
 import { type Result } from './use-file-list';
 
@@ -105,9 +105,9 @@ export const useUploadModal = (params: UseUploadModalParams) => {
           };
         }),
         bid: botId,
-        cid: COZE_CONNECTOR_ID,
+        cid: NEWCOZE_CONNECTOR_ID,
         biz_type:
-          fileListType === FileBoxListType.Image ? 'coze-img' : 'coze-file',
+          fileListType === FileBoxListType.Image ? 'newcoze-img' : 'newcoze-file',
       });
       const failedDestFiles = DestFiles.filter(i => i.status !== 0).map(i => ({
         ...i,

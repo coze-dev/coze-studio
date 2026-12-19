@@ -68,12 +68,12 @@ export enum FeatureEvents {
   receiveTotalMessages = 'receive_total_messages',
   getCategoryList = 'get_category_list', // Explore Get Category List
   /**
-   * coze token
+   * newcoze token
    */
   getTokenSkus = 'get_token_Skus',
   createTokenChargeOrder = 'create_token_charge_order',
   /**
-   * coze open api
+   * newcoze open api
    */
   openGetSpace = 'open_get_space',
   openArcositeContent = 'open_arcosite_content',

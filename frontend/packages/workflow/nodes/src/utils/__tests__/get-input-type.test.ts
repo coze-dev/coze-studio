@@ -15,25 +15,25 @@
  */
 
 import { describe, it, expect, vi } from 'vitest';
-import { variableUtils } from '@coze-workflow/variable';
-import { ViewVariableType, type DTODefine } from '@coze-workflow/base';
+import { variableUtils } from '@newcoze-workflow/variable';
+import { ViewVariableType, type DTODefine } from '@newcoze-workflow/base';
 
 import { getInputTypeBase, getInputType } from '../get-input-type';
 
-// Mock @coze-workflow/variable
-vi.mock('@coze-workflow/variable', () => ({
+// Mock @newcoze-workflow/variable
+vi.mock('@newcoze-workflow/variable', () => ({
   variableUtils: {
     dtoMetaToViewMeta: vi.fn(),
     // Mock other functions from variableUtils if needed by the tests or the module
   },
 }));
 
-// Mock @coze-workflow/base specifically for ViewVariableType.getLabel if it's complex
+// Mock @newcoze-workflow/base specifically for ViewVariableType.getLabel if it's complex
 // Otherwise, direct usage is fine if it's simple enum/object lookup
-vi.mock('@coze-workflow/base', async importOriginal => {
+vi.mock('@newcoze-workflow/base', async importOriginal => {
   const actual: object = await importOriginal();
   return {
-    ...actual, // Preserve other exports from @coze-workflow/base
+    ...actual, // Preserve other exports from @newcoze-workflow/base
     ViewVariableType: {
       ...(actual as any).ViewVariableType,
       getLabel: vi.fn(type => `Label for ${type}`), // Simple mock for getLabel

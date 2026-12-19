@@ -17,8 +17,8 @@
 package entity
 
 import (
-	"github.com/coze-dev/coze-studio/backend/api/model/conversation/common"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/conversation/model"
+	"github.com/newcoze/newcoze/backend/api/model/conversation/common"
+	"github.com/newcoze/newcoze/backend/crossdomain/conversation/model"
 )
 
 type Conversation = model.Conversation

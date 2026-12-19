@@ -18,7 +18,7 @@ import { RouterProvider, createBrowserRouter } from 'react-router-dom';
 import { useEffect } from 'react';
 
 import slardar from '@slardar/web';
-import { reporter } from '@coze-arch/logger';
+import { reporter } from '@newcoze-arch/logger';
 
 import { Page1 } from './pages/page1';
 import { MainPage } from './pages/main';

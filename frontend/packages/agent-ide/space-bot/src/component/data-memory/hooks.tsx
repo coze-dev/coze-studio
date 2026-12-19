@@ -14,16 +14,16 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import React, { useEffect, useMemo, useState } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
 import { nanoid } from 'nanoid';
 import classNames from 'classnames';
 import { useRequest } from 'ahooks';
-import { useBotSkillStore } from '@coze-studio/bot-detail-store/bot-skill';
-import { type VariableItem } from '@coze-studio/bot-detail-store';
-import { I18n, type I18nKeysNoOptionsType } from '@coze-arch/i18n';
+import { useBotSkillStore } from '@newcoze/bot-detail-store/bot-skill';
+import { type VariableItem } from '@newcoze/bot-detail-store';
+import { I18n, type I18nKeysNoOptionsType } from '@newcoze-arch/i18n';
 import {
   Checkbox,
   Space,
@@ -31,10 +31,10 @@ import {
   Tooltip,
   Typography,
 } from '@coze-arch/coze-design';
-import { IconInfo } from '@coze-arch/bot-icons';
-import { type GetSysVariableConfResponse } from '@coze-arch/bot-api/memory';
-import { MemoryApi } from '@coze-arch/bot-api';
-import { BotE2e } from '@coze-data/e2e';
+import { IconInfo } from '@newcoze-arch/bot-icons';
+import { type GetSysVariableConfResponse } from '@newcoze-arch/bot-api/memory';
+import { MemoryApi } from '@newcoze-arch/bot-api';
+import { BotE2e } from '@newcoze-data/e2e';
 const { Text } = Typography;
 
 import s from './index.module.less';

@@ -35,7 +35,7 @@ export enum PremiumPlanLevel {
 }
 
 export enum PremiumChannel {
-  Coze = '10000010',
+  Newcoze = '10000010',
   Telegram = '11000007',
   Discord = '10000028',
 }
@@ -66,7 +66,7 @@ interface PremiumStoreAction {
   /**
    * To set whether to poll for subscription data, the following scenarios are required:
    * - Bot details to determine whether the subscription card needs to be displayed
-   * - The left menu bar determines whether to display'coze premium'
+   * - The left menu bar determines whether to display'newcoze premium'
    * - The left menu bar displays the number of credits
    */
   setPolling: (polling: boolean) => void;

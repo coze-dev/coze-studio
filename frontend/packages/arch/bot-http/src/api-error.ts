@@ -15,7 +15,7 @@
  */
 
 import { AxiosError, type AxiosResponse } from 'axios';
-import { logger } from '@coze-arch/logger';
+import { logger } from '@newcoze-arch/logger';
 
 // Enumeration of reported events
 export enum ReportEventNames {

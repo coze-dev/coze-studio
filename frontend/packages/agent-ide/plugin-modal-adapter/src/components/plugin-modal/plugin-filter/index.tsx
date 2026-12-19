@@ -15,18 +15,18 @@
  */
 import classNames from 'classnames';
 import { useRequest } from 'ahooks';
-import { explore } from '@coze-studio/api-schema';
-import { I18n } from '@coze-arch/i18n';
-import { IconCozDesktopFill, IconCozCoze } from '@coze-arch/coze-design/icons';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { UICompositionModalSider } from '@coze-arch/bot-semi';
-import { IconMyTools, IconTeamTools } from '@coze-arch/bot-icons';
-import { type Int64, SpaceType } from '@coze-arch/bot-api/developer_api';
+import { explore } from '@newcoze/api-schema';
+import { I18n } from '@newcoze-arch/i18n';
+import { IconCozBot, IconCozDesktopFill } from '@coze-arch/coze-design/icons';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { UICompositionModalSider } from '@newcoze-arch/bot-semi';
+import { IconMyTools, IconTeamTools } from '@newcoze-arch/bot-icons';
+import { type Int64, SpaceType } from '@newcoze-arch/bot-api/developer_api';
 import {
   PluginFilterType,
   From,
   getDefaultPluginCategory,
-} from '@coze-agent-ide/plugin-shared';
+} from '@newcoze-agent-ide/plugin-shared';
 
 import s from './plugin-filter.module.less';
 
@@ -114,12 +114,12 @@ export const PluginFilter: React.FC<PluginFilterProps> = ({
             <div className={s['tool-content-area']}>
               <div
                 className={classNames(s['tool-tag-list-cell'], {
-                  [s.active]: type === PluginFilterType.Coze,
+                  [s.active]: type === PluginFilterType.Newcoze,
                 })}
-                onClick={() => onChangeAfterDiff(PluginFilterType.Coze)}
+                onClick={() => onChangeAfterDiff(PluginFilterType.Newcoze)}
               >
-                <IconCozCoze className={s['tool-tag-list-cell-icon']} />
-                Coze.cn 插件
+                <IconCozBot className={s['tool-tag-list-cell-icon']} />
+                Newcoze.cn 插件
               </div>
             </div>
           ) : null}

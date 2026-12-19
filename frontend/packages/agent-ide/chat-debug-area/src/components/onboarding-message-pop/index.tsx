@@ -14,38 +14,38 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { useEffect, useRef, useState } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
 import classNames from 'classnames';
 import { useDebounce, useSize, useUpdateEffect } from 'ahooks';
-import { userStoreService } from '@coze-studio/user-store';
-import { useReportTti } from '@coze-arch/report-tti';
+import { userStoreService } from '@newcoze/user-store';
+import { useReportTti } from '@newcoze-arch/report-tti';
 import {
   BotMode,
   SuggestedQuestionsShowMode,
-} from '@coze-arch/bot-api/developer_api';
-import { useBotSkillStore } from '@coze-studio/bot-detail-store/bot-skill';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
-import { useChatBackgroundState } from '@coze-studio/bot-detail-store';
+} from '@newcoze-arch/bot-api/developer_api';
+import { useBotSkillStore } from '@newcoze/bot-detail-store/bot-skill';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
+import { useChatBackgroundState } from '@newcoze/bot-detail-store';
 import {
-  CozeImageWithPreview,
-  CozeLink,
-  LazyCozeMdBox,
+  NewcozeImageWithPreview,
+  NewcozeLink,
+  LazyNewcozeMdBox,
   MessageBox,
   NO_MESSAGE_ID_MARK,
   OnBoarding as UIKitOnBoarding,
-} from '@coze-common/chat-uikit';
+} from '@newcoze-common/chat-uikit';
 import {
   type ComponentTypesMap,
   useOnboardingCenterOffset,
-} from '@coze-common/chat-area';
+} from '@newcoze-common/chat-area';
 import {
   ONBOARDING_PREVIEW_DELAY,
   OnboardingVariable,
   useRenderVariable,
-} from '@coze-agent-ide/onboarding';
+} from '@newcoze-agent-ide/onboarding';
 
 import s from './index.module.less';
 /**
@@ -200,15 +200,15 @@ export const OnboardingMessagePop: ComponentTypesMap['onboarding'] = ({
             className={s['onboarding-message-content']}
             data-grab-mark={NO_MESSAGE_ID_MARK}
           >
-            <LazyCozeMdBox
+            <LazyNewcozeMdBox
               insertedElements={renderVariable(prologue)}
               markDown={prologue}
               autoFixSyntax={{ autoFixEnding: false }}
               slots={{
-                Image: CozeImageWithPreview,
-                Link: CozeLink,
+                Image: NewcozeImageWithPreview,
+                Link: NewcozeLink,
               }}
-            ></LazyCozeMdBox>
+            ></LazyNewcozeMdBox>
           </div>
         </MessageBox>
       </div>
@@ -230,8 +230,8 @@ export const OnboardingMessagePop: ComponentTypesMap['onboarding'] = ({
       mdBoxProps={{
         insertedElements: renderVariable(prologue),
         slots: {
-          Image: CozeImageWithPreview,
-          Link: CozeLink,
+          Image: NewcozeImageWithPreview,
+          Link: NewcozeLink,
         },
       }}
       enableAutoSizeImage={enableImageAutoSize}

@@ -19,18 +19,18 @@ package prompt
 import (
 	"context"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/playground"
-	"github.com/coze-dev/coze-studio/backend/api/model/resource/common"
-	"github.com/coze-dev/coze-studio/backend/application/base/ctxutil"
-	"github.com/coze-dev/coze-studio/backend/application/search"
-	"github.com/coze-dev/coze-studio/backend/domain/prompt/entity"
-	prompt "github.com/coze-dev/coze-studio/backend/domain/prompt/service"
-	searchEntity "github.com/coze-dev/coze-studio/backend/domain/search/entity"
-	"github.com/coze-dev/coze-studio/backend/pkg/errorx"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/slices"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
-	"github.com/coze-dev/coze-studio/backend/types/errno"
+	"github.com/newcoze/newcoze/backend/api/model/playground"
+	"github.com/newcoze/newcoze/backend/api/model/resource/common"
+	"github.com/newcoze/newcoze/backend/application/base/ctxutil"
+	"github.com/newcoze/newcoze/backend/application/search"
+	"github.com/newcoze/newcoze/backend/domain/prompt/entity"
+	prompt "github.com/newcoze/newcoze/backend/domain/prompt/service"
+	searchEntity "github.com/newcoze/newcoze/backend/domain/search/entity"
+	"github.com/newcoze/newcoze/backend/pkg/errorx"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/pkg/lang/slices"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/types/errno"
 )
 
 type PromptApplicationService struct {

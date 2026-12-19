@@ -15,13 +15,13 @@
  */
 
 import classNames from 'classnames';
-import { type TableMemoryItem } from '@coze-studio/bot-detail-store';
+import { type TableMemoryItem } from '@newcoze/bot-detail-store';
 import {
   SYSTEM_FIELDS,
   SYSTEM_FIELD_ROW_INDEX,
-} from '@coze-data/database-v2-base/constants';
-import { DatabaseFieldTitle } from '@coze-data/database-v2-base/components/database-field-title';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-data/database-v2-base/constants';
+import { DatabaseFieldTitle } from '@newcoze-data/database-v2-base/components/database-field-title';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozEdit, IconCozTrashCan } from '@coze-arch/coze-design/icons';
 import {
   type ColumnProps,
@@ -30,7 +30,7 @@ import {
   Space,
   Typography,
 } from '@coze-arch/coze-design';
-import { FieldItemType } from '@coze-arch/bot-api/memory';
+import { FieldItemType } from '@newcoze-arch/bot-api/memory';
 
 import { type TableRow, type TableField, type TableFieldData } from './type';
 

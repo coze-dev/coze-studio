@@ -14,19 +14,19 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/no-deep-relative-import */
+/* eslint-disable @newcoze-arch/no-deep-relative-import */
 import React, { useMemo, useState, useCallback } from 'react';
 
 import { nanoid } from 'nanoid';
 import { pick, isNil, isObject, isEmpty } from 'lodash-es';
 import cls from 'classnames';
-import { type NodeResult } from '@coze-workflow/base/api';
-import { WorkflowNode } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
-import { safeJSONParse } from '@coze-arch/bot-utils';
-import { Icon } from '@coze-arch/bot-semi';
+import { type NodeResult } from '@newcoze-workflow/base/api';
+import { WorkflowNode } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
+import { safeJSONParse } from '@newcoze-arch/bot-utils';
+import { Icon } from '@newcoze-arch/bot-semi';
 import { type FlowNodeEntity } from '@flowgram-adapter/free-layout-editor';
-import { JsonViewer } from '@coze-common/json-viewer';
+import { JsonViewer } from '@newcoze-common/json-viewer';
 
 import {
   generateLog,

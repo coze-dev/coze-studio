@@ -1,4 +1,4 @@
-module github.com/coze-dev/coze-studio/scripts/volcengine
+module github.com/newcoze/newcoze/scripts/volcengine
 
 go 1.24.1
 

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { GlobalEventBus } from '@coze-arch/web-context';
+import { GlobalEventBus } from '@newcoze-arch/web-context';
 
 // API request related events
 export enum APIErrorEvent {
@@ -26,8 +26,8 @@ export enum APIErrorEvent {
   SHARK_BLOCK = 'sharkBlocked',
   // State restrictions
   COUNTRY_RESTRICTED = 'countryRestricted',
-  // Insufficient COZE TOKEN
-  COZE_TOKEN_INSUFFICIENT = 'cozeTokenInsufficient',
+  // Insufficient NEWCOZE TOKEN
+  NEWCOZE_TOKEN_INSUFFICIENT = 'newcozeTokenInsufficient',
 }
 
 const getEventBus = () => GlobalEventBus.create<APIErrorEvent>('bot-http');

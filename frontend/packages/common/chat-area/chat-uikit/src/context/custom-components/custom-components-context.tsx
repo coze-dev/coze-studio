@@ -16,7 +16,7 @@
 
 import { createContext, type ComponentType, type ReactNode } from 'react';
 
-import { type SendButtonProps } from '@coze-common/chat-uikit-shared';
+import { type SendButtonProps } from '@newcoze-common/chat-uikit-shared';
 
 /* eslint-disable @typescript-eslint/naming-convention */
 export interface UIKitCustomComponentsMap {

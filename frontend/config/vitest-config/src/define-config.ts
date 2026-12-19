@@ -64,14 +64,6 @@ export const defineConfig = (
   if (otherConfig?.fixSemi) {
     const alias = [
       {
-        find: /^@douyinfe\/semi-ui$/,
-        replacement: '@douyinfe/semi-ui/lib/es',
-      },
-      {
-        find: /^@douyinfe\/semi-foundation$/,
-        replacement: '@douyinfe/semi-foundation/lib/es',
-      },
-      {
         find: 'lottie-web',
         replacement: resolve(__dirname, './tsc-only.ts'),
       },

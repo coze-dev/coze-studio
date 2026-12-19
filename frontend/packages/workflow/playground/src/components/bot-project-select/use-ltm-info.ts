@@ -15,7 +15,7 @@
  */
 
 import get from 'lodash-es/get';
-import { TimeCapsuleMode } from '@coze-arch/idl/playground_api';
+import { TimeCapsuleMode } from '@newcoze-arch/idl/playground_api';
 
 import { useBotInfo } from './use-bot-info';
 

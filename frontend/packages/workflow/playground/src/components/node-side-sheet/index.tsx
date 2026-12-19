@@ -26,8 +26,8 @@ import {
 } from 'react';
 
 import classnames from 'classnames';
-import { type NodeMeta } from '@coze-workflow/base/types';
-import { concatNodeTestId } from '@coze-workflow/base';
+import { type NodeMeta } from '@newcoze-workflow/base/types';
+import { concatNodeTestId } from '@newcoze-workflow/base';
 import {
   FlowNodeFormData,
   NodeRender,

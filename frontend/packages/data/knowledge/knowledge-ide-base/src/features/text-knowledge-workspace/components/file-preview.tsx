@@ -19,7 +19,7 @@ import {
   usePreviewPdf,
   PreviewMd,
   PreviewTxt,
-} from '@coze-data/knowledge-common-components';
+} from '@newcoze-data/knowledge-common-components';
 import {
   IconCozArrowLeft,
   IconCozArrowRight,

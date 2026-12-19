@@ -18,8 +18,8 @@ import type {
   WorkflowEdgeJSON,
   WorkflowNodeJSON,
 } from '@flowgram-adapter/free-layout-editor';
-import type { NodeData } from '@coze-workflow/nodes';
-import type { ValueOf, WorkflowMode } from '@coze-workflow/base';
+import type { NodeData } from '@newcoze-workflow/nodes';
+import type { ValueOf, WorkflowMode } from '@newcoze-workflow/base';
 
 import type { WORKFLOW_CLIPBOARD_TYPE, WORKFLOW_EXPORT_TYPE } from './constant';
 

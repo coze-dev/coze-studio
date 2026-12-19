@@ -17,13 +17,13 @@
 import { type ClientStore } from '@/store/global';
 import { type WebChatClient } from '@/client';
 
-export interface CozeWidgetProps {
+export interface NewcozeWidgetProps {
   position?: 'static' | 'fixed';
   client: WebChatClient;
   globalStore: ClientStore;
 }
 
-export type WidgetAdapterProps = Pick<CozeWidgetProps, 'position' | 'client'>;
+export type WidgetAdapterProps = Pick<NewcozeWidgetProps, 'position' | 'client'>;
 export type AstBtnProps = WidgetAdapterProps;
-export type ChatIframProps = Pick<CozeWidgetProps, 'client'>;
-export type ChatContentProps = Pick<CozeWidgetProps, 'client'>;
+export type ChatIframProps = Pick<NewcozeWidgetProps, 'client'>;
+export type ChatContentProps = Pick<NewcozeWidgetProps, 'client'>;

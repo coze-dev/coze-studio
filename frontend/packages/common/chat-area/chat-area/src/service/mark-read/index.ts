@@ -19,9 +19,9 @@ import {
   compareInt64,
   getReportError,
   safeAsyncThrow,
-} from '@coze-common/chat-area-utils';
-import { type Reporter } from '@coze-arch/logger';
-import { DeveloperApi } from '@coze-arch/bot-api';
+} from '@newcoze-common/chat-area-utils';
+import { type Reporter } from '@newcoze-arch/logger';
+import { DeveloperApi } from '@newcoze-arch/bot-api';
 
 import { type UpdateMessageIndex } from '../../store/message-index';
 import { ReportErrorEventNames } from '../../report-events/report-event-names';

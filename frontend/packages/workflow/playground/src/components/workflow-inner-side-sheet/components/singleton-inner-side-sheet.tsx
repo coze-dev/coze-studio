@@ -17,7 +17,7 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import { useEffect, type PropsWithChildren } from 'react';
 
-import { SideSheet } from '@coze-arch/bot-semi';
+import { SideSheet } from '@newcoze-arch/bot-semi';
 
 import {
   useInnerSideSheetStoreShallow,

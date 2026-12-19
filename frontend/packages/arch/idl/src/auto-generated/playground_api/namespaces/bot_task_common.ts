@@ -78,7 +78,7 @@ export enum TaskStatus {
 }
 
 export enum TaskType {
-  /** 预设任务, 包括定时和 webhook, 在 coze 上配置的 */
+  /** 预设任务, 包括定时和 webhook, 在 newcoze 上配置的 */
   Preset = 1,
   /** 用户任务, 用户跟模型对话得到的 */
   UserTask = 2,

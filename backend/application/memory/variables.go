@@ -22,21 +22,21 @@ import (
 	"fmt"
 	"strconv"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/base"
-	"github.com/coze-dev/coze-studio/backend/api/model/data/variable/kvmemory"
-	"github.com/coze-dev/coze-studio/backend/api/model/data/variable/project_memory"
-	"github.com/coze-dev/coze-studio/backend/application/base/ctxutil"
-	crosspermission "github.com/coze-dev/coze-studio/backend/crossdomain/permission"
-	model "github.com/coze-dev/coze-studio/backend/crossdomain/variables/model"
-	"github.com/coze-dev/coze-studio/backend/domain/memory/variables/entity"
-	variables "github.com/coze-dev/coze-studio/backend/domain/memory/variables/service"
-	"github.com/coze-dev/coze-studio/backend/domain/permission"
-	"github.com/coze-dev/coze-studio/backend/pkg/errorx"
-	"github.com/coze-dev/coze-studio/backend/pkg/i18n"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ternary"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
-	"github.com/coze-dev/coze-studio/backend/types/consts"
-	"github.com/coze-dev/coze-studio/backend/types/errno"
+	"github.com/newcoze/newcoze/backend/api/model/base"
+	"github.com/newcoze/newcoze/backend/api/model/data/variable/kvmemory"
+	"github.com/newcoze/newcoze/backend/api/model/data/variable/project_memory"
+	"github.com/newcoze/newcoze/backend/application/base/ctxutil"
+	crosspermission "github.com/newcoze/newcoze/backend/crossdomain/permission"
+	model "github.com/newcoze/newcoze/backend/crossdomain/variables/model"
+	"github.com/newcoze/newcoze/backend/domain/memory/variables/entity"
+	variables "github.com/newcoze/newcoze/backend/domain/memory/variables/service"
+	"github.com/newcoze/newcoze/backend/domain/permission"
+	"github.com/newcoze/newcoze/backend/pkg/errorx"
+	"github.com/newcoze/newcoze/backend/pkg/i18n"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ternary"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/types/consts"
+	"github.com/newcoze/newcoze/backend/types/errno"
 )
 
 type VariableApplicationService struct {
@@ -314,7 +314,7 @@ func (v *VariableApplicationService) DeleteVariableInstance(ctx context.Context,
 
 	bizType := ternary.IFElse(req.BotID == 0, project_memory.VariableConnector_Project, project_memory.VariableConnector_Bot)
 	bizID := ternary.IFElse(req.BotID == 0, req.ProjectID, fmt.Sprintf("%d", req.BotID))
-	connectId := ternary.IFElse(req.ConnectorID == nil, consts.CozeConnectorID, req.GetConnectorID())
+	connectId := ternary.IFElse(req.ConnectorID == nil, consts.NewcozeConnectorID, req.GetConnectorID())
 
 	e := entity.NewUserVariableMeta(&model.UserVariableMeta{
 		BizType:      bizType,
@@ -347,7 +347,7 @@ func (v *VariableApplicationService) GetPlayGroundMemory(ctx context.Context, re
 	bizType := ternary.IFElse(isProjectKV, project_memory.VariableConnector_Project, project_memory.VariableConnector_Bot)
 	bizID := ternary.IFElse(isProjectKV, req.GetProjectID(), fmt.Sprintf("%d", req.BotID))
 	version := ternary.IFElse(isProjectKV, versionStr, "")
-	connectId := ternary.IFElse(req.ConnectorID == nil, consts.CozeConnectorID, req.GetConnectorID())
+	connectId := ternary.IFElse(req.ConnectorID == nil, consts.NewcozeConnectorID, req.GetConnectorID())
 	connectorUID := ternary.IFElse(req.UserID == 0, *uid, req.UserID)
 
 	resourceID, err := strconv.ParseInt(bizID, 10, 64)
@@ -418,7 +418,7 @@ func (v *VariableApplicationService) SetVariableInstance(ctx context.Context, re
 	bizType := ternary.IFElse(isProjectKV, project_memory.VariableConnector_Project, project_memory.VariableConnector_Bot)
 	bizID := ternary.IFElse(isProjectKV, req.GetProjectID(), fmt.Sprintf("%d", req.BotID))
 	version := ternary.IFElse(isProjectKV, versionStr, "")
-	connectId := ternary.IFElse(req.ConnectorID == nil, consts.CozeConnectorID, req.GetConnectorID())
+	connectId := ternary.IFElse(req.ConnectorID == nil, consts.NewcozeConnectorID, req.GetConnectorID())
 	connectorUID := ternary.IFElse(req.GetUserID() == 0, *uid, req.GetUserID())
 
 	resourceID, err := strconv.ParseInt(bizID, 10, 64)

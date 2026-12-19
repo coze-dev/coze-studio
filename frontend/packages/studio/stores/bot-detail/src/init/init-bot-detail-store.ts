@@ -17,10 +17,10 @@
 import {
   REPORT_EVENTS as ReportEventNames,
   createReportEvent,
-} from '@coze-arch/report-events';
-import { type BotMonetizationConfigData } from '@coze-arch/idl/benefit';
-import { type GetDraftBotInfoAgwData } from '@coze-arch/bot-api/playground_api';
-import { type HistoryInfo } from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/report-events';
+import { type BotMonetizationConfigData } from '@newcoze-arch/idl/benefit';
+import { type GetDraftBotInfoAgwData } from '@newcoze-arch/bot-api/playground_api';
+import { type HistoryInfo } from '@newcoze-arch/bot-api/developer_api';
 
 import { useQueryCollectStore } from '../store/query-collect';
 import { usePersonaStore } from '../store/persona';

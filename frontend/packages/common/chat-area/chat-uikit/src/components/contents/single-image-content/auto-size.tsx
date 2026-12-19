@@ -18,13 +18,13 @@ import { useEffect, useState, type FC } from 'react';
 
 import { isEmpty } from 'lodash-es';
 import classNames from 'classnames';
-import { type ContentType, type Message } from '@coze-common/chat-core';
+import { type ContentType, type Message } from '@newcoze-common/chat-core';
 import {
   safeAsyncThrow,
   typeSafeJsonParseEnhanced,
-} from '@coze-common/chat-area-utils';
+} from '@newcoze-common/chat-area-utils';
 import { Skeleton } from '@coze-arch/coze-design';
-import { type IImageContent } from '@coze-common/chat-uikit-shared';
+import { type IImageContent } from '@newcoze-common/chat-uikit-shared';
 
 import { type IImageMessageContentProps } from '../image-content';
 import { isImage } from '../../../utils/is-image';

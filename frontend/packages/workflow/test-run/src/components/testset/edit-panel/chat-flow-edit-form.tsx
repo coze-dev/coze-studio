@@ -23,7 +23,7 @@ import React, {
 } from 'react';
 
 import { isNil, cloneDeep } from 'lodash-es';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozCross, IconCozArrowLeft } from '@coze-arch/coze-design/icons';
 import {
   Form,
@@ -38,8 +38,8 @@ import { IconButton, Typography } from '@coze-arch/coze-design';
 import {
   type CaseDataDetail,
   type CaseDataBase,
-} from '@coze-arch/bot-api/debugger_api';
-import { debuggerApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/debugger_api';
+import { debuggerApi } from '@newcoze-arch/bot-api';
 
 import { useTestsetManageStore } from '../use-testset-manage-store';
 // import { AutoGenButton } from '../auto-gen-button';

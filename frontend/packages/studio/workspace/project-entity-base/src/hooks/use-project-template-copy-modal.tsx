@@ -21,17 +21,17 @@ import {
   appendCopySuffix,
   ProjectTemplateCopyModal,
   type ProjectTemplateCopyValue,
-} from '@coze-studio/components';
-import { ProductEntityType } from '@coze-arch/idl/product_api';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze/components';
+import { ProductEntityType } from '@newcoze-arch/idl/product_api';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   EVENT_NAMES,
   type ParamsTypeDefine,
   sendTeaEvent,
-} from '@coze-arch/bot-tea';
-import { type ProductInfo } from '@coze-arch/bot-api/product_api';
-import { ProductApi } from '@coze-arch/bot-api';
-import { botInputLengthService } from '@coze-agent-ide/bot-input-length-limit';
+} from '@newcoze-arch/bot-tea';
+import { type ProductInfo } from '@newcoze-arch/bot-api/product_api';
+import { ProductApi } from '@newcoze-arch/bot-api';
+import { botInputLengthService } from '@newcoze-agent-ide/bot-input-length-limit';
 import { type FormApi } from '@coze-arch/coze-design';
 
 import { commonProjectFormValid } from '../utils/common-project-form-valid';

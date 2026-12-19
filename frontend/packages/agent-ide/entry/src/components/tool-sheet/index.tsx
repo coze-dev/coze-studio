@@ -17,10 +17,10 @@
 import { type ReactNode } from 'react';
 
 import classNames from 'classnames';
-import { SheetView } from '@coze-agent-ide/space-bot/component';
-import { I18n } from '@coze-arch/i18n';
-import { IconBotMultiLeftBtnIcon } from '@coze-arch/bot-icons';
-import { type BotMode } from '@coze-arch/bot-api/developer_api';
+import { SheetView } from '@newcoze-agent-ide/space-bot/component';
+import { I18n } from '@newcoze-arch/i18n';
+import { IconBotMultiLeftBtnIcon } from '@newcoze-arch/bot-icons';
+import { type BotMode } from '@newcoze-arch/bot-api/developer_api';
 
 import s from '../../pages/index.module.less';
 

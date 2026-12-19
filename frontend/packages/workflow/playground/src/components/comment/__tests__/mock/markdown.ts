@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { getCozeCom, getCozeCn } from './util';
+import { getNewcozeCom, getNewcozeCn } from './util';
 
 export const commentEditorMockMarkdown = `# __**Workflow Comment**__
 
@@ -44,9 +44,9 @@ export const commentEditorMockMarkdown = `# __**Workflow Comment**__
 
 **[Hyper Link]**
 
-Coze 👉🏻 [coze.com](${getCozeCom()})
+Newcoze 👉🏻 [newcoze.com](${getNewcozeCom()})
 
-Coze for CN 👉🏻 [coze.cn](${getCozeCn()})
+Newcoze for CN 👉🏻 [newcoze.com](${getNewcozeCn()})
 
 **[Heading]**
 

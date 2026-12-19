@@ -18,7 +18,7 @@ import {
   type OutputValueVO,
   type InputValueVO,
   type NodeDataDTO,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import { type CodeEditorValue } from '@/form-extensions/setters/code/types';
 

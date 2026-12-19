@@ -17,10 +17,10 @@
 import { useEffect } from 'react';
 
 import {
-  cozeMitt,
+  newcozeMitt,
   type RefreshFavListParams,
   type CreateProjectByCopyTemplateFromSidebarParam,
-} from '@coze-common/coze-mitt';
+} from '@newcoze-common/newcoze-mitt';
 
 export const useGlobalEventListeners = ({
   reload,
@@ -46,14 +46,14 @@ export const useGlobalEventListeners = ({
       }
       reload();
     };
-    cozeMitt.on('refreshFavList', handlerRefreshFavList);
-    cozeMitt.on(
+    newcozeMitt.on('refreshFavList', handlerRefreshFavList);
+    newcozeMitt.on(
       'createProjectByCopyTemplateFromSidebar',
       handleReloadConditionally,
     );
     return () => {
-      cozeMitt.off('refreshFavList', handlerRefreshFavList);
-      cozeMitt.off(
+      newcozeMitt.off('refreshFavList', handlerRefreshFavList);
+      newcozeMitt.off(
         'createProjectByCopyTemplateFromSidebar',
         handleReloadConditionally,
       );

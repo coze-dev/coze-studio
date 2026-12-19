@@ -16,10 +16,10 @@
 
 import { useMemo } from 'react';
 
-import { ProjectResourceGroupType } from '@coze-arch/bot-api/plugin_develop';
+import { ProjectResourceGroupType } from '@newcoze-arch/bot-api/plugin_develop';
 
 import { usePrimarySidebarStore } from '@/stores';
-import { type BizResourceType } from '@/resource-folder-coze';
+import { type BizResourceType } from '@/resource-folder-newcoze';
 
 export const useResourceList = (): {
   workflowResource: BizResourceType[];

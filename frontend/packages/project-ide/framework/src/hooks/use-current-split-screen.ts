@@ -24,7 +24,7 @@ import {
   type ReactWidget,
   type TabBar,
   type Widget,
-} from '@coze-project-ide/client';
+} from '@newcoze-project-ide/client';
 
 import { compareURI } from '@/utils';
 

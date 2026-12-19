@@ -16,28 +16,28 @@
 
 /* eslint-disable @typescript-eslint/no-explicit-any -- history code */
 /**
- * Adapt coze graph 2.0 test form
+ * Adapt newcoze graph 2.0 test form
  */
 
 import { useRef } from 'react';
 
 import cls from 'classnames';
 import { useService } from '@flowgram-adapter/free-layout-editor';
-import { TestFormFieldName } from '@coze-workflow/test-run-next';
+import { TestFormFieldName } from '@newcoze-workflow/test-run-next';
 import {
   FormItemSchemaType,
   FormPanelLayout,
   TestsetEditPanel,
   TestsetManageProvider,
-} from '@coze-workflow/test-run';
-import { NodeExeStatus } from '@coze-workflow/base/api';
-import { userStoreService } from '@coze-studio/user-store';
+} from '@newcoze-workflow/test-run';
+import { NodeExeStatus } from '@newcoze-workflow/base/api';
+import { userStoreService } from '@newcoze/user-store';
 import {
   PremiumPaywallBanner,
   PremiumPaywallBannerScene,
-} from '@coze-studio/premium-components-adapter';
-import { IntelligenceType } from '@coze-arch/idl/intelligence_api';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze/premium-components-adapter';
+import { IntelligenceType } from '@newcoze-arch/idl/intelligence_api';
+import { I18n } from '@newcoze-arch/i18n';
 import { Toast } from '@coze-arch/coze-design';
 
 import { type WorkflowNodeEntity } from '@/test-run-kit';

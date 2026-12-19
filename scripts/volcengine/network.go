@@ -34,7 +34,7 @@ func CreatePrivateNetwork(vName, ts, zoneID string) (string, error) {
 	svc := vpc.New(sess)
 
 	reqTags := &vpc.TagForCreateVpcInput{
-		Key:   volcengine.String("opencoze"),
+		Key:   volcengine.String("newcoze"),
 		Value: volcengine.String("1"),
 	}
 
@@ -97,7 +97,7 @@ func CreateSubnet(vName, ts, vpcID, zoneID string) (string, error) {
 	}
 
 	reqSubTags := &vpc.TagForCreateSubnetInput{
-		Key:   volcengine.String("opencoze"),
+		Key:   volcengine.String("newcoze"),
 		Value: volcengine.String("1"),
 	}
 
@@ -132,7 +132,7 @@ func CreateNetworkACL(vName, ts, vpcID string) (string, error) {
 	svc := vpc.New(sess)
 
 	reqTags := &vpc.TagForCreateNetworkAclInput{
-		Key:   volcengine.String("opencoze"),
+		Key:   volcengine.String("newcoze"),
 		Value: volcengine.String("1"),
 	}
 
@@ -221,12 +221,12 @@ func CreateSafeGroup(ts, vpcID string) (string, error) {
 
 	svc := vpc.New(sess)
 	reqTags := &vpc.TagForCreateSecurityGroupInput{
-		Key:   volcengine.String("opencoze"),
+		Key:   volcengine.String("newcoze"),
 		Value: volcengine.String("1"),
 	}
 	createSecurityGroupInput := &vpc.CreateSecurityGroupInput{
 		ProjectName:       volcengine.String(projectName),
-		SecurityGroupName: volcengine.String("opencoze-sg-" + ts),
+		SecurityGroupName: volcengine.String("newcoze-sg-" + ts),
 		Tags:              []*vpc.TagForCreateSecurityGroupInput{reqTags},
 		VpcId:             volcengine.String(vpcID),
 	}

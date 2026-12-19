@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type UserAuthInfo } from '@coze-arch/idl/developer_api';
-import { I18n } from '@coze-arch/i18n';
+import { type UserAuthInfo } from '@newcoze-arch/idl/developer_api';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { type UserInfo, type LoginStatus } from '../types';
 import { useUserStore } from '../store/user';

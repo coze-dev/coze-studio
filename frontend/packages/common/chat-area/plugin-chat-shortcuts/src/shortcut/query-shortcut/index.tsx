@@ -16,10 +16,10 @@
 
 import { type FC, useRef } from 'react';
 
-import { type ShortCutCommand } from '@coze-agent-ide/tool-config';
-import { useIsSendMessageLock } from '@coze-common/chat-area';
+import { type ShortCutCommand } from '@newcoze-agent-ide/tool-config';
+import { useIsSendMessageLock } from '@newcoze-common/chat-area';
 import { Button } from '@coze-arch/coze-design';
-import { SendType } from '@coze-arch/bot-api/playground_api';
+import { SendType } from '@newcoze-arch/bot-api/playground_api';
 
 import {
   typeSafeShortcutCommandTextVariants,

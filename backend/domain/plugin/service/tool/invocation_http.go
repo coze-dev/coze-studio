@@ -31,17 +31,17 @@ import (
 	"github.com/go-resty/resty/v2"
 	"github.com/tidwall/sjson"
 
-	pluginConsts "github.com/coze-dev/coze-studio/backend/crossdomain/plugin/consts"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/plugin/model"
-	"github.com/coze-dev/coze-studio/backend/domain/plugin/internal/encoder"
-	"github.com/coze-dev/coze-studio/backend/pkg/errorx"
-	"github.com/coze-dev/coze-studio/backend/pkg/i18n"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/conv"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
-	"github.com/coze-dev/coze-studio/backend/pkg/saasapi"
-	"github.com/coze-dev/coze-studio/backend/types/consts"
+	pluginConsts "github.com/newcoze/newcoze/backend/crossdomain/plugin/consts"
+	"github.com/newcoze/newcoze/backend/crossdomain/plugin/model"
+	"github.com/newcoze/newcoze/backend/domain/plugin/internal/encoder"
+	"github.com/newcoze/newcoze/backend/pkg/errorx"
+	"github.com/newcoze/newcoze/backend/pkg/i18n"
+	"github.com/newcoze/newcoze/backend/pkg/lang/conv"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/pkg/saasapi"
+	"github.com/newcoze/newcoze/backend/types/consts"
 
-	"github.com/coze-dev/coze-studio/backend/types/errno"
+	"github.com/newcoze/newcoze/backend/types/errno"
 )
 
 type httpCallImpl struct {
@@ -280,11 +280,11 @@ func (h *httpCallImpl) buildRequestBody(ctx context.Context, op *model.Openapi3O
 	return body, contentType, nil
 }
 
-func (h *httpCallImpl) injectCozeSaasAPIToken(ctx context.Context, httpReq *http.Request) (errMsg string, err error) {
+func (h *httpCallImpl) injectNewcozeSaasAPIToken(ctx context.Context, httpReq *http.Request) (errMsg string, err error) {
 
-	saasapiClient := saasapi.NewCozeAPIClient()
+	saasapiClient := saasapi.NewNewcozeAPIClient()
 	if saasapiClient.APIKey == "" {
-		return "", fmt.Errorf("coze saas api token is empty")
+		return "", fmt.Errorf("newcoze saas api token is empty")
 	}
 	httpReq.Header.Set("Authorization", "Bearer "+saasapiClient.APIKey)
 	return "", nil
@@ -353,8 +353,8 @@ func (h *httpCallImpl) injectOAuthAccessToken(ctx context.Context, httpReq *http
 }
 
 var authCodeInvalidTokenErrMsg = map[i18n.Locale]string{
-	i18n.LocaleZH: "%s 插件需要授权使用。授权后即代表你同意与扣子中你所选择的 AI 模型分享数据。请[点击这里](%s)进行授权。",
-	i18n.LocaleEN: "The '%s' plugin requires authorization. By authorizing, you agree to share data with the AI model you selected in Coze. Please [click here](%s) to authorize.",
+	i18n.LocaleZH: "%s 插件需要授权使用。授权后即代表你同意与纽扣中你所选择的 AI 模型分享数据。请[点击这里](%s)进行授权。",
+	i18n.LocaleEN: "The '%s' plugin requires authorization. By authorizing, you agree to share data with the AI model you selected in Newcoze. Please [click here](%s) to authorize.",
 }
 
 func (h *httpCallImpl) buildHTTPRequestHeader(ctx context.Context, args *InvocationArgs) (http.Header, error) {

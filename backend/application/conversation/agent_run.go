@@ -25,24 +25,24 @@ import (
 
 	"github.com/cloudwego/eino/schema"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/app/bot_common"
-	"github.com/coze-dev/coze-studio/backend/api/model/conversation/message"
-	"github.com/coze-dev/coze-studio/backend/api/model/conversation/run"
-	"github.com/coze-dev/coze-studio/backend/application/base/ctxutil"
-	agentrun "github.com/coze-dev/coze-studio/backend/crossdomain/agentrun/model"
-	crossDomainMessage "github.com/coze-dev/coze-studio/backend/crossdomain/message/model"
-	saEntity "github.com/coze-dev/coze-studio/backend/domain/agent/singleagent/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/conversation/agentrun/entity"
-	convEntity "github.com/coze-dev/coze-studio/backend/domain/conversation/conversation/entity"
-	msgEntity "github.com/coze-dev/coze-studio/backend/domain/conversation/message/entity"
-	cmdEntity "github.com/coze-dev/coze-studio/backend/domain/shortcutcmd/entity"
-	sseImpl "github.com/coze-dev/coze-studio/backend/infra/sse/impl/sse"
-	"github.com/coze-dev/coze-studio/backend/pkg/errorx"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/conv"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
-	"github.com/coze-dev/coze-studio/backend/types/consts"
-	"github.com/coze-dev/coze-studio/backend/types/errno"
+	"github.com/newcoze/newcoze/backend/api/model/app/bot_common"
+	"github.com/newcoze/newcoze/backend/api/model/conversation/message"
+	"github.com/newcoze/newcoze/backend/api/model/conversation/run"
+	"github.com/newcoze/newcoze/backend/application/base/ctxutil"
+	agentrun "github.com/newcoze/newcoze/backend/crossdomain/agentrun/model"
+	crossDomainMessage "github.com/newcoze/newcoze/backend/crossdomain/message/model"
+	saEntity "github.com/newcoze/newcoze/backend/domain/agent/singleagent/entity"
+	"github.com/newcoze/newcoze/backend/domain/conversation/agentrun/entity"
+	convEntity "github.com/newcoze/newcoze/backend/domain/conversation/conversation/entity"
+	msgEntity "github.com/newcoze/newcoze/backend/domain/conversation/message/entity"
+	cmdEntity "github.com/newcoze/newcoze/backend/domain/shortcutcmd/entity"
+	sseImpl "github.com/newcoze/newcoze/backend/infra/sse/impl/sse"
+	"github.com/newcoze/newcoze/backend/pkg/errorx"
+	"github.com/newcoze/newcoze/backend/pkg/lang/conv"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/types/consts"
+	"github.com/newcoze/newcoze/backend/types/errno"
 )
 
 func (c *ConversationApplicationService) Run(ctx context.Context, sseSender *sseImpl.SSenderImpl, ar *run.AgentRunRequest) error {
@@ -253,7 +253,7 @@ func (c *ConversationApplicationService) checkConversation(ctx context.Context, 
 			UserID:      userID,
 			AgentID:     ar.BotID,
 			Scene:       ptr.From(ar.Scene),
-			ConnectorID: consts.CozeConnectorID,
+			ConnectorID: consts.NewcozeConnectorID,
 		})
 		logs.CtxInfof(ctx, "conversatioin data:%v", conv.DebugJsonToStr(realCurrCon))
 		if err != nil {
@@ -271,7 +271,7 @@ func (c *ConversationApplicationService) checkConversation(ctx context.Context, 
 			AgentID:     ar.BotID,
 			CreatorID:   userID,
 			Scene:       ptr.From(ar.Scene),
-			ConnectorID: consts.CozeConnectorID,
+			ConnectorID: consts.NewcozeConnectorID,
 		})
 		if err != nil {
 			return nil, err
@@ -322,11 +322,11 @@ func (c *ConversationApplicationService) buildAgentRunRequest(ctx context.Contex
 		DisplayContent:   c.buildDisplayContent(ctx, ar),
 		SpaceID:          spaceID,
 		UserID:           conv.Int64ToStr(userID),
-		CozeUID:          conversationData.CreatorID,
+		NewcozeUID:          conversationData.CreatorID,
 		SectionID:        conversationData.SectionID,
 		PreRetrieveTools: shortcutCMDData,
 		IsDraft:          ptr.From(ar.DraftMode),
-		ConnectorID:      consts.CozeConnectorID,
+		ConnectorID:      consts.NewcozeConnectorID,
 		ContentType:      contentType,
 		Ext:              ar.Extra,
 	}

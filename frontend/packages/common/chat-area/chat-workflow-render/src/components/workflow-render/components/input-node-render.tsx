@@ -18,8 +18,8 @@ import { useState } from 'react';
 
 import { noop } from 'lodash-es';
 import { produce } from 'immer';
-import { typeSafeJsonParse } from '@coze-common/chat-area-utils';
-import { I18n } from '@coze-arch/i18n';
+import { typeSafeJsonParse } from '@newcoze-common/chat-area-utils';
+import { I18n } from '@newcoze-arch/i18n';
 import { Button, Input, Space, Typography } from '@coze-arch/coze-design';
 
 import {

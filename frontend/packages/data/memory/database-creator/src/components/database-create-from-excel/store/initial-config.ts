@@ -16,7 +16,7 @@
 
 import { create } from 'zustand';
 import { noop } from 'lodash-es';
-import { type DatabaseInfo } from '@coze-studio/bot-detail-store';
+import { type DatabaseInfo } from '@newcoze/bot-detail-store';
 
 export interface initialConfigStore {
   onCancel: () => void;

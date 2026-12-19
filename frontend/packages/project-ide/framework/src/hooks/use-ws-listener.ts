@@ -16,7 +16,7 @@
 
 import { useCallback, useEffect } from 'react';
 
-import { useIDEService } from '@coze-project-ide/client';
+import { useIDEService } from '@newcoze-project-ide/client';
 
 import { type WsMessageProps } from '@/types';
 import { WsService } from '@/services';

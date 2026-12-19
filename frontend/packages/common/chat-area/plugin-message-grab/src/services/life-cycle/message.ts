@@ -14,13 +14,13 @@
  * limitations under the License.
  */
 
-import { getOriginContentText } from '@coze-common/text-grab';
+import { getOriginContentText } from '@newcoze-common/text-grab';
 import {
   ContentType,
   type OnBeforeAppendSenderMessageIntoStore,
   WriteableMessageLifeCycleService,
   type OnAfterAppendSenderMessageIntoStore,
-} from '@coze-common/chat-area';
+} from '@newcoze-common/chat-area';
 
 import {
   EventNames,

@@ -19,8 +19,8 @@ import {
   ValueExpression,
   ValueExpressionType,
   type InputValueVO,
-} from '@coze-workflow/base/types';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/base/types';
+import { I18n } from '@newcoze-arch/i18n';
 import { type ValidatorProps } from '@flowgram-adapter/free-layout-editor';
 import { type FlowNodeEntity } from '@flowgram-adapter/free-layout-editor';
 import { type PlaygroundContext } from '@flowgram-adapter/free-layout-editor';

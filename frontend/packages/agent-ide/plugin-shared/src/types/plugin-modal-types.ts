@@ -14,16 +14,16 @@
  * limitations under the License.
  */
 
-import { OpenModeType } from '@coze-arch/bot-hooks';
+import { OpenModeType } from '@newcoze-arch/bot-hooks';
 import {
   type PluginType,
   type Int64,
   type product_common,
   type SortType,
-} from '@coze-arch/bot-api/product_api';
-import { type PluginInfoForPlayground } from '@coze-arch/bot-api/plugin_develop';
-import { type PluginFrom } from '@coze-arch/bot-api/playground_api';
-import { type OrderBy, type PluginApi } from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-api/product_api';
+import { type PluginInfoForPlayground } from '@newcoze-arch/bot-api/plugin_develop';
+import { type PluginFrom } from '@newcoze-arch/bot-api/playground_api';
+import { type OrderBy, type PluginApi } from '@newcoze-arch/bot-api/developer_api';
 
 import { type MineActiveEnum } from '../constants/plugin-modal-constants';
 

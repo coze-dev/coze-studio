@@ -14,13 +14,13 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/no-deep-relative-import */
+/* eslint-disable @newcoze-arch/no-deep-relative-import */
 import React, { type FC } from 'react';
 
 import { FlowNodeFormData } from '@flowgram-adapter/free-layout-editor';
 import { useEntity } from '@flowgram-adapter/free-layout-editor';
-import { type EditorProps, Editor } from '@coze-workflow/code-editor-adapter';
-import { useNodeTestId } from '@coze-workflow/base';
+import { type EditorProps, Editor } from '@newcoze-workflow/code-editor-adapter';
+import { useNodeTestId } from '@newcoze-workflow/base';
 import { IconCozPlayCircle } from '@coze-arch/coze-design/icons';
 
 import { useTestFormState } from '@/hooks';

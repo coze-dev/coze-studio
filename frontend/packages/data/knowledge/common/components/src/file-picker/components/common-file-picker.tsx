@@ -17,8 +17,8 @@
 import React, { useEffect, useImperativeHandle, useRef, useState } from 'react';
 
 import { Tree } from '@coze-arch/coze-design';
-import type { TreeProps, RenderFullLabelProps } from '@coze-arch/bot-semi/Tree';
-import { CommonE2e } from '@coze-data/e2e';
+import type { TreeProps, RenderFullLabelProps } from '@newcoze-arch/bot-semi/Tree';
+import { CommonE2e } from '@newcoze-data/e2e';
 
 import { distinctFileNodes, levelMapTreeNodesToMap } from '../utils';
 import {

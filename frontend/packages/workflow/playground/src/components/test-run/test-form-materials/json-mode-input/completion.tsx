@@ -19,11 +19,11 @@ import { useEffect, useRef } from 'react';
 
 import { nanoid } from 'nanoid';
 import { toString } from 'lodash-es';
-import { useSelectVoiceModal } from '@coze-workflow/resources-adapter';
-import { workflowApi } from '@coze-workflow/base';
+import { useSelectVoiceModal } from '@newcoze-workflow/resources-adapter';
+import { workflowApi } from '@newcoze-workflow/base';
 import { type EditorAPI } from '@coze-editor/editor/preset-code';
-import { I18n } from '@coze-arch/i18n';
-import { upLoadFile } from '@coze-arch/bot-utils';
+import { I18n } from '@newcoze-arch/i18n';
+import { upLoadFile } from '@newcoze-arch/bot-utils';
 import { IconCozUpload, IconCozPlus } from '@coze-arch/coze-design/icons';
 import { Toast, Upload } from '@coze-arch/coze-design';
 import { EditorSelection } from '@codemirror/state';

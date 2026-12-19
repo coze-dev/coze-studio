@@ -14,30 +14,30 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 /* eslint-disable max-lines-per-function -- refactor later */
 
 import { useMemo, useRef, useState } from 'react';
 
 import { isFunction } from 'lodash-es';
 import { type WorkflowJSON } from '@flowgram-adapter/free-layout-editor';
-import { type FrontWorkflowInfo } from '@coze-workflow/base/types';
+import { type FrontWorkflowInfo } from '@newcoze-workflow/base/types';
 import {
   type BindBizType,
   type SchemaType,
   workflowApi,
   WorkflowMode,
-} from '@coze-workflow/base/api';
+} from '@newcoze-workflow/base/api';
 import {
   WORKFLOW_NAME_MAX_LEN,
   WORKFLOW_NAME_REGEX,
-} from '@coze-workflow/base';
-import { PictureUpload } from '@coze-common/biz-components/picture-upload';
-import { type UploadValue } from '@coze-common/biz-components';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { reporter } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
-import { useUserInfo } from '@coze-arch/foundation-sdk';
+} from '@newcoze-workflow/base';
+import { PictureUpload } from '@newcoze-common/biz-components/picture-upload';
+import { type UploadValue } from '@newcoze-common/biz-components';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { reporter } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
+import { useUserInfo } from '@newcoze-arch/foundation-sdk';
 import { IconCozInfoCircle } from '@coze-arch/coze-design/icons';
 import {
   Button,
@@ -46,10 +46,10 @@ import {
   Toast,
   Tooltip,
 } from '@coze-arch/coze-design';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { Form, Typography, UIFormTextArea, UIModal } from '@coze-arch/bot-semi';
-import { CustomError } from '@coze-arch/bot-error';
-import { FileBizType, IconType } from '@coze-arch/bot-api/developer_api';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { Form, Typography, UIFormTextArea, UIModal } from '@newcoze-arch/bot-semi';
+import { CustomError } from '@newcoze-arch/bot-error';
+import { FileBizType, IconType } from '@newcoze-arch/bot-api/developer_api';
 
 import s from './index.module.less';
 /** Enter error code for compliance exception */

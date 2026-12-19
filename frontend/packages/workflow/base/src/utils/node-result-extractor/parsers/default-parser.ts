@@ -17,7 +17,7 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 /* eslint-disable complexity */
 import { isString } from 'lodash-es';
-import { typeSafeJSONParse } from '@coze-arch/bot-utils';
+import { typeSafeJSONParse } from '@newcoze-arch/bot-utils';
 
 import {
   type NodeResultExtractorParser,

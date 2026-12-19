@@ -26,26 +26,26 @@ import (
 
 	"github.com/cloudwego/eino/schema"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/app/bot_common"
-	"github.com/coze-dev/coze-studio/backend/api/model/conversation/common"
-	"github.com/coze-dev/coze-studio/backend/api/model/conversation/message"
-	"github.com/coze-dev/coze-studio/backend/api/model/conversation/run"
-	"github.com/coze-dev/coze-studio/backend/application/base/ctxutil"
-	singleagent "github.com/coze-dev/coze-studio/backend/crossdomain/agent/model"
-	agentrun "github.com/coze-dev/coze-studio/backend/crossdomain/agentrun/model"
-	crossmessage "github.com/coze-dev/coze-studio/backend/crossdomain/message/model"
-	saEntity "github.com/coze-dev/coze-studio/backend/domain/agent/singleagent/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/conversation/agentrun/entity"
-	convEntity "github.com/coze-dev/coze-studio/backend/domain/conversation/conversation/entity"
-	cmdEntity "github.com/coze-dev/coze-studio/backend/domain/shortcutcmd/entity"
-	uploadService "github.com/coze-dev/coze-studio/backend/domain/upload/service"
-	sseImpl "github.com/coze-dev/coze-studio/backend/infra/sse/impl/sse"
-	"github.com/coze-dev/coze-studio/backend/pkg/errorx"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/conv"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
-	"github.com/coze-dev/coze-studio/backend/types/consts"
-	"github.com/coze-dev/coze-studio/backend/types/errno"
+	"github.com/newcoze/newcoze/backend/api/model/app/bot_common"
+	"github.com/newcoze/newcoze/backend/api/model/conversation/common"
+	"github.com/newcoze/newcoze/backend/api/model/conversation/message"
+	"github.com/newcoze/newcoze/backend/api/model/conversation/run"
+	"github.com/newcoze/newcoze/backend/application/base/ctxutil"
+	singleagent "github.com/newcoze/newcoze/backend/crossdomain/agent/model"
+	agentrun "github.com/newcoze/newcoze/backend/crossdomain/agentrun/model"
+	crossmessage "github.com/newcoze/newcoze/backend/crossdomain/message/model"
+	saEntity "github.com/newcoze/newcoze/backend/domain/agent/singleagent/entity"
+	"github.com/newcoze/newcoze/backend/domain/conversation/agentrun/entity"
+	convEntity "github.com/newcoze/newcoze/backend/domain/conversation/conversation/entity"
+	cmdEntity "github.com/newcoze/newcoze/backend/domain/shortcutcmd/entity"
+	uploadService "github.com/newcoze/newcoze/backend/domain/upload/service"
+	sseImpl "github.com/newcoze/newcoze/backend/infra/sse/impl/sse"
+	"github.com/newcoze/newcoze/backend/pkg/errorx"
+	"github.com/newcoze/newcoze/backend/pkg/lang/conv"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/types/consts"
+	"github.com/newcoze/newcoze/backend/types/errno"
 )
 
 func (a *OpenapiAgentRunApplication) OpenapiAgentRun(ctx context.Context, sseSender *sseImpl.SSenderImpl, ar *run.ChatV3Request) error {
@@ -182,7 +182,7 @@ func (a *OpenapiAgentRunApplication) buildAgentRunRequest(ctx context.Context, a
 			return ar.ExtraParams
 		}(),
 		CustomVariables:    ar.CustomVariables,
-		CozeUID:            conversationData.CreatorID,
+		NewcozeUID:            conversationData.CreatorID,
 		AdditionalMessages: filterMultiAdditionalMessages,
 		ChatflowParameters: chatflowParameters,
 	}

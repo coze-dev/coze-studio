@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type AbilityScope } from '@coze-agent-ide/tool-config';
-import { type BotDetailSkill } from '@coze-studio/bot-detail-store';
+import { type AbilityScope } from '@newcoze-agent-ide/tool-config';
+import { type BotDetailSkill } from '@newcoze/bot-detail-store';
 
 type BotSkillType = BotDetailSkill;
 

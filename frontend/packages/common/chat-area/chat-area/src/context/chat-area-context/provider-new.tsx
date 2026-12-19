@@ -25,7 +25,7 @@ import {
   LocalCacheContext,
   getReadLocalStoreValue,
   getWriteLocalStoreValue,
-} from '@coze-common/chat-uikit';
+} from '@newcoze-common/chat-uikit';
 
 import { UploadControllerProvider } from '../upload-controller-context/provider';
 import { StoreSetContext } from '../store-set';

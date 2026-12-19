@@ -48,7 +48,7 @@ export interface CreateVoicePrintGroupFeatureResponse {
 export interface CreateVoicePrintGroupRequest {
   name?: string;
   desc?: string;
-  coze_account_id?: string;
+  newcoze_account_id?: string;
 }
 
 export interface CreateVoicePrintGroupResponse {
@@ -115,7 +115,7 @@ export interface GetVoicePrintGroupListRequest {
   /** 声纹组ID */
   group_id?: string;
   /** 账号ID */
-  coze_account_id?: string;
+  newcoze_account_id?: string;
 }
 
 export interface GetVoicePrintGroupListResponse {

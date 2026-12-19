@@ -20,7 +20,7 @@
 
 export type Int64 = string | number;
 
-export enum CozeAccountType {
+export enum NewcozeAccountType {
   /** 未知 */
   Unknown = 0,
   /** 组织账号 */

@@ -19,7 +19,7 @@ import {
   type FormRenderProps,
   useWatch,
 } from '@flowgram-adapter/free-layout-editor';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { Batch } from '@/nodes-v2/components/batch/batch';
 import { NodeConfigForm } from '@/node-registries/common/components';

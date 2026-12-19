@@ -16,7 +16,7 @@
 
 import { devtools } from 'zustand/middleware';
 import { create } from 'zustand';
-import { type SpaceRoleType } from '@coze-arch/idl/developer_api';
+import { type SpaceRoleType } from '@newcoze-arch/idl/developer_api';
 
 interface SpaceAuthStoreState {
   // Role data for each space

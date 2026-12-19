@@ -16,7 +16,7 @@
 
 import { type FC } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Tag, Tooltip } from '@coze-arch/coze-design';
 
 interface FailedTagProps {

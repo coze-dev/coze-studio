@@ -33,8 +33,8 @@ import {
   WorkflowDocument,
 } from '@flowgram-adapter/free-layout-editor';
 import { delay, type IPoint } from '@flowgram-adapter/common';
-import { WorkflowNodesService } from '@coze-workflow/nodes';
-import { StandardNodeType } from '@coze-workflow/base/types';
+import { WorkflowNodesService } from '@newcoze-workflow/nodes';
+import { StandardNodeType } from '@newcoze-workflow/base/types';
 
 import { getNodesParentId } from '../utils/get-nodes-parent-id';
 import { getNodePoint } from '../utils';

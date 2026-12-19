@@ -14,10 +14,10 @@
  * limitations under the License.
  */
 
-import { useDataNavigate } from '@coze-data/knowledge-stores';
-import { OptType } from '@coze-data/knowledge-resource-processor-core';
-import { I18n } from '@coze-arch/i18n';
-import { UpdateType } from '@coze-arch/bot-api/knowledge';
+import { useDataNavigate } from '@newcoze-data/knowledge-stores';
+import { OptType } from '@newcoze-data/knowledge-resource-processor-core';
+import { I18n } from '@newcoze-arch/i18n';
+import { UpdateType } from '@newcoze-arch/bot-api/knowledge';
 import { Menu } from '@coze-arch/coze-design';
 
 import {

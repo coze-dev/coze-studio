@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { URI } from '@coze-project-ide/client';
+import { URI } from '@newcoze-project-ide/client';
 
 import { URI_SCHEME } from '../constants';
 

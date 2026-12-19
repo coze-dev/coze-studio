@@ -93,7 +93,7 @@ function Jinja() {
             color: '#0607094D',
           },
           '.jinja-expression': {
-            color: '#4E40E5',
+            color: '#234BF2',
           },
         }),
       ]),

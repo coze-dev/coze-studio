@@ -14,4 +14,4 @@
  * limitations under the License.
  */
 
-declare module '@coze-arch/vitest-config';
+declare module '@newcoze-arch/vitest-config';

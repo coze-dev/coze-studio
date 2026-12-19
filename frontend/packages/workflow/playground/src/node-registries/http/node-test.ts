@@ -20,8 +20,8 @@ import { FlowNodeFormData } from '@flowgram-adapter/free-layout-editor';
 import {
   DEFAULT_NODE_META_PATH,
   type FormNodeMeta,
-} from '@coze-workflow/nodes';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/nodes';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { generateParametersToProperties } from '@/test-run-kit';
 import { type NodeTestMeta, type WorkflowNodeEntity } from '@/test-run-kit';

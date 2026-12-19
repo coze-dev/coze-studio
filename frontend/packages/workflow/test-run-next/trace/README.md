@@ -1,10 +1,10 @@
-# @coze-workflow/test-run-trace
+# @newcoze-workflow/test-run-trace
 
 Workflow TestRun Form
 
 ## Overview
 
-This package is part of the Coze Studio monorepo and provides workflow functionality. It includes component.
+This package is part of the Newcoze monorepo and provides workflow functionality. It includes component.
 
 ## Getting Started
 
@@ -15,7 +15,7 @@ Add this package to your `package.json`:
 ```json
 {
   "dependencies": {
-    "@coze-workflow/test-run-trace": "workspace:*"
+    "@newcoze-workflow/test-run-trace": "workspace:*"
   }
 }
 ```
@@ -29,7 +29,7 @@ rush update
 ### Usage
 
 ```typescript
-import { /* exported functions/components */ } from '@coze-workflow/test-run-trace';
+import { /* exported functions/components */ } from '@newcoze-workflow/test-run-trace';
 
 // Example usage
 // TODO: Add specific usage examples
@@ -60,7 +60,7 @@ This package is built with:
 
 ## Contributing
 
-This package is part of the Coze Studio monorepo. Please follow the monorepo contribution guidelines.
+This package is part of the Newcoze monorepo. Please follow the monorepo contribution guidelines.
 
 ## License
 

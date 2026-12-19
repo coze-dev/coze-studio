@@ -14,13 +14,13 @@
  * limitations under the License.
  */
 
-import { logger } from '@coze-arch/logger';
+import { logger } from '@newcoze-arch/logger';
 
 import { type FEATURE_FLAGS } from '../types';
 import { PACKAGE_NAMESPACE } from '../constant';
 import { nextTick } from './wait';
 
-const PERSIST_CACHE_KEY = 'cache:@coze-arch/bot-flags';
+const PERSIST_CACHE_KEY = 'cache:@newcoze-arch/bot-flags';
 
 const isFlagsShapeObj = (obj: unknown) => {
   if (typeof obj === 'object') {

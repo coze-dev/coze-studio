@@ -30,35 +30,35 @@ export enum ComponentMappingType {
 /** ComponentType 支持组件类型 */
 export enum ComponentType {
   Undefined = 0,
-  /** Coze Plugin */
-  CozePlugin = 10000,
-  /** Coze Tool */
-  CozeTool = 10001,
-  /** Coze Workflow */
-  CozeWorkflow = 10002,
-  /** Coze SubWorkflow，即在Workflow中被引用的子Workflow */
-  CozeSubWorkflow = 10003,
-  /** Coze workflow中的LLM节点 */
-  CozeLLMNode = 10004,
-  /** Coze workflow中的Code节点 */
-  CozeCodeNode = 10005,
-  /** Coze workflow中的Knowledge节点 */
-  CozeKnowledgeNode = 10006,
-  /** Coze workflow中的Tool节点 */
-  CozeToolNode = 10007,
-  /** Coze workflow中的start节点 */
-  CozeStartNode = 10008,
-  /** Coze workflow中的variable节点 */
-  CozeVariableNode = 10009,
-  /** Coze 虚拟节点用于标识varibale依赖的bot */
-  CozeVariableBot = 20000,
-  /** Coze 虚拟节点用于标识varibale依赖的chat */
-  CozeVariableChat = 20001,
+  /** Newcoze Plugin */
+  NewcozePlugin = 10000,
+  /** Newcoze Tool */
+  NewcozeTool = 10001,
+  /** Newcoze Workflow */
+  NewcozeWorkflow = 10002,
+  /** Newcoze SubWorkflow，即在Workflow中被引用的子Workflow */
+  NewcozeSubWorkflow = 10003,
+  /** Newcoze workflow中的LLM节点 */
+  NewcozeLLMNode = 10004,
+  /** Newcoze workflow中的Code节点 */
+  NewcozeCodeNode = 10005,
+  /** Newcoze workflow中的Knowledge节点 */
+  NewcozeKnowledgeNode = 10006,
+  /** Newcoze workflow中的Tool节点 */
+  NewcozeToolNode = 10007,
+  /** Newcoze workflow中的start节点 */
+  NewcozeStartNode = 10008,
+  /** Newcoze workflow中的variable节点 */
+  NewcozeVariableNode = 10009,
+  /** Newcoze 虚拟节点用于标识varibale依赖的bot */
+  NewcozeVariableBot = 20000,
+  /** Newcoze 虚拟节点用于标识varibale依赖的chat */
+  NewcozeVariableChat = 20001,
 }
 
-export enum CozeChannel {
-  /** 默认为Coze, 未来扩展到其他渠道 */
-  Coze = 0,
+export enum NewcozeChannel {
+  /** 默认为Newcoze, 未来扩展到其他渠道 */
+  Newcoze = 0,
 }
 
 export enum DebugScene {
@@ -74,13 +74,13 @@ export enum OrderBy {
 export enum TrafficScene {
   Undefined = 0,
   /** 单Agent调试页 */
-  CozeSingleAgentDebug = 10000,
+  NewcozeSingleAgentDebug = 10000,
   /** 多Agent调试页 */
-  CozeMultiAgentDebug = 10001,
+  NewcozeMultiAgentDebug = 10001,
   /** Tool调试页 */
-  CozeToolDebug = 10002,
+  NewcozeToolDebug = 10002,
   /** Workflow调试页 */
-  CozeWorkflowDebug = 10003,
+  NewcozeWorkflowDebug = 10003,
 }
 
 /** BizCtx 业务上下文 */

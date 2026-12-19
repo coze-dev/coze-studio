@@ -16,7 +16,7 @@
 
 import { isAbsolute } from 'path';
 
-import { type Program, after, type IPlugin } from '@coze-arch/idl2ts-plugin';
+import { type Program, after, type IPlugin } from '@newcoze-arch/idl2ts-plugin';
 
 function ensureRelative(idlPath: string) {
   if (isAbsolute(idlPath)) {

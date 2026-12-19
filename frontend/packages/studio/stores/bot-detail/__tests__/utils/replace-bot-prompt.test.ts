@@ -15,7 +15,7 @@
  */
 
 import { describe, it, expect } from 'vitest';
-import { PromptType } from '@coze-arch/bot-api/developer_api';
+import { PromptType } from '@newcoze-arch/bot-api/developer_api';
 
 import { replacedBotPrompt } from '../../src/utils/replace-bot-prompt';
 

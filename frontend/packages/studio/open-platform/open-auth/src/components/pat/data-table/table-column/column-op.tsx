@@ -17,11 +17,11 @@
 import { type FC } from 'react';
 
 import classNames from 'classnames';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozMinusCircle, IconCozEdit } from '@coze-arch/coze-design/icons';
 import { type ColumnProps, Tooltip, Space } from '@coze-arch/coze-design';
-import { UIButton, Popconfirm } from '@coze-arch/bot-semi';
-import { type PersonalAccessToken } from '@coze-arch/bot-api/pat_permission_api';
+import { UIButton, Popconfirm } from '@newcoze-arch/bot-semi';
+import { type PersonalAccessToken } from '@newcoze-arch/bot-api/pat_permission_api';
 
 import { getStatus } from '@/utils/time';
 
@@ -91,7 +91,7 @@ export const ColumnOpBody: FC<{
 };
 
 export const columnOpConf: () => ColumnProps<PersonalAccessToken> = () => ({
-  title: I18n.t('coze_api_list5'),
+  title: I18n.t('newcoze_api_list5'),
   width: 120,
   render: (_: string, _record: unknown) => null,
 });

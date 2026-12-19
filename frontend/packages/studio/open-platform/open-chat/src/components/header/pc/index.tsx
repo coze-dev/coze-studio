@@ -18,22 +18,22 @@ import { useShallow } from 'zustand/react/shallow';
 import cls from 'classnames';
 import { IconCozSideNav } from '@coze-arch/coze-design/icons';
 import { Button, IconButton } from '@coze-arch/coze-design';
-import { Typography } from '@coze-arch/bot-semi';
+import { Typography } from '@newcoze-arch/bot-semi';
 
 import { useChatAppStore } from '@/components/studio-open-chat/store';
 import {
   useChatChatButtonInfo,
   useChatOpInfo,
 } from '@/components/studio-open-chat/hooks/use-chat-op-info';
-import CozeLogoPng from '@/assets/coze-logo.png';
+import NewcozeLogoPng from '@/assets/newcoze-logo.png';
 
 import { type ChatHeaderProps } from '../type';
 
 import styles from './index.module.less';
 
 const ChatHeader = ({
-  iconUrl = CozeLogoPng,
-  title = 'Coze Bot',
+  iconUrl = NewcozeLogoPng,
+  title = 'Newcoze Bot',
   extra,
   theme,
   isShowConversations,

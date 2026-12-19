@@ -1,10 +1,10 @@
-# @coze-arch/pkg-root-webpack-plugin
+# @newcoze-arch/pkg-root-webpack-plugin
 
 > 用于支持 `@` 根目录引用的插件
 
 ## Overview
 
-This package is part of the Coze Studio monorepo and provides architecture functionality. It includes hook, plugin.
+This package is part of the Newcoze monorepo and provides architecture functionality. It includes hook, plugin.
 
 ## Getting Started
 
@@ -15,7 +15,7 @@ Add this package to your `package.json`:
 ```json
 {
   "dependencies": {
-    "@coze-arch/pkg-root-webpack-plugin": "workspace:*"
+    "@newcoze-arch/pkg-root-webpack-plugin": "workspace:*"
   }
 }
 ```
@@ -29,7 +29,7 @@ rush update
 ### Usage
 
 ```typescript
-import { /* exported functions/components */ } from '@coze-arch/pkg-root-webpack-plugin';
+import { /* exported functions/components */ } from '@newcoze-arch/pkg-root-webpack-plugin';
 
 // Example usage
 // TODO: Add specific usage examples
@@ -61,7 +61,7 @@ This package is built with:
 
 ## Contributing
 
-This package is part of the Coze Studio monorepo. Please follow the monorepo contribution guidelines.
+This package is part of the Newcoze monorepo. Please follow the monorepo contribution guidelines.
 
 ## License
 

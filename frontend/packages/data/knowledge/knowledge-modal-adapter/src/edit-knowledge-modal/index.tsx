@@ -14,4 +14,4 @@
  * limitations under the License.
  */
 
-export { useEditKnowledgeModal } from '@coze-data/knowledge-modal-base';
+export { useEditKnowledgeModal } from '@newcoze-data/knowledge-modal-base';

@@ -26,14 +26,14 @@ import {
   EntityManager,
   type PluginContext,
 } from '@flowgram-adapter/free-layout-editor';
-import { createWorkflowVariablePlugins } from '@coze-workflow/variable';
-import { createTestRunPlugin } from '@coze-workflow/test-run';
+import { createWorkflowVariablePlugins } from '@newcoze-workflow/variable';
+import { createTestRunPlugin } from '@newcoze-workflow/test-run';
 import {
   createFreeHistoryPlugin,
   createOperationReportPlugin,
-} from '@coze-workflow/history';
-import { createWorkflowEncapsulatePlugin } from '@coze-workflow/feature-encapsulate';
-import { type StandardNodeType } from '@coze-workflow/base';
+} from '@newcoze-workflow/history';
+import { createWorkflowEncapsulatePlugin } from '@newcoze-workflow/feature-encapsulate';
+import { type StandardNodeType } from '@newcoze-workflow/base';
 
 import { WorkflowPlaygroundContext } from '@/workflow-playground-context';
 import { type WorkflowPlaygroundProps } from '@/typing';

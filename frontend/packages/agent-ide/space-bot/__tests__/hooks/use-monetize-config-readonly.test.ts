@@ -16,21 +16,21 @@
 
 import { vi, describe, it, expect, type Mock } from 'vitest';
 import { renderHook } from '@testing-library/react-hooks';
-import { userStoreService } from '@coze-studio/user-store';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
-import { useBotDetailIsReadonly } from '@coze-studio/bot-detail-store';
+import { userStoreService } from '@newcoze/user-store';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
+import { useBotDetailIsReadonly } from '@newcoze/bot-detail-store';
 
 import { useMonetizeConfigReadonly } from '../../src/hook/use-monetize-config-readonly';
 
-vi.mock('@coze-studio/user-store', () => ({
+vi.mock('@newcoze/user-store', () => ({
   userStoreService: {
     useUserInfo: vi.fn(),
   },
 }));
-vi.mock('@coze-studio/bot-detail-store', () => ({
+vi.mock('@newcoze/bot-detail-store', () => ({
   useBotDetailIsReadonly: vi.fn(),
 }));
-vi.mock('@coze-studio/bot-detail-store/bot-info', () => ({
+vi.mock('@newcoze/bot-detail-store/bot-info', () => ({
   useBotInfoStore: vi.fn(),
 }));
 describe('use monetize config readonly', () => {

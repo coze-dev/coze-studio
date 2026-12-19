@@ -16,7 +16,7 @@
 
 import { type ClipboardEvent, type MouseEvent } from 'react';
 
-import { type ClearMessageContextParams } from '@coze-common/chat-core';
+import { type ClearMessageContextParams } from '@newcoze-common/chat-core';
 
 import { type StopRespondingErrorScene } from '../../constants/life-cycle-context';
 import { type Message } from '../../../store/types';

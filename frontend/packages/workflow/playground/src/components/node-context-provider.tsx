@@ -21,7 +21,7 @@ import {
   useEffect,
 } from 'react';
 
-import { WorkflowNode, WorkflowNodeContext } from '@coze-workflow/base';
+import { WorkflowNode, WorkflowNodeContext } from '@newcoze-workflow/base';
 import {
   PlaygroundEntityContext,
   type FlowNodeEntity,

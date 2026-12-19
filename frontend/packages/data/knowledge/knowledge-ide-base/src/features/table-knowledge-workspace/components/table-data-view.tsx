@@ -18,13 +18,13 @@ import classnames from 'classnames';
 import {
   useKnowledgeParamsStore,
   useKnowledgeStore,
-} from '@coze-data/knowledge-stores';
-import { KnowledgeE2e } from '@coze-data/e2e';
-import { TableView } from '@coze-common/table-view';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-data/knowledge-stores';
+import { KnowledgeE2e } from '@newcoze-data/e2e';
+import { TableView } from '@newcoze-common/table-view';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozPlus } from '@coze-arch/coze-design/icons';
 import { Button } from '@coze-arch/coze-design';
-import { DocumentStatus } from '@coze-arch/bot-api/knowledge';
+import { DocumentStatus } from '@newcoze-arch/bot-api/knowledge';
 
 import styles from '../styles/index.module.less';
 import { getTableRenderColumnsData } from '../service/use-case/get-table-render-columns-data';

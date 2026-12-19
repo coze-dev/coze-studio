@@ -16,8 +16,8 @@
 
 import React, { type FC, useMemo, useRef } from 'react';
 
-import { ViewVariableType, CONVERSATION_NAME } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+import { ViewVariableType, CONVERSATION_NAME } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   Input as InputCore,
   CozInputNumber,

@@ -17,21 +17,21 @@
 import { useMemo } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
-import { MemoryToolPane as BaseComponent } from '@coze-agent-ide/space-bot/component';
-import { usePageRuntimeStore } from '@coze-studio/bot-detail-store/page-runtime';
-import { useBotSkillStore } from '@coze-studio/bot-detail-store/bot-skill';
-import { I18n } from '@coze-arch/i18n';
+import { MemoryToolPane as BaseComponent } from '@newcoze-agent-ide/space-bot/component';
+import { usePageRuntimeStore } from '@newcoze/bot-detail-store/page-runtime';
+import { useBotSkillStore } from '@newcoze/bot-detail-store/bot-skill';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozVariables,
   IconCozDatabase,
 } from '@coze-arch/coze-design/icons';
-import { BotPageFromEnum } from '@coze-arch/bot-typings/common';
+import { BotPageFromEnum } from '@newcoze-arch/bot-typings/common';
 import {
   DatabaseDebug,
   VariableDebug,
   type MemoryDebugDropdownMenuItem,
   MemoryModule,
-} from '@coze-data/database';
+} from '@newcoze-data/database';
 
 interface EnhancedMemoryDebugDropdownMenuItem
   extends MemoryDebugDropdownMenuItem {

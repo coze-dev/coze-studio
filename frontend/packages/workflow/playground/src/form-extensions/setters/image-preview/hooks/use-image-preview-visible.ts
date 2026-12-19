@@ -16,7 +16,7 @@
 
 import { type FlowNodeEntity } from '@flowgram-adapter/free-layout-editor';
 import { useCurrentEntity } from '@flowgram-adapter/free-layout-editor';
-import { StandardNodeType } from '@coze-workflow/base';
+import { StandardNodeType } from '@newcoze-workflow/base';
 
 import { isInputAsOutput, isOutputsContainsImage } from '../utils';
 import { useInputContainsImage } from './use-input-contains-image';

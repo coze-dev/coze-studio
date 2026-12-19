@@ -15,9 +15,9 @@
  */
 
 import classnames from 'classnames';
-import { type SelectProps } from '@coze-arch/bot-semi/Select';
-import { type InputProps } from '@coze-arch/bot-semi/Input';
-import { Select } from '@coze-arch/bot-semi';
+import { type SelectProps } from '@newcoze-arch/bot-semi/Select';
+import { type InputProps } from '@newcoze-arch/bot-semi/Input';
+import { Select } from '@newcoze-arch/bot-semi';
 
 import s from './index.module.less';
 

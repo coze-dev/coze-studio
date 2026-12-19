@@ -16,14 +16,14 @@
 
 import { EOL } from 'os';
 
-import { type IPlugin, type Program, after } from '@coze-arch/idl2ts-plugin';
+import { type IPlugin, type Program, after } from '@newcoze-arch/idl2ts-plugin';
 import {
   type ProcessIdlCtx,
   type IParseEntryCtx,
   getRelativePath,
   createFile,
   getOutputName,
-} from '@coze-arch/idl2ts-helper';
+} from '@newcoze-arch/idl2ts-helper';
 
 import { type Options } from '../types';
 import { type Contexts, HOOK } from '../context';

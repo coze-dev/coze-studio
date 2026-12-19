@@ -23,7 +23,7 @@ import {
 } from '../src/components/data-type-select';
 
 const handleChange = vi.fn();
-vi.mock('@coze-arch/i18n', () => ({
+vi.mock('@newcoze-arch/i18n', () => ({
   I18n: {
     t: (key: string) => key,
   },

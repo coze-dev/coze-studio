@@ -32,13 +32,13 @@ import {
   PlaygroundReactRenderer,
   useService,
 } from '@flowgram-adapter/free-layout-editor';
-import { EncapsulatePanel } from '@coze-workflow/feature-encapsulate';
-import { workflowQueryClient } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
-import { Spin } from '@coze-arch/bot-semi';
-import { getFlags } from '@coze-arch/bot-flags';
-import { CustomError } from '@coze-arch/bot-error';
-import { type BotSpace } from '@coze-arch/bot-api/developer_api';
+import { EncapsulatePanel } from '@newcoze-workflow/feature-encapsulate';
+import { workflowQueryClient } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
+import { Spin } from '@newcoze-arch/bot-semi';
+import { getFlags } from '@newcoze-arch/bot-flags';
+import { CustomError } from '@newcoze-arch/bot-error';
+import { type BotSpace } from '@newcoze-arch/bot-api/developer_api';
 
 import { AddNodeModalProvider } from '@/contexts/add-node-modal-context';
 

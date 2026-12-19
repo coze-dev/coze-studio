@@ -16,11 +16,11 @@
 
 import { type PropsWithChildren, useState, useEffect } from 'react';
 
-import { useToolItemContext, ToolItemAction } from '@coze-agent-ide/tool';
-import { I18n } from '@coze-arch/i18n';
+import { useToolItemContext, ToolItemAction } from '@newcoze-agent-ide/tool';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozSetting } from '@coze-arch/coze-design/icons';
 import { Popover, Typography, Switch } from '@coze-arch/coze-design';
-import { MemoryApi } from '@coze-arch/bot-api';
+import { MemoryApi } from '@newcoze-arch/bot-api';
 
 export type PromptSettingsButtonProps = PropsWithChildren<{
   botId: string;

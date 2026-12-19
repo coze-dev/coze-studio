@@ -1,5 +1,5 @@
 {
-  "name": "@coze-studio/studio-i18n-resource-adapter",
+  "name": "@newcoze/studio-i18n-resource-adapter",
   "version": "0.0.1",
   "author": "chenjiawei.inizio@bytedance.com",
   "main": "./src/index.ts",
@@ -11,14 +11,14 @@
   },
   "dependencies": {},
   "devDependencies": {
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
-    "@coze-arch/vitest-config": "workspace:*",
-    "@types/node": "^18"
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/vitest-config": "workspace:*",
+    "@types/node": "^18.19.130"
   },
   "peerDependencies": {
-    "react": "~18.2.0",
-    "react-dom": "~18.2.0"
+    "react": "~18.3.1",
+    "react-dom": "~18.3.1"
   }
 }
 

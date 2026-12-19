@@ -17,8 +17,8 @@
 import React from 'react';
 
 import classNames from 'classnames';
-import { UIIconButton } from '@coze-arch/bot-semi';
-import { IconAdd } from '@coze-arch/bot-icons';
+import { UIIconButton } from '@newcoze-arch/bot-semi';
+import { IconAdd } from '@newcoze-arch/bot-icons';
 
 import styles from './index.module.less';
 

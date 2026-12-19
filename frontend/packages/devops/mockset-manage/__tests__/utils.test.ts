@@ -18,7 +18,7 @@ import {
   type BizCtx,
   ComponentType,
   TrafficScene,
-} from '@coze-arch/bot-api/debugger_api';
+} from '@newcoze-arch/bot-api/debugger_api';
 
 import {
   isRealData,
@@ -31,7 +31,7 @@ import {
 } from '@/utils';
 import { type BasicMockSetInfo } from '@/interface';
 
-vi.mock('@coze-arch/bot-utils', () => ({
+vi.mock('@newcoze-arch/bot-utils', () => ({
   safeJSONParse: JSON.parse,
 }));
 
@@ -42,7 +42,7 @@ vi.mock('@/const', () => ({
   },
 }));
 
-vi.mock('@coze-arch/logger', () => ({
+vi.mock('@newcoze-arch/logger', () => ({
   logger: {
     createLoggerWith: vi.fn(),
   },
@@ -56,53 +56,53 @@ const TEST_COMMON_BIZ = {
 const TEST_BIZ_CTX1: BizCtx = {
   bizSpaceID: '1',
   trafficCallerID: '1',
-  trafficScene: TrafficScene.CozeSingleAgentDebug,
+  trafficScene: TrafficScene.NewcozeSingleAgentDebug,
 };
 
 const TEST_BIZ_CTX2: BizCtx = {
   bizSpaceID: '1',
   trafficCallerID: '2',
-  trafficScene: TrafficScene.CozeSingleAgentDebug,
+  trafficScene: TrafficScene.NewcozeSingleAgentDebug,
 };
 
 const TEST_BIZ_CTX3: BizCtx = {
   bizSpaceID: '1',
   trafficCallerID: '1',
-  trafficScene: TrafficScene.CozeWorkflowDebug,
+  trafficScene: TrafficScene.NewcozeWorkflowDebug,
 };
 
 const TEST_BIZ_CTX4: BizCtx = {
   bizSpaceID: '2',
   trafficCallerID: '1',
-  trafficScene: TrafficScene.CozeWorkflowDebug,
+  trafficScene: TrafficScene.NewcozeWorkflowDebug,
 };
 
 const TEST_MOCK_SUBJECT1 = {
   componentID: 'tool1',
-  componentType: ComponentType.CozeTool,
+  componentType: ComponentType.NewcozeTool,
   parentComponentID: 'plugin1',
-  parentComponentType: ComponentType.CozePlugin,
+  parentComponentType: ComponentType.NewcozePlugin,
 };
 
 const TEST_MOCK_SUBJECT2 = {
   componentID: 'tool2',
-  componentType: ComponentType.CozeTool,
+  componentType: ComponentType.NewcozeTool,
   parentComponentID: 'plugin1',
-  parentComponentType: ComponentType.CozePlugin,
+  parentComponentType: ComponentType.NewcozePlugin,
 };
 
 const TEST_MOCK_WORKFLOW_NODE1 = {
   componentID: 'node1',
-  componentType: ComponentType.CozeToolNode,
+  componentType: ComponentType.NewcozeToolNode,
   parentComponentID: 'workflow1',
-  parentComponentType: ComponentType.CozeWorkflow,
+  parentComponentType: ComponentType.NewcozeWorkflow,
 };
 
 const TEST_MOCK_WORKFLOW_NODE2 = {
   componentID: 'node2',
-  componentType: ComponentType.CozeToolNode,
+  componentType: ComponentType.NewcozeToolNode,
   parentComponentID: 'workflow1',
-  parentComponentType: ComponentType.CozeWorkflow,
+  parentComponentType: ComponentType.NewcozeWorkflow,
 };
 
 const singleAgentToolItem1: BasicMockSetInfo = {
@@ -125,7 +125,7 @@ const multiAgentToolItem: BasicMockSetInfo = {
   bizCtx: {
     ...TEST_COMMON_BIZ,
     ...TEST_BIZ_CTX1,
-    trafficScene: TrafficScene.CozeMultiAgentDebug,
+    trafficScene: TrafficScene.NewcozeMultiAgentDebug,
   },
 };
 
@@ -311,19 +311,19 @@ describe('mock-set-utils-getMockSubjectInfo', () => {
 
 describe('mock-set-utils-getMockSubjectInfo', () => {
   it('get single agent', () => {
-    const res = getUsedScene(TrafficScene.CozeSingleAgentDebug);
+    const res = getUsedScene(TrafficScene.NewcozeSingleAgentDebug);
 
     expect(res).toEqual('bot');
   });
 
   it('get multi agent', () => {
-    const res = getUsedScene(TrafficScene.CozeMultiAgentDebug);
+    const res = getUsedScene(TrafficScene.NewcozeMultiAgentDebug);
 
     expect(res).toEqual('agent');
   });
 
   it('get workflow', () => {
-    const res = getUsedScene(TrafficScene.CozeWorkflowDebug);
+    const res = getUsedScene(TrafficScene.NewcozeWorkflowDebug);
 
     expect(res).toEqual('flow');
   });

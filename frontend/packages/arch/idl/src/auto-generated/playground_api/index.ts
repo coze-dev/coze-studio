@@ -1149,12 +1149,12 @@ export default class PlaygroundApiService<T> {
     return this.request({ url, method, data }, options);
   }
 
-  /** POST /api/playground_api/get_coze_pro_rights */
-  GetCozeProRights(
-    req?: playground.GetCozeProRightsRequest,
+  /** POST /api/playground_api/get_newcoze_pro_rights */
+  GetNewcozeProRights(
+    req?: playground.GetNewcozeProRightsRequest,
     options?: T,
-  ): Promise<playground.GetCozeProRightsResponse> {
-    const url = this.genBaseURL('/api/playground_api/get_coze_pro_rights');
+  ): Promise<playground.GetNewcozeProRightsResponse> {
+    const url = this.genBaseURL('/api/playground_api/get_newcoze_pro_rights');
     const method = 'POST';
     return this.request({ url, method }, options);
   }
@@ -1262,28 +1262,28 @@ export default class PlaygroundApiService<T> {
     return this.request({ url, method, data }, options);
   }
 
-  /** POST /api/playground_api/coze_pro/get_link_meta_info */
-  CozeProCopyGetLinkMetaInfo(
-    req: playground.CozeProCopyGetLinkMetaInfoRequest,
+  /** POST /api/playground_api/newcoze_pro/get_link_meta_info */
+  NewcozeProCopyGetLinkMetaInfo(
+    req: playground.NewcozeProCopyGetLinkMetaInfoRequest,
     options?: T,
-  ): Promise<playground.CozeProCopyGetLinkMetaInfoResponse> {
+  ): Promise<playground.NewcozeProCopyGetLinkMetaInfoResponse> {
     const _req = req;
     const url = this.genBaseURL(
-      '/api/playground_api/coze_pro/get_link_meta_info',
+      '/api/playground_api/newcoze_pro/get_link_meta_info',
     );
     const method = 'POST';
     const data = { auth_code: _req['auth_code'] };
     return this.request({ url, method, data }, options);
   }
 
-  /** POST /api/playground_api/coze_pro/copy_task_confirm */
-  CozeProCopyTaskConfirm(
-    req: playground.CozeProCopyTaskConfirmRequest,
+  /** POST /api/playground_api/newcoze_pro/copy_task_confirm */
+  NewcozeProCopyTaskConfirm(
+    req: playground.NewcozeProCopyTaskConfirmRequest,
     options?: T,
-  ): Promise<playground.CozeProCopyTaskConfirmResponse> {
+  ): Promise<playground.NewcozeProCopyTaskConfirmResponse> {
     const _req = req;
     const url = this.genBaseURL(
-      '/api/playground_api/coze_pro/copy_task_confirm',
+      '/api/playground_api/newcoze_pro/copy_task_confirm',
     );
     const method = 'POST';
     const data = { auth_code: _req['auth_code'] };
@@ -1291,17 +1291,17 @@ export default class PlaygroundApiService<T> {
   }
 
   /**
-   * POST /api/playground_api/coze_pro/generate_auth_link
+   * POST /api/playground_api/newcoze_pro/generate_auth_link
    *
-   * coze专业版
+   * newcoze专业版
    */
-  CozeProCopyGenerateAuthLink(
-    req: playground.CozeProCopyGenerateAuthLinkRequest,
+  NewcozeProCopyGenerateAuthLink(
+    req: playground.NewcozeProCopyGenerateAuthLinkRequest,
     options?: T,
-  ): Promise<playground.CozeProCopyGenerateAuthLinkResponse> {
+  ): Promise<playground.NewcozeProCopyGenerateAuthLinkResponse> {
     const _req = req;
     const url = this.genBaseURL(
-      '/api/playground_api/coze_pro/generate_auth_link',
+      '/api/playground_api/newcoze_pro/generate_auth_link',
     );
     const method = 'POST';
     const data = {
@@ -1402,7 +1402,7 @@ export default class PlaygroundApiService<T> {
       name: _req['name'],
       description: _req['description'],
       icon_file_id: _req['icon_file_id'],
-      coze_account_id: _req['coze_account_id'],
+      newcoze_account_id: _req['newcoze_account_id'],
       owner_uid: _req['owner_uid'],
     };
     return this.request({ url, method, data }, options);
@@ -1467,7 +1467,7 @@ export default class PlaygroundApiService<T> {
       page_size: _req['page_size'],
       enterprise_id: _req['enterprise_id'],
       user_id: _req['user_id'],
-      coze_account_id: _req['coze_account_id'],
+      newcoze_account_id: _req['newcoze_account_id'],
       scope: _req['scope'],
     };
     return this.request({ url, method, params }, options);
@@ -1766,7 +1766,7 @@ export default class PlaygroundApiService<T> {
   }
 
   /**
-   * POST /api/playground_api/coze_pro/save_volcano_user_manage_info
+   * POST /api/playground_api/newcoze_pro/save_volcano_user_manage_info
    *
    * 保存火山用户管理信息
    */
@@ -1776,7 +1776,7 @@ export default class PlaygroundApiService<T> {
   ): Promise<playground.SaveVolcanoUserManageInfoResponse> {
     const _req = req;
     const url = this.genBaseURL(
-      '/api/playground_api/coze_pro/save_volcano_user_manage_info',
+      '/api/playground_api/newcoze_pro/save_volcano_user_manage_info',
     );
     const method = 'POST';
     const data = {
@@ -1786,7 +1786,7 @@ export default class PlaygroundApiService<T> {
   }
 
   /**
-   * POST /api/playground_api/coze_pro/get_volcano_user_manage_info
+   * POST /api/playground_api/newcoze_pro/get_volcano_user_manage_info
    *
    * 获取火山用户管理信息
    */
@@ -1795,7 +1795,7 @@ export default class PlaygroundApiService<T> {
     options?: T,
   ): Promise<playground.GetVolcanoUserManageInfoResponse> {
     const url = this.genBaseURL(
-      '/api/playground_api/coze_pro/get_volcano_user_manage_info',
+      '/api/playground_api/newcoze_pro/get_volcano_user_manage_info',
     );
     const method = 'POST';
     return this.request({ url, method }, options);
@@ -1895,7 +1895,7 @@ export default class PlaygroundApiService<T> {
   }
 
   /**
-   * GET /api/playground_api/coze_pro/can_user_apply_close
+   * GET /api/playground_api/newcoze_pro/can_user_apply_close
    *
    * 火山账号注销检查
    */
@@ -1905,7 +1905,7 @@ export default class PlaygroundApiService<T> {
   ): Promise<playground.CanUserApplyCloseResponse> {
     const _req = req || {};
     const url = this.genBaseURL(
-      '/api/playground_api/coze_pro/can_user_apply_close',
+      '/api/playground_api/newcoze_pro/can_user_apply_close',
     );
     const method = 'GET';
     const params = {
@@ -2428,15 +2428,15 @@ export default class PlaygroundApiService<T> {
   }
 
   /**
-   * POST /api/playground_api/get_coze_lane_info
+   * POST /api/playground_api/get_newcoze_lane_info
    *
    * 根据用户信息、权益信息等获取泳道信息并设置到cookie
    */
-  GetCozeLaneInfo(
-    req?: playground.GetCozeLaneInfoRequest,
+  GetNewcozeLaneInfo(
+    req?: playground.GetNewcozeLaneInfoRequest,
     options?: T,
-  ): Promise<playground.GetCozeLaneInfoResponse> {
-    const url = this.genBaseURL('/api/playground_api/get_coze_lane_info');
+  ): Promise<playground.GetNewcozeLaneInfoResponse> {
+    const url = this.genBaseURL('/api/playground_api/get_newcoze_lane_info');
     const method = 'POST';
     return this.request({ url, method }, options);
   }

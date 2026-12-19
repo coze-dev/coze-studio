@@ -17,17 +17,17 @@
 import { useEffect, useState } from 'react';
 
 import { useRequest } from 'ahooks';
-import { I18n } from '@coze-arch/i18n';
-import { Space, UIButton, UIToast } from '@coze-arch/bot-semi';
+import { I18n } from '@newcoze-arch/i18n';
+import { Space, UIButton, UIToast } from '@newcoze-arch/bot-semi';
 import {
   type DebugExample,
   type PluginAPIInfo,
   DebugExampleStatus,
   type UpdateAPIRequest,
   PluginType,
-} from '@coze-arch/bot-api/plugin_develop';
-import { PluginDevelopApi } from '@coze-arch/bot-api';
-import { usePluginStore } from '@coze-studio/bot-plugin-store';
+} from '@newcoze-arch/bot-api/plugin_develop';
+import { PluginDevelopApi } from '@newcoze-arch/bot-api';
+import { usePluginStore } from '@newcoze/bot-plugin-store';
 
 import { STATUS } from '../../components/plugin_modal/types';
 import { ExampleCheckbox } from '../../components/example-checkbox';

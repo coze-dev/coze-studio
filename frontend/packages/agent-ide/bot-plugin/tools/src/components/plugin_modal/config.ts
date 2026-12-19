@@ -15,14 +15,14 @@
  */
 
 import { cloneDeep } from 'lodash-es';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   type AssistParameterType,
   ParameterLocation,
   ParameterType,
-} from '@coze-arch/bot-api/plugin_develop';
-import { type ExtInfoText } from '@coze-studio/plugin-shared';
-import { FileTypeEnum } from '@coze-studio/file-kit/logic';
+} from '@newcoze-arch/bot-api/plugin_develop';
+import { type ExtInfoText } from '@newcoze/plugin-shared';
+import { FileTypeEnum } from '@newcoze/file-kit/logic';
 
 import { type APIParameterRecord } from './types/params';
 

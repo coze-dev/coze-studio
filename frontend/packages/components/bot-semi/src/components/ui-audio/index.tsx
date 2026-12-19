@@ -22,7 +22,7 @@ import {
   IconMobileSoundClosed,
   IconMobileSoundDisable,
   IconMobileSoundNormal,
-} from '@coze-arch/bot-icons';
+} from '@newcoze-arch/bot-icons';
 
 import { UIIconButton, UIIconButtonProps } from '../ui-icon-button';
 

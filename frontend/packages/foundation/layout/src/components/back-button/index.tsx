@@ -16,9 +16,9 @@
 
 import React from 'react';
 
-import { type BackButtonProps } from '@coze-arch/foundation-sdk';
+import { type BackButtonProps } from '@newcoze-arch/foundation-sdk';
 import { IconButton } from '@coze-arch/coze-design';
-import { IconArrowLeft } from '@coze-arch/bot-icons';
+import { IconArrowLeft } from '@newcoze-arch/bot-icons';
 
 import s from './index.module.less';
 

@@ -19,7 +19,7 @@ import { useEffect } from 'react';
 import { useCreation } from 'ahooks';
 import { type ISchema } from '@formily/react';
 import { type Form } from '@formily/core';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozWarningCircleFill } from '@coze-arch/coze-design/icons';
 import { Loading } from '@coze-arch/coze-design';
 

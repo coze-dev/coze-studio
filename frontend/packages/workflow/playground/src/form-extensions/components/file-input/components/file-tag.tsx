@@ -17,7 +17,7 @@
 import { type MouseEventHandler, type CSSProperties, type FC } from 'react';
 
 import classnames from 'classnames';
-import { useNodeTestId } from '@coze-workflow/base';
+import { useNodeTestId } from '@newcoze-workflow/base';
 import { Tag } from '@coze-arch/coze-design';
 
 import { type FileItem } from '@/hooks/use-upload';
@@ -56,7 +56,7 @@ export const FileTag: FC<FileTagProps> = ({
           data-testid={concatTestId(testId ?? '', 'file-tag')}
         >
           <FileIcon
-            iconStyle={{ borderRadius: 'var(--coze-3)' }}
+            iconStyle={{ borderRadius: 'var(--newcoze-3)' }}
             file={value}
             size={18}
           />

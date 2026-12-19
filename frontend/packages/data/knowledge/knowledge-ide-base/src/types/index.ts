@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type DocumentStatus } from '@coze-arch/bot-api/knowledge';
+import { type DocumentStatus } from '@newcoze-arch/bot-api/knowledge';
 
 export interface ProgressItem {
   status: DocumentStatus;

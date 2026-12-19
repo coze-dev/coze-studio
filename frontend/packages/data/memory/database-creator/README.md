@@ -1,10 +1,10 @@
-# @coze-data/database-creator
+# @newcoze-data/database-creator
 
 create or edit database info
 
 ## Overview
 
-This package is part of the Coze Studio monorepo and provides data management functionality. It serves as a core component in the Coze ecosystem.
+This package is part of the Newcoze monorepo and provides data management functionality. It serves as a core component in the Newcoze ecosystem.
 
 ## Getting Started
 
@@ -15,7 +15,7 @@ Add this package to your `package.json`:
 ```json
 {
   "dependencies": {
-    "@coze-data/database-creator": "workspace:*"
+    "@newcoze-data/database-creator": "workspace:*"
   }
 }
 ```
@@ -29,7 +29,7 @@ rush update
 ### Usage
 
 ```typescript
-import { /* exported functions/components */ } from '@coze-data/database-creator';
+import { /* exported functions/components */ } from '@newcoze-data/database-creator';
 
 // Example usage
 // TODO: Add specific usage examples
@@ -37,7 +37,7 @@ import { /* exported functions/components */ } from '@coze-data/database-creator
 
 ## Features
 
-- Core functionality for Coze Studio
+- Core functionality for Newcoze
 - TypeScript support
 - Modern ES modules
 
@@ -56,7 +56,7 @@ This package is built with:
 
 ## Contributing
 
-This package is part of the Coze Studio monorepo. Please follow the monorepo contribution guidelines.
+This package is part of the Newcoze monorepo. Please follow the monorepo contribution guidelines.
 
 ## License
 

@@ -16,7 +16,7 @@
 
 import { type FC } from 'react';
 
-import { JsonViewer } from '@coze-common/json-viewer';
+import { JsonViewer } from '@newcoze-common/json-viewer';
 
 import styles from './chat-history.module.less';
 

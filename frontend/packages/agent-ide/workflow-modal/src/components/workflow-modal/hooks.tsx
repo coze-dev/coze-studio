@@ -21,11 +21,11 @@ import { useShallow } from 'zustand/react/shallow';
 import {
   type WorkflowModalProps,
   type WorkflowModalState,
-} from '@coze-workflow/components/workflow-modal';
-import { BindBizType, WorkflowMode } from '@coze-workflow/base/api';
-import { useBotPageStore } from '@coze-agent-ide/space-bot/store';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
-import { usePageJumpResponse, PageType, SceneType } from '@coze-arch/bot-hooks';
+} from '@newcoze-workflow/components/workflow-modal';
+import { BindBizType, WorkflowMode } from '@newcoze-workflow/base/api';
+import { useBotPageStore } from '@newcoze-agent-ide/space-bot/store';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
+import { usePageJumpResponse, PageType, SceneType } from '@newcoze-arch/bot-hooks';
 
 import { BotWorkflowModal } from './base';
 
@@ -142,7 +142,7 @@ function safeParse<T>(jsonString: string): T | undefined {
   try {
     // Attempt to parse JSON strings
     return JSON.parse(jsonString);
-    // eslint-disable-next-line @coze-arch/use-error-in-catch
+    // eslint-disable-next-line @newcoze-arch/use-error-in-catch
   } catch (error) {
     // If there is an error during parsing, return null.
     return undefined;

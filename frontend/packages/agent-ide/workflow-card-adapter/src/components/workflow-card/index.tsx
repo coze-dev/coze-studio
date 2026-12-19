@@ -20,29 +20,29 @@ import { useShallow } from 'zustand/react/shallow';
 import {
   useCreateWorkflowModal,
   type WorkflowModalFrom,
-} from '@coze-workflow/components';
-import { type WorkflowMode } from '@coze-workflow/base/api';
-import { usePageRuntimeStore } from '@coze-studio/bot-detail-store/page-runtime';
-import { useBotSkillStore } from '@coze-studio/bot-detail-store/bot-skill';
+} from '@newcoze-workflow/components';
+import { type WorkflowMode } from '@newcoze-workflow/base/api';
+import { usePageRuntimeStore } from '@newcoze/bot-detail-store/page-runtime';
+import { useBotSkillStore } from '@newcoze/bot-detail-store/bot-skill';
 import {
   type WorkFlowItemType,
   useBotDetailIsReadonly,
-} from '@coze-studio/bot-detail-store';
-import { I18n } from '@coze-arch/i18n';
-import { OpenBlockEvent } from '@coze-arch/bot-utils';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { PageType, SceneType } from '@coze-arch/bot-hooks';
-import { useBotWorkFlowListModal } from '@coze-agent-ide/workflow-modal';
-import { WorkFlowItemCozeDesign } from '@coze-agent-ide/workflow-item';
-import { ToolItemActionCopy } from '@coze-agent-ide/tool';
+} from '@newcoze/bot-detail-store';
+import { I18n } from '@newcoze-arch/i18n';
+import { OpenBlockEvent } from '@newcoze-arch/bot-utils';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { PageType, SceneType } from '@newcoze-arch/bot-hooks';
+import { useBotWorkFlowListModal } from '@newcoze-agent-ide/workflow-modal';
+import { WorkFlowItemNewcozeDesign } from '@newcoze-agent-ide/workflow-item';
+import { ToolItemActionCopy } from '@newcoze-agent-ide/tool';
 import {
   ToolContentBlock,
   useToolContentBlockDefaultExpand,
   useToolValidData,
   type ToolEntryCommonProps,
-} from '@coze-agent-ide/tool';
-import { useWorkflowPublishedModel } from '@coze-agent-ide/space-bot/hook';
-import { useNavigateWorkflowEditPage } from '@coze-agent-ide/navigate';
+} from '@newcoze-agent-ide/tool';
+import { useWorkflowPublishedModel } from '@newcoze-agent-ide/space-bot/hook';
+import { useNavigateWorkflowEditPage } from '@newcoze-agent-ide/navigate';
 
 import { AddButton } from './add-button';
 
@@ -143,7 +143,7 @@ export const WorkflowCard: React.FC<IWorkflowCardProps> = ({
       >
         <div className={s.cardContent}>
           {workflows.length ? (
-            <WorkFlowItemCozeDesign
+            <WorkFlowItemNewcozeDesign
               isReadonly={isReadonly}
               list={workflows as WorkFlowItemType[]}
               removeWorkFlow={index => {

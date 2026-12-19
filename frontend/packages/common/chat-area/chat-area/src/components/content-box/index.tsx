@@ -16,7 +16,7 @@
 
 import { type FC } from 'react';
 
-import { ContentBox as UIKitContentBox } from '@coze-common/chat-uikit';
+import { ContentBox as UIKitContentBox } from '@newcoze-common/chat-uikit';
 
 import { type ContentBoxProps } from '../types';
 import {

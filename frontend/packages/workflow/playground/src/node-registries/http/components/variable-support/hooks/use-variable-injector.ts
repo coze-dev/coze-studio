@@ -17,7 +17,7 @@
 import { useLayoutEffect, useRef } from 'react';
 
 import classNames from 'classnames';
-import { useGetWorkflowVariableByKeyPath } from '@coze-workflow/variable';
+import { useGetWorkflowVariableByKeyPath } from '@newcoze-workflow/variable';
 import { useInjector } from '@coze-editor/editor/react';
 import {
   type SelectionEnlargerSpec,

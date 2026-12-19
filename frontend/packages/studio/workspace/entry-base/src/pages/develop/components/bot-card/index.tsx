@@ -14,22 +14,22 @@
  * limitations under the License.
  */
 
-/* eslint @coze-arch/max-line-per-function: ["error", {"max": 500}] */
+/* eslint @newcoze-arch/max-line-per-function: ["error", {"max": 500}] */
 /* eslint-disable complexity */
 import { useNavigate } from 'react-router-dom';
 import { useMemo, useState, type ReactNode } from 'react';
 
 import { cloneDeep } from 'lodash-es';
 import classNames from 'classnames';
-import { FavoriteIconBtn } from '@coze-community/components';
-import { ProductEntityType } from '@coze-arch/idl/product_api';
+import { FavoriteIconBtn } from '@newcoze-community/components';
+import { ProductEntityType } from '@newcoze-arch/idl/product_api';
 import {
   type IntelligenceBasicInfo,
   type IntelligenceData,
   IntelligenceStatus,
   IntelligenceType,
-} from '@coze-arch/idl/intelligence_api';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-arch/idl/intelligence_api';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozCheckMarkCircleFillPalette,
   IconCozMore,
@@ -37,9 +37,9 @@ import {
   IconCozWarningCircleFill,
 } from '@coze-arch/coze-design/icons';
 import { Avatar, IconButton, Menu, Tooltip } from '@coze-arch/coze-design';
-import { formatDate, getFormatDateType } from '@coze-arch/bot-utils';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { ConnectorDynamicStatus } from '@coze-arch/bot-api/developer_api';
+import { formatDate, getFormatDateType } from '@newcoze-arch/bot-utils';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { ConnectorDynamicStatus } from '@newcoze-arch/bot-api/developer_api';
 
 import { Creator } from '@/components/creator';
 
@@ -315,7 +315,7 @@ export const BotCard: React.FC<BotCardProps> = ({
                             />
                           ) : null}
                           {isProject ? (
-                            <Tooltip content={I18n.t('coze_copy_to_tips_1')}>
+                            <Tooltip content={I18n.t('newcoze_copy_to_tips_1')}>
                               <Menu.Item
                                 onClick={() => {
                                   if (!basic_info) {

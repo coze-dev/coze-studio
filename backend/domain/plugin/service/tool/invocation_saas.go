@@ -26,11 +26,11 @@ import (
 
 	"github.com/bytedance/sonic"
 
-	"github.com/coze-dev/coze-studio/backend/domain/plugin/internal/encoder"
-	"github.com/coze-dev/coze-studio/backend/pkg/errorx"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
-	"github.com/coze-dev/coze-studio/backend/pkg/saasapi"
-	"github.com/coze-dev/coze-studio/backend/types/errno"
+	"github.com/newcoze/newcoze/backend/domain/plugin/internal/encoder"
+	"github.com/newcoze/newcoze/backend/pkg/errorx"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/pkg/saasapi"
+	"github.com/newcoze/newcoze/backend/types/errno"
 )
 
 type saasCallImpl struct {
@@ -97,12 +97,12 @@ func (s *saasCallImpl) Do(ctx context.Context, args *InvocationArgs) (request st
 	}
 	httpRespBody := httpResp.String()
 
-	type CozeAPIResponse struct {
+	type NewcozeAPIResponse struct {
 		Code int            `json:"code"`
 		Msg  string         `json:"msg"`
 		Data map[string]any `json:"data"`
 	}
-	var apiResp CozeAPIResponse
+	var apiResp NewcozeAPIResponse
 	if err := sonic.UnmarshalString(httpRespBody, &apiResp); err != nil {
 		return "", "", fmt.Errorf("failed to parse API response: %w", err)
 	}
@@ -113,15 +113,15 @@ func (s *saasCallImpl) Do(ctx context.Context, args *InvocationArgs) (request st
 
 func (s *saasCallImpl) injectAuthInfo(ctx context.Context, httpReq *http.Request, args *InvocationArgs) (err error) {
 
-	saasapiClient := saasapi.NewCozeAPIClient()
+	saasapiClient := saasapi.NewNewcozeAPIClient()
 	if saasapiClient.APIKey == "" {
-		return fmt.Errorf("coze saas api token is empty")
+		return fmt.Errorf("newcoze saas api token is empty")
 	}
 	httpReq.Header.Set("Authorization", "Bearer "+saasapiClient.APIKey)
 	return nil
 }
 func (s *saasCallImpl) injectUserAgentHeader(ctx context.Context, httpReq *http.Request) {
-	httpReq.Header.Set("User-Agent", "open_coze/1.0.0")
+	httpReq.Header.Set("User-Agent", "open_newcoze/1.0.0")
 }
 
 func (s *saasCallImpl) buildHTTPRequest(ctx context.Context, args *InvocationArgs) (httpReq *http.Request, err error) {

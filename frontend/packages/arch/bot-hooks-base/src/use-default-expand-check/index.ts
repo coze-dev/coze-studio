@@ -18,14 +18,14 @@ import { useMemo } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
 import { size } from 'lodash-es';
-import { type SkillKeyEnum } from '@coze-agent-ide/tool-config';
-import { usePageRuntimeStore } from '@coze-studio/bot-detail-store/page-runtime';
-import { useBotDetailIsReadonly } from '@coze-studio/bot-detail-store';
-import { skillKeyToApiStatusKeyTransformer } from '@coze-arch/bot-utils';
+import { type SkillKeyEnum } from '@newcoze-agent-ide/tool-config';
+import { usePageRuntimeStore } from '@newcoze/bot-detail-store/page-runtime';
+import { useBotDetailIsReadonly } from '@newcoze/bot-detail-store';
+import { skillKeyToApiStatusKeyTransformer } from '@newcoze-arch/bot-utils';
 import {
   TabStatus,
   type TabDisplayItems,
-} from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-api/developer_api';
 
 /**
  * Used to verify the default expanded and stowed state of the current module

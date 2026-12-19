@@ -17,22 +17,22 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import { useState, useRef } from 'react';
 
-import { variableUtils } from '@coze-workflow/variable';
+import { variableUtils } from '@newcoze-workflow/variable';
 import {
   type IFormSchema,
   TestFormFieldName,
-} from '@coze-workflow/test-run-next';
-import { typeSafeJSONParse } from '@coze-workflow/test-run';
+} from '@newcoze-workflow/test-run-next';
+import { typeSafeJSONParse } from '@newcoze-workflow/test-run';
 import {
   workflowApi,
   ViewVariableType,
   StandardNodeType,
-} from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   CopilotType,
   TestCaseGeneratedBy,
-} from '@coze-arch/bot-api/workflow_api';
+} from '@newcoze-arch/bot-api/workflow_api';
 import { Toast } from '@coze-arch/coze-design';
 
 import { useGlobalState, useTestRunReporterService } from '@/hooks';
@@ -125,7 +125,7 @@ export const useAIGenerate = ({ onGenerate }: UseAIGenerateOptions) => {
         reporter.formGenDataOrigin({ gen_data_origin: 'ai' });
       }
       onGenerate(nextValues);
-      // eslint-disable-next-line @coze-arch/no-empty-catch
+      // eslint-disable-next-line @newcoze-arch/no-empty-catch
     } catch {
       //
     } finally {

@@ -16,7 +16,7 @@
 
 import { useEffect } from 'react';
 
-import { localStorageService } from '@coze-foundation/local-storage';
+import { localStorageService } from '@newcoze-foundation/local-storage';
 
 import { useLoginStatus, useUserInfo } from './index';
 

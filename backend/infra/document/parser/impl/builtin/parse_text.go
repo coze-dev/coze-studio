@@ -24,7 +24,7 @@ import (
 	"github.com/cloudwego/eino/components/document/parser"
 	"github.com/cloudwego/eino/schema"
 
-	contract "github.com/coze-dev/coze-studio/backend/infra/document/parser"
+	contract "github.com/newcoze/newcoze/backend/infra/document/parser"
 )
 
 func ParseText(config *contract.Config) ParseFn {
@@ -34,6 +34,9 @@ func ParseText(config *contract.Config) ParseFn {
 			return nil, err
 		}
 
+		if config.ChunkingStrategy == nil {
+			return nil, fmt.Errorf("[ParseText] chunking strategy is nil")
+		}
 		switch config.ChunkingStrategy.ChunkType {
 		case contract.ChunkTypeCustom, contract.ChunkTypeDefault:
 			docs, err = ChunkCustom(ctx, string(content), config, opts...)

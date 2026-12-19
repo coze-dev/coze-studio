@@ -16,7 +16,7 @@
 
 import { type FC } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Button, Space } from '@coze-arch/coze-design';
 
 import { PATInstructionWrap } from '@/components/instructions-wrap';
@@ -37,9 +37,9 @@ export const TopBody: FC<{
           window.open(
             IS_OVERSEA
               ? // cp-disable-next-line
-                'https://www.coze.com/open/docs/developer_guides/coze_api_overview'
+                'https://www.newcoze.com/open/docs/developer_guides/newcoze_api_overview'
               : // cp-disable-next-line
-                'https://www.coze.cn/open/docs/developer_guides/coze_api_overview',
+                'https://www.newcoze.com/open/docs/developer_guides/newcoze_api_overview',
           );
         }}
       />

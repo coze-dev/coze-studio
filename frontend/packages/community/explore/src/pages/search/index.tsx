@@ -20,24 +20,24 @@ import React, { useEffect, useState, useCallback, useRef } from 'react';
 import queryString from 'query-string';
 import cls from 'classnames';
 import { useScroll } from 'ahooks';
-import { InfiniteList } from '@coze-community/components';
-import { useMediaQuery, ScreenRange } from '@coze-arch/responsive-kit';
-import { I18n } from '@coze-arch/i18n';
+import { InfiniteList } from '@newcoze-community/components';
+import { useMediaQuery, ScreenRange } from '@newcoze-arch/responsive-kit';
+import { I18n } from '@newcoze-arch/i18n';
 import { Select, SideSheet, Space, Typography } from '@coze-arch/coze-design';
-import { UILayout } from '@coze-arch/bot-semi';
-import { IconSvgListFilter } from '@coze-arch/bot-icons';
+import { UILayout } from '@newcoze-arch/bot-semi';
+import { IconSvgListFilter } from '@newcoze-arch/bot-icons';
 import {
   useLoggedIn,
   useIsResponsive,
   useSetResponsiveBodyStyle,
-} from '@coze-arch/bot-hooks';
+} from '@newcoze-arch/bot-hooks';
 import {
   type SortType,
   type public_api,
   ProductEntityType,
   product_common,
-} from '@coze-arch/bot-api/product_api';
-import { ProductApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/product_api';
+import { ProductApi } from '@newcoze-arch/bot-api';
 
 import { useEntityType } from '../../hooks/use-entity-type';
 import {
@@ -55,7 +55,7 @@ import styles from './index.module.less';
 const { Text } = Typography;
 type ProductInfo = public_api.ProductInfo;
 
-// eslint-disable-next-line @coze-arch/max-line-per-function
+// eslint-disable-next-line @newcoze-arch/max-line-per-function
 export const SearchPage = () => {
   const [filterVisible, setFilterVisible] = useState<boolean>(false);
   // NOTE project 与 agent 混排，但是这里只能有一个 entityType 值，project 复用 agent 的值

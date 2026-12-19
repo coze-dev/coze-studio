@@ -19,8 +19,8 @@ import {
   workflowApi,
   CONVERSATION_NODES,
   StandardNodeType,
-} from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 
 interface GetRelatedInfoOptions {
   workflowId: string;

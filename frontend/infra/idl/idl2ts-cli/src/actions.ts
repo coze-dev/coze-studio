@@ -16,7 +16,7 @@
 
 import path from 'path';
 
-import { genClient } from '@coze-arch/idl2ts-generator';
+import { genClient } from '@newcoze-arch/idl2ts-generator';
 
 import { lookupConfig } from './utils';
 import { type ApiConfig, type ApiTypeConfig } from './types';

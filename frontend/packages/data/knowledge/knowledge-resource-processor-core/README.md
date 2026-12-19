@@ -1,4 +1,4 @@
-# @coze-data/knowledge-resource-processor-core
+# @newcoze-data/knowledge-resource-processor-core
 
 > Project template for react component with storybook.
 

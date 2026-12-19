@@ -15,20 +15,20 @@
  */
 
 import { useDebounceFn } from 'ahooks';
-import { useMonetizeConfigReadonly } from '@coze-agent-ide/space-bot/hook';
+import { useMonetizeConfigReadonly } from '@newcoze-agent-ide/space-bot/hook';
 import {
   MonetizeCreditRefreshCycle,
   MonetizeDescription,
   MonetizeFreeChatCount,
   MonetizeSwitch,
-} from '@coze-studio/components/monetize';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
-import { useMonetizeConfigStore } from '@coze-studio/bot-detail-store';
+} from '@newcoze/components/monetize';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
+import { useMonetizeConfigStore } from '@newcoze/bot-detail-store';
 import {
   MonetizationEntityType,
   type BotMonetizationRefreshPeriod,
-} from '@coze-arch/idl/benefit';
-import { benefitApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/idl/benefit';
+import { benefitApi } from '@newcoze-arch/bot-api';
 
 export function MonetizeConfigPanel() {
   const botId = useBotInfoStore(store => store.botId);

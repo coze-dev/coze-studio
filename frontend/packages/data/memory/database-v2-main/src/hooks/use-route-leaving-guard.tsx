@@ -16,7 +16,7 @@
 
 import { useBlocker } from 'react-router-dom';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Modal } from '@coze-arch/coze-design';
 
 export const useRouteLeavingGuard = (when: boolean) => {

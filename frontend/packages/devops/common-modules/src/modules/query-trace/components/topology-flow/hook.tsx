@@ -24,8 +24,8 @@ import {
   type GetTopoInfoReq,
   type TopoInfo,
   TopoType,
-} from '@coze-arch/bot-api/dp_manage_api';
-import { dpManageApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/dp_manage_api';
+import { dpManageApi } from '@newcoze-arch/bot-api';
 
 import { buildTraceTree } from '../../utils/cspan-graph';
 import { DataSourceTypeEnum } from '../../typings/graph';
@@ -309,7 +309,7 @@ export const useGenerateTopology = (
       };
 
       setTopologicalData(layoutTopologicalData);
-      // eslint-disable-next-line @coze-arch/use-error-in-catch
+      // eslint-disable-next-line @newcoze-arch/use-error-in-catch
     } catch (e) {
       resetStatus();
     } finally {

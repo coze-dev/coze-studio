@@ -19,15 +19,15 @@ package app
 import (
 	"gorm.io/gorm"
 
-	"github.com/coze-dev/coze-studio/backend/domain/app/repository"
-	"github.com/coze-dev/coze-studio/backend/domain/app/service"
-	connector "github.com/coze-dev/coze-studio/backend/domain/connector/service"
-	variables "github.com/coze-dev/coze-studio/backend/domain/memory/variables/service"
-	search "github.com/coze-dev/coze-studio/backend/domain/search/service"
-	user "github.com/coze-dev/coze-studio/backend/domain/user/service"
-	"github.com/coze-dev/coze-studio/backend/infra/cache"
-	"github.com/coze-dev/coze-studio/backend/infra/idgen"
-	"github.com/coze-dev/coze-studio/backend/infra/storage"
+	"github.com/newcoze/newcoze/backend/domain/app/repository"
+	"github.com/newcoze/newcoze/backend/domain/app/service"
+	connector "github.com/newcoze/newcoze/backend/domain/connector/service"
+	variables "github.com/newcoze/newcoze/backend/domain/memory/variables/service"
+	search "github.com/newcoze/newcoze/backend/domain/search/service"
+	user "github.com/newcoze/newcoze/backend/domain/user/service"
+	"github.com/newcoze/newcoze/backend/infra/cache"
+	"github.com/newcoze/newcoze/backend/infra/idgen"
+	"github.com/newcoze/newcoze/backend/infra/storage"
 )
 
 type ServiceComponents struct {

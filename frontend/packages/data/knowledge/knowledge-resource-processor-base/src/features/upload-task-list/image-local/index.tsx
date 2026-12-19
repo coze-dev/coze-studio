@@ -19,8 +19,8 @@ import React, { type FC } from 'react';
 import {
   UnitType,
   type UnitItem,
-} from '@coze-data/knowledge-resource-processor-core';
-import { FormatType } from '@coze-arch/bot-api/memory';
+} from '@newcoze-data/knowledge-resource-processor-core';
+import { FormatType } from '@newcoze-arch/bot-api/memory';
 
 import { ProcessStatus } from '../../../types';
 import { getProcessStatus } from '../../../components/upload-unit-table/utils';

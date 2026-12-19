@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { ViewVariableType, getFileAccept } from '@coze-workflow/base';
+import { ViewVariableType, getFileAccept } from '@newcoze-workflow/base';
 
 interface GenerateFieldComponentOptions {
   type: ViewVariableType;

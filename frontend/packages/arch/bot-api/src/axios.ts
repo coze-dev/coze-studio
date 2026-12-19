@@ -14,12 +14,12 @@
  * limitations under the License.
  */
 
-import { Toast } from '@coze-arch/bot-semi';
+import { Toast } from '@newcoze-arch/bot-semi';
 import {
   axiosInstance,
   isApiError,
   type AxiosRequestConfig,
-} from '@coze-arch/bot-http';
+} from '@newcoze-arch/bot-http';
 
 // Toast display 80px from the top
 Toast.config({
@@ -56,4 +56,18 @@ axiosInstance.interceptors.response.use(
   },
 );
 
-export { axiosInstance };
+/**
+ * axios >= 1.22 types `request` as a deferred conditional (`AxiosResponseResult`)
+ * which cannot be assigned to the generic `request?<R>(...): Promise<R>`
+ * signature expected by the generated API services. Re-type the exported
+ * instance so the generic services keep working without changing runtime code.
+ */
+type ApiAxiosInstance = Omit<typeof axiosInstance, 'request'> & {
+  request: <R>(
+    config: Parameters<typeof axiosInstance.request>[0],
+  ) => Promise<R>;
+};
+
+const apiAxiosInstance = axiosInstance as unknown as ApiAxiosInstance;
+
+export { apiAxiosInstance as axiosInstance };

@@ -21,7 +21,7 @@ import {
   type LibraryResourceListRequest,
   type ResType,
   type ResourceInfo,
-} from '@coze-arch/bot-api/plugin_develop';
+} from '@newcoze-arch/bot-api/plugin_develop';
 
 export interface LibraryEntityConfig {
   /**

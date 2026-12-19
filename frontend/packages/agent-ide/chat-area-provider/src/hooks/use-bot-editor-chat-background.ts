@@ -16,12 +16,12 @@
 
 import { useEffect } from 'react';
 
-import { useBotSkillStore } from '@coze-studio/bot-detail-store/bot-skill';
+import { useBotSkillStore } from '@newcoze/bot-detail-store/bot-skill';
 import {
   createChatBackgroundPlugin,
   chatBackgroundEvent,
   ChatBackgroundEventName,
-} from '@coze-common/chat-area-plugin-chat-background';
+} from '@newcoze-common/chat-area-plugin-chat-background';
 
 // Handling chat background covers communication with plugins in BotEditor
 export const useBotEditorChatBackground = () => {

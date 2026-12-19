@@ -16,7 +16,7 @@
 
 import React, { useState, useRef } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Modal } from '@coze-arch/coze-design';
 
 import { useGlobalState, useDependencyEntity } from '@/hooks';

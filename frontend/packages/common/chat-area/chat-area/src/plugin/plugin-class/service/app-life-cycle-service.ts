@@ -17,7 +17,7 @@
 import {
   type SdkMessageEvent,
   type SdkPullingStatusEvent,
-} from '@coze-common/chat-core';
+} from '@newcoze-common/chat-core';
 
 import {
   type OnRefreshMessageListError,

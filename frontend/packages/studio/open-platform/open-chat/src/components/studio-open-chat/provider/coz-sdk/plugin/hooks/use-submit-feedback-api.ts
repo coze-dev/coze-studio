@@ -14,12 +14,12 @@
  * limitations under the License.
  */
 
-import { useChatAreaStoreSet } from '@coze-common/chat-area';
+import { useChatAreaStoreSet } from '@newcoze-common/chat-area';
 
 import { type FeedbackTag } from '@/types/client';
 import { useChatAppStore } from '@/components/studio-open-chat/store';
 
-import { useChatCozeSdk } from '../../context';
+import { useChatNewcozeSdk } from '../../context';
 export interface FeedbackSubmitBody {
   feedbackType: 'thumbDown' | 'thumbUp' | 'default';
   feedbackText?: string;
@@ -33,21 +33,21 @@ const paramMap = {
 export const useSubmitFeedbackApi = () => {
   const { useGlobalInitStore } = useChatAreaStoreSet();
 
-  const { cozeApiSdk } = useChatCozeSdk();
+  const { newcozeApiSdk } = useChatNewcozeSdk();
   const conversationId = useGlobalInitStore(state => state.conversationId);
   const updateFeedbackInfo = useChatAppStore(s => s.updateFeedbackInfo);
 
-  return (cozeApiMessageId: string, body: FeedbackSubmitBody) => {
-    updateFeedbackInfo(cozeApiMessageId, body.feedbackType);
+  return (newcozeApiMessageId: string, body: FeedbackSubmitBody) => {
+    updateFeedbackInfo(newcozeApiMessageId, body.feedbackType);
     const feedBackType = paramMap[body.feedbackType] || 'default';
     if (feedBackType === 'default') {
-      return cozeApiSdk?.makeRequest(
-        `/v1/conversations/${conversationId}/messages/${cozeApiMessageId}/feedback`,
+      return newcozeApiSdk?.makeRequest(
+        `/v1/conversations/${conversationId}/messages/${newcozeApiMessageId}/feedback`,
         'DELETE',
       );
     } else {
-      return cozeApiSdk?.makeRequest(
-        `/v1/conversations/${conversationId}/messages/${cozeApiMessageId}/feedback`,
+      return newcozeApiSdk?.makeRequest(
+        `/v1/conversations/${conversationId}/messages/${newcozeApiMessageId}/feedback`,
         'POST',
         {
           feedback_type: feedBackType,

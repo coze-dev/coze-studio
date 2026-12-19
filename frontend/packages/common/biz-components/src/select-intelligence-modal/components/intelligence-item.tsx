@@ -16,10 +16,10 @@
 
 import React from 'react';
 
-import { type IntelligenceData } from '@coze-arch/idl/intelligence_api';
-import { I18n } from '@coze-arch/i18n';
+import { type IntelligenceData } from '@newcoze-arch/idl/intelligence_api';
+import { I18n } from '@newcoze-arch/i18n';
 import { Typography } from '@coze-arch/coze-design';
-import { formatDate, getFormatDateType } from '@coze-arch/bot-utils';
+import { formatDate, getFormatDateType } from '@newcoze-arch/bot-utils';
 
 import { highlightService } from '../services/use-case-services/highlight-text.service';
 

@@ -18,10 +18,10 @@ import React from 'react';
 
 import { size } from 'lodash-es';
 import { useRequest, useUnmount } from 'ahooks';
-import { I18n } from '@coze-arch/i18n';
-import { MoveAction } from '@coze-arch/bot-api/playground_api';
-import { type BotSpace } from '@coze-arch/bot-api/developer_api';
-import { PlaygroundApi } from '@coze-arch/bot-api';
+import { I18n } from '@newcoze-arch/i18n';
+import { MoveAction } from '@newcoze-arch/bot-api/playground_api';
+import { type BotSpace } from '@newcoze-arch/bot-api/developer_api';
+import { PlaygroundApi } from '@newcoze-arch/bot-api';
 
 import { SelectorItem } from '../selector-item';
 import { ItemGridView } from '../item-grid-view';

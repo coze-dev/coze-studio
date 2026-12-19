@@ -24,6 +24,7 @@ import (
 	"fmt"
 
 	"gorm.io/gorm"
+	"gorm.io/gorm/clause"
 )
 
 var ErrKeyNotFound = errors.New("key not found")
@@ -38,6 +39,15 @@ CREATE TABLE IF NOT EXISTS `kv_entries` (
   UNIQUE KEY `uniq_namespace_key` (`namespace`, `key_data`)
 ) ENGINE=InnoDB CHARSET utf8mb4 COLLATE utf8mb4_general_ci COMMENT 'kv data';
 */
+
+type kvEntry struct {
+	ID        int64  `gorm:"column:id;primaryKey;autoIncrement:true"`
+	Namespace string `gorm:"column:namespace;not null"`
+	KeyData   string `gorm:"column:key_data;not null"`
+	ValueData []byte `gorm:"column:value_data;not null"`
+}
+
+func (kvEntry) TableName() string { return "kv_entries" }
 
 type KVStore[T any] struct {
 	repo *gorm.DB
@@ -73,10 +83,16 @@ func (g *KVStore[T]) Save(ctx context.Context, namespace, k string, v *T) error 
 		return fmt.Errorf("marshal failed for key %s for type %T: %w", k, *v, err)
 	}
 
-	res := g.db(ctx).Exec(
-		"INSERT INTO `kv_entries` (`namespace`, `key_data`, `value_data`) VALUES (?, ?, ?) ON DUPLICATE KEY UPDATE `value_data` = ?",
-		namespace, k, data, data,
-	)
+	res := g.db(ctx).
+		Clauses(clause.OnConflict{
+			Columns:   []clause.Column{{Name: "namespace"}, {Name: "key_data"}},
+			DoUpdates: clause.AssignmentColumns([]string{"value_data"}),
+		}).
+		Create(&kvEntry{
+			Namespace: namespace,
+			KeyData:   k,
+			ValueData: data,
+		})
 
 	if res.Error != nil {
 		return fmt.Errorf("failed to save key %s: %w", k, res.Error)
@@ -89,7 +105,7 @@ func (g *KVStore[T]) Get(ctx context.Context, namespace, k string) (*T, error) {
 	var obj T
 
 	row := g.db(ctx).Raw(
-		"SELECT `value_data` FROM `kv_entries` WHERE `namespace` = ? AND `key_data` = ? LIMIT 1",
+		"SELECT value_data FROM kv_entries WHERE namespace = ? AND key_data = ? LIMIT 1",
 		namespace, k,
 	).Row()
 
@@ -110,7 +126,7 @@ func (g *KVStore[T]) Get(ctx context.Context, namespace, k string) (*T, error) {
 
 func (g *KVStore[T]) Delete(ctx context.Context, namespace, k string) error {
 	res := g.db(ctx).Exec(
-		"DELETE FROM `kv_entries` WHERE `namespace` = ? AND `key_data` = ?",
+		"DELETE FROM kv_entries WHERE namespace = ? AND key_data = ?",
 		namespace, k,
 	)
 

@@ -21,14 +21,14 @@ import { type NodeFormContext } from '@flowgram-adapter/free-layout-editor';
 import {
   variableUtils,
   type WorkflowVariableService,
-} from '@coze-workflow/variable';
+} from '@newcoze-workflow/variable';
 import {
   BlockInput,
   type InputValueDTO,
   type NodeDataDTO,
   ValueExpression,
   type ValueExpressionDTO,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import { TriggerService } from '@/services';
 

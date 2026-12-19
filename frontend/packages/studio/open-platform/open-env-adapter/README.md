@@ -1,10 +1,10 @@
-# @coze-studio/open-env-adapter
+# @newcoze/open-env-adapter
 
-Coze Web ChatApp SDK
+Newcoze Web ChatApp SDK
 
 ## Overview
 
-This package is part of the Coze Studio monorepo and provides library functionality. It includes api, sdk.
+This package is part of the Newcoze monorepo and provides library functionality. It includes api, sdk.
 
 ## Getting Started
 
@@ -15,7 +15,7 @@ Add this package to your `package.json`:
 ```json
 {
   "dependencies": {
-    "@coze-studio/open-env-adapter": "workspace:*"
+    "@newcoze/open-env-adapter": "workspace:*"
   }
 }
 ```
@@ -29,7 +29,7 @@ rush update
 ### Usage
 
 ```typescript
-import { /* exported functions/components */ } from '@coze-studio/open-env-adapter';
+import { /* exported functions/components */ } from '@newcoze/open-env-adapter';
 
 // Example usage
 // TODO: Add specific usage examples
@@ -45,7 +45,7 @@ import { /* exported functions/components */ } from '@coze-studio/open-env-adapt
 ### Exports
 
 - `iframeAppHost,
-  cozeOfficialHost,
+  newcozeOfficialHost,
   openApiCdnUrlByRegion,
   openApiHostByRegion,
   openApiHostByRegionWithToken,
@@ -68,7 +68,7 @@ This package is built with:
 
 ## Contributing
 
-This package is part of the Coze Studio monorepo. Please follow the monorepo contribution guidelines.
+This package is part of the Newcoze monorepo. Please follow the monorepo contribution guidelines.
 
 ## License
 

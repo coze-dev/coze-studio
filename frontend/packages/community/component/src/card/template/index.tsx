@@ -17,11 +17,11 @@
 import { type FC, useState } from 'react';
 
 import cls from 'classnames';
-import { explore } from '@coze-studio/api-schema';
-import { useSpaceList } from '@coze-foundation/space-store';
-import { I18n } from '@coze-arch/i18n';
+import { explore } from '@newcoze/api-schema';
+import { useSpaceList } from '@newcoze-foundation/space-store';
+import { I18n } from '@newcoze-arch/i18n';
 import { Image, Input, Modal, Space, Toast } from '@coze-arch/coze-design';
-import { type ProductEntityType } from '@coze-arch/bot-api/product_api';
+import { type ProductEntityType } from '@newcoze-arch/bot-api/product_api';
 
 import { type CardInfoProps } from '../type';
 import { CardTag } from '../components/tag';

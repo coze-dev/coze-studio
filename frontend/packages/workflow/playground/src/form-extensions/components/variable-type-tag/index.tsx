@@ -17,7 +17,7 @@
 import { type FC, type PropsWithChildren } from 'react';
 
 import classNames from 'classnames';
-import { type WithCustomStyle } from '@coze-workflow/base/types';
+import { type WithCustomStyle } from '@newcoze-workflow/base/types';
 
 export const VariableTypeTag: FC<
   PropsWithChildren<

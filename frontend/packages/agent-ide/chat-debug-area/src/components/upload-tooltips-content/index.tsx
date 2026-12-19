@@ -15,11 +15,11 @@
  */
 
 import classnames from 'classnames';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
-import { useBotDetailIsReadonly } from '@coze-studio/bot-detail-store';
-import { I18n } from '@coze-arch/i18n';
-import { OpenModalEvent, emitEvent } from '@coze-arch/bot-utils';
-import { BotMode } from '@coze-arch/bot-api/playground_api';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
+import { useBotDetailIsReadonly } from '@newcoze/bot-detail-store';
+import { I18n } from '@newcoze-arch/i18n';
+import { OpenModalEvent, emitEvent } from '@newcoze-arch/bot-utils';
+import { BotMode } from '@newcoze-arch/bot-api/playground_api';
 
 import s from './index.module.less';
 

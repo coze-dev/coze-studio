@@ -58,7 +58,7 @@ func TestBuildAgent(t *testing.T) {
 	// 									Required:    true,
 	// 									Schema: &openapi3.SchemaRef{
 	// 										Value: &openapi3.Schema{
-	// 											Type: openapi3.TypeString,
+	// 											Type: &openapi3.Types{openapi3.TypeString},
 	// 										},
 	// 									},
 	// 								},
@@ -68,11 +68,11 @@ func TestBuildAgent(t *testing.T) {
 	// 							Value: &openapi3.RequestBody{
 	// 								Description: "get user salary",
 	// 								Content: openapi3.NewContentWithJSONSchema(&openapi3.Schema{
-	// 									Type: openapi3.TypeObject,
+	// 									Type: &openapi3.Types{openapi3.TypeObject},
 	// 									Properties: openapi3.Schemas{
 	// 										"scene": &openapi3.SchemaRef{
 	// 											Value: &openapi3.Schema{
-	// 												Type: openapi3.TypeString,
+	// 												Type: &openapi3.Types{openapi3.TypeString},
 	// 											},
 	// 										},
 	// 									},

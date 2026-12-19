@@ -27,8 +27,8 @@ import React, {
 import { nanoid } from 'nanoid';
 import classNames from 'classnames';
 import { useBoolean } from 'ahooks';
-import { type TextAreaProps } from '@coze-arch/bot-semi/Input';
-import { TextArea } from '@coze-arch/bot-semi';
+import { type TextAreaProps } from '@newcoze-arch/bot-semi/Input';
+import { TextArea } from '@newcoze-arch/bot-semi';
 
 import styles from './index.module.less';
 
@@ -42,7 +42,7 @@ interface ChatflowCustomTextareaProps extends TextAreaProps {
   value: string;
   onChange: (
     value: string,
-    e: React.MouseEvent<HTMLTextAreaElement, MouseEvent>,
+    e: React.ChangeEvent<HTMLTextAreaElement> | React.MouseEvent<HTMLDivElement>,
   ) => void;
   /** Configuration of presentation mode (i.e. when omitted)  */
   ellipse?: {

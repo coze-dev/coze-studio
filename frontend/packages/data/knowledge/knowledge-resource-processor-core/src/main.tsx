@@ -17,9 +17,9 @@
 import React, { useContext, useEffect } from 'react';
 
 import classNames from 'classnames';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { Steps } from '@coze-arch/bot-semi';
-import { CustomError } from '@coze-arch/bot-error';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { Steps } from '@newcoze-arch/bot-semi';
+import { CustomError } from '@newcoze-arch/bot-error';
 import { IconCozCheckMarkFill } from '@coze-arch/coze-design/icons';
 
 import type {

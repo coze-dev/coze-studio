@@ -15,16 +15,16 @@
  */
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
-/* eslint-disable @coze-arch/no-batch-import-or-export */
+/* eslint-disable @newcoze-arch/no-batch-import-or-export */
 import {
   FormBaseGroupCollapse,
   useForm,
   useFormSchema,
   useTestRunFormStore,
   TestFormFieldName,
-} from '@coze-workflow/test-run-next';
-import { TestsetSelect as InnerTestsetSelect } from '@coze-workflow/test-run';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/test-run-next';
+import { TestsetSelect as InnerTestsetSelect } from '@newcoze-workflow/test-run';
+import { I18n } from '@newcoze-arch/i18n';
 
 import * as ModeFormKit from '../../test-form-v3/mode-form-kit';
 

@@ -21,12 +21,12 @@ export enum LocalStorageKey {
   UID = 'OpenSDKUID',
 }
 
-export type StorageKey = `coze__${LocalStorageKey}__${string}`;
+export type StorageKey = `newcoze__${LocalStorageKey}__${string}`;
 
 export const getStorageKey = (
   key: LocalStorageKey,
   suffix?: string,
-): StorageKey => `coze__${key}__${suffix ?? ''}`;
+): StorageKey => `newcoze__${key}__${suffix ?? ''}`;
 
 export const setItem = (key: string, obj: unknown) => {
   const str = catchStringify(obj);

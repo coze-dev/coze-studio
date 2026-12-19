@@ -18,10 +18,10 @@
 import { type CSSProperties, type FC, useRef, useState } from 'react';
 
 import cls from 'classnames';
-import { useMessageWidth } from '@coze-common/chat-area';
-import { OverflowList, Popover } from '@coze-arch/bot-semi';
-import { SendType } from '@coze-arch/bot-api/playground_api';
-import { type ShortCutCommand } from '@coze-agent-ide/tool-config';
+import { useMessageWidth } from '@newcoze-common/chat-area';
+import { OverflowList, Popover } from '@newcoze-arch/bot-semi';
+import { SendType } from '@newcoze-arch/bot-api/playground_api';
+import { type ShortCutCommand } from '@newcoze-agent-ide/tool-config';
 
 import {
   enableSendTypePanelHideTemplate,
@@ -63,7 +63,7 @@ interface ChatShortCutBarProps {
   popoverTipShowBotInfo?: boolean;
 }
 
-// eslint-disable-next-line @coze-arch/max-line-per-function
+// eslint-disable-next-line @newcoze-arch/max-line-per-function
 export const ShortcutBar: FC<ChatShortCutBarProps> = props => {
   const {
     shortcuts,

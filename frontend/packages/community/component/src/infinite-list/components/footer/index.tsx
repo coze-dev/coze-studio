@@ -17,9 +17,9 @@
 import React from 'react';
 
 import classNames from 'classnames';
-import { I18n } from '@coze-arch/i18n';
-import { Spin, UIButton } from '@coze-arch/bot-semi';
-import { useIsResponsive } from '@coze-arch/bot-hooks';
+import { I18n } from '@newcoze-arch/i18n';
+import { Spin, UIButton } from '@newcoze-arch/bot-semi';
+import { useIsResponsive } from '@newcoze-arch/bot-hooks';
 
 import { type FooterProps } from '../../type';
 

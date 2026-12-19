@@ -19,15 +19,15 @@ import type { ReactNode } from 'react';
 import {
   ProductDraftStatus,
   type FrontWorkflowInfo,
-} from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 import { Table, type TableActionProps } from '@coze-arch/coze-design';
-import { useFlags } from '@coze-arch/bot-flags';
+import { useFlags } from '@newcoze-arch/bot-flags';
 import {
   resource_resource_common,
   type ResourceInfo,
   ResType,
-} from '@coze-arch/bot-api/plugin_develop';
+} from '@newcoze-arch/bot-api/plugin_develop';
 
 import {
   parseWorkflowResourceBizExtend,

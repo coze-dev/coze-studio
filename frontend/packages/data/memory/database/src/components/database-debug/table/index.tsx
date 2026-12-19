@@ -24,23 +24,23 @@ import {
 
 import classNames from 'classnames';
 import { IllustrationConstruction } from '@douyinfe/semi-illustrations';
-import { type DatabaseInfo } from '@coze-studio/bot-detail-store';
-import { DataNamespace, dataReporter } from '@coze-data/reporter';
+import { type DatabaseInfo } from '@newcoze/bot-detail-store';
+import { DataNamespace, dataReporter } from '@newcoze-data/reporter';
 import {
   TableView,
   type TableViewRecord,
   colWidthCacheService,
-} from '@coze-common/table-view';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { I18n } from '@coze-arch/i18n';
-import { type ColumnProps } from '@coze-arch/bot-semi/Table';
-import { UIEmpty } from '@coze-arch/bot-semi';
-import { CustomError } from '@coze-arch/bot-error';
+} from '@newcoze-common/table-view';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { I18n } from '@newcoze-arch/i18n';
+import { type ColumnProps } from '@newcoze-arch/bot-semi/Table';
+import { UIEmpty } from '@newcoze-arch/bot-semi';
+import { CustomError } from '@newcoze-arch/bot-error';
 import {
   type SearchBotTableInfoResponse,
   TableType,
-} from '@coze-arch/bot-api/memory';
-import { MemoryApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/memory';
+import { MemoryApi } from '@newcoze-arch/bot-api';
 
 import { MAX_WIDTH, getColumns } from './get-columns';
 

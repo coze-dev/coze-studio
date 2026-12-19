@@ -16,7 +16,7 @@
 
 import React from 'react';
 
-import { Form } from '@coze-arch/bot-semi';
+import { Form } from '@newcoze-arch/bot-semi';
 
 import style from './index.module.less';
 

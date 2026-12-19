@@ -16,8 +16,8 @@
 
 import { useState } from 'react';
 
-import { workflowApi } from '@coze-arch/bot-api';
-import { useIDEGlobalStore } from '@coze-project-ide/framework';
+import { workflowApi } from '@newcoze-arch/bot-api';
+import { useIDEGlobalStore } from '@newcoze-project-ide/framework';
 
 export const useUpdateChat = ({
   manualRefresh,

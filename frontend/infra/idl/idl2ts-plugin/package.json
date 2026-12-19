@@ -1,7 +1,7 @@
 {
-  "name": "@coze-arch/idl2ts-plugin",
+  "name": "@newcoze-arch/idl2ts-plugin",
   "version": "0.1.6",
-  "description": "@coze-arch/idl2ts-plugin",
+  "description": "@newcoze-arch/idl2ts-plugin",
   "license": "Apache-2.0",
   "author": "fanwenjie.fe@bytedance.com",
   "main": "src/index.ts",
@@ -12,13 +12,13 @@
     "test:cov": "npm run test -- --coverage"
   },
   "devDependencies": {
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
-    "@coze-arch/vitest-config": "workspace:*",
-    "@types/node": "^18",
-    "@vitest/coverage-v8": "~3.0.5",
-    "tsx": "^4.19.2",
-    "vitest": "~3.0.5"
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/vitest-config": "workspace:*",
+    "@types/node": "^18.19.130",
+    "@vitest/coverage-v8": "~3.2.7",
+    "tsx": "^4.23.16",
+    "vitest": "~3.2.7"
   }
 }
 

@@ -24,12 +24,12 @@ import React, {
 } from 'react';
 
 import classNames from 'classnames';
-import { I18n } from '@coze-arch/i18n';
-import { type FormApi } from '@coze-arch/bot-semi/Form';
-import { Spin, Form, Typography } from '@coze-arch/bot-semi';
-import { LazyEditorFullInput } from '@coze-common/md-editor-adapter';
-import type { Editor } from '@coze-common/md-editor-adapter';
-import { botInputLengthService } from '@coze-agent-ide/bot-input-length-limit';
+import { I18n } from '@newcoze-arch/i18n';
+import { type FormApi } from '@newcoze-arch/bot-semi/Form';
+import { Spin, Form, Typography } from '@newcoze-arch/bot-semi';
+import { LazyEditorFullInput } from '@newcoze-common/md-editor-adapter';
+import type { Editor } from '@newcoze-common/md-editor-adapter';
+import { botInputLengthService } from '@newcoze-agent-ide/bot-input-length-limit';
 import { IconCozPeople } from '@coze-arch/coze-design/icons';
 
 import { getSchema } from '@/component/onboarding-message/onboarding-editor/method/get-schema';

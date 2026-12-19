@@ -20,8 +20,8 @@ import type { BaseElement, BaseRange } from 'slate';
 import {
   type StandardNodeType,
   type ViewVariableMeta,
-} from '@coze-workflow/base';
-import type { TreeNodeData } from '@coze-arch/bot-semi/Tree';
+} from '@newcoze-workflow/base';
+import type { TreeNodeData } from '@newcoze-arch/bot-semi/Tree';
 
 import type {
   ExpressionEditorEvent,

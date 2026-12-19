@@ -23,9 +23,9 @@ import (
 	"os"
 	"os/exec"
 
-	"github.com/coze-dev/coze-studio/backend/bizpkg/fileutil"
-	"github.com/coze-dev/coze-studio/backend/infra/coderunner"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/bizpkg/fileutil"
+	"github.com/newcoze/newcoze/backend/infra/coderunner"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
 )
 
 func NewRunner(config *Config) coderunner.Runner {

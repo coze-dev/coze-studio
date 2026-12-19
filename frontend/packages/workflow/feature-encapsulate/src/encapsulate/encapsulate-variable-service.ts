@@ -38,14 +38,14 @@ import {
   type WorkflowVariable,
   variableUtils,
   isGlobalVariableKey,
-} from '@coze-workflow/variable';
+} from '@newcoze-workflow/variable';
 import {
   type InputValueDTO,
   type InputValueVO,
   StandardNodeType,
   type ValueExpression,
   ValueExpressionType,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import {
   traverseRefsInNodeJSON,

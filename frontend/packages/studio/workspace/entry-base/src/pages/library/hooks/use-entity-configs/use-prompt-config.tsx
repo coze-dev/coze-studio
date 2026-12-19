@@ -22,16 +22,16 @@ import {
   ActionKey,
   ResType,
   type ResourceInfo,
-} from '@coze-arch/idl/plugin_develop';
-import { type IntelligenceData } from '@coze-arch/idl/intelligence_api';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-arch/idl/plugin_develop';
+import { type IntelligenceData } from '@newcoze-arch/idl/intelligence_api';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozLightbulb } from '@coze-arch/coze-design/icons';
 import { Table, Menu, Toast } from '@coze-arch/coze-design';
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
-import { useFlags } from '@coze-arch/bot-flags';
-import { PlaygroundApi } from '@coze-arch/bot-api';
-import { useModal as useSelectIntelligenceModal } from '@coze-common/biz-components/select-intelligence-modal';
-import { usePromptConfiguratorModal } from '@coze-common/prompt-kit-adapter/create-prompt';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
+import { useFlags } from '@newcoze-arch/bot-flags';
+import { PlaygroundApi } from '@newcoze-arch/bot-api';
+import { useModal as useSelectIntelligenceModal } from '@newcoze-common/biz-components/select-intelligence-modal';
+import { usePromptConfiguratorModal } from '@newcoze-common/prompt-kit-adapter/create-prompt';
 
 import { type UseEntityConfigHook } from './types';
 

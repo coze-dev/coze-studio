@@ -17,9 +17,9 @@
 import {
   UploadStatus,
   type UnitItem,
-} from '@coze-data/knowledge-resource-processor-core';
-import { KNOWLEDGE_UNIT_NAME_MAX_LEN } from '@coze-data/knowledge-modal-base';
-import { type FileItem } from '@coze-arch/bot-semi/Upload';
+} from '@newcoze-data/knowledge-resource-processor-core';
+import { KNOWLEDGE_UNIT_NAME_MAX_LEN } from '@newcoze-data/knowledge-modal-base';
+import { type FileItem } from '@newcoze-arch/bot-semi/Upload';
 
 import { getFileExtension } from '../../utils/common';
 

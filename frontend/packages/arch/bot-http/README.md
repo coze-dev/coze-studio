@@ -1,4 +1,4 @@
-# @coze-arch/bot-http
+# @newcoze-arch/bot-http
 
 > Global HTTP client and error handling utilities for Bot Studio web applications
 
@@ -25,7 +25,7 @@ Add this package to your `package.json` dependencies and set it to `workspace:*`
 ```json
 {
   "dependencies": {
-    "@coze-arch/bot-http": "workspace:*"
+    "@newcoze-arch/bot-http": "workspace:*"
   }
 }
 ```
@@ -40,7 +40,7 @@ rush update
 #### Using the Axios Instance
 
 ```typescript
-import { axiosInstance } from '@coze-arch/bot-http';
+import { axiosInstance } from '@newcoze-arch/bot-http';
 
 // Make HTTP requests
 const response = await axiosInstance.get('/api/users');
@@ -57,7 +57,7 @@ import {
   handleAPIErrorEvent,
   isApiError,
   ApiError
-} from '@coze-arch/bot-http';
+} from '@newcoze-arch/bot-http';
 
 // Register global error handler
 handleAPIErrorEvent((error: APIErrorEvent) => {
@@ -83,7 +83,7 @@ import {
   addGlobalRequestInterceptor,
   addGlobalResponseInterceptor,
   removeGlobalRequestInterceptor
-} from '@coze-arch/bot-http';
+} from '@newcoze-arch/bot-http';
 
 // Add request interceptor for authentication
 const requestInterceptor = addGlobalRequestInterceptor((config) => {
@@ -109,7 +109,7 @@ import {
   startAPIErrorEvent,
   stopAPIErrorEvent,
   clearAPIErrorEvent
-} from '@coze-arch/bot-http';
+} from '@newcoze-arch/bot-http';
 
 // Manually emit API error event
 emitAPIErrorEvent({
@@ -132,7 +132,7 @@ clearAPIErrorEvent(); // Clear all error handlers
 Pre-configured axios instance with global interceptors and error handling.
 
 ```typescript
-import { axiosInstance } from '@coze-arch/bot-http';
+import { axiosInstance } from '@newcoze-arch/bot-http';
 // Use like regular axios instance
 ```
 
@@ -203,8 +203,8 @@ Built-in error code constants:
 enum ErrorCodes {
   NOT_LOGIN = 700012006,
   COUNTRY_RESTRICTED = 700012015,
-  COZE_TOKEN_INSUFFICIENT = 702082020,
-  COZE_TOKEN_INSUFFICIENT_WORKFLOW = 702095072,
+  NEWCOZE_TOKEN_INSUFFICIENT = 702082020,
+  NEWCOZE_TOKEN_INSUFFICIENT_WORKFLOW = 702095072,
 }
 ```
 
@@ -213,7 +213,7 @@ enum ErrorCodes {
 ### Custom Error Handling
 
 ```typescript
-import { axiosInstance, ApiError } from '@coze-arch/bot-http';
+import { axiosInstance, ApiError } from '@newcoze-arch/bot-http';
 
 axiosInstance.interceptors.response.use(
   response => response,
@@ -238,7 +238,7 @@ axiosInstance.interceptors.response.use(
 
 ### Integration with Web Context
 
-The package automatically integrates with `@coze-arch/web-context` for handling redirects and navigation in unauthorized scenarios.
+The package automatically integrates with `@newcoze-arch/web-context` for handling redirects and navigation in unauthorized scenarios.
 
 ## Development
 
@@ -262,7 +262,7 @@ src/
 ## Dependencies
 
 This package depends on:
-- `@coze-arch/logger` - Logging utilities for error reporting
+- `@newcoze-arch/logger` - Logging utilities for error reporting
 - `axios` - HTTP client library
 
 ## License

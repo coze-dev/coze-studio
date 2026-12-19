@@ -17,7 +17,7 @@
 import { devtools } from 'zustand/middleware';
 import { create } from 'zustand';
 import { produce } from 'immer';
-import { type AgentSkillKey } from '@coze-agent-ide/tool-config';
+import { type AgentSkillKey } from '@newcoze-agent-ide/tool-config';
 
 export interface IAgentAreaState {
   /**

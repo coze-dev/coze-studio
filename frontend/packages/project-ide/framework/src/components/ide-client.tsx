@@ -16,7 +16,7 @@
 
 import React, { useCallback } from 'react';
 
-import { IDEClient, type IDEClientOptions } from '@coze-project-ide/client';
+import { IDEClient, type IDEClientOptions } from '@newcoze-project-ide/client';
 
 import { type ProjectIDEClientProps as PresetPluginOptions } from '../types';
 import {

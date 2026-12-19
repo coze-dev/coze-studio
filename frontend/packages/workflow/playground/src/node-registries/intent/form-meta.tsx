@@ -20,7 +20,7 @@ import {
   type FormMetaV2,
   DataEvent,
 } from '@flowgram-adapter/free-layout-editor';
-import { INTENT_NODE_MODE } from '@coze-workflow/nodes';
+import { INTENT_NODE_MODE } from '@newcoze-workflow/nodes';
 
 import { nodeMetaValidate } from '@/nodes-v2/materials/node-meta-validate';
 import { validateIntentsName } from '@/node-registries/intent/validator';

@@ -24,7 +24,7 @@ import {
   ValueExpressionType,
   type ViewVariableMeta,
   ViewVariableType,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import { type GetKeyPathCtx } from '../core/types';
 import { type WorkflowVariable, WorkflowVariableFacadeService } from '../core';

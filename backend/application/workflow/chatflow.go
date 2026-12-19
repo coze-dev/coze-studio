@@ -28,32 +28,32 @@ import (
 
 	"github.com/cloudwego/eino/schema"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/workflow"
-	"github.com/coze-dev/coze-studio/backend/application/base/ctxutil"
-	"github.com/coze-dev/coze-studio/backend/bizpkg/debugutil"
-	crossagentrun "github.com/coze-dev/coze-studio/backend/crossdomain/agentrun"
+	"github.com/newcoze/newcoze/backend/api/model/workflow"
+	"github.com/newcoze/newcoze/backend/application/base/ctxutil"
+	"github.com/newcoze/newcoze/backend/bizpkg/debugutil"
+	crossagentrun "github.com/newcoze/newcoze/backend/crossdomain/agentrun"
 
-	crossconversation "github.com/coze-dev/coze-studio/backend/crossdomain/conversation"
-	crossmessage "github.com/coze-dev/coze-studio/backend/crossdomain/message"
-	message "github.com/coze-dev/coze-studio/backend/crossdomain/message/model"
-	crossupload "github.com/coze-dev/coze-studio/backend/crossdomain/upload"
-	workflowModel "github.com/coze-dev/coze-studio/backend/crossdomain/workflow/model"
-	agententity "github.com/coze-dev/coze-studio/backend/domain/conversation/agentrun/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/permission"
-	"github.com/coze-dev/coze-studio/backend/domain/upload/service"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/entity/vo"
-	"github.com/coze-dev/coze-studio/backend/pkg/errorx"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/maps"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/slices"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ternary"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
-	"github.com/coze-dev/coze-studio/backend/pkg/safego"
-	"github.com/coze-dev/coze-studio/backend/pkg/sonic"
-	"github.com/coze-dev/coze-studio/backend/pkg/taskgroup"
-	"github.com/coze-dev/coze-studio/backend/types/consts"
-	"github.com/coze-dev/coze-studio/backend/types/errno"
+	crossconversation "github.com/newcoze/newcoze/backend/crossdomain/conversation"
+	crossmessage "github.com/newcoze/newcoze/backend/crossdomain/message"
+	message "github.com/newcoze/newcoze/backend/crossdomain/message/model"
+	crossupload "github.com/newcoze/newcoze/backend/crossdomain/upload"
+	workflowModel "github.com/newcoze/newcoze/backend/crossdomain/workflow/model"
+	agententity "github.com/newcoze/newcoze/backend/domain/conversation/agentrun/entity"
+	"github.com/newcoze/newcoze/backend/domain/permission"
+	"github.com/newcoze/newcoze/backend/domain/upload/service"
+	"github.com/newcoze/newcoze/backend/domain/workflow/entity"
+	"github.com/newcoze/newcoze/backend/domain/workflow/entity/vo"
+	"github.com/newcoze/newcoze/backend/pkg/errorx"
+	"github.com/newcoze/newcoze/backend/pkg/lang/maps"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/pkg/lang/slices"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ternary"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/pkg/safego"
+	"github.com/newcoze/newcoze/backend/pkg/sonic"
+	"github.com/newcoze/newcoze/backend/pkg/taskgroup"
+	"github.com/newcoze/newcoze/backend/types/consts"
+	"github.com/newcoze/newcoze/backend/types/errno"
 )
 
 const (
@@ -386,7 +386,7 @@ func (w *ApplicationService) ListApplicationConversationDef(ctx context.Context,
 	if len(req.GetConnectorID()) != 0 {
 		connectorID = mustParseInt64(req.GetConnectorID())
 	} else {
-		connectorID = consts.CozeConnectorID
+		connectorID = consts.NewcozeConnectorID
 	}
 	var (
 		page                 = mustParseInt64(ternary.IFElse(req.GetCursor() == "", "0", req.GetCursor()))
@@ -557,7 +557,7 @@ func (w *ApplicationService) OpenAPIChatFlowRun(ctx context.Context, req *workfl
 		}()
 	)
 	if len(req.GetConnectorID()) == 0 {
-		connectorID = ternary.IFElse(isDebug, consts.CozeConnectorID, apiKeyInfo.ConnectorID)
+		connectorID = ternary.IFElse(isDebug, consts.NewcozeConnectorID, apiKeyInfo.ConnectorID)
 	} else {
 		connectorID = mustParseInt64(req.GetConnectorID())
 	}

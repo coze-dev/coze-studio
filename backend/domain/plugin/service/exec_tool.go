@@ -28,18 +28,18 @@ import (
 	"github.com/bytedance/sonic"
 	"github.com/getkin/kin-openapi/openapi3"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/app/bot_common"
-	common "github.com/coze-dev/coze-studio/backend/api/model/plugin_develop/common"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/plugin/consts"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/plugin/model"
-	"github.com/coze-dev/coze-studio/backend/domain/plugin/dto"
-	"github.com/coze-dev/coze-studio/backend/domain/plugin/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/plugin/service/tool"
-	"github.com/coze-dev/coze-studio/backend/infra/storage"
-	"github.com/coze-dev/coze-studio/backend/pkg/errorx"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
-	"github.com/coze-dev/coze-studio/backend/types/errno"
+	"github.com/newcoze/newcoze/backend/api/model/app/bot_common"
+	common "github.com/newcoze/newcoze/backend/api/model/plugin_develop/common"
+	"github.com/newcoze/newcoze/backend/crossdomain/plugin/consts"
+	"github.com/newcoze/newcoze/backend/crossdomain/plugin/model"
+	"github.com/newcoze/newcoze/backend/domain/plugin/dto"
+	"github.com/newcoze/newcoze/backend/domain/plugin/entity"
+	"github.com/newcoze/newcoze/backend/domain/plugin/service/tool"
+	"github.com/newcoze/newcoze/backend/infra/storage"
+	"github.com/newcoze/newcoze/backend/pkg/errorx"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/types/errno"
 )
 
 func (p *pluginServiceImpl) ExecuteTool(ctx context.Context, req *model.ExecuteToolRequest, opts ...model.ExecuteToolOpt) (resp *model.ExecuteToolResponse, err error) {
@@ -74,7 +74,7 @@ func (p *pluginServiceImpl) ExecuteTool(ctx context.Context, req *model.ExecuteT
 		}
 	}
 
-	var respSchema openapi3.Responses
+	var respSchema *openapi3.Responses
 	if opt.AutoGenRespSchema {
 		respSchema, err = p.genToolResponseSchema(ctx, result.RawResp)
 		if err != nil {
@@ -488,7 +488,7 @@ func (p *pluginServiceImpl) getToolDebugPluginInfo(ctx context.Context, req *mod
 	return pl, tl, nil
 }
 
-func (p *pluginServiceImpl) genToolResponseSchema(ctx context.Context, rawResp string) (openapi3.Responses, error) {
+func (p *pluginServiceImpl) genToolResponseSchema(ctx context.Context, rawResp string) (*openapi3.Responses, error) {
 	valMap := map[string]any{}
 	err := sonic.UnmarshalString(rawResp, &valMap)
 	if err != nil {
@@ -503,7 +503,7 @@ func (p *pluginServiceImpl) genToolResponseSchema(ctx context.Context, rawResp s
 		return resp, nil
 	}
 
-	resp[strconv.Itoa(http.StatusOK)].Value.Content[consts.MediaTypeJson].Schema = respSchema
+	resp.Value(strconv.Itoa(http.StatusOK)).Value.Content[consts.MediaTypeJson].Schema = respSchema
 
 	return resp, nil
 }
@@ -530,7 +530,7 @@ func parseResponseToBodySchemaRef(ctx context.Context, value any) *openapi3.Sche
 
 		return &openapi3.SchemaRef{
 			Value: &openapi3.Schema{
-				Type:       openapi3.TypeObject,
+				Type:       &openapi3.Types{openapi3.TypeObject},
 				Properties: properties,
 			},
 		}
@@ -547,7 +547,7 @@ func parseResponseToBodySchemaRef(ctx context.Context, value any) *openapi3.Sche
 
 		return &openapi3.SchemaRef{
 			Value: &openapi3.Schema{
-				Type:  openapi3.TypeArray,
+				Type:  &openapi3.Types{openapi3.TypeArray},
 				Items: item,
 			},
 		}
@@ -555,21 +555,21 @@ func parseResponseToBodySchemaRef(ctx context.Context, value any) *openapi3.Sche
 	case string:
 		return &openapi3.SchemaRef{
 			Value: &openapi3.Schema{
-				Type: openapi3.TypeString,
+				Type: &openapi3.Types{openapi3.TypeString},
 			},
 		}
 
 	case float64: // in most cases, it's integer
 		return &openapi3.SchemaRef{
 			Value: &openapi3.Schema{
-				Type: openapi3.TypeInteger,
+				Type: &openapi3.Types{openapi3.TypeInteger},
 			},
 		}
 
 	case bool:
 		return &openapi3.SchemaRef{
 			Value: &openapi3.Schema{
-				Type: openapi3.TypeBoolean,
+				Type: &openapi3.Types{openapi3.TypeBoolean},
 			},
 		}
 
@@ -684,12 +684,12 @@ func (t *toolExecutor) execute(ctx context.Context, argumentsInJson, accessToken
 
 func (t *toolExecutor) processResponse(ctx context.Context, rawResp string) (trimmedResp string, err error) {
 	responses := t.tool.Operation.Responses
-	if len(responses) == 0 {
+	if responses == nil || responses.Len() == 0 {
 		return "", nil
 	}
 
-	resp, ok := responses[strconv.Itoa(http.StatusOK)]
-	if !ok {
+	resp := responses.Value(strconv.Itoa(http.StatusOK))
+	if resp == nil {
 		return "", fmt.Errorf("the '%d' status code is not defined in responses", http.StatusOK)
 	}
 	mType, ok := resp.Value.Content[consts.MediaTypeJson] // only support application/json
@@ -751,7 +751,7 @@ func (t *toolExecutor) processWithInvalidRespProcessStrategyOfReturnRaw(ctx cont
 			continue
 		}
 
-		if _paramSchema.Value.Type != openapi3.TypeObject {
+		if !_paramSchema.Value.Type.Is(openapi3.TypeObject) {
 			continue
 		}
 
@@ -772,7 +772,7 @@ func (t *toolExecutor) processWithInvalidRespProcessStrategyOfReturnRaw(ctx cont
 func (t *toolExecutor) processWithInvalidRespProcessStrategyOfReturnErr(_ context.Context, paramVals map[string]any, paramSchema *openapi3.Schema) (map[string]any, error) {
 	var processor func(paramName string, paramVal any, schemaVal *openapi3.Schema) (any, error)
 	processor = func(paramName string, paramVal any, schemaVal *openapi3.Schema) (any, error) {
-		switch schemaVal.Type {
+		switch model.SchemaTypeName(schemaVal) {
 		case openapi3.TypeObject:
 			paramValMap, ok := paramVal.(map[string]any)
 			if !ok {
@@ -881,7 +881,7 @@ func (t *toolExecutor) processWithInvalidRespProcessStrategyOfReturnErr(_ contex
 func (t *toolExecutor) processWithInvalidRespProcessStrategyOfReturnDefault(_ context.Context, paramVals map[string]any, paramSchema *openapi3.Schema) (map[string]any, error) {
 	var processor func(paramVal any, schemaVal *openapi3.Schema) (any, error)
 	processor = func(paramVal any, schemaVal *openapi3.Schema) (any, error) {
-		switch schemaVal.Type {
+		switch model.SchemaTypeName(schemaVal) {
 		case openapi3.TypeObject:
 			newParamValMap := map[string]any{}
 			paramValMap, ok := paramVal.(map[string]any)

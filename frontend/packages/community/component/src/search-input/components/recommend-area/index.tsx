@@ -26,13 +26,13 @@ import React, {
 import queryString from 'query-string';
 import { debounce } from 'lodash-es';
 import axios, { type CancelTokenSource } from 'axios';
-import { sendTeaEvent, EVENT_NAMES } from '@coze-arch/bot-tea';
-import { IconLoading } from '@coze-arch/bot-icons';
+import { sendTeaEvent, EVENT_NAMES } from '@newcoze-arch/bot-tea';
+import { IconLoading } from '@newcoze-arch/bot-icons';
 import {
   ProductEntityType,
   type ProductInfo,
-} from '@coze-arch/bot-api/product_api';
-import { ProductApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/product_api';
+import { ProductApi } from '@newcoze-arch/bot-api';
 
 import {
   RecommendItem,
@@ -54,7 +54,7 @@ interface RecommendPopoverProps {
 }
 
 export const RecommendArea = React.forwardRef(
-  // eslint-disable-next-line @coze-arch/max-line-per-function -- ignore
+  // eslint-disable-next-line @newcoze-arch/max-line-per-function -- ignore
   (props: RecommendPopoverProps, ref: React.ForwardedRef<RecommendAreaRef>) => {
     const { inComposition, entityType, onResultChange, containerRef } = props;
 
@@ -121,7 +121,7 @@ export const RecommendArea = React.forwardRef(
               setContentLength(entityType, itemLength);
               return newList;
             });
-            // eslint-disable-next-line @coze-arch/use-error-in-catch
+            // eslint-disable-next-line @newcoze-arch/use-error-in-catch
           } catch (e) {
             console.log('[dev] 正常请求打断');
           }

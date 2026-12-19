@@ -37,7 +37,7 @@ export interface ChainTaskVersionInfo {
   version?: number;
 }
 
-export interface CozeBotVersionInfo {
+export interface NewcozeBotVersionInfo {
   bot_version?: string;
   connector_id?: string;
   env?: string;
@@ -118,7 +118,7 @@ export interface ListChainTaskVersionsResponse {
   next_cursor: string;
 }
 
-export interface ListCozeBotVersionsRequest {
+export interface ListNewcozeBotVersionsRequest {
   bot_id: Int64;
   'FlowDevops-Agw-UserId'?: string;
   'FlowDevops-Agw-AppId'?: number;
@@ -129,8 +129,8 @@ export interface ListCozeBotVersionsRequest {
   limit?: Int64;
 }
 
-export interface ListCozeBotVersionsResponse {
-  coze_bot_version_infos?: Array<CozeBotVersionInfo>;
+export interface ListNewcozeBotVersionsResponse {
+  newcoze_bot_version_infos?: Array<NewcozeBotVersionInfo>;
   has_more: boolean;
   next_cursor: string;
 }
@@ -141,7 +141,7 @@ export interface ListObjectMetaByTypeRequest {
   'FlowDevops-Agw-AppId'?: number;
   search_key: flow_devops_evaluation_object_callback.SearchKey;
   region?: string;
-  /** SpaceID 部分场景依赖，如 Fornax 平台拉取空间下注册的 CozeBot */
+  /** SpaceID 部分场景依赖，如 Fornax 平台拉取空间下注册的 NewcozeBot */
   space_id?: Int64;
   /** first 为空 */
   cursor?: string;
@@ -204,7 +204,7 @@ export interface ListObjectTypeRequestV2 {
 }
 
 export interface ListObjectTypeResponse {
-  /** list接口里的object只返回基本展示信息和objctType, 用户点击后，除了coze,prompt类型的meta前端内置，其他会根据objctType去搜索返回 */
+  /** list接口里的object只返回基本展示信息和objctType, 用户点击后，除了newcoze,prompt类型的meta前端内置，其他会根据objctType去搜索返回 */
   object_type_infos?: Array<ObjectTypeInfo>;
   has_more?: boolean;
   next_cursor?: string;
@@ -227,7 +227,7 @@ export interface ObjectTypeDetailInfo {
 export interface ObjectTypeInfo {
   object_type: Int64;
   name: string;
-  /** 为true的情况：coze有bot_name模糊查询，prompt的prompt_key也是模糊查询，该类need_search_object=true
+  /** 为true的情况：newcoze有bot_name模糊查询，prompt的prompt_key也是模糊查询，该类need_search_object=true
 如果子实体key是唯一确定的，不需要查询二级页面；need_search_object=false */
   need_search_object_meta: boolean;
   regions?: Array<string>;

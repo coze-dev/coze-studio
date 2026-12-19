@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { useBotEditor } from '@coze-agent-ide/bot-editor-context-store';
+import { useBotEditor } from '@newcoze-agent-ide/bot-editor-context-store';
 
 export const useDraftBotPluginById = (pluginId?: string) => {
   const {

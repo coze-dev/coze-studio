@@ -20,7 +20,7 @@ import {
   workflowApi,
   type WorkflowMode,
   type Workflow,
-} from '@coze-workflow/base/api';
+} from '@newcoze-workflow/base/api';
 
 export const useWorkflowTemplateList = ({
   spaceId,

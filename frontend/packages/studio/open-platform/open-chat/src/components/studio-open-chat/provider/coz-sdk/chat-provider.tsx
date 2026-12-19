@@ -27,13 +27,13 @@ import React, {
 import { useShallow } from 'zustand/react/shallow';
 import copy from 'copy-to-clipboard';
 import { useMemoizedFn } from 'ahooks';
-import { isFile } from '@coze-common/chat-uikit';
-import { Scene } from '@coze-common/chat-core';
-import { ReasoningPluginRegistry } from '@coze-common/chat-area-plugin-reasoning';
+import { isFile } from '@newcoze-common/chat-uikit';
+import { Scene } from '@newcoze-common/chat-core';
+import { ReasoningPluginRegistry } from '@newcoze-common/chat-area-plugin-reasoning';
 import {
   type GrabPublicMethod,
   useCreateGrabPlugin,
-} from '@coze-common/chat-area-plugin-message-grab';
+} from '@newcoze-common/chat-area-plugin-message-grab';
 import {
   allIgnorableMessageTypes,
   ChatAreaProvider,
@@ -42,9 +42,9 @@ import {
   useRegenerateMessageByUserMessageId,
   usePluginPublicMethods,
   PluginName,
-} from '@coze-common/chat-area';
-import { I18n } from '@coze-arch/i18n';
-import { UIToast } from '@coze-arch/bot-semi';
+} from '@newcoze-common/chat-area';
+import { I18n } from '@newcoze-arch/i18n';
+import { UIToast } from '@newcoze-arch/bot-semi';
 import { type Conversation } from '@coze/api';
 
 import { type SDKInitError, isAuthError } from '@/util/error';
@@ -59,9 +59,9 @@ import { useUploadFileApi } from './use-upload-file-api';
 import { useRequestInit } from './use-request-init';
 import { useCoreOverrideConfig } from './use-core-override-config';
 import { type ChatProviderFunc } from './type';
-import { getCozeSdkPlugin } from './plugin';
+import { getNewcozeSdkPlugin } from './plugin';
 import { useBgBackgroundPlugin } from './hooks/use-bg-background-plugin';
-import { ChatCozeSdkProvider, useChatCozeSdk } from './context';
+import { ChatNewcozeSdkProvider, useChatNewcozeSdk } from './context';
 const ChatProviderFuncComp = forwardRef<
   ChatProviderFunc | undefined,
   PropsWithChildren
@@ -151,7 +151,7 @@ const ChatProviderImpl: FC<{
   plugins?: PluginRegistryEntry<unknown>[];
 }> = ({ children, plugins }) => {
   const refLastIsError = useRef(false);
-  const { refreshToken } = useChatCozeSdk();
+  const { refreshToken } = useChatNewcozeSdk();
   const { initError, setInitError } = useChatAppStore(
     useShallow(s => ({
       initError: s.initError,
@@ -176,7 +176,7 @@ const ChatProviderImpl: FC<{
   const isShowBackground = useIsShowBackground();
   const { ChatBackgroundPlugin } = useBgBackgroundPlugin();
   // plugin初始化
-  const cozeSdkChatPlugin = getCozeSdkPlugin({
+  const newcozeSdkChatPlugin = getNewcozeSdkPlugin({
     refreshToken,
     regenerateMessageByUserMessageId: id => {
       refChatFunc.current?.regenerateMessageByUserMessageId?.(id);
@@ -263,7 +263,7 @@ const ChatProviderImpl: FC<{
           chatConfig?.ui?.chatBot?.isNeedFunctionCallMessage ?? true,
       }}
       pluginRegistryList={[
-        cozeSdkChatPlugin,
+        newcozeSdkChatPlugin,
         ReasoningPluginRegistry,
         ChatBackgroundPlugin,
         GrabPlugin,
@@ -281,7 +281,7 @@ export const ChatProvider: FC<{
   children: React.ReactNode;
   plugins?: PluginRegistryEntry<unknown>[];
 }> = ({ children, plugins }) => (
-  <ChatCozeSdkProvider>
+  <ChatNewcozeSdkProvider>
     <ChatProviderImpl plugins={plugins}>{children}</ChatProviderImpl>
-  </ChatCozeSdkProvider>
+  </ChatNewcozeSdkProvider>
 );

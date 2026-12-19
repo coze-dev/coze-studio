@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type TabDisplayItems, TabStatus } from '@coze-arch/idl/developer_api';
+import { type TabDisplayItems, TabStatus } from '@newcoze-arch/idl/developer_api';
 
 export const DEFAULT_BOT_SKILL_BLOCK_COLLAPSIBLE_STATE =
   (): TabDisplayItems => ({

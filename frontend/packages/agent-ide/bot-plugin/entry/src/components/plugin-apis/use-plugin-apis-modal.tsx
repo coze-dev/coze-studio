@@ -20,7 +20,7 @@ import { isNumber } from 'lodash-es';
 import {
   type PluginModalModeProps,
   type PluginQuery,
-} from '@coze-agent-ide/plugin-shared';
+} from '@newcoze-agent-ide/plugin-shared';
 
 import { PluginModal } from './plugin-modal';
 

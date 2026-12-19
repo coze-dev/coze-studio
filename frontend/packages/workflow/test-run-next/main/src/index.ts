@@ -46,16 +46,16 @@ export {
   type FormModel,
   type TestRunFormState,
   type IFormSchema,
-} from '@coze-workflow/test-run-form';
+} from '@newcoze-workflow/test-run-form';
 
 /*******************************************************************************
  * TestRun Shared
  */
-export { safeJsonParse } from '@coze-workflow/test-run-shared';
+export { safeJsonParse } from '@newcoze-workflow/test-run-shared';
 /**
  * TestRun Trace
  */
 export {
   TraceListPanel,
   TraceDetailPanel,
-} from '@coze-workflow/test-run-trace';
+} from '@newcoze-workflow/test-run-trace';

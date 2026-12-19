@@ -17,7 +17,7 @@
 import {
   ComponentType,
   type CaseDataDetail,
-} from '@coze-arch/bot-api/debugger_api';
+} from '@newcoze-arch/bot-api/debugger_api';
 
 import { typeSafeJSONParse } from '../safe-json-parse';
 import { FieldName } from '../../constants';
@@ -31,9 +31,9 @@ const getTestDataByTestset = (testsetData?: CaseDataDetail) => {
 
   dataArray.forEach(data => {
     /** Special Virtual Node */
-    if (data?.component_type === ComponentType.CozeVariableBot) {
+    if (data?.component_type === ComponentType.NewcozeVariableBot) {
       botData = data.inputs?.[0]?.value;
-    } else if (data?.component_type === ComponentType.CozeVariableChat) {
+    } else if (data?.component_type === ComponentType.NewcozeVariableChat) {
       chatData = data.inputs?.[0]?.value;
     } else {
       nodeData = data.inputs?.reduce(

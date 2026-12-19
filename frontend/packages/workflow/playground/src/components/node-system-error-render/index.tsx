@@ -21,11 +21,11 @@ import {
   useService,
   type NodeErrorRenderProps,
 } from '@flowgram-adapter/free-layout-editor';
-import { type NodeData, WorkflowNodeData } from '@coze-workflow/nodes';
-import { StandardNodeType } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
-import { Typography, UIButton } from '@coze-arch/bot-semi';
-import { IconAlertFilled } from '@coze-arch/bot-icons';
+import { type NodeData, WorkflowNodeData } from '@newcoze-workflow/nodes';
+import { StandardNodeType } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
+import { Typography, UIButton } from '@newcoze-arch/bot-semi';
+import { IconAlertFilled } from '@newcoze-arch/bot-icons';
 import { IconCozTrashCan } from '@coze-arch/coze-design/icons';
 
 import { NodeIcon } from '../node-icon';

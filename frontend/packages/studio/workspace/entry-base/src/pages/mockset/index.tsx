@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { MockSetDetail } from '@coze-agent-ide/bot-plugin/page';
+import { MockSetDetail } from '@newcoze-agent-ide/bot-plugin/page';
 
 const Plugin = ({
   pluginID,

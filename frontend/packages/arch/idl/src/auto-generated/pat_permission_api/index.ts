@@ -478,15 +478,15 @@ export interface GetVolcanoMaskedMobileResponse2 {
   mobile?: string;
 }
 
-export interface ImpersonateCozeUserRequest2 {
+export interface ImpersonateNewcozeUserRequest2 {
   duration_seconds?: Int64;
   scope?: openapi.Scope;
 }
 
-export interface ImpersonateCozeUserResponse2 {
+export interface ImpersonateNewcozeUserResponse2 {
   code: number;
   msg: string;
-  data?: openapi.ImpersonateCozeUserResponseData;
+  data?: openapi.ImpersonateNewcozeUserResponseData;
 }
 
 export interface InstallAppOboRequest2 {
@@ -1153,9 +1153,9 @@ export default class PatPermissionApiService<T> {
   /**
    * POST /api/permission_api/app/create_app_meta
    *
-   * create coze app meta data
+   * create newcoze app meta data
    *
-   * create coze app meta data
+   * create newcoze app meta data
    */
   CreateAppMeta(
     req: CreateAppMetaRequest2,
@@ -1177,9 +1177,9 @@ export default class PatPermissionApiService<T> {
   /**
    * GET /api/permission_api/app/list_app_meta
    *
-   * list coze app meta data under account
+   * list newcoze app meta data under account
    *
-   * list coze app meta data under account
+   * list newcoze app meta data under account
    */
   ListAppMeta(
     req?: ListAppMetaRequest,
@@ -1195,9 +1195,9 @@ export default class PatPermissionApiService<T> {
   /**
    * GET /api/permission_api/app/get_app_meta
    *
-   * get coze app meta data of a certain coze app
+   * get newcoze app meta data of a certain newcoze app
    *
-   * get coze app meta data of a certain coze app
+   * get newcoze app meta data of a certain newcoze app
    */
   GetAppMeta(
     req: GetAppMetaRequest,
@@ -1214,9 +1214,9 @@ export default class PatPermissionApiService<T> {
   /**
    * POST /api/permission_api/app/update_app_meta
    *
-   * update coze app meta data
+   * update newcoze app meta data
    *
-   * update coze app meta data
+   * update newcoze app meta data
    */
   UpdateAppMeta(
     req: UpdateAppMetaRequest2,
@@ -1241,9 +1241,9 @@ export default class PatPermissionApiService<T> {
   /**
    * POST /api/permission_api/app/upload_public_key
    *
-   * upload public key for coze app
+   * upload public key for newcoze app
    *
-   * upload public key for coze app
+   * upload public key for newcoze app
    */
   UploadPublicKey(
     req: UploadPublicKeyRequest2,
@@ -1262,9 +1262,9 @@ export default class PatPermissionApiService<T> {
   /**
    * POST /api/permission_api/app/delete_public_key
    *
-   * delete public key for coze app
+   * delete public key for newcoze app
    *
-   * delete public key for coze app
+   * delete public key for newcoze app
    */
   DeletePublicKey(
     req: DeletePublicKeyRequest2,
@@ -1280,9 +1280,9 @@ export default class PatPermissionApiService<T> {
   /**
    * POST /api/permission_api/app/create_client_secret
    *
-   * create client secret for coze app
+   * create client secret for newcoze app
    *
-   * create client secret for coze app
+   * create client secret for newcoze app
    */
   CreateClientSecret(
     req: CreateClientSecretRequest2,
@@ -1298,9 +1298,9 @@ export default class PatPermissionApiService<T> {
   /**
    * POST /api/permission_api/app/delete_client_secret
    *
-   * delete client secret for coze app
+   * delete client secret for newcoze app
    *
-   * delete client secret for coze app
+   * delete client secret for newcoze app
    */
   DeleteClientSecret(
     req: DeleteClientSecretRequest2,
@@ -1319,9 +1319,9 @@ export default class PatPermissionApiService<T> {
   /**
    * POST /api/permission_api/app/put_oauth2_configuration
    *
-   * put oauth2 configuration for coze app
+   * put oauth2 configuration for newcoze app
    *
-   * put oauth2 configuration for coze app
+   * put oauth2 configuration for newcoze app
    */
   PutOAuth2Configuration(
     req: PutOAuth2ConfigurationRequest2,
@@ -1365,9 +1365,9 @@ export default class PatPermissionApiService<T> {
   /**
    * GET /api/permission_api/app/list_authorized_apps
    *
-   * list authorized coze apps under account
+   * list authorized newcoze apps under account
    *
-   * list authorized coze apps under account
+   * list authorized newcoze apps under account
    */
   ListAuthorizedApps(
     req: ListAuthorizedAppsRequest,
@@ -1429,9 +1429,9 @@ export default class PatPermissionApiService<T> {
   /**
    * POST /api/permission_api/app/delete_app
    *
-   * delete coze app
+   * delete newcoze app
    *
-   * delete coze
+   * delete newcoze
    */
   DeleteApp(req: DeleteAppRequest2, options?: T): Promise<DeleteAppResponse> {
     const _req = req;
@@ -1531,19 +1531,19 @@ export default class PatPermissionApiService<T> {
   }
 
   /**
-   * POST /api/permission_api/coze_web_app/impersonate_coze_user
+   * POST /api/permission_api/newcoze_web_app/impersonate_newcoze_user
    *
    * create access token with login session
    *
    * create access token with login session
    */
-  ImpersonateCozeUser(
-    req?: ImpersonateCozeUserRequest2,
+  ImpersonateNewcozeUser(
+    req?: ImpersonateNewcozeUserRequest2,
     options?: T,
-  ): Promise<ImpersonateCozeUserResponse2> {
+  ): Promise<ImpersonateNewcozeUserResponse2> {
     const _req = req || {};
     const url = this.genBaseURL(
-      '/api/permission_api/coze_web_app/impersonate_coze_user',
+      '/api/permission_api/newcoze_web_app/impersonate_newcoze_user',
     );
     const method = 'POST';
     const data = {

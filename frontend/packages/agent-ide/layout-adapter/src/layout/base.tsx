@@ -16,13 +16,13 @@
 
 import { type ReactNode, type PropsWithChildren } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
-import { usePageRuntimeStore } from '@coze-studio/bot-detail-store/page-runtime';
+import { I18n } from '@newcoze-arch/i18n';
+import { usePageRuntimeStore } from '@newcoze/bot-detail-store/page-runtime';
 import BotEditorLayout, {
   type BotEditorLayoutProps,
   BotHeader,
   DeployButton,
-} from '@coze-agent-ide/layout';
+} from '@newcoze-agent-ide/layout';
 
 import { useInitAgent } from '../hooks/use-init-agent';
 import { modeOptionList } from '../header/mode-list';

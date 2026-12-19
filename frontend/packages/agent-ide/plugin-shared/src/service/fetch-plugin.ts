@@ -15,7 +15,7 @@
  */
 
 import qs from 'qs';
-import { useSpaceStore } from '@coze-foundation/space-store';
+import { useSpaceStore } from '@newcoze-foundation/space-store';
 import {
   type Int64,
   ProductEntityType,
@@ -23,13 +23,13 @@ import {
   type public_api,
   ProductListSource,
   type CommercialSetting,
-} from '@coze-arch/bot-api/product_api';
+} from '@newcoze-arch/bot-api/product_api';
 import {
   type PluginInfoForPlayground,
   PluginType,
-} from '@coze-arch/bot-api/plugin_develop';
-// import { type PluginInfoForPlayground } from '@coze-arch/bot-api/developer_api';
-import { ProductApi, PluginDevelopApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/plugin_develop';
+// import { type PluginInfoForPlayground } from '@newcoze-arch/bot-api/developer_api';
+import { ProductApi, PluginDevelopApi } from '@newcoze-arch/bot-api';
 
 import { type RequestServiceResp } from '../types/plugin-modal-types';
 import { type AuthMode } from '../types/auth-mode';
@@ -157,7 +157,7 @@ async function getPluginFromMarket(
   // @ts-expect-error -- linter-disable-autofix
   commParams,
 ): Promise<RequestServiceResp<PluginContentListItem> | undefined> {
-  const { nextPage, isCoze } = commParams;
+  const { nextPage, isNewcoze } = commParams;
 
   const {
     search,
@@ -170,7 +170,7 @@ async function getPluginFromMarket(
 
   const res = await ProductApi.PublicGetProductList(
     {
-      entity_type: isCoze
+      entity_type: isNewcoze
         ? ProductEntityType.SaasPlugin
         : ProductEntityType.Plugin,
       category_id: type === 'recommend' || IS_OPEN_SOURCE ? undefined : type,

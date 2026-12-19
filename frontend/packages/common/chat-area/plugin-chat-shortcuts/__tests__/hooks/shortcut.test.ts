@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-import { ContentType, useSendTextMessage } from '@coze-common/chat-area';
-import { sendTeaEvent, EVENT_NAMES } from '@coze-arch/bot-tea';
-import { type ShortCutCommand } from '@coze-agent-ide/tool-config';
+import { ContentType, useSendTextMessage } from '@newcoze-common/chat-area';
+import { sendTeaEvent, EVENT_NAMES } from '@newcoze-arch/bot-tea';
+import { type ShortCutCommand } from '@newcoze-agent-ide/tool-config';
 
 import {
   useSendTextQueryMessage,
@@ -27,7 +27,7 @@ import {
 
 const sendTextMessageMock = vi.fn();
 const sendMultimodalMessage = vi.fn();
-vi.mock('@coze-arch/bot-tea', () => ({
+vi.mock('@newcoze-arch/bot-tea', () => ({
   sendTeaEvent: vi.fn(),
   EVENT_NAMES: {
     page_view: 'page_view',
@@ -36,7 +36,7 @@ vi.mock('@coze-arch/bot-tea', () => ({
 vi.mock('../../src/shortcut-tool/shortcut-edit/method', () => ({
   enableSendTypePanelHideTemplate: vi.fn(),
 }));
-vi.mock('@coze-common/chat-area', () => ({
+vi.mock('@newcoze-common/chat-area', () => ({
   useSendTextMessage: () => sendTextMessageMock,
   useSendMultimodalMessage: () => sendMultimodalMessage,
   ContentType: {
@@ -45,7 +45,7 @@ vi.mock('@coze-common/chat-area', () => ({
   },
 }));
 
-vi.mock('@coze-common/chat-core', () => ({
+vi.mock('@newcoze-common/chat-core', () => ({
   default: () => vi.fn(),
   getFileInfo: vi.fn().mockImplementation(file => {
     if (file.type === 'image/png') {

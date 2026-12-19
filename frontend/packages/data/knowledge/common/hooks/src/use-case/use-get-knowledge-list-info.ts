@@ -15,11 +15,11 @@
  */
 
 import { useRequest } from 'ahooks';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { useErrorHandler } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
-import { CustomError } from '@coze-arch/bot-error';
-import { KnowledgeApi } from '@coze-arch/bot-api';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { useErrorHandler } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
+import { CustomError } from '@newcoze-arch/bot-error';
+import { KnowledgeApi } from '@newcoze-arch/bot-api';
 import { Toast } from '@coze-arch/coze-design';
 
 export const useGetKnowledgeListInfo = (params: { datasetID: string }) => {

@@ -16,13 +16,13 @@
 
 import { type Mock } from 'vitest';
 import { renderHook } from '@testing-library/react';
-import { type SlardarInstance } from '@coze-arch/logger';
+import { type SlardarInstance } from '@newcoze-arch/logger';
 
 import { useErrorCatch } from '../src/use-error-catch';
 import { isCertainError, sendCertainError } from '../src/certain-error';
 import { CustomError } from '../src';
 
-vi.mock('@coze-arch/logger', () => ({
+vi.mock('@newcoze-arch/logger', () => ({
   logger: {
     info: vi.fn(),
     createLoggerWith: vi.fn(() => ({

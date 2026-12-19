@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { concatTestId } from '@coze-workflow/base';
+import { concatTestId } from '@newcoze-workflow/base';
 
 type WorkflowHeaderTestId = `workflow.playground.header.${string}`;
 export const getWorkflowHeaderTestId = (

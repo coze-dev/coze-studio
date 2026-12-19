@@ -16,7 +16,7 @@
 
 import { type FC } from 'react';
 
-import { UITableAction } from '@coze-arch/bot-semi';
+import { UITableAction } from '@newcoze-arch/bot-semi';
 
 import { type ActionProps } from '../../types';
 

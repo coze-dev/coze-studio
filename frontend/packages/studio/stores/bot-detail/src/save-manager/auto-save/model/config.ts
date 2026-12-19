@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type ModelInfo } from '@coze-arch/bot-api/developer_api';
-import { DebounceTime, type HostedObserverConfig } from '@coze-studio/autosave';
+import { type ModelInfo } from '@newcoze-arch/bot-api/developer_api';
+import { DebounceTime, type HostedObserverConfig } from '@newcoze/autosave';
 
 import { type ModelStore, useModelStore } from '@/store/model';
 import { ItemType } from '@/save-manager/types';

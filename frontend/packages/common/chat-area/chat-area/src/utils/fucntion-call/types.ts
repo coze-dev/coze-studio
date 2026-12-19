@@ -16,8 +16,8 @@
 
 import { type ReactNode } from 'react';
 
-import { type MockHitStatus } from '@coze-arch/bot-api/debugger_api';
-import { type Layout } from '@coze-common/chat-uikit-shared';
+import { type MockHitStatus } from '@newcoze-arch/bot-api/debugger_api';
+import { type Layout } from '@newcoze-common/chat-uikit-shared';
 
 import { type Message } from '../../store/types';
 

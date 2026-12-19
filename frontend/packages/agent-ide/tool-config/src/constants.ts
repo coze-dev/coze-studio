@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type TabDisplayItems } from '@coze-arch/bot-api/developer_api';
+import { type TabDisplayItems } from '@newcoze-arch/bot-api/developer_api';
 
 import { ToolKey, AgentSkillKey, ToolGroupKey } from './types';
 

@@ -16,7 +16,7 @@
 
 import { beforeEach, describe, expect, it, type Mock, vi } from 'vitest';
 import { renderHook } from '@testing-library/react';
-import { localStorageService } from '@coze-foundation/local-storage';
+import { localStorageService } from '@newcoze-foundation/local-storage';
 
 import { useSyncLocalStorageUid } from '../use-sync-local-storage-uid';
 import { useLoginStatus, useUserInfo } from '../index';
@@ -27,7 +27,7 @@ vi.mock('../index', () => ({
   useUserInfo: vi.fn(),
 }));
 
-vi.mock('@coze-foundation/local-storage', () => ({
+vi.mock('@newcoze-foundation/local-storage', () => ({
   localStorageService: {
     setUserId: vi.fn(),
   },

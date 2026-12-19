@@ -17,12 +17,12 @@
 import React, { type FC, useEffect, useState } from 'react';
 
 import classNames from 'classnames';
-import { I18n } from '@coze-arch/i18n';
-import { UIButton, Typography, UIIconButton } from '@coze-arch/bot-semi';
-import { AssistParameterType } from '@coze-arch/bot-api/plugin_develop';
-import { FileTypeEnum } from '@coze-studio/file-kit/logic';
-import { ACCEPT_UPLOAD_TYPES } from '@coze-studio/file-kit/config';
-import { IconDeleteOutline, IconUploadOutlined1 } from '@coze-arch/bot-icons';
+import { I18n } from '@newcoze-arch/i18n';
+import { UIButton, Typography, UIIconButton } from '@newcoze-arch/bot-semi';
+import { AssistParameterType } from '@newcoze-arch/bot-api/plugin_develop';
+import { FileTypeEnum } from '@newcoze/file-kit/logic';
+import { ACCEPT_UPLOAD_TYPES } from '@newcoze/file-kit/config';
+import { IconDeleteOutline, IconUploadOutlined1 } from '@newcoze-arch/bot-icons';
 
 import { ItemErrorTip } from '../item-error-tip';
 import { getFileAccept, getFileTypeFromAssistType } from '../../file';

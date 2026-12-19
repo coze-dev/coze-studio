@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type NodeExeStatus } from '@coze-arch/bot-api/workflow_api';
+import { type NodeExeStatus } from '@newcoze-arch/bot-api/workflow_api';
 import { type FlowNodeEntity } from '@flowgram-adapter/free-layout-editor';
 
 import { type WorkflowLinkLogData } from '../../../types';

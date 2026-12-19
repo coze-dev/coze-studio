@@ -15,7 +15,7 @@
  */
 
 import { useShallow } from 'zustand/react/shallow';
-import { Layout } from '@coze-common/chat-uikit-shared';
+import { Layout } from '@newcoze-common/chat-uikit-shared';
 
 import { useChatAreaStoreSet } from '../context/use-chat-area-context';
 import { type Message, type UserSenderInfo } from '../../store/types';

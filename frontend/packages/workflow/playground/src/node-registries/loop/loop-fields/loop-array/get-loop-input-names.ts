@@ -19,7 +19,7 @@ import {
   WorkflowNode,
   type InputValueVO,
   getFormValueByPathEnds,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 export const getLoopInputNames = (
   context: FormItemMaterialContext,

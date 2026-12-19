@@ -19,7 +19,7 @@ package user
 import (
 	"context"
 
-	"github.com/coze-dev/coze-studio/backend/domain/user/entity"
+	"github.com/newcoze/newcoze/backend/domain/user/entity"
 )
 
 type EntitySpace = entity.Space

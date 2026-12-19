@@ -20,7 +20,7 @@ import {
   type Span,
   type Int64,
   type TraceFrontendSpan,
-} from '@coze-arch/bot-api/workflow_api';
+} from '@newcoze-arch/bot-api/workflow_api';
 
 import { type GotoParams } from './types';
 

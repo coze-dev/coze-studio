@@ -18,8 +18,8 @@ import {
   DEFAULT_NODE_META_PATH,
   DEFAULT_OUTPUTS_PATH,
   type WorkflowNodeRegistry,
-} from '@coze-workflow/nodes';
-import { StandardNodeType } from '@coze-workflow/base';
+} from '@newcoze-workflow/nodes';
+import { StandardNodeType } from '@newcoze-workflow/base';
 
 import { type NodeTestMeta } from '@/test-run-kit';
 

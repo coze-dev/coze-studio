@@ -16,9 +16,9 @@
 
 import { useState } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
-import { TableType } from '@coze-arch/bot-api/memory';
-import { MemoryApi } from '@coze-arch/bot-api';
+import { I18n } from '@newcoze-arch/i18n';
+import { TableType } from '@newcoze-arch/bot-api/memory';
+import { MemoryApi } from '@newcoze-arch/bot-api';
 import {
   IconCozArrowDown,
   IconCozImport,

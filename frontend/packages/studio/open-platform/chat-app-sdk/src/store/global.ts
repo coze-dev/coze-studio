@@ -17,8 +17,8 @@
 import { devtools, subscribeWithSelector } from 'zustand/middleware';
 import { create } from 'zustand';
 import { produce } from 'immer';
-import { type ImagePreview, Layout } from '@coze-studio/open-chat/types';
-import { ChatSdkErrorType, postErrorMessage } from '@coze-studio/open-chat';
+import { type ImagePreview, Layout } from '@newcoze/open-chat/types';
+import { ChatSdkErrorType, postErrorMessage } from '@newcoze/open-chat';
 
 import { type AuthClient } from '@/client/auth';
 import { type WebChatClient } from '@/client';

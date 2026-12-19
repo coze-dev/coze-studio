@@ -218,7 +218,7 @@
             "schema": [
               {
                 "type": "object",
-                "name": "coze_ark_001",
+                "name": "newcoze_ark_001",
                 "schema": [
                   {
                     "type": "list",

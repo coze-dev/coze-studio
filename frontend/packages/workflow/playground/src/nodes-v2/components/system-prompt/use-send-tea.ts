@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
 
 import { useGlobalState } from '@/hooks';
 

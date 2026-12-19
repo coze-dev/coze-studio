@@ -25,21 +25,21 @@ import (
 	"github.com/jinzhu/copier"
 	"gorm.io/gorm"
 
-	common "github.com/coze-dev/coze-studio/backend/api/model/plugin_develop/common"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/plugin/consts"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/plugin/convert"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/plugin/model"
-	pluginConf "github.com/coze-dev/coze-studio/backend/domain/plugin/conf"
-	"github.com/coze-dev/coze-studio/backend/domain/plugin/dto"
-	"github.com/coze-dev/coze-studio/backend/domain/plugin/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/plugin/internal/dal"
-	"github.com/coze-dev/coze-studio/backend/domain/plugin/internal/dal/query"
-	"github.com/coze-dev/coze-studio/backend/infra/idgen"
-	"github.com/coze-dev/coze-studio/backend/pkg/errorx"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/slices"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
-	"github.com/coze-dev/coze-studio/backend/types/errno"
+	common "github.com/newcoze/newcoze/backend/api/model/plugin_develop/common"
+	"github.com/newcoze/newcoze/backend/crossdomain/plugin/consts"
+	"github.com/newcoze/newcoze/backend/crossdomain/plugin/convert"
+	"github.com/newcoze/newcoze/backend/crossdomain/plugin/model"
+	pluginConf "github.com/newcoze/newcoze/backend/domain/plugin/conf"
+	"github.com/newcoze/newcoze/backend/domain/plugin/dto"
+	"github.com/newcoze/newcoze/backend/domain/plugin/entity"
+	"github.com/newcoze/newcoze/backend/domain/plugin/internal/dal"
+	"github.com/newcoze/newcoze/backend/domain/plugin/internal/dal/query"
+	"github.com/newcoze/newcoze/backend/infra/idgen"
+	"github.com/newcoze/newcoze/backend/pkg/errorx"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/pkg/lang/slices"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/types/errno"
 )
 
 type pluginRepoImpl struct {
@@ -583,7 +583,7 @@ func (p *pluginRepoImpl) UpdateDraftPluginWithCode(ctx context.Context, req *Upd
 		return err
 	}
 
-	newDoc.Paths = openapi3.Paths{} // reset paths
+	newDoc.Paths = openapi3.NewPaths() // reset paths
 
 	updatedPlugin := entity.NewPluginInfo(&model.PluginInfo{
 		ID:         req.PluginID,
@@ -635,8 +635,8 @@ func (p *pluginRepoImpl) CreateDraftPluginWithCode(ctx context.Context, req *Cre
 		OpenapiDoc:  doc,
 	})
 
-	tools := make([]*entity.ToolInfo, 0, len(doc.Paths))
-	for subURL, pathItem := range doc.Paths {
+	tools := make([]*entity.ToolInfo, 0, doc.Paths.Len())
+	for subURL, pathItem := range doc.Paths.Map() {
 		for method, op := range pathItem.Operations() {
 			tools = append(tools, &entity.ToolInfo{
 				ActivatedStatus: ptr.Of(consts.ActivateTool),

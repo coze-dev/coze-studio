@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
-import { IconCozeCross } from '@coze-arch/bot-icons';
+import { I18n } from '@newcoze-arch/i18n';
+import { IconNewcozeCross } from '@newcoze-arch/bot-icons';
 
 import { useControlTips } from './use-control';
 import { isMacOS } from './is-mac-os';
@@ -49,7 +49,7 @@ export const SubCanvasTips = () => {
             {I18n.t('workflow_subcanvas_never_remind')}
           </p>
           <div className={styles.close} onClick={close}>
-            <IconCozeCross color="coz-fg-plus" />
+            <IconNewcozeCross color="coz-fg-plus" />
           </div>
         </div>
       </div>

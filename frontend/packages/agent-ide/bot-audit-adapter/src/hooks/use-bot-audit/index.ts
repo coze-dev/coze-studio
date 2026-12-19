@@ -19,11 +19,11 @@ import { useState } from 'react';
 import {
   type BotAuditInfo,
   type BotInfoAuditData,
-} from '@coze-arch/bot-api/playground_api';
+} from '@newcoze-arch/bot-api/playground_api';
 import {
   type UseBotInfoAuditorHook,
   type BotInfoAuditFunc,
-} from '@coze-studio/bot-audit-base';
+} from '@newcoze/bot-audit-base';
 
 const defaultPassState = true;
 

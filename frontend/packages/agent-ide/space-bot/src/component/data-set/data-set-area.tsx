@@ -14,35 +14,35 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { useNavigate, useParams } from 'react-router-dom';
 import React, { type FC, useEffect, useRef, useState, useMemo } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
 import copy from 'copy-to-clipboard';
-import { usePageRuntimeStore } from '@coze-studio/bot-detail-store/page-runtime';
-import { useBotSkillStore } from '@coze-studio/bot-detail-store/bot-skill';
-import { useBotDetailIsReadonly } from '@coze-studio/bot-detail-store';
-import { FilterKnowledgeType } from '@coze-data/utils';
-import { type UnitType } from '@coze-data/knowledge-resource-processor-core';
-import { RagModeConfiguration } from '@coze-data/knowledge-modal-base';
-import { useKnowledgeListModal } from '@coze-data/knowledge-modal-adapter';
-import { ActionType } from '@coze-data/knowledge-ide-base/types';
-import { useDatasetStore } from '@coze-data/knowledge-data-set-for-agent';
-import { BotE2e } from '@coze-data/e2e';
-import { REPORT_EVENTS as ReportEventNames } from '@coze-arch/report-events';
-import { I18n } from '@coze-arch/i18n';
+import { usePageRuntimeStore } from '@newcoze/bot-detail-store/page-runtime';
+import { useBotSkillStore } from '@newcoze/bot-detail-store/bot-skill';
+import { useBotDetailIsReadonly } from '@newcoze/bot-detail-store';
+import { FilterKnowledgeType } from '@newcoze-data/utils';
+import { type UnitType } from '@newcoze-data/knowledge-resource-processor-core';
+import { RagModeConfiguration } from '@newcoze-data/knowledge-modal-base';
+import { useKnowledgeListModal } from '@newcoze-data/knowledge-modal-adapter';
+import { ActionType } from '@newcoze-data/knowledge-ide-base/types';
+import { useDatasetStore } from '@newcoze-data/knowledge-data-set-for-agent';
+import { BotE2e } from '@newcoze-data/e2e';
+import { REPORT_EVENTS as ReportEventNames } from '@newcoze-arch/report-events';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozCopy, IconCozMinusCircle } from '@coze-arch/coze-design/icons';
 import { Tooltip, Popover } from '@coze-arch/coze-design';
-import { OpenBlockEvent, emitEvent } from '@coze-arch/bot-utils';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { UIButton, UITag, Toast } from '@coze-arch/bot-semi';
-import { IconRobot, IconStyleSet, IconDownArrow } from '@coze-arch/bot-icons';
-import { useDefaultExPandCheck } from '@coze-arch/bot-hooks';
-import { CustomError } from '@coze-arch/bot-error';
-import { DatasetSource, FormatType } from '@coze-arch/bot-api/knowledge';
-import { KnowledgeApi } from '@coze-arch/bot-api';
-import { SkillKeyEnum } from '@coze-agent-ide/tool-config';
+import { OpenBlockEvent, emitEvent } from '@newcoze-arch/bot-utils';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { UIButton, UITag, Toast } from '@newcoze-arch/bot-semi';
+import { IconRobot, IconStyleSet, IconDownArrow } from '@newcoze-arch/bot-icons';
+import { useDefaultExPandCheck } from '@newcoze-arch/bot-hooks';
+import { CustomError } from '@newcoze-arch/bot-error';
+import { DatasetSource, FormatType } from '@newcoze-arch/bot-api/knowledge';
+import { KnowledgeApi } from '@newcoze-arch/bot-api';
+import { SkillKeyEnum } from '@newcoze-agent-ide/tool-config';
 import {
   ToolContentBlock,
   useToolValidData,
@@ -51,8 +51,8 @@ import {
   ToolItem,
   ToolItemAction,
   AddButton,
-} from '@coze-agent-ide/tool';
-import { useBotEditor } from '@coze-agent-ide/bot-editor-context-store';
+} from '@newcoze-agent-ide/tool';
+import { useBotEditor } from '@newcoze-agent-ide/bot-editor-context-store';
 
 import { usePopoverLock } from '../../hook/use-popover-lock';
 import { useDatasetAutoChangeConfirm } from '../../hook/use-dataset-auto-change-confirm';

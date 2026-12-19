@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 
 /* eslint-disable max-lines-per-function */
 import React, { type FC, useEffect, useRef, useState } from 'react';
@@ -22,13 +22,13 @@ import React, { type FC, useEffect, useRef, useState } from 'react';
 import { useShallow } from 'zustand/react/shallow';
 import classNames from 'classnames';
 import { useRequest } from 'ahooks';
-import { userStoreService } from '@coze-studio/user-store';
-import { UIBreadcrumb } from '@coze-studio/components';
-import { logger } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
-import { useSpace } from '@coze-arch/foundation-sdk';
-import { renderHtmlTitle } from '@coze-arch/bot-utils';
-import { type ColumnProps } from '@coze-arch/bot-semi/Table';
+import { userStoreService } from '@newcoze/user-store';
+import { UIBreadcrumb } from '@newcoze/components';
+import { logger } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
+import { useSpace } from '@newcoze-arch/foundation-sdk';
+import { renderHtmlTitle } from '@newcoze-arch/bot-utils';
+import { type ColumnProps } from '@newcoze-arch/bot-semi/Table';
 import {
   UIIconButton,
   type UITableMethods,
@@ -39,26 +39,26 @@ import {
   Space,
   Tooltip,
   Typography,
-} from '@coze-arch/bot-semi';
+} from '@newcoze-arch/bot-semi';
 import {
   type PluginAPIInfo,
   SpaceType,
-} from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-api/developer_api';
 import {
   ComponentType,
   type MockSet,
   TrafficScene,
   OrderBy,
-} from '@coze-arch/bot-api/debugger_api';
-import { debuggerApi, PluginDevelopApi } from '@coze-arch/bot-api';
-import { MockSetEditModal } from '@coze-studio/mockset-edit-modal-adapter';
+} from '@newcoze-arch/bot-api/debugger_api';
+import { debuggerApi, PluginDevelopApi } from '@newcoze-arch/bot-api';
+import { MockSetEditModal } from '@newcoze/mockset-edit-modal-adapter';
 import {
   usePluginNavigate,
   usePluginStore,
-} from '@coze-studio/bot-plugin-store';
-import { IconDeleteOutline, IconEditOutline } from '@coze-arch/bot-icons';
-import { MockSetDeleteModal } from '@coze-agent-ide/bot-plugin-mock-set/mockset-delete-modal';
-import { CONNECTOR_ID } from '@coze-agent-ide/bot-plugin-mock-set/mock-set/const';
+} from '@newcoze/bot-plugin-store';
+import { IconDeleteOutline, IconEditOutline } from '@newcoze-arch/bot-icons';
+import { MockSetDeleteModal } from '@newcoze-agent-ide/bot-plugin-mock-set/mockset-delete-modal';
+import { CONNECTOR_ID } from '@newcoze-agent-ide/bot-plugin-mock-set/mock-set/const';
 
 import { getDisplayCols } from './get-col';
 
@@ -127,9 +127,9 @@ const MockSetList: FC<{ toolID: string }> = ({ toolID }) => {
       connectorUID: userInfo?.user_id_str,
     },
     mockSubject: {
-      componentType: ComponentType.CozeTool,
+      componentType: ComponentType.NewcozeTool,
       componentID: toolID,
-      parentComponentType: ComponentType.CozePlugin,
+      parentComponentType: ComponentType.NewcozePlugin,
       parentComponentID: pluginID,
     },
   };

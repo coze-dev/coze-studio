@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type DatabaseInfo } from '@coze-studio/bot-detail-store';
-import { type FileItem } from '@coze-arch/bot-semi/Upload';
+import { type DatabaseInfo } from '@newcoze/bot-detail-store';
+import { type FileItem } from '@newcoze-arch/bot-semi/Upload';
 
 import { type SheetInfo } from './datamodel';
 

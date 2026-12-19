@@ -16,7 +16,7 @@
 
 import { useEffect, useRef } from 'react';
 
-import { MessageBizType } from '@coze-arch/idl/workflow_api';
+import { MessageBizType } from '@newcoze-arch/idl/workflow_api';
 import type { Disposable } from '@flowgram-adapter/common';
 
 import { useNewDatabaseQuery } from './use-new-database-query';

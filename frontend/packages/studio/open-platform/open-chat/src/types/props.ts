@@ -16,20 +16,20 @@
 
 import type { CSSProperties, FC, ReactNode } from 'react';
 
-import { type InputNativeCallbacks } from '@coze-common/chat-uikit-shared';
-import { type RequestManagerOptions } from '@coze-common/chat-core';
+import { type InputNativeCallbacks } from '@newcoze-common/chat-uikit-shared';
+import { type RequestManagerOptions } from '@newcoze-common/chat-core';
 import {
   type MixInitResponse,
   type ChatAreaEventCallback,
-} from '@coze-common/chat-area';
+} from '@newcoze-common/chat-area';
 import { type CozeAPI } from '@coze/api';
 
 import { type SDKInitError } from '@/util/error';
 import { type OpenBotInfo, type OpenUserInfo } from '@/types/user';
-import { type CozeChatConfig, type Layout } from '@/types/client';
+import { type NewcozeChatConfig, type Layout } from '@/types/client';
 import { type InitErrorFallback } from '@/components/error-fallback';
 
-export { type CozeChatConfig };
+export { type NewcozeChatConfig };
 export interface ConversationInfo {
   conversationId: string;
   sectionId: string;
@@ -42,7 +42,7 @@ export enum EInputMode {
 }
 
 export interface DebugProps {
-  cozeApiRequestHeader?: Record<string, string>;
+  newcozeApiRequestHeader?: Record<string, string>;
 }
 
 export interface OpenRequestInit {
@@ -70,14 +70,14 @@ export interface StudioChatProviderProps {
   className?: string;
   spaceId?: string;
   userInfo?: OpenUserInfo;
-  chatConfig: CozeChatConfig;
+  chatConfig: NewcozeChatConfig;
   layout?: Layout;
   openRequestInit?:
     | OpenRequestInit
     | {
-        (cozeApi?: CozeAPI): Promise<OpenRequestInit> | OpenRequestInit;
+        (newcozeApi?: CozeAPI): Promise<OpenRequestInit> | OpenRequestInit;
       };
-  requestManagerOptions?: RequestManagerOptions; // 仅仅 coze-sdk可用
+  requestManagerOptions?: RequestManagerOptions; // 仅仅 newcoze-sdk可用
   onImageClick?: ChatAreaEventCallback['onImageClick'];
   onMessageLinkClick?: ChatAreaEventCallback['onMessageLinkClick'];
   /**
@@ -135,7 +135,7 @@ export interface WebSdkChatProps {
   headerExtra?: ReactNode; // 右侧的位置
   layout?: Layout; // 布局
   useInIframe?: boolean; //是否在Iframe中，对样式有影响
-  chatConfig: CozeChatConfig;
+  chatConfig: NewcozeChatConfig;
   userInfo?: OpenUserInfo;
   onImageClick?: ChatAreaEventCallback['onImageClick'];
   onThemeChange?: (theme: 'bg-theme' | 'light') => void;

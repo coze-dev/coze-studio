@@ -22,11 +22,11 @@ import (
 
 	"github.com/cloudwego/eino/schema"
 
-	agentrun "github.com/coze-dev/coze-studio/backend/crossdomain/agentrun/model"
-	"github.com/coze-dev/coze-studio/backend/domain/conversation/agentrun/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/conversation/agentrun/repository"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
-	"github.com/coze-dev/coze-studio/backend/types/errno"
+	agentrun "github.com/newcoze/newcoze/backend/crossdomain/agentrun/model"
+	"github.com/newcoze/newcoze/backend/domain/conversation/agentrun/entity"
+	"github.com/newcoze/newcoze/backend/domain/conversation/agentrun/repository"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/types/errno"
 )
 
 type RunProcess struct {

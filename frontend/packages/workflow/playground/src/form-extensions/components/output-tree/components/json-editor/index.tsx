@@ -18,13 +18,13 @@ import { useCallback, useEffect, useRef, useState, type FC } from 'react';
 
 import { IconCrossStroked } from '@douyinfe/semi-icons';
 import { json as languageJSON } from '@coze-editor/editor/language-json';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Button, IconButton, Tooltip, Modal } from '@coze-arch/coze-design';
 import {
   IconInfo,
   IconUpdateOutlined,
   IconWarningInfo,
-} from '@coze-arch/bot-icons';
+} from '@newcoze-arch/bot-icons';
 
 import { CodeEditor, EditorProvider } from '@/components/code-editor';
 
@@ -89,7 +89,7 @@ export const JSONEditor: FC<JSONEditorProps> = props => {
     jsonString: string,
   ): Promise<TreeNodeCustomData[] | undefined> => {
     const { convertSchema } = await import(
-      '@coze-workflow/code-editor-adapter'
+      '@newcoze-workflow/code-editor-adapter'
     );
     if (!jsonString) {
       return;
@@ -188,7 +188,7 @@ export const JSONEditor: FC<JSONEditorProps> = props => {
               languageId: 'json',
               minHeight: '100%',
               maxHeight: '100%',
-              theme: 'coze-dark',
+              theme: 'newcoze-dark',
               fontSize: 12,
               borderRadius: '6px',
             }}

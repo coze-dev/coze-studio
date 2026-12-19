@@ -31,7 +31,7 @@ func CreateRocketMQAllowList(ts string) (string, error) {
 		return os.Getenv("VE_ROCKETMQ_ALLOWLIST_ID"), nil
 	}
 	svc := rocketmq.New(sess)
-	name := fmt.Sprintf("opencoze-rmq-%s", ts)
+	name := fmt.Sprintf("newcoze-rmq-%s", ts)
 	createAllowListInput := &rocketmq.CreateAllowListInput{
 		AllowList:     volcengine.String("172.16.0.0/12"),
 		AllowListName: volcengine.String(name),
@@ -56,7 +56,7 @@ func CreateRocketMQInstance(vpcID, subnetID, zoneID, ts, allowListID string) (st
 	}
 	svc := rocketmq.New(sess)
 	reqBindTags := &rocketmq.BindTagForCreateInstanceInput{
-		Key:   volcengine.String("opencoze"),
+		Key:   volcengine.String("newcoze"),
 		Value: volcengine.String("1"),
 	}
 	reqChargeInfo := &rocketmq.ChargeInfoForCreateInstanceInput{
@@ -69,7 +69,7 @@ func CreateRocketMQInstance(vpcID, subnetID, zoneID, ts, allowListID string) (st
 		ComputeSpec:      volcengine.String("rocketmq.n1.x2.micro"),
 		FileReservedTime: volcengine.Int32(72),
 		IPVersionType:    volcengine.String("IPv4"),
-		InstanceName:     volcengine.String(fmt.Sprintf("opencoze-rmq-%s", ts)),
+		InstanceName:     volcengine.String(fmt.Sprintf("newcoze-rmq-%s", ts)),
 		NetworkTypes:     volcengine.String("PrivateNetwork"),
 		ProjectName:      volcengine.String(projectName),
 		StorageSpace:     volcengine.Int32(300),
@@ -207,9 +207,9 @@ func CreateRocketMQTopic(ak, instanceID string) error {
 	}
 
 	topicNeedCreate := map[string]bool{
-		"opencoze_search_resource": true,
-		"opencoze_search_app":      true,
-		"opencoze_knowledge":       true,
+		"newcoze_search_resource": true,
+		"newcoze_search_app":      true,
+		"newcoze_knowledge":       true,
 	}
 
 	resp, err := svc.DescribeTopics(describeTopicsInput)

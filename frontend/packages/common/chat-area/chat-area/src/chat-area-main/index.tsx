@@ -24,13 +24,13 @@ import {
 } from 'react';
 
 import classNames from 'classnames';
-import { type ScrollViewController } from '@coze-common/scroll-view';
-import { UIKitEventProvider, Layout } from '@coze-common/chat-uikit-shared';
+import { type ScrollViewController } from '@newcoze-common/scroll-view';
+import { UIKitEventProvider, Layout } from '@newcoze-common/chat-uikit-shared';
 import {
   type InputRefObject,
   UIKitCustomComponentsProvider,
   type UIKitCustomComponents,
-} from '@coze-common/chat-uikit';
+} from '@newcoze-common/chat-uikit';
 
 import { localLog } from '../utils/local-log';
 import { usePluginCustomComponents } from '../plugin/hooks/use-plugin-custom-components';

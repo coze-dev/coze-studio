@@ -14,6 +14,6 @@
  * limitations under the License.
  */
 
-import { exhaustiveCheckForRecord } from '@coze-common/chat-area-utils';
+import { exhaustiveCheckForRecord } from '@newcoze-common/chat-area-utils';
 
 export const checkNoneMessageGroupMemberLeft = exhaustiveCheckForRecord;

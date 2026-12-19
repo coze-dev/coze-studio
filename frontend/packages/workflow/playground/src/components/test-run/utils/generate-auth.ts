@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type NodeResult } from '@coze-workflow/base/api';
-import { safeJSONParse } from '@coze-arch/bot-utils';
+import { type NodeResult } from '@newcoze-workflow/base/api';
+import { safeJSONParse } from '@newcoze-arch/bot-utils';
 
 const generateAuth = (result?: NodeResult) => {
   if (!result?.extra) {

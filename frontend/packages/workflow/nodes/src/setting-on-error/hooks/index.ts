@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type StandardNodeType } from '@coze-workflow/base/types';
+import { type StandardNodeType } from '@newcoze-workflow/base/types';
 import { useCurrentEntity } from '@flowgram-adapter/free-layout-editor';
 
 import { isSettingOnErrorV2, isSettingOnError } from '../utils';

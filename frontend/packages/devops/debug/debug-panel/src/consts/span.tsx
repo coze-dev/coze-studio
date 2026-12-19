@@ -18,9 +18,9 @@ import {
   spanCategoryConfigMap,
   spanTypeConfigMap,
   botEnvConfigMap,
-} from '@coze-devops/common-modules/query-trace';
-import { IconSuccess, IconError, IconWarningInfo } from '@coze-arch/bot-icons';
-import { SpanStatus } from '@coze-arch/bot-api/ob_query_api';
+} from '@newcoze-devops/common-modules/query-trace';
+import { IconSuccess, IconError, IconWarningInfo } from '@newcoze-arch/bot-icons';
+import { SpanStatus } from '@newcoze-arch/bot-api/ob_query_api';
 
 import { type SpanStatusConfig } from '../typings';
 

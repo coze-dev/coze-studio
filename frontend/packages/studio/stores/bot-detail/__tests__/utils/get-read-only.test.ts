@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { BotPageFromEnum } from '@coze-arch/bot-typings/common';
+import { BotPageFromEnum } from '@newcoze-arch/bot-typings/common';
 
 import { getBotDetailIsReadonlyByState } from '../../src/utils/get-read-only';
 import { useBotDetailStoreSet } from '../../src/store/index';

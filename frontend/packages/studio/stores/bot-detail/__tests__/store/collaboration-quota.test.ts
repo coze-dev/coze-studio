@@ -15,16 +15,16 @@
  */
 
 import { type Mock } from 'vitest';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { SpaceType } from '@coze-arch/bot-api/developer_api';
-import { PlaygroundApi } from '@coze-arch/bot-api';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { SpaceType } from '@newcoze-arch/bot-api/developer_api';
+import { PlaygroundApi } from '@newcoze-arch/bot-api';
 
 import { getBotDetailIsReadonly } from '../../src/utils/get-read-only';
 import { useCollaborationStore } from '../../src/store/collaboration';
 import { collaborateQuota } from '../../src/store/collaborate-quota';
 import { useBotInfoStore } from '../../src/store/bot-info';
 
-vi.mock('@coze-arch/bot-api', () => ({
+vi.mock('@newcoze-arch/bot-api', () => ({
   PlaygroundApi: {
     GetBotCollaborationQuota: vi.fn(),
   },
@@ -40,7 +40,7 @@ vi.mock('../../src/store/bot-info', () => ({
   },
 }));
 
-vi.mock('@coze-arch/bot-studio-store', () => ({
+vi.mock('@newcoze-arch/bot-studio-store', () => ({
   useSpaceStore: {
     getState: vi.fn(() => ({
       space: {
@@ -50,7 +50,7 @@ vi.mock('@coze-arch/bot-studio-store', () => ({
   },
 }));
 
-vi.mock('@coze-arch/logger', () => ({
+vi.mock('@newcoze-arch/logger', () => ({
   logger: {
     error: vi.fn(),
   },

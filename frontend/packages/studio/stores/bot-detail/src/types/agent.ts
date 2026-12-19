@@ -14,14 +14,14 @@
  * limitations under the License.
  */
 
-import { type PartialRequired } from '@coze-arch/bot-typings/common';
-import type { DraftBotApi } from '@coze-arch/bot-api/playground_api';
+import { type PartialRequired } from '@newcoze-arch/bot-typings/common';
+import type { DraftBotApi } from '@newcoze-arch/bot-api/playground_api';
 import type {
   AgentInfo,
   ModelInfo,
   JumpConfig,
   MultiAgentSessionType,
-} from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-api/developer_api';
 import type {
   LineType,
   WorkflowEdgeJSON,

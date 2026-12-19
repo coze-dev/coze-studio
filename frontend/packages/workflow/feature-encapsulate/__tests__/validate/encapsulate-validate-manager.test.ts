@@ -15,7 +15,7 @@
  */
 
 import { describe, it, beforeEach, expect } from 'vitest';
-import { StandardNodeType } from '@coze-workflow/base/types';
+import { StandardNodeType } from '@newcoze-workflow/base/types';
 
 import { createContainer } from '../create-container';
 import { EncapsulateValidateManager } from '../../src/validate';

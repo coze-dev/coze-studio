@@ -1,10 +1,10 @@
-# @coze-arch/monorepo-kits
+# @newcoze-arch/monorepo-kits
 
 > 一个用于管理 monorepo 项目的工具包，提供了基于 Rush 框架的项目查找、依赖分析和配置管理功能。
 
 ## 🚀 功能概述
 
-`@coze-arch/monorepo-kits` 是专为 monorepo 项目设计的工具库，提供了一套完整的包管理、依赖分析和配置查询解决方案。通过统一的 API 接口，帮助开发者更高效地管理复杂的 monorepo 项目结构。
+`@newcoze-arch/monorepo-kits` 是专为 monorepo 项目设计的工具库，提供了一套完整的包管理、依赖分析和配置查询解决方案。通过统一的 API 接口，帮助开发者更高效地管理复杂的 monorepo 项目结构。
 
 ## ✨ 主要功能
 
@@ -32,19 +32,19 @@
 递归查找指定包的所有子依赖包。
 
 ```typescript
-import { lookupSubPackages } from '@coze-arch/monorepo-kits';
+import { lookupSubPackages } from '@newcoze-arch/monorepo-kits';
 
-const deps = lookupSubPackages('@coze/ui-components');
-console.log(deps); // ['@coze/icons', '@coze/themes', ...]
+const deps = lookupSubPackages('@newcoze/ui-components');
+console.log(deps); // ['@newcoze/icons', '@newcoze/themes', ...]
 ```
 
 #### `getPackageLocation(packageName: string): string`
 获取指定包的文件系统路径。
 
 ```typescript
-import { getPackageLocation } from '@coze-arch/monorepo-kits';
+import { getPackageLocation } from '@newcoze-arch/monorepo-kits';
 
-const location = getPackageLocation('@coze/ui-components');
+const location = getPackageLocation('@newcoze/ui-components');
 console.log(location); // '/path/to/packages/ui-components'
 ```
 
@@ -52,9 +52,9 @@ console.log(location); // '/path/to/packages/ui-components'
 获取指定包的 package.json 配置信息。
 
 ```typescript
-import { getPackageJson } from '@coze-arch/monorepo-kits';
+import { getPackageJson } from '@newcoze-arch/monorepo-kits';
 
-const pkg = getPackageJson('@coze/ui-components');
+const pkg = getPackageJson('@newcoze/ui-components');
 console.log(pkg.version); // '1.0.0'
 ```
 
@@ -64,7 +64,7 @@ console.log(pkg.version); // '1.0.0'
 获取 Rush 配置实例（单例模式）。
 
 ```typescript
-import { getRushConfiguration } from '@coze-arch/monorepo-kits';
+import { getRushConfiguration } from '@newcoze-arch/monorepo-kits';
 
 const rushConfig = getRushConfiguration();
 console.log(rushConfig.projects.length); // 项目总数
@@ -76,9 +76,9 @@ console.log(rushConfig.projects.length); // 项目总数
 查找指定包的直接依赖项。
 
 ```typescript
-import { lookupTo } from '@coze-arch/monorepo-kits';
+import { lookupTo } from '@newcoze-arch/monorepo-kits';
 
-const dependencies = lookupTo('@coze/ui-components');
+const dependencies = lookupTo('@newcoze/ui-components');
 console.log(dependencies); // 依赖的包名数组
 ```
 
@@ -86,9 +86,9 @@ console.log(dependencies); // 依赖的包名数组
 查找并返回指定包的完整项目配置对象。
 
 ```typescript
-import { lookupOnly } from '@coze-arch/monorepo-kits';
+import { lookupOnly } from '@newcoze-arch/monorepo-kits';
 
-const project = lookupOnly('@coze/ui-components');
+const project = lookupOnly('@newcoze/ui-components');
 console.log(project.projectFolder); // 项目文件夹路径
 ```
 
@@ -98,7 +98,7 @@ console.log(project.projectFolder); // 项目文件夹路径
 
 ```bash
 # 在 monorepo 内部作为工具库使用
-npm install @coze-arch/monorepo-kits
+npm install @newcoze-arch/monorepo-kits
 ```
 
 ### 基本使用
@@ -109,7 +109,7 @@ import {
   getPackageLocation,
   getRushConfiguration,
   lookupOnly
-} from '@coze-arch/monorepo-kits';
+} from '@newcoze-arch/monorepo-kits';
 
 // 查找包的所有依赖
 const allDeps = lookupSubPackages('your-package');

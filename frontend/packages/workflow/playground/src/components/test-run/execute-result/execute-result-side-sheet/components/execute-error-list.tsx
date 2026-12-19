@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/no-deep-relative-import */
+/* eslint-disable @newcoze-arch/no-deep-relative-import */
 import classNames from 'classnames';
-import { List, Divider } from '@coze-arch/bot-semi';
+import { List, Divider } from '@newcoze-arch/bot-semi';
 
 import { type NodeError } from '../../../../../entities/workflow-exec-state-entity';
 import { ErrorLineItem, ErrorNodeItem } from './error-item';

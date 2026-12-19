@@ -19,9 +19,9 @@ import React from 'react';
 import {
   DEFAULT_DELIMITER_OPTIONS,
   SYSTEM_DELIMITER,
-} from '@coze-workflow/nodes';
-import { type InputValueVO } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/nodes';
+import { type InputValueVO } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { ExpressionEditor } from '@/nodes-v2/components/expression-editor';
 import { Section, withField, useField, useForm, useWatch } from '@/form';

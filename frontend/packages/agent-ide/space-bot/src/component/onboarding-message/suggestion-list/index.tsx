@@ -21,11 +21,11 @@ import React, {
   useMemo,
 } from 'react';
 
-import { SortableList } from '@coze-studio/components/sortable-list';
-import { type TItemRender } from '@coze-studio/components';
-import { type SuggestQuestionMessage } from '@coze-studio/bot-detail-store';
-import { I18n } from '@coze-arch/i18n';
-import { type SuggestedQuestionsShowMode } from '@coze-arch/bot-api/developer_api';
+import { SortableList } from '@newcoze/components/sortable-list';
+import { type TItemRender } from '@newcoze/components';
+import { type SuggestQuestionMessage } from '@newcoze/bot-detail-store';
+import { I18n } from '@newcoze-arch/i18n';
+import { type SuggestedQuestionsShowMode } from '@newcoze-arch/bot-api/developer_api';
 
 import s from '../index.module.less';
 import { SuggestQuestionItemContent } from './suggestion-item';

@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { useDataModalWithCoze } from '@coze-data/utils';
-import { I18n } from '@coze-arch/i18n';
+import { useDataModalWithNewcoze } from '@newcoze-data/utils';
+import { I18n } from '@newcoze-arch/i18n';
 import { type ButtonColor } from '@coze-arch/coze-design/types';
 
 import styles from './index.module.less';
@@ -25,7 +25,7 @@ export interface IResegmentModalProps {
 }
 
 export const useTextResegmentModal = ({ onOk }: IResegmentModalProps) => {
-  const { modal, open, close } = useDataModalWithCoze({
+  const { modal, open, close } = useDataModalWithNewcoze({
     width: 320,
     title: I18n.t('datasets_segment_resegment'),
     className: styles['text-resegment-modal'],

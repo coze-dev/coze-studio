@@ -16,8 +16,8 @@
 
 import { useMemo } from 'react';
 
-import { type InputProps } from '@coze-arch/bot-semi/Input';
-import { UIInput, withField } from '@coze-arch/bot-semi';
+import { type InputProps } from '@newcoze-arch/bot-semi/Input';
+import { UIInput, withField } from '@newcoze-arch/bot-semi';
 import 'utility-types';
 
 import s from './index.module.less';

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { TestFormFieldName } from '@coze-workflow/test-run-next';
+import { TestFormFieldName } from '@newcoze-workflow/test-run-next';
 
 export const getTestsetField = () => ({
   [TestFormFieldName.TestsetSelect]: {

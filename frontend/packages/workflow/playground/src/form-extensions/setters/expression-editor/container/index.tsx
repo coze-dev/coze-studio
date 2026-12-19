@@ -31,8 +31,8 @@ import {
   ExpressionEditorModel,
   type ExpressionEditorTreeNode,
   Expression,
-} from '@coze-workflow/components';
-import { useNodeTestId } from '@coze-workflow/base';
+} from '@newcoze-workflow/components';
+import { useNodeTestId } from '@newcoze-workflow/base';
 import { SelectorBoxConfigEntity } from '@flowgram-adapter/free-layout-editor';
 import { type SetterOrDecoratorContext } from '@flowgram-adapter/free-layout-editor';
 import { useEntity } from '@flowgram-adapter/free-layout-editor';

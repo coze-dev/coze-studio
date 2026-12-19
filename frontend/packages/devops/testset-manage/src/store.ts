@@ -18,7 +18,7 @@ import { create } from 'zustand';
 import {
   type BizCtx,
   type ComponentSubject,
-} from '@coze-arch/bot-api/debugger_api';
+} from '@newcoze-arch/bot-api/debugger_api';
 
 import { type NodeFormItem, type FormItemSchemaType } from './types';
 import { type TestsetManageEventName } from './events';

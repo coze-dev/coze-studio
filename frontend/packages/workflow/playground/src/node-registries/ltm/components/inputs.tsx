@@ -20,9 +20,9 @@ import {
   useNodeTestId,
   type InputValueVO,
   type ViewVariableType,
-} from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
-import { getFlags } from '@coze-arch/bot-flags';
+} from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
+import { getFlags } from '@newcoze-arch/bot-flags';
 
 import { ValueExpressionInputField } from '@/node-registries/common/fields';
 import { useGlobalState } from '@/hooks';

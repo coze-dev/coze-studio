@@ -18,12 +18,12 @@ import { useNavigate } from 'react-router-dom';
 import { useEffect } from 'react';
 
 import { useRequest } from 'ahooks';
-import { passport } from '@coze-studio/api-schema';
+import { passport } from '@newcoze/api-schema';
 import {
   setUserInfo,
   useLoginStatus,
   type UserInfo,
-} from '@coze-foundation/account-adapter';
+} from '@newcoze-foundation/account-adapter';
 
 export const useLoginService = ({
   email,

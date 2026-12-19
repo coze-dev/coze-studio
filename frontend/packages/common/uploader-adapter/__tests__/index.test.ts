@@ -15,9 +15,9 @@
  */
 
 import { describe, it, expect, vi, beforeEach } from 'vitest';
-import type { Config, STSToken } from '@coze-arch/uploader-interface';
+import type { Config, STSToken } from '@newcoze-arch/uploader-interface';
 
-import { getUploader, type FileOption, type CozeUploader } from '../src/index';
+import { getUploader, type FileOption, type NewcozeUploader } from '../src/index';
 
 // Define all mock in vi.mock factory function
 vi.mock('tt-uploader', () => {
@@ -84,7 +84,7 @@ describe('getUploader', () => {
   });
 
   it('addFile should call addImageFile with correct params', () => {
-    const uploader = getUploader(config) as CozeUploader;
+    const uploader = getUploader(config) as NewcozeUploader;
     const fileOption: FileOption = { file, stsToken };
     const key = uploader.addFile(fileOption);
     expect(mockAddImageFile).toHaveBeenCalledWith({ file, stsToken });

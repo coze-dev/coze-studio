@@ -15,11 +15,11 @@
  */
 
 /* eslint-disable max-lines-per-function */
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { type Dispatch, type SetStateAction, useEffect, useRef } from 'react';
 
-import { withSlardarIdButton } from '@coze-studio/bot-utils';
-import { I18n } from '@coze-arch/i18n';
+import { withSlardarIdButton } from '@newcoze/bot-utils';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   UIFormInput,
   UIFormSelect,
@@ -28,8 +28,8 @@ import {
   Toast,
   Form,
   Tooltip,
-} from '@coze-arch/bot-semi';
-import { IconInfo } from '@coze-arch/bot-icons';
+} from '@newcoze-arch/bot-semi';
+import { IconInfo } from '@newcoze-arch/bot-icons';
 import {
   APIMethod,
   type PluginMetaInfo,
@@ -39,8 +39,8 @@ import {
   PluginType,
   type UpdateAPIRequest,
   type UpdateAPIResponse,
-} from '@coze-arch/bot-api/plugin_develop';
-import { PluginDevelopApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/plugin_develop';
+import { PluginDevelopApi } from '@newcoze-arch/bot-api';
 
 import { InfoPopover } from '../info_popover';
 import { ERROR_CODE } from './types';

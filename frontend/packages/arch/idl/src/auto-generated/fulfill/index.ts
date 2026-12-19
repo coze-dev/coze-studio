@@ -22,7 +22,7 @@
 import * as auto_charge from './namespaces/auto_charge';
 import * as bot_operation_common from './namespaces/bot_operation_common';
 import * as common from './namespaces/common';
-import * as coze_token_task from './namespaces/coze_token_task';
+import * as newcoze_token_task from './namespaces/newcoze_token_task';
 import * as dist_reward_task from './namespaces/dist_reward_task';
 import * as fulfill_common from './namespaces/fulfill_common';
 import * as fulfillment from './namespaces/fulfillment';
@@ -33,7 +33,7 @@ export {
   auto_charge,
   bot_operation_common,
   common,
-  coze_token_task,
+  newcoze_token_task,
   dist_reward_task,
   fulfill_common,
   fulfillment,
@@ -43,7 +43,7 @@ export {
 export * from './namespaces/auto_charge';
 export * from './namespaces/bot_operation_common';
 export * from './namespaces/common';
-export * from './namespaces/coze_token_task';
+export * from './namespaces/newcoze_token_task';
 export * from './namespaces/dist_reward_task';
 export * from './namespaces/fulfill_common';
 export * from './namespaces/fulfillment';
@@ -82,19 +82,19 @@ export default class FulfillService<T> {
   }
 
   /**
-   * POST /api/marketplace/opt_fulfill/coze_token_task/create
+   * POST /api/marketplace/opt_fulfill/newcoze_token_task/create
    *
-   * == BOT 运营后台 - coze token ==
+   * == BOT 运营后台 - newcoze token ==
    *
-   * 创建 coze token 任务
+   * 创建 newcoze token 任务
    */
-  BotOpCreateCozeTokenTask(
-    req?: coze_token_task.BotOpCreateCozeTokenTaskRequest,
+  BotOpCreateNewcozeTokenTask(
+    req?: newcoze_token_task.BotOpCreateNewcozeTokenTaskRequest,
     options?: T,
-  ): Promise<coze_token_task.BotOpCreateCozeTokenTaskResponse> {
+  ): Promise<newcoze_token_task.BotOpCreateNewcozeTokenTaskResponse> {
     const _req = req || {};
     const url = this.genBaseURL(
-      '/api/marketplace/opt_fulfill/coze_token_task/create',
+      '/api/marketplace/opt_fulfill/newcoze_token_task/create',
     );
     const method = 'POST';
     const data = {
@@ -106,17 +106,17 @@ export default class FulfillService<T> {
   }
 
   /**
-   * POST /api/marketplace/opt_fulfill/coze_token_task/list
+   * POST /api/marketplace/opt_fulfill/newcoze_token_task/list
    *
-   * 获取 coze token 任务
+   * 获取 newcoze token 任务
    */
-  BotOpListCozeTokenTask(
-    req?: coze_token_task.BotOpListCozeTokenTaskRequest,
+  BotOpListNewcozeTokenTask(
+    req?: newcoze_token_task.BotOpListNewcozeTokenTaskRequest,
     options?: T,
-  ): Promise<coze_token_task.BotOpListCozeTokenTaskResponse> {
+  ): Promise<newcoze_token_task.BotOpListNewcozeTokenTaskResponse> {
     const _req = req || {};
     const url = this.genBaseURL(
-      '/api/marketplace/opt_fulfill/coze_token_task/list',
+      '/api/marketplace/opt_fulfill/newcoze_token_task/list',
     );
     const method = 'POST';
     const data = {
@@ -131,17 +131,17 @@ export default class FulfillService<T> {
   }
 
   /**
-   * POST /api/marketplace/opt_fulfill/coze_token_task/list_fulfillment
+   * POST /api/marketplace/opt_fulfill/newcoze_token_task/list_fulfillment
    *
-   * 获取 coze token 任务对应的履约单
+   * 获取 newcoze token 任务对应的履约单
    */
-  BotOpListCozeTokenTaskFulfillment(
-    req?: coze_token_task.BotOpListCozeTokenTaskFulfillmentRequest,
+  BotOpListNewcozeTokenTaskFulfillment(
+    req?: newcoze_token_task.BotOpListNewcozeTokenTaskFulfillmentRequest,
     options?: T,
-  ): Promise<coze_token_task.BotOpListCozeTokenTaskFulfillmentResponse> {
+  ): Promise<newcoze_token_task.BotOpListNewcozeTokenTaskFulfillmentResponse> {
     const _req = req || {};
     const url = this.genBaseURL(
-      '/api/marketplace/opt_fulfill/coze_token_task/list_fulfillment',
+      '/api/marketplace/opt_fulfill/newcoze_token_task/list_fulfillment',
     );
     const method = 'POST';
     const data = { task_id: _req['task_id'] };
@@ -149,17 +149,17 @@ export default class FulfillService<T> {
   }
 
   /**
-   * POST /api/marketplace/opt_fulfill/coze_token_task/cancel
+   * POST /api/marketplace/opt_fulfill/newcoze_token_task/cancel
    *
-   * 取消 coze token 任务
+   * 取消 newcoze token 任务
    */
-  BotOpCancelCozeTokenTask(
-    req?: coze_token_task.BotOpCancelCozeTokenTaskRequest,
+  BotOpCancelNewcozeTokenTask(
+    req?: newcoze_token_task.BotOpCancelNewcozeTokenTaskRequest,
     options?: T,
-  ): Promise<coze_token_task.BotOpCancelCozeTokenTaskResponse> {
+  ): Promise<newcoze_token_task.BotOpCancelNewcozeTokenTaskResponse> {
     const _req = req || {};
     const url = this.genBaseURL(
-      '/api/marketplace/opt_fulfill/coze_token_task/cancel',
+      '/api/marketplace/opt_fulfill/newcoze_token_task/cancel',
     );
     const method = 'POST';
     const data = { id: _req['id'] };

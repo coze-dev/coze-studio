@@ -17,7 +17,7 @@
 import { useMemo, useRef } from 'react';
 
 import { isEqual, isNil } from 'lodash-es';
-import { type ViewVariableTreeNode } from '@coze-workflow/base';
+import { type ViewVariableTreeNode } from '@newcoze-workflow/base';
 
 import { jsonFormat, metasToJSON, niceAssign, outputsVerify } from '../utils';
 

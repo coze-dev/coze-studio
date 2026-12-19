@@ -23,14 +23,14 @@ import {
 
 import { nanoid } from 'nanoid';
 import classNames from 'classnames';
-import { useBotDetailIsReadonly } from '@coze-studio/bot-detail-store';
-import { I18n } from '@coze-arch/i18n';
+import { useBotDetailIsReadonly } from '@newcoze/bot-detail-store';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozArrowDown } from '@coze-arch/coze-design/icons';
 import { Button, Collapsible } from '@coze-arch/coze-design';
-import { Popover } from '@coze-arch/bot-semi';
-import { MdBoxLazy } from '@coze-arch/bot-md-box-adapter/lazy';
-import { IconInfo } from '@coze-arch/bot-icons';
-import { ModelStyle } from '@coze-arch/bot-api/developer_api';
+import { Popover } from '@newcoze-arch/bot-semi';
+import { MdBoxLazy } from '@newcoze-arch/bot-md-box-adapter/lazy';
+import { IconInfo } from '@newcoze-arch/bot-icons';
+import { ModelStyle } from '@newcoze-arch/bot-api/developer_api';
 
 import { PresetRadioGroup } from '../preset-radio-group';
 import commonStyles from '../index.module.less';

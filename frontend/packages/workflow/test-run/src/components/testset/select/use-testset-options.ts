@@ -19,8 +19,8 @@ import { useState, useCallback, useRef } from 'react';
 import {
   type CaseDataDetail,
   type Int64,
-} from '@coze-arch/bot-api/debugger_api';
-import { debuggerApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/debugger_api';
+import { debuggerApi } from '@newcoze-arch/bot-api';
 
 import { useTestsetManageStore } from '../use-testset-manage-store';
 import { TESTSET_PAGE_SIZE } from '../../../constants';

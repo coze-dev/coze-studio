@@ -1,8 +1,8 @@
-# @coze-arch/monorepo-kits
+# @newcoze-arch/monorepo-kits
 
 /* Function Overview */
 
-/* "@Coze-arch/monorepo-kits" is a toolkit for managing monorepo projects, providing project lookup, dependency analysis, and configuration management capabilities based on the Rush framework. */
+/* "@Newcoze-arch/monorepo-kits" is a toolkit for managing monorepo projects, providing project lookup, dependency analysis, and configuration management capabilities based on the Rush framework. */
 
 /* Main Functional Modules */
 

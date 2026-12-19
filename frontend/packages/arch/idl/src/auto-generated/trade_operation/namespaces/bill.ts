@@ -130,8 +130,8 @@ export interface GetCreditBillRequest {
   start_timestamp: Int64;
   end_timestamp: Int64;
   change_types?: Array<common.CreditChangeType>;
-  coze_account_id?: string;
-  coze_account_type?: common.CozeAccountType;
+  newcoze_account_id?: string;
+  newcoze_account_type?: common.NewcozeAccountType;
   page_size?: number;
   page_token?: string;
   enterpirse_id?: string;

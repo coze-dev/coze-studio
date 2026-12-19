@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
-import { DocumentUpdateType, FormatType } from '@coze-arch/bot-api/memory';
-import { UnitType } from '@coze-data/knowledge-resource-processor-core';
+import { I18n } from '@newcoze-arch/i18n';
+import { DocumentUpdateType, FormatType } from '@newcoze-arch/bot-api/memory';
+import { UnitType } from '@newcoze-data/knowledge-resource-processor-core';
 
 export const MAX_SEGMENT_TOTAL = 10000;
 export const CREATE_UNIT_DISABLE_UNIT_TYPES = [

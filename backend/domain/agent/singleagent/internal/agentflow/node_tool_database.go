@@ -27,16 +27,16 @@ import (
 	"github.com/cloudwego/eino/components/tool"
 	"github.com/cloudwego/eino/components/tool/utils"
 
-	"github.com/coze-dev/coze-studio/backend/domain/agent/singleagent/entity"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/domain/agent/singleagent/entity"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/app/bot_common"
-	"github.com/coze-dev/coze-studio/backend/api/model/data/database/table"
-	crossdatabase "github.com/coze-dev/coze-studio/backend/crossdomain/database"
-	database "github.com/coze-dev/coze-studio/backend/crossdomain/database/model"
-	"github.com/coze-dev/coze-studio/backend/domain/memory/database/service"
-	"github.com/coze-dev/coze-studio/backend/infra/sqlparser"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/slices"
+	"github.com/newcoze/newcoze/backend/api/model/app/bot_common"
+	"github.com/newcoze/newcoze/backend/api/model/data/database/table"
+	crossdatabase "github.com/newcoze/newcoze/backend/crossdomain/database"
+	database "github.com/newcoze/newcoze/backend/crossdomain/database/model"
+	"github.com/newcoze/newcoze/backend/domain/memory/database/service"
+	"github.com/newcoze/newcoze/backend/infra/sqlparser"
+	"github.com/newcoze/newcoze/backend/pkg/lang/slices"
 )
 
 const (
@@ -141,7 +141,7 @@ func newDatabaseTools(ctx context.Context, conf *databaseConfig) ([]tool.Invokab
 func buildDatabaseToolDescription(tableInfo *bot_common.Database) string {
 	var sb strings.Builder
 
-	sb.WriteString(fmt.Sprintf("Mysql query tool. Table name is '%s'.", tableInfo.GetTableName()))
+	sb.WriteString(fmt.Sprintf("PostgreSQL query tool. Table name is '%s'.", tableInfo.GetTableName()))
 	if tableInfo.GetTableDesc() != "" {
 		sb.WriteString(fmt.Sprintf(" This table's desc is %s.", tableInfo.GetTableDesc()))
 	}
@@ -166,7 +166,7 @@ func buildDatabaseToolDescription(tableInfo *bot_common.Database) string {
 		sb.WriteString("\n")
 	}
 
-	sb.WriteString("\nUse SQL to query this table. You can write SQL statements directly to operate.")
+	sb.WriteString("\nUse standard PostgreSQL SQL to query this table. You can write SQL statements directly to operate. Do not use backticks for identifiers.")
 	return sb.String()
 }
 

@@ -16,12 +16,12 @@
 
 import { type FC, useState } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
-import { Tooltip } from '@coze-arch/bot-semi';
+import { I18n } from '@newcoze-arch/i18n';
+import { Tooltip } from '@newcoze-arch/bot-semi';
 import {
   PromptEditorRender,
   type PromptEditorRenderProps,
-} from '@coze-common/prompt-kit-base/editor';
+} from '@newcoze-common/prompt-kit-base/editor';
 
 import { WORKFLOW_PLAYGROUND_CONTENT_ID } from '@/constants';
 

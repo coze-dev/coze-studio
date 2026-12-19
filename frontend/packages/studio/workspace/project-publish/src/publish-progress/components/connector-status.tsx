@@ -17,8 +17,8 @@
 import {
   type publish,
   ConnectorPublishStatus,
-} from '@coze-arch/idl/intelligence_api';
-import { I18n, type I18nKeysNoOptionsType } from '@coze-arch/i18n';
+} from '@newcoze-arch/idl/intelligence_api';
+import { I18n, type I18nKeysNoOptionsType } from '@newcoze-arch/i18n';
 import {
   CozAvatar,
   Tag,

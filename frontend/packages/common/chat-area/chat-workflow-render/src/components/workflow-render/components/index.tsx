@@ -17,7 +17,7 @@
 import { memo } from 'react';
 
 import { isEqual, isFunction, noop, omitBy } from 'lodash-es';
-import { typeSafeJsonParse } from '@coze-common/chat-area-utils';
+import { typeSafeJsonParse } from '@newcoze-common/chat-area-utils';
 
 import { isWorkflowNodeData } from './utils';
 import { type RenderNodeEntryProps } from './type';

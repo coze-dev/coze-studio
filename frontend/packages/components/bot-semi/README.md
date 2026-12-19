@@ -1,6 +1,6 @@
-# @coze-arch/bot-semi
+# @newcoze-arch/bot-semi
 
-A comprehensive UI component library that provides wrapped and enhanced components based on SemiDesign UI framework. This package serves as the foundation UI layer for the Coze bot studio platform, offering both direct Semi UI re-exports and custom-styled components.
+A comprehensive UI component library that provides wrapped and enhanced components based on SemiDesign UI framework. This package serves as the foundation UI layer for the Newcoze bot studio platform, offering both direct Semi UI re-exports and custom-styled components.
 
 ## Features
 
@@ -9,7 +9,7 @@ A comprehensive UI component library that provides wrapped and enhanced componen
 - **Custom Hooks** - Specialized hooks like `useGrab` for advanced UI interactions
 - **TypeScript Support** - Full TypeScript definitions and type safety
 - **Modular Exports** - Individual component imports for optimal bundle size
-- **Platform Integration** - Built-in integration with Coze icons and internationalization
+- **Platform Integration** - Built-in integration with Newcoze icons and internationalization
 
 ## Get Started
 
@@ -20,7 +20,7 @@ Add the package to your project using workspace dependencies:
 ```json
 {
   "dependencies": {
-    "@coze-arch/bot-semi": "workspace:*"
+    "@newcoze-arch/bot-semi": "workspace:*"
   }
 }
 ```
@@ -36,8 +36,8 @@ rush update
 Import components individually for optimal tree-shaking:
 
 ```tsx
-import { UIButton, UIModal, useUIModal } from '@coze-arch/bot-semi';
-import { Button, Input, Table } from '@coze-arch/bot-semi';
+import { UIButton, UIModal, useUIModal } from '@newcoze-arch/bot-semi';
+import { Button, Input, Table } from '@newcoze-arch/bot-semi';
 
 function MyComponent() {
   const modal = useUIModal();
@@ -63,7 +63,7 @@ function MyComponent() {
 Custom-styled button component with enhanced theming:
 
 ```tsx
-import { UIButton } from '@coze-arch/bot-semi/Button';
+import { UIButton } from '@newcoze-arch/bot-semi/Button';
 
 <UIButton theme="solid" size="default">
   Click me
@@ -74,7 +74,7 @@ import { UIButton } from '@coze-arch/bot-semi/Button';
 Enhanced modal with platform-specific styling and behavior:
 
 ```tsx
-import { UIModal, useUIModal } from '@coze-arch/bot-semi/Modal';
+import { UIModal, useUIModal } from '@newcoze-arch/bot-semi/Modal';
 
 const modal = useUIModal();
 
@@ -91,7 +91,7 @@ const modal = useUIModal();
 Feature-rich table component with action integration:
 
 ```tsx
-import { UITable, UITableAction } from '@coze-arch/bot-semi';
+import { UITable, UITableAction } from '@newcoze-arch/bot-semi';
 
 <UITable
   columns={columns}
@@ -111,7 +111,7 @@ import { UITable, UITableAction } from '@coze-arch/bot-semi';
 Enhanced input component with platform styling:
 
 ```tsx
-import { UIInput } from '@coze-arch/bot-semi/Input';
+import { UIInput } from '@newcoze-arch/bot-semi/Input';
 
 <UIInput
   placeholder="Enter text"
@@ -125,7 +125,7 @@ import { UIInput } from '@coze-arch/bot-semi/Input';
 Pre-configured form components:
 
 ```tsx
-import { UIFormInput, UIFormTextArea, UIFormSelect } from '@coze-arch/bot-semi';
+import { UIFormInput, UIFormTextArea, UIFormSelect } from '@newcoze-arch/bot-semi';
 
 <Form>
   <UIFormInput field="name" label="Name" />
@@ -140,7 +140,7 @@ import { UIFormInput, UIFormTextArea, UIFormSelect } from '@coze-arch/bot-semi';
 Platform-specific layout wrapper:
 
 ```tsx
-import { UILayout } from '@coze-arch/bot-semi/Layout';
+import { UILayout } from '@newcoze-arch/bot-semi/Layout';
 
 <UILayout header={<Header />} footer={<Footer />}>
   <Content />
@@ -151,7 +151,7 @@ import { UILayout } from '@coze-arch/bot-semi/Layout';
 Enhanced tab navigation:
 
 ```tsx
-import { UITabBar } from '@coze-arch/bot-semi';
+import { UITabBar } from '@newcoze-arch/bot-semi';
 
 <UITabBar
   tabs={[
@@ -169,7 +169,7 @@ import { UITabBar } from '@coze-arch/bot-semi';
 Customized empty state component:
 
 ```tsx
-import { UIEmpty } from '@coze-arch/bot-semi/Empty';
+import { UIEmpty } from '@newcoze-arch/bot-semi/Empty';
 
 <UIEmpty
   image={UIEmpty.PRESENTED_IMAGE_SIMPLE}
@@ -181,7 +181,7 @@ import { UIEmpty } from '@coze-arch/bot-semi/Empty';
 Enhanced tag component with color variants:
 
 ```tsx
-import { UITag } from '@coze-arch/bot-semi/Tag';
+import { UITag } from '@newcoze-arch/bot-semi/Tag';
 
 <UITag color="blue" closable>
   Sample Tag
@@ -194,7 +194,7 @@ import { UITag } from '@coze-arch/bot-semi/Tag';
 Hook for drag-and-drop functionality:
 
 ```tsx
-import { useGrab } from '@coze-arch/bot-semi';
+import { useGrab } from '@newcoze-arch/bot-semi';
 
 const targetRef = useRef(null);
 const { subscribeGrab, grabbing } = useGrab({
@@ -215,7 +215,7 @@ useEffect(() => {
 Hook for modal state management:
 
 ```tsx
-import { useUIModal } from '@coze-arch/bot-semi';
+import { useUIModal } from '@newcoze-arch/bot-semi';
 
 const modal = useUIModal();
 
@@ -242,7 +242,7 @@ import {
   DatePicker,
   Select,
   // ... all other Semi UI components
-} from '@coze-arch/bot-semi';
+} from '@newcoze-arch/bot-semi';
 ```
 
 ## Development
@@ -294,8 +294,8 @@ rush test:cov
 - **@douyinfe/semi-ui** - Core Semi Design UI framework
 - **@douyinfe/semi-icons** - Semi Design icon library
 - **@douyinfe/semi-illustrations** - Semi Design illustration library
-- **@coze-arch/bot-icons** - Platform-specific icons
-- **@coze-arch/i18n** - Internationalization support
+- **@newcoze-arch/bot-icons** - Platform-specific icons
+- **@newcoze-arch/i18n** - Internationalization support
 - **react** - React framework
 - **react-dom** - React DOM bindings
 - **classnames** - CSS class utility
@@ -303,9 +303,9 @@ rush test:cov
 - **ahooks** - React hooks library
 
 ### Development Dependencies
-- **@coze-arch/eslint-config** - ESLint configuration
-- **@coze-arch/ts-config** - TypeScript configuration
-- **@coze-arch/vitest-config** - Testing configuration
+- **@newcoze-arch/eslint-config** - ESLint configuration
+- **@newcoze-arch/ts-config** - TypeScript configuration
+- **@newcoze-arch/vitest-config** - Testing configuration
 - **typescript** - TypeScript compiler
 - **vitest** - Testing framework
 

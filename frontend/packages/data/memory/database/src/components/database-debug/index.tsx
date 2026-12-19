@@ -15,8 +15,8 @@
  */
 
 import { useShallow } from 'zustand/react/shallow';
-import { useBotSkillStore } from '@coze-studio/bot-detail-store/bot-skill';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
+import { useBotSkillStore } from '@newcoze/bot-detail-store/bot-skill';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
 
 import MultiTable from './multi-table';
 

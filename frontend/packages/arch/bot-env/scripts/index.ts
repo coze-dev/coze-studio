@@ -14,6 +14,6 @@
  * limitations under the License.
  */
 
-import { build } from '@coze-studio/bot-env-adapter/build';
+import { build } from '@newcoze/bot-env-adapter/build';
 
 build();

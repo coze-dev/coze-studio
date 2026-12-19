@@ -21,10 +21,10 @@ import (
 
 	einoCompose "github.com/cloudwego/eino/compose"
 
-	database "github.com/coze-dev/coze-studio/backend/crossdomain/database/model"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/entity/vo"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/internal/canvas/convert"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/internal/schema"
+	database "github.com/newcoze/newcoze/backend/crossdomain/database/model"
+	"github.com/newcoze/newcoze/backend/domain/workflow/entity/vo"
+	"github.com/newcoze/newcoze/backend/domain/workflow/internal/canvas/convert"
+	"github.com/newcoze/newcoze/backend/domain/workflow/internal/schema"
 )
 
 func setDatabaseInputsForNodeSchema(n *vo.Node, ns *schema.NodeSchema) (err error) {

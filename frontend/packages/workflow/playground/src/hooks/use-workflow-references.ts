@@ -23,7 +23,7 @@ import {
   type RefetchOptions,
   type QueryObserverResult,
 } from '@tanstack/react-query';
-import { type Workflow } from '@coze-workflow/base/api';
+import { type Workflow } from '@newcoze-workflow/base/api';
 
 import { useWorkflowOperation } from './use-workflow-operation';
 import { useGlobalState } from './use-global-state';

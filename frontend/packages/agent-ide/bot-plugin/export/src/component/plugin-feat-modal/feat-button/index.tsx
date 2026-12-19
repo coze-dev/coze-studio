@@ -17,8 +17,8 @@
 import { type FC } from 'react';
 
 import cs from 'classnames';
-import { I18n } from '@coze-arch/i18n';
-import { UIButton } from '@coze-arch/bot-semi';
+import { I18n } from '@newcoze-arch/i18n';
+import { UIButton } from '@newcoze-arch/bot-semi';
 
 import { usePluginFeatModal } from '..';
 

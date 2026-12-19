@@ -15,7 +15,7 @@
  */
 
 /* eslint-disable max-lines */
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 
 /* eslint-disable max-lines-per-function, complexity -- onApiToggle of PluginItem can be extracted and optimized later */
 /* eslint-disable import/order */
@@ -41,23 +41,23 @@ import {
   Toast,
   Typography,
   UIButton,
-} from '@coze-arch/bot-semi';
-import { IconViewinchatOutlined } from '@coze-arch/bot-icons';
-import { ConnectorList, OfficialLabel } from '@coze-community/components';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-arch/bot-semi';
+import { IconViewinchatOutlined } from '@newcoze-arch/bot-icons';
+import { ConnectorList, OfficialLabel } from '@newcoze-community/components';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   emitEvent,
   OpenBlockEvent,
   formatDate,
   formatNumber,
-} from '@coze-arch/bot-utils';
+} from '@newcoze-arch/bot-utils';
 
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
-import { PluginDevelopApi } from '@coze-arch/bot-api';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
+import { PluginDevelopApi } from '@newcoze-arch/bot-api';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
 
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { OpenModeType } from '@coze-arch/bot-hooks';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { OpenModeType } from '@newcoze-arch/bot-hooks';
 import {
   From,
   type PluginModalModeProps,
@@ -67,19 +67,19 @@ import {
   type PluginApi,
   type PluginInfoForPlayground,
   PluginType,
-} from '@coze-arch/bot-api/plugin_develop';
-import { type Int64 } from '@coze-arch/bot-api/developer_api';
-import { ProductEntityType } from '@coze-arch/bot-api/product_api';
-import { PluginFrom } from '@coze-arch/bot-api/playground_api';
+} from '@newcoze-arch/bot-api/plugin_develop';
+import { type Int64 } from '@newcoze-arch/bot-api/developer_api';
+import { ProductEntityType } from '@newcoze-arch/bot-api/product_api';
+import { PluginFrom } from '@newcoze-arch/bot-api/playground_api';
 
 import s from './index.module.less';
 import { type SimplifyProductInfo } from '../../service/fetch-plugin';
 import { PluginItem } from './item';
 import { extractApiParams } from './helper';
-import { AvatarName } from '@coze-studio/components';
+import { AvatarName } from '@newcoze/components';
 
 import { PluginPerfStatics } from './plugin-perf-statics';
-import { withSlardarIdButton } from '@coze-studio/bot-utils';
+import { withSlardarIdButton } from '@newcoze/bot-utils';
 import { Tag, Tooltip } from '@coze-arch/coze-design';
 
 import {
@@ -91,7 +91,7 @@ import { isBoolean, isUndefined } from 'lodash-es';
 import {
   type CommercialSetting,
   PluginType as ProductPluginType,
-} from '@coze-arch/bot-api/product_api';
+} from '@newcoze-arch/bot-api/product_api';
 import { PluginAuthMode } from '../../types/auth-mode';
 export interface PluginPanelProps extends PluginModalModeProps {
   info: PluginInfoForPlayground & {

@@ -27,14 +27,14 @@ import {
   useVariableChange,
   type ViewVariableType,
   WorkflowVariableService,
-} from '@coze-workflow/variable';
+} from '@newcoze-workflow/variable';
 import {
   type RefExpression,
   ValueExpressionType,
   useNodeTestId,
-} from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
-import { type CascaderProps } from '@coze-arch/bot-semi/Cascader';
+} from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
+import { type CascaderProps } from '@newcoze-arch/bot-semi/Cascader';
 
 import { valueExpressionValidator } from '../../validators';
 import { VariableSelector } from '../../components/tree-variable-selector';

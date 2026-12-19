@@ -34,11 +34,11 @@ import {
   type WorkflowSubCanvas,
 } from '@flowgram-adapter/free-layout-editor';
 import { type IPoint } from '@flowgram-adapter/common';
-import { WorkflowNodesService } from '@coze-workflow/nodes';
-import { StandardNodeType, reporter } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
-import { Modal } from '@coze-arch/bot-semi';
-import { handlePluginRiskWarning } from '@coze-agent-ide/plugin-risk-warning';
+import { WorkflowNodesService } from '@newcoze-workflow/nodes';
+import { StandardNodeType, reporter } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
+import { Modal } from '@newcoze-arch/bot-semi';
+import { handlePluginRiskWarning } from '@newcoze-agent-ide/plugin-risk-warning';
 
 import { WorkflowPlaygroundContext } from '@/workflow-playground-context';
 import { getNodeV2Registry, isNodeV2 } from '@/nodes-v2';

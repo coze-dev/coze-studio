@@ -17,9 +17,9 @@
 import { useEffect, useRef, useState } from 'react';
 
 import { nanoid } from 'nanoid';
-import { withSlardarIdButton } from '@coze-studio/bot-utils';
-import { I18n } from '@coze-arch/i18n';
-import { Toast } from '@coze-arch/bot-semi';
+import { withSlardarIdButton } from '@newcoze/bot-utils';
+import { I18n } from '@newcoze-arch/i18n';
+import { Toast } from '@newcoze-arch/bot-semi';
 
 import { type UploadState } from '../type';
 import { UploadController } from '../service/upload-controller';

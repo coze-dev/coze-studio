@@ -30,9 +30,9 @@ import (
 	reflect "reflect"
 
 	schema "github.com/cloudwego/eino/schema"
-	workflow "github.com/coze-dev/coze-studio/backend/crossdomain/workflow/model"
-	model "github.com/coze-dev/coze-studio/backend/crossdomain/plugin/model"
-	entity "github.com/coze-dev/coze-studio/backend/domain/plugin/entity"
+	workflow "github.com/newcoze/newcoze/backend/crossdomain/workflow/model"
+	model "github.com/newcoze/newcoze/backend/crossdomain/plugin/model"
+	entity "github.com/newcoze/newcoze/backend/domain/plugin/entity"
 	gomock "go.uber.org/mock/gomock"
 )
 

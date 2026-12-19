@@ -14,12 +14,12 @@
  * limitations under the License.
  */
 
-import { type UnitType } from '@coze-data/knowledge-resource-processor-core';
+import { type UnitType } from '@newcoze-data/knowledge-resource-processor-core';
 import {
   useKnowledgeListModalContent as useKnowledgeListModalContentBase,
   type DataSetModalContentProps,
   KnowledgeListModalContent as KnowledgeListModalContentBase,
-} from '@coze-data/knowledge-modal-base';
+} from '@newcoze-data/knowledge-modal-base';
 
 import { useCreateKnowledgeModalV2 } from '../../../create-knowledge-modal-v2/scenes/base';
 export const useKnowledgeListModalContent = (

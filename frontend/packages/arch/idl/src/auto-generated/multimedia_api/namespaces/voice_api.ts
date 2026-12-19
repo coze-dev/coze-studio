@@ -198,7 +198,7 @@ export interface MGetVoiceResponse {
 
 export interface PurchaseVoiceClonePackageRequest {
   number: Int64;
-  coze_account_id: string;
+  newcoze_account_id: string;
 }
 
 export interface PurchaseVoiceClonePackageResponse {

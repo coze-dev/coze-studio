@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-// eslint-disable-next-line @coze-arch/no-batch-import-or-export
+// eslint-disable-next-line @newcoze-arch/no-batch-import-or-export
 import * as t from 'io-ts';
 
 export const datasetParams = t.array(

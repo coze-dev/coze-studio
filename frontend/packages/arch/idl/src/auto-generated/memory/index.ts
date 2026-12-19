@@ -1626,7 +1626,7 @@ export default class MemoryService<T> {
   /**
    * POST /api/memory/database/table/list_new
    *
-   * 「coze 2.0 新增数据库节点的需求」新的获取bot和database的对应关系
+   * 「newcoze 2.0 新增数据库节点的需求」新的获取bot和database的对应关系
    */
   GetBotDatabase(
     req: table.GetBotTableRequest,

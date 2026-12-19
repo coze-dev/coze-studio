@@ -16,18 +16,18 @@
 
 import { forwardRef, useImperativeHandle, useRef, useState } from 'react';
 
-import { DndProvider } from '@coze-studio/components/dnd-provider';
-import { type OnMove } from '@coze-studio/components';
-import { I18n } from '@coze-arch/i18n';
-import { type FormApi } from '@coze-arch/bot-semi/Form';
-import { Form, Table, Toast, Tooltip } from '@coze-arch/bot-semi';
-import { IconAdd } from '@coze-arch/bot-icons';
+import { DndProvider } from '@newcoze/components/dnd-provider';
+import { type OnMove } from '@newcoze/components';
+import { I18n } from '@newcoze-arch/i18n';
+import { type FormApi } from '@newcoze-arch/bot-semi/Form';
+import { Form, Table, Toast, Tooltip } from '@newcoze-arch/bot-semi';
+import { IconAdd } from '@newcoze-arch/bot-icons';
 import {
   InputType,
   ToolType,
   type ToolInfo,
   type shortcut_command,
-} from '@coze-arch/bot-api/playground_api';
+} from '@newcoze-arch/bot-api/playground_api';
 
 import { compTip } from '../components/tip';
 import FieldLabel from '../components/field-label';
@@ -63,7 +63,7 @@ const MAX_COMPONENTS = 10;
 export const ComponentsTable = forwardRef<
   { formApi?: ComponentsTableActions },
   ComponentsTableProps
-  // eslint-disable-next-line @coze-arch/max-line-per-function
+  // eslint-disable-next-line @newcoze-arch/max-line-per-function
 >(({ components, onChange, toolType, disabled, toolInfo }, ref) => {
   const [values, setValues] = useState<ComponentsWithId[]>(
     attachIdToComponents(components),

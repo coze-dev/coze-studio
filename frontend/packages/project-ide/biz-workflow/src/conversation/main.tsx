@@ -17,16 +17,16 @@
 import React, { useEffect } from 'react';
 
 import { TabBar } from '@coze-arch/coze-design';
-import { useProjectRole } from '@coze-common/auth';
+import { useProjectRole } from '@newcoze-common/auth';
 import {
   useProjectId,
   useCommitVersion,
   useCurrentWidgetContext,
-} from '@coze-project-ide/framework';
+} from '@newcoze-project-ide/framework';
 
 import { useConnectorList } from './hooks';
 import { ConversationContent } from './conversation-content';
-import { DEBUG_CONNECTOR_ID, COZE_CONNECTOR_ID } from './constants';
+import { DEBUG_CONNECTOR_ID, NEWCOZE_CONNECTOR_ID } from './constants';
 
 import css from './main.module.less';
 
@@ -64,7 +64,7 @@ const Conversation = () => {
       <ConversationContent
         canEdit={!readonly}
         connectorId={
-          activeKey === DEBUG_CONNECTOR_ID ? COZE_CONNECTOR_ID : activeKey
+          activeKey === DEBUG_CONNECTOR_ID ? NEWCOZE_CONNECTOR_ID : activeKey
         }
         createEnv={createEnv}
       />

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { useCurrentDatabaseID, useCurrentDatabaseQuery } from '@/hooks';
 import { useOpenDatabaseDetail } from '@/components/database-detail-modal';

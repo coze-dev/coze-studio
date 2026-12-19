@@ -17,13 +17,13 @@
 import { type FC, useMemo } from 'react';
 
 import classNames from 'classnames';
-import { useNodeTestId } from '@coze-workflow/base';
+import { useNodeTestId } from '@newcoze-workflow/base';
 import type {
   OptionItem,
   RadioChangeEvent,
   RadioType,
-} from '@coze-arch/bot-semi/Radio';
-import { Radio as RadioUI, RadioGroup } from '@coze-arch/bot-semi';
+} from '@newcoze-arch/bot-semi/Radio';
+import { Radio as RadioUI, RadioGroup } from '@newcoze-arch/bot-semi';
 
 import { type ComponentProps } from '@/nodes-v2/components/types';
 

@@ -19,7 +19,7 @@ import {
   ViewVariableType,
   type RefExpression,
   ValueExpression,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import { useVariableService } from '@/hooks';
 import { type CustomFilterVar } from '@/form-extensions/components/tree-variable-selector/types';

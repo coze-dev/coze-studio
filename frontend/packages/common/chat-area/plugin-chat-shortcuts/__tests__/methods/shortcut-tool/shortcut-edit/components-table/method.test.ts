@@ -18,7 +18,7 @@ import {
   InputType,
   // eslint-disable-next-line camelcase
   type shortcut_command,
-} from '@coze-arch/bot-api/playground_api';
+} from '@newcoze-arch/bot-api/playground_api';
 
 import {
   type ComponentsWithId,

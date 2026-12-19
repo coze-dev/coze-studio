@@ -20,10 +20,10 @@ import {
   useToolItemContext,
   ToolItemIconInfo,
   ToolItemActionDelete,
-} from '@coze-agent-ide/tool';
-import { ParametersPopover } from '@coze-studio/components/parameters-popover';
-import { type WorkFlowItemType } from '@coze-studio/bot-detail-store';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-agent-ide/tool';
+import { ParametersPopover } from '@newcoze/components/parameters-popover';
+import { type WorkFlowItemType } from '@newcoze/bot-detail-store';
+import { I18n } from '@newcoze-arch/i18n';
 
 interface ActionsProps {
   index: number;

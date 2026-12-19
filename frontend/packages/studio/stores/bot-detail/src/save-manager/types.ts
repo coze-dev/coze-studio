@@ -15,7 +15,7 @@
  */
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
-import { ItemType } from '@coze-arch/bot-api/developer_api';
+import { ItemType } from '@newcoze-arch/bot-api/developer_api';
 
 // The scope server level that automatically saves the update interface will maintain ItemType, and other scope front-ends are maintained in ItemTypeExtra.
 export enum ItemTypeExtra {

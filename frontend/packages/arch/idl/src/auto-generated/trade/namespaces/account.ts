@@ -78,8 +78,8 @@ export interface GetModelCostRulesResponse {
 export interface ModelCostRule {
   model_name?: string;
   model_icon?: string;
-  input_coze_token_cost_per_k?: Int64;
-  ouput_coze_token_cost_per_k?: Int64;
+  input_newcoze_token_cost_per_k?: Int64;
+  ouput_newcoze_token_cost_per_k?: Int64;
   input_token_use?: Int64;
   input_token_cost?: Int64;
   input_token_amount?: Int64;

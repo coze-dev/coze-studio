@@ -26,15 +26,15 @@ import (
 	"github.com/cloudwego/eino/compose"
 	"github.com/cloudwego/eino/schema"
 
-	"github.com/coze-dev/coze-studio/backend/bizpkg/config/modelmgr"
-	singleagent "github.com/coze-dev/coze-studio/backend/crossdomain/agent/model"
-	agentrun "github.com/coze-dev/coze-studio/backend/crossdomain/agentrun/model"
-	crossworkflow "github.com/coze-dev/coze-studio/backend/crossdomain/workflow"
-	"github.com/coze-dev/coze-studio/backend/domain/agent/singleagent/entity"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/conv"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
-	"github.com/coze-dev/coze-studio/backend/pkg/safego"
-	"github.com/coze-dev/coze-studio/backend/pkg/urltobase64url"
+	"github.com/newcoze/newcoze/backend/bizpkg/config/modelmgr"
+	singleagent "github.com/newcoze/newcoze/backend/crossdomain/agent/model"
+	agentrun "github.com/newcoze/newcoze/backend/crossdomain/agentrun/model"
+	crossworkflow "github.com/newcoze/newcoze/backend/crossdomain/workflow"
+	"github.com/newcoze/newcoze/backend/domain/agent/singleagent/entity"
+	"github.com/newcoze/newcoze/backend/pkg/lang/conv"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/pkg/safego"
+	"github.com/newcoze/newcoze/backend/pkg/urltobase64url"
 )
 
 type AgentState struct {

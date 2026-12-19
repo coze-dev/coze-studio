@@ -17,8 +17,8 @@
 import { type FC } from 'react';
 
 import classNames from 'classnames';
-import { type Model } from '@coze-arch/bot-api/developer_api';
-import { ModelOptionThumb } from '@coze-agent-ide/model-manager/model-select-v2';
+import { type Model } from '@newcoze-arch/bot-api/developer_api';
+import { ModelOptionThumb } from '@newcoze-agent-ide/model-manager/model-select-v2';
 import { IconCozArrowDown, IconCozCross } from '@coze-arch/coze-design/icons';
 
 import styles from './index.module.less';
@@ -63,7 +63,7 @@ export const Trigger: FC<Props> = ({
       <span
         className={classNames(
           styles['model-select-clear-icon'],
-          'coze-select-clear-icon absolute right-[30px] cursor-pointer text-xs coz-fg-secondary hover:coz-mg-secondary-hovered flex items-center justify-center p-2',
+          'newcoze-select-clear-icon absolute right-[30px] cursor-pointer text-xs coz-fg-secondary hover:coz-mg-secondary-hovered flex items-center justify-center p-2',
         )}
         onClick={e => {
           e.stopPropagation();

@@ -20,8 +20,8 @@ import { produce } from 'immer';
 import {
   type IEventCallbacks,
   type IMessage,
-} from '@coze-common/chat-uikit-shared';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-common/chat-uikit-shared';
+import { I18n } from '@newcoze-arch/i18n';
 import { Button, Input, Space, Typography } from '@coze-arch/coze-design';
 
 import { type ChatflowNodeData } from './type';

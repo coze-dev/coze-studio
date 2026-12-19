@@ -14,13 +14,13 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/no-deep-relative-import */
+/* eslint-disable @newcoze-arch/no-deep-relative-import */
 /**
  * Interactively, when the operator is selected, when the rvalue is switched between disabled and disabled, it needs to keep the type the same as last time, so here is a state store
  */
 import React, { type FC, useEffect, useState } from 'react';
 
-import { ConditionType } from '@coze-arch/idl/workflow_api';
+import { ConditionType } from '@newcoze-arch/idl/workflow_api';
 import { Input } from '@coze-arch/coze-design';
 
 import {

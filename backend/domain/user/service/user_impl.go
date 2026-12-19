@@ -32,19 +32,19 @@ import (
 
 	"golang.org/x/crypto/argon2"
 
-	uploadEntity "github.com/coze-dev/coze-studio/backend/domain/upload/entity"
-	userEntity "github.com/coze-dev/coze-studio/backend/domain/user/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/user/internal/dal/model"
-	"github.com/coze-dev/coze-studio/backend/domain/user/repository"
-	"github.com/coze-dev/coze-studio/backend/infra/idgen"
-	"github.com/coze-dev/coze-studio/backend/infra/storage"
-	"github.com/coze-dev/coze-studio/backend/pkg/errorx"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/conv"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/slices"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
-	"github.com/coze-dev/coze-studio/backend/types/consts"
-	"github.com/coze-dev/coze-studio/backend/types/errno"
+	uploadEntity "github.com/newcoze/newcoze/backend/domain/upload/entity"
+	userEntity "github.com/newcoze/newcoze/backend/domain/user/entity"
+	"github.com/newcoze/newcoze/backend/domain/user/internal/dal/model"
+	"github.com/newcoze/newcoze/backend/domain/user/repository"
+	"github.com/newcoze/newcoze/backend/infra/idgen"
+	"github.com/newcoze/newcoze/backend/infra/storage"
+	"github.com/newcoze/newcoze/backend/pkg/errorx"
+	"github.com/newcoze/newcoze/backend/pkg/lang/conv"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/pkg/lang/slices"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/types/consts"
+	"github.com/newcoze/newcoze/backend/types/errno"
 )
 
 type Components struct {
@@ -65,6 +65,7 @@ type userImpl struct {
 }
 
 func (u *userImpl) Login(ctx context.Context, email, password string) (user *userEntity.User, err error) {
+	email = normalizeEmail(email)
 	userModel, exist, err := u.UserRepo.GetUsersByEmail(ctx, email)
 	if err != nil {
 		return nil, err
@@ -119,6 +120,7 @@ func (u *userImpl) Logout(ctx context.Context, userID int64) (err error) {
 }
 
 func (u *userImpl) ResetPassword(ctx context.Context, email, password string) (err error) {
+	email = normalizeEmail(email)
 	// Hashing passwords using the Argon2id algorithm
 	hashedPassword, err := hashPassword(password)
 	if err != nil {
@@ -249,14 +251,19 @@ func (u *userImpl) UpdateProfile(ctx context.Context, req *UpdateProfileRequest)
 	return nil
 }
 
+func normalizeEmail(email string) string {
+	return strings.ToLower(strings.TrimSpace(email))
+}
+
 func (u *userImpl) Create(ctx context.Context, req *CreateUserRequest) (user *userEntity.User, err error) {
-	exist, err := u.UserRepo.CheckEmailExist(ctx, req.Email)
+	email := normalizeEmail(req.Email)
+	exist, err := u.UserRepo.CheckEmailExist(ctx, email)
 	if err != nil {
 		return nil, err
 	}
 
 	if exist {
-		return nil, errorx.New(errno.ErrUserEmailAlreadyExistCode, errorx.KV("email", req.Email))
+		return nil, errorx.New(errno.ErrUserEmailAlreadyExistCode, errorx.KV("email", email))
 	}
 
 	if req.UniqueName != "" {
@@ -277,7 +284,7 @@ func (u *userImpl) Create(ctx context.Context, req *CreateUserRequest) (user *us
 
 	name := req.Name
 	if name == "" {
-		name = strings.Split(req.Email, "@")[0]
+		name = strings.Split(email, "@")[0]
 	}
 
 	userID, err := u.IDGen.GenID(ctx)
@@ -316,8 +323,8 @@ func (u *userImpl) Create(ctx context.Context, req *CreateUserRequest) (user *us
 		ID:           userID,
 		IconURI:      uploadEntity.UserIconURI,
 		Name:         name,
-		UniqueName:   u.getUniqueNameFormEmail(ctx, req.Email),
-		Email:        req.Email,
+		UniqueName:   u.getUniqueNameFormEmail(ctx, email),
+		Email:        email,
 		Password:     hashedPassword,
 		Description:  req.Description,
 		UserVerified: false,
@@ -611,7 +618,7 @@ type Session struct {
 }
 
 // The key used for signing (in practice you should read from the configuration or use environment variables)
-var hmacSecret = []byte("opencoze-session-hmac-key")
+var hmacSecret = []byte("newcoze-session-hmac-key")
 
 // Generate a secure session key
 func generateSessionKey(sessionID int64) (string, error) {

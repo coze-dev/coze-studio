@@ -32,7 +32,7 @@ import (
 
 	"gorm.io/plugin/dbresolver"
 
-	"github.com/coze-dev/coze-studio/backend/domain/shortcutcmd/internal/dal/model"
+	"github.com/newcoze/newcoze/backend/domain/shortcutcmd/internal/dal/model"
 )
 
 func newShortcutCommand(db *gorm.DB, opts ...gen.DOOption) shortcutCommand {
@@ -101,7 +101,7 @@ type shortcutCommand struct {
 	AgentID         field.Int64  // When executing a multi instruction, which node executes the instruction
 	ShortcutIcon    field.Field  // shortcut icon
 	PluginToolID    field.Int64  // tool_id
-	Source          field.Int32  // plugin source 1 coze saas 0 default
+	Source          field.Int32  // plugin source 1 newcoze saas 0 default
 
 	fieldMap map[string]field.Expr
 }

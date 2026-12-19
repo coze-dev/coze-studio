@@ -15,14 +15,14 @@
  */
 
 import { vi, describe, it, expect } from 'vitest';
-import { type WorkflowJSON } from '@coze-workflow/base';
+import { type WorkflowJSON } from '@newcoze-workflow/base';
 
 import { mockNodeResults } from '../__mock_data__/node-results';
 import { mockCanvasSchema } from '../__mock_data__/canvas-schema';
 import { nodeResultExtractor } from '../../src/utils';
 
 vi.mock('lottie-web', () => ({}));
-describe('node-result-extractor test in @coze-workflow/sdk', () => {
+describe('node-result-extractor test in @newcoze-workflow/sdk', () => {
   it('should extract node result', async () => {
     const result = nodeResultExtractor({
       nodeResults: mockNodeResults,

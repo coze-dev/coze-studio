@@ -21,7 +21,7 @@ export {
   AbilityScope,
   ToolKey,
   AgentSkillKey,
-} from '@coze-agent-ide/tool-config';
+} from '@newcoze-agent-ide/tool-config';
 
 export {
   useToolStore,
@@ -84,7 +84,7 @@ export {
    * @Deprecated This usage is deprecated, please use: 'import {ToolKey} from' @code-agent-ide/tool-config ';
    */
   SkillKeyEnum,
-} from '@coze-agent-ide/tool-config';
+} from '@newcoze-agent-ide/tool-config';
 
 export { useHasAgentSkillWithPK } from './hooks/agent-skill/use-agent-skill';
 

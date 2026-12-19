@@ -16,7 +16,7 @@
 
 import React from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozSetting } from '@coze-arch/coze-design/icons';
 import { Popover, IconButton } from '@coze-arch/coze-design';
 

@@ -15,7 +15,7 @@
  */
 
 import { injectable } from 'inversify';
-import { type IntelligenceType } from '@coze-arch/idl/intelligence_api';
+import { type IntelligenceType } from '@newcoze-arch/idl/intelligence_api';
 import { Emitter, type Event } from '@flowgram-adapter/common';
 
 /**

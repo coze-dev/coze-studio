@@ -17,9 +17,9 @@
 package entity
 
 import (
-	"github.com/coze-dev/coze-studio/backend/crossdomain/knowledge/model"
-	"github.com/coze-dev/coze-studio/backend/infra/document"
-	"github.com/coze-dev/coze-studio/backend/infra/document/parser"
+	"github.com/newcoze/newcoze/backend/crossdomain/knowledge/model"
+	"github.com/newcoze/newcoze/backend/infra/document"
+	"github.com/newcoze/newcoze/backend/infra/document/parser"
 )
 
 type Document struct {
@@ -30,6 +30,7 @@ type Document struct {
 	RawContent       string               // User-defined original content
 	URI              string               // Document URI
 	URL              string               // Document URL
+	PreviewURL       string               // Browser-renderable preview URL (PDF for doc/docx)
 	Size             int64                // Document bytes
 	SliceCount       int64                // Number of slices
 	CharCount        int64                // Number of document characters

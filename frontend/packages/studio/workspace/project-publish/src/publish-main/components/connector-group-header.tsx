@@ -17,8 +17,8 @@
 import { type AnimationEventHandler } from 'react';
 
 import classNames from 'classnames';
-import { ConnectorClassification } from '@coze-arch/idl/intelligence_api';
-import { I18n } from '@coze-arch/i18n';
+import { ConnectorClassification } from '@newcoze-arch/idl/intelligence_api';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozInfoCircle,
   IconCozDiamondFill,
@@ -28,7 +28,7 @@ import {
   useBenefitAvailable,
   PremiumPaywallScene,
   usePremiumPaywallModal,
-} from '@coze-studio/premium-components-adapter';
+} from '@newcoze/premium-components-adapter';
 
 import styles from './connector-group-header.module.less';
 
@@ -69,13 +69,13 @@ export function ConnectorGroupHeader({
       {isAPIOrSDK && !isAvailable ? (
         <Space className="text-[12px] ml-[8px]" spacing={2}>
           <IconCozDiamondFill className="coz-fg-hglt" />
-          {I18n.t('coze_quota_exemption_notice', {
+          {I18n.t('newcoze_quota_exemption_notice', {
             link: (
               <div
                 className="coz-fg-hglt cursor-pointer"
                 onClick={openPremiumPaywallModal}
               >
-                {I18n.t('coze_upgrade_package')}
+                {I18n.t('newcoze_upgrade_package')}
               </div>
             ),
           })}

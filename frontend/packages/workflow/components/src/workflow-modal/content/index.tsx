@@ -15,30 +15,30 @@
  */
 
 /* eslint-disable complexity */
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { type FC, useContext, useEffect, useMemo, useRef } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
 import groupBy from 'lodash-es/groupBy';
 import { useInViewport, useUpdateEffect } from 'ahooks';
-import { StandardNodeType } from '@coze-workflow/base/types';
-import { useWorkflowStore } from '@coze-workflow/base/store';
+import { StandardNodeType } from '@newcoze-workflow/base/types';
+import { useWorkflowStore } from '@newcoze-workflow/base/store';
 import {
   WorkflowMode,
   WorkFlowType,
   Tag,
   BindBizType,
-} from '@coze-workflow/base/api';
-import { isGeneralWorkflow, workflowApi } from '@coze-workflow/base';
-import { SearchNoResult } from '@coze-studio/components/search-no-result';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/base/api';
+import { isGeneralWorkflow, workflowApi } from '@newcoze-workflow/base';
+import { SearchNoResult } from '@newcoze/components/search-no-result';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozLoading } from '@coze-arch/coze-design/icons';
 import { Spin } from '@coze-arch/coze-design';
-import { UICompositionModalMain, UIEmpty } from '@coze-arch/bot-semi';
+import { UICompositionModalMain, UIEmpty } from '@newcoze-arch/bot-semi';
 import {
   ProductEntityType,
   ProductListSource,
-} from '@coze-arch/bot-api/product_api';
+} from '@newcoze-arch/bot-api/product_api';
 
 import { useWorkflowList } from '@/hooks/use-workflow-list';
 

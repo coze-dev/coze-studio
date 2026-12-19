@@ -19,11 +19,11 @@ import { renderHook, act } from '@testing-library/react-hooks';
 
 import { useSaveMockData } from '../../../src/hook/use-save-mock-data';
 
-vi.mock('@coze-arch/coze-design', () => import('@coze-arch/bot-semi'));
+vi.mock('@coze-arch/coze-design', () => import('@newcoze-arch/bot-semi'));
 
 const mockBizCtx = {};
 
-vi.mock('@coze-arch/bot-api', () => ({
+vi.mock('@newcoze-arch/bot-api', () => ({
   debuggerApi: {
     ResponseExpectType: {
       Undefined: 0,

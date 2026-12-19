@@ -20,8 +20,8 @@ import DOMPurify from 'dompurify';
 import classNames from 'classnames';
 import { IconCozCrossFill } from '@coze-arch/coze-design/icons';
 import {
-  Banner as CozeDesignBanner,
-  type BannerProps as CozeDesignBannerProps,
+  Banner as NewcozeDesignBanner,
+  type BannerProps as NewcozeDesignBannerProps,
 } from '@coze-arch/coze-design';
 
 import styles from './index.module.less';
@@ -34,7 +34,7 @@ export interface BannerProps {
   style?: CSSProperties;
   labelClassName?: string;
   labelStyle?: CSSProperties;
-  bannerProps?: CozeDesignBannerProps;
+  bannerProps?: NewcozeDesignBannerProps;
 }
 
 export const Banner = forwardRef<HTMLDivElement, BannerProps>(
@@ -64,7 +64,7 @@ export const Banner = forwardRef<HTMLDivElement, BannerProps>(
     );
     return (
       <div ref={ref} className={className} style={style}>
-        <CozeDesignBanner
+        <NewcozeDesignBanner
           icon={null}
           className={styles['banner-preview']}
           style={{ backgroundColor }}

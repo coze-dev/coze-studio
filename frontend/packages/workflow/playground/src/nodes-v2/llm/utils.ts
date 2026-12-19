@@ -18,15 +18,15 @@ import { camelCase } from 'lodash-es';
 import type {
   ILibraryItem,
   LibraryType,
-} from '@coze-common/editor-plugins/library-insert';
-import { DEFAULT_MODEL_TYPE } from '@coze-workflow/nodes';
+} from '@newcoze-common/editor-plugins/library-insert';
+import { DEFAULT_MODEL_TYPE } from '@newcoze-workflow/nodes';
 import {
   BlockInput,
   GenerationDiversity,
   VariableTypeDTO,
   type InputValueDTO,
-} from '@coze-workflow/base';
-import { ModelParamType, type Model } from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-workflow/base';
+import { ModelParamType, type Model } from '@newcoze-arch/bot-api/developer_api';
 
 import { isDraftByProjectId } from '@/nodes-v2/llm/skills/utils';
 

@@ -14,12 +14,12 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
-import { EVENT_NAMES } from '@coze-arch/bot-tea';
-import { Tooltip, UIIconButton } from '@coze-arch/bot-semi';
-import { IconViewDiff } from '@coze-arch/bot-icons';
-import { type PublishConnectorInfo } from '@coze-arch/bot-api/developer_api';
-import { sendTeaEventInBot } from '@coze-agent-ide/agent-ide-commons';
+import { I18n } from '@newcoze-arch/i18n';
+import { EVENT_NAMES } from '@newcoze-arch/bot-tea';
+import { Tooltip, UIIconButton } from '@newcoze-arch/bot-semi';
+import { IconViewDiff } from '@newcoze-arch/bot-icons';
+import { type PublishConnectorInfo } from '@newcoze-arch/bot-api/developer_api';
+import { sendTeaEventInBot } from '@newcoze-agent-ide/agent-ide-commons';
 
 import { useBotModeStore } from '../../store/bot-mode';
 import { useConnectorDiffModal } from '../../hook/use-connector-diff-modal';
@@ -46,7 +46,7 @@ export const DiffViewButton: React.FC<{
             onClick={() => {
               openConnectorDiffModal(record);
             }}
-            icon={<IconViewDiff color="#4D53E8" />}
+            icon={<IconViewDiff color="#2B5CFF" />}
           ></UIIconButton>
         </Tooltip>
       ) : null}

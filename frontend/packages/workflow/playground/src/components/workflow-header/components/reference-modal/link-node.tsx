@@ -16,12 +16,12 @@
 
 import React from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozLongArrowTopRight } from '@coze-arch/coze-design/icons';
 import { Tooltip, IconButton } from '@coze-arch/coze-design';
-import { NodeType, DependencyOrigin } from '@coze-common/resource-tree';
+import { NodeType, DependencyOrigin } from '@newcoze-common/resource-tree';
 
-import { usePluginDetail } from '@coze-workflow/playground';
+import { usePluginDetail } from '@newcoze-workflow/playground';
 import { navigateResource } from './utils';
 
 export const LinkNode = ({

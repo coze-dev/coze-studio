@@ -17,19 +17,19 @@
 import { useNavigate, useParams } from 'react-router-dom';
 
 import qs from 'qs';
-import { KnowledgeParamsStoreProvider } from '@coze-data/knowledge-stores';
+import { KnowledgeParamsStoreProvider } from '@newcoze-data/knowledge-stores';
 import {
   type UnitType,
   type OptType,
-} from '@coze-data/knowledge-resource-processor-core';
-import { type ActionType } from '@coze-data/knowledge-ide-base/types';
+} from '@newcoze-data/knowledge-resource-processor-core';
+import { type ActionType } from '@newcoze-data/knowledge-ide-base/types';
 import {
   BizAgentKnowledgeIDE,
   BizLibraryKnowledgeIDE,
   BizProjectKnowledgeIDE,
   BizWorkflowKnowledgeIDE,
-} from '@coze-data/knowledge-ide-adapter';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
+} from '@newcoze-data/knowledge-ide-adapter';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
 
 export const KnowledgePreviewPage = () => {
   const { dataset_id, space_id } = useParams();

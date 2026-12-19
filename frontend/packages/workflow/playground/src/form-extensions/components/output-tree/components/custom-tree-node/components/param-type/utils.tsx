@@ -16,8 +16,8 @@
 
 import { type ReactNode } from 'react';
 
-import { VARIABLE_TYPE_ALIAS_MAP, ViewVariableType } from '@coze-workflow/base';
-import { getFlags } from '@coze-arch/bot-flags';
+import { VARIABLE_TYPE_ALIAS_MAP, ViewVariableType } from '@newcoze-workflow/base';
+import { getFlags } from '@newcoze-arch/bot-flags';
 
 import { ObjectLikeTypes } from '../../constants';
 

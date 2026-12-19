@@ -18,22 +18,22 @@ import { useNavigate, useParams } from 'react-router-dom';
 import { useEffect, useCallback } from 'react';
 
 import { useSafeState, useUnmountedRef } from 'ahooks';
-import { logger } from '@coze-arch/logger';
-import { type PluginAPIDetal } from '@coze-arch/idl/playground_api';
-import { type DynamicParams } from '@coze-arch/bot-typings/teamspace';
-import { getFlags } from '@coze-arch/bot-flags';
-import { type PluginPricingRule } from '@coze-arch/bot-api/plugin_develop';
+import { logger } from '@newcoze-arch/logger';
+import { type PluginAPIDetal } from '@newcoze-arch/idl/playground_api';
+import { type DynamicParams } from '@newcoze-arch/bot-typings/teamspace';
+import { getFlags } from '@newcoze-arch/bot-flags';
+import { type PluginPricingRule } from '@newcoze-arch/bot-api/plugin_develop';
 import {
   MonetizationEntityType,
   type BotMonetizationConfigData,
-} from '@coze-arch/bot-api/benefit';
+} from '@newcoze-arch/bot-api/benefit';
 import {
   PlaygroundApi,
   PluginDevelopApi,
   benefitApi,
-} from '@coze-arch/bot-api';
-import { useBotModeStore } from '@coze-agent-ide/space-bot/store';
-import { type PublisherBotInfo } from '@coze-agent-ide/space-bot';
+} from '@newcoze-arch/bot-api';
+import { useBotModeStore } from '@newcoze-agent-ide/space-bot/store';
+import { type PublisherBotInfo } from '@newcoze-agent-ide/space-bot';
 
 const DEFAULT_BOT_INFO: PublisherBotInfo = {
   name: '',

@@ -17,9 +17,9 @@
 import { type CSSProperties, Fragment } from 'react';
 
 import cls from 'classnames';
-import { I18n } from '@coze-arch/i18n';
-import { Form, UIFormSelect, UIFormTextArea } from '@coze-arch/bot-semi';
-import { ComponentType } from '@coze-arch/bot-api/debugger_api';
+import { I18n } from '@newcoze-arch/i18n';
+import { Form, UIFormSelect, UIFormTextArea } from '@newcoze-arch/bot-semi';
+import { ComponentType } from '@newcoze-arch/bot-api/debugger_api';
 
 import {
   type NodeFormSchema,
@@ -64,10 +64,10 @@ export function NodeFormSection({
     let sectionName = schema.component_name;
     // Currently only two nodes are start and variable
     switch (schema.component_type) {
-      case ComponentType.CozeStartNode:
+      case ComponentType.NewcozeStartNode:
         sectionName = I18n.t('workflow_testset_start_node');
         break;
-      case ComponentType.CozeVariableBot:
+      case ComponentType.NewcozeVariableBot:
         sectionName = I18n.t('workflow_testset_vardatabase_node');
         break;
       default:

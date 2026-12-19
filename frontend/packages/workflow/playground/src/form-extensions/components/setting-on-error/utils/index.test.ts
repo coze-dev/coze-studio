@@ -15,7 +15,7 @@
  */
 
 /* eslint-disable @typescript-eslint/naming-convention */
-import { type ViewVariableTreeNode } from '@coze-workflow/base';
+import { type ViewVariableTreeNode } from '@newcoze-workflow/base';
 
 import { jsonFormat, metasToJSON, niceAssign } from './';
 
@@ -31,7 +31,7 @@ const ViewVariableType = {
   ArrayNumber: 102,
   ArrayObject: 103,
 };
-vi.mock('@coze-workflow/base', () => ({
+vi.mock('@newcoze-workflow/base', () => ({
   ViewVariableType: {
     String: 1,
     Integer: 2,

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 
 export const initIndexOptions = (length: number, start: number) => {
   const MAX_VALUE = 50;

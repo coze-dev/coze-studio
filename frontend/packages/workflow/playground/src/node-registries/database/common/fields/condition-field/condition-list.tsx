@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type DatabaseCondition } from '@coze-workflow/base';
+import { type DatabaseCondition } from '@newcoze-workflow/base';
 
 import { useFieldArray, FieldArrayList } from '@/form';
 

@@ -17,10 +17,10 @@
 import { useNavigate } from 'react-router-dom';
 
 import { useShallow } from 'zustand/react/shallow';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
-import { getBotDetailIsReadonly } from '@coze-studio/bot-detail-store';
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
-import { type Type } from '@coze-arch/bot-semi/Button';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
+import { getBotDetailIsReadonly } from '@newcoze/bot-detail-store';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
+import { type Type } from '@newcoze-arch/bot-semi/Button';
 
 export interface DeployButtonProps {
   btnType?: Type;

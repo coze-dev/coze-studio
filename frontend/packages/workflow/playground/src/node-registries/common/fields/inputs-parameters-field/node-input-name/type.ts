@@ -17,7 +17,7 @@
 import type { CSSProperties } from 'react';
 
 import type { WorkflowNodeEntity } from '@flowgram-adapter/free-layout-editor';
-import type { InputValueVO, ValueExpression } from '@coze-workflow/base';
+import type { InputValueVO, ValueExpression } from '@newcoze-workflow/base';
 
 export type NodeInputNameFormat = (params: {
   name: string;

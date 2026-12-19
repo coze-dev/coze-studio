@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { AutosaveManager } from '@coze-studio/autosave';
+import { AutosaveManager } from '@newcoze/autosave';
 
 import { useBotSkillStore, type BotSkillStore } from '@/store/bot-skill';
 import { type BizKey, type ScopeStateType } from '@/save-manager/types';

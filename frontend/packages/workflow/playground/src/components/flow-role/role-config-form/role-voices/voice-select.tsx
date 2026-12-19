@@ -16,7 +16,7 @@
 
 import { useMemo } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozTrashCan } from '@coze-arch/coze-design/icons';
 import { Select, IconButton, type SelectProps } from '@coze-arch/coze-design';
 

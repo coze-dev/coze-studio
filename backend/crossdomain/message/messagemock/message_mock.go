@@ -29,9 +29,9 @@ import (
 	context "context"
 	reflect "reflect"
 
-	message "github.com/coze-dev/coze-studio/backend/crossdomain/message/model"
-	message0 "github.com/coze-dev/coze-studio/backend/crossdomain/message"
-	entity "github.com/coze-dev/coze-studio/backend/domain/conversation/message/entity"
+	message "github.com/newcoze/newcoze/backend/crossdomain/message/model"
+	message0 "github.com/newcoze/newcoze/backend/crossdomain/message"
+	entity "github.com/newcoze/newcoze/backend/domain/conversation/message/entity"
 	gomock "go.uber.org/mock/gomock"
 )
 

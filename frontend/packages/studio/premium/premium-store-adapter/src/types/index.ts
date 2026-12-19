@@ -22,8 +22,8 @@ import {
   type SubscriptionRelateBenefit,
   type MemberVersionRights,
   type SubscriptionDetailV2,
-} from '@coze-arch/bot-api/trade';
-import { type BindConnection } from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-api/trade';
+import { type BindConnection } from '@newcoze-arch/bot-api/developer_api';
 
 export enum UserLevel {
   /** The free version. */

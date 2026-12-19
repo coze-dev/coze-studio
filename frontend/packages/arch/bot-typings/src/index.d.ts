@@ -17,7 +17,7 @@
 /// <reference types='./data_item' />
 /// <reference types='./navigator' />
 /// <reference types='./window' />
-/// <reference types='@coze-arch/bot-env/typings' />
+/// <reference types='@newcoze-arch/bot-env/typings' />
 
 declare module '*.jpeg' {
   const value: string;

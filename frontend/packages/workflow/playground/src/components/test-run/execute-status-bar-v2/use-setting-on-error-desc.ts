@@ -15,10 +15,10 @@
  */
 
 import { isObject } from 'lodash-es';
-import { SettingOnErrorProcessType } from '@coze-workflow/nodes';
-import { NodeExeStatus, useWorkflowNode } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
-import { typeSafeJSONParse } from '@coze-arch/bot-utils';
+import { SettingOnErrorProcessType } from '@newcoze-workflow/nodes';
+import { NodeExeStatus, useWorkflowNode } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
+import { typeSafeJSONParse } from '@newcoze-arch/bot-utils';
 
 import { useExecStateEntity } from '../../../hooks';
 

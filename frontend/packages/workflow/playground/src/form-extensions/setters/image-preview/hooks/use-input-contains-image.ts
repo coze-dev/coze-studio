@@ -17,7 +17,7 @@
 import { useCallback, useState } from 'react';
 
 import { type FlowNodeEntity } from '@flowgram-adapter/free-layout-editor';
-import { ViewVariableType } from '@coze-workflow/base';
+import { ViewVariableType } from '@newcoze-workflow/base';
 
 import { useRefVariablePathList } from './use-ref-variable-path-list';
 import { useListenVariableChange } from './use-listen-variable-change';

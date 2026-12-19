@@ -41,7 +41,7 @@ export const isInInt64Range = (value: string): boolean => {
       return false;
     }
     return true;
-    // eslint-disable-next-line @coze-arch/use-error-in-catch -- normal business logic
+    // eslint-disable-next-line @newcoze-arch/use-error-in-catch -- normal business logic
   } catch {
     return false;
   }

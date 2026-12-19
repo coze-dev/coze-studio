@@ -15,7 +15,7 @@
  */
 
 import { create } from 'zustand';
-import { ProductEntityType } from '@coze-arch/bot-api/product_api';
+import { ProductEntityType } from '@newcoze-arch/bot-api/product_api';
 
 import { type SearchFilter, type FilterConfig } from './type';
 import {

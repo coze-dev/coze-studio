@@ -18,7 +18,7 @@ import type { CSSProperties } from 'react';
 
 import type { SetterComponentProps } from '@flowgram-adapter/free-layout-editor';
 import type { WorkflowNodeEntity } from '@flowgram-adapter/free-layout-editor';
-import type { RefExpression } from '@coze-workflow/base';
+import type { RefExpression } from '@newcoze-workflow/base';
 
 export type NodeInputNameFormat = (params: {
   name: string;

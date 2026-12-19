@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { CustomError } from '@coze-arch/bot-error';
+import { CustomError } from '@newcoze-arch/bot-error';
 
 export const getBase64 = (file: Blob): Promise<string> =>
   new Promise((resolve, reject) => {

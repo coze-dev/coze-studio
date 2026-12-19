@@ -27,7 +27,7 @@ import {
 import {
   ValueExpressionType,
   type RefExpression,
-} from '@coze-workflow/base/types';
+} from '@newcoze-workflow/base/types';
 
 import { convertGlobPath } from '../../utils/path';
 import { getNamePathByField, matchPath } from './name-path';

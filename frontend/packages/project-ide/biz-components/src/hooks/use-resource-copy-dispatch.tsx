@@ -16,13 +16,13 @@
 
 import React from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Button, Space, Toast, Typography } from '@coze-arch/coze-design';
 import {
   type ResourceCopyDispatchRequest,
   ResourceCopyScene,
   type ResourceCopyTaskDetail,
-} from '@coze-arch/bot-api/plugin_develop';
+} from '@newcoze-arch/bot-api/plugin_develop';
 import {
   DisposableCollection,
   getURIByResource,
@@ -30,11 +30,11 @@ import {
   useIDEService,
   useProjectIDEServices,
   useSpaceId,
-} from '@coze-project-ide/framework';
+} from '@newcoze-project-ide/framework';
 
 import { resTypeDTOToVO } from '@/utils';
 import { usePrimarySidebarStore } from '@/stores';
-import { BizResourceTypeEnum } from '@/resource-folder-coze';
+import { BizResourceTypeEnum } from '@/resource-folder-newcoze';
 
 import { useOpenResource } from './use-open-resource';
 

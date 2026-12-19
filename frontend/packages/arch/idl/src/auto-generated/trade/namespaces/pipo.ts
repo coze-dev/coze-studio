@@ -95,7 +95,7 @@ export interface PipoGetPaymentMethodManagementURL {
 }
 
 export interface PipoGetPaymentMethodManagementURLRequest {
-  /** Coze用户 传common文件里的 ConnectorIDBotStudio */
+  /** Newcoze用户 传common文件里的 ConnectorIDBotStudio */
   UserType?: Int64;
   UserID?: string;
   /** 如果是协议付/订阅场景，则填充此值 */
@@ -114,12 +114,12 @@ export interface PipoGetUserPaymentMethods {
 }
 
 export interface PipoGetUserPaymentMethodsRequest {
-  /** Coze用户 传common文件里的 ConnectorIDBotStudio */
+  /** Newcoze用户 传common文件里的 ConnectorIDBotStudio */
   UserType?: Int64;
   UserID?: string;
   /** 支付数额 */
   Amount?: Int64;
-  /** 币种，如coze_token */
+  /** 币种，如newcoze_token */
   Currency?: string;
   /** 如果是协议付/订阅场景，则填充此值 */
   scene?: common.Scene;

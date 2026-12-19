@@ -19,8 +19,8 @@ import {
   type IntelligenceBasicInfo,
   type IntelligenceData,
   type User,
-} from '@coze-arch/idl/intelligence_api';
-import { getUserInfo, getUserLabel } from '@coze-foundation/account-adapter';
+} from '@newcoze-arch/idl/intelligence_api';
+import { getUserInfo, getUserLabel } from '@newcoze-foundation/account-adapter';
 
 export const produceCopyIntelligenceData = ({
   originTemplateData,

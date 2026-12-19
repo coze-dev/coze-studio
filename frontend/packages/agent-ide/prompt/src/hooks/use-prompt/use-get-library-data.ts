@@ -17,11 +17,11 @@
 import { useMemo } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
-import { useBotSkillStore } from '@coze-studio/bot-detail-store/bot-skill';
-import { WorkflowMode } from '@coze-arch/bot-api/workflow_api';
-import { FormatType } from '@coze-arch/bot-api/knowledge';
-import { useDatasetStore } from '@coze-data/knowledge-data-set-for-agent';
-import { type ILibraryList } from '@coze-common/editor-plugins/library-insert';
+import { useBotSkillStore } from '@newcoze/bot-detail-store/bot-skill';
+import { WorkflowMode } from '@newcoze-arch/bot-api/workflow_api';
+import { FormatType } from '@newcoze-arch/bot-api/knowledge';
+import { useDatasetStore } from '@newcoze-data/knowledge-data-set-for-agent';
+import { type ILibraryList } from '@newcoze-common/editor-plugins/library-insert';
 
 export const useGetLibrarysData = () => {
   const { plugins, workflows } = useBotSkillStore(

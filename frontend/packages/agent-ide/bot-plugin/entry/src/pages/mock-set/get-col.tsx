@@ -14,12 +14,12 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
-import { formatDate, formatNumber } from '@coze-arch/bot-utils';
-import { type ColumnProps } from '@coze-arch/bot-semi/Table';
-import { Avatar, Typography, UITag } from '@coze-arch/bot-semi';
-import { type MockSet } from '@coze-arch/bot-api/debugger_api';
-import { LongTextWithTooltip } from '@coze-agent-ide/bot-plugin-mock-set/long-text-with-tooltip';
+import { I18n } from '@newcoze-arch/i18n';
+import { formatDate, formatNumber } from '@newcoze-arch/bot-utils';
+import { type ColumnProps } from '@newcoze-arch/bot-semi/Table';
+import { Avatar, Typography, UITag } from '@newcoze-arch/bot-semi';
+import { type MockSet } from '@newcoze-arch/bot-api/debugger_api';
+import { LongTextWithTooltip } from '@newcoze-agent-ide/bot-plugin-mock-set/long-text-with-tooltip';
 
 export function getDisplayCols(isPersonal?: boolean): ColumnProps<MockSet>[] {
   const basicCols: ColumnProps<MockSet>[] = [

@@ -16,7 +16,7 @@
 
 import React from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { type DecoratorComponentProps } from '@flowgram-adapter/free-layout-editor';
 
 import { ColumnsTitle } from '../../components/columns-title';

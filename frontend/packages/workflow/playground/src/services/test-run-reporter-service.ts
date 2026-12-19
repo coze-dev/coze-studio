@@ -20,9 +20,9 @@ import {
   ReporterEventName,
   type PickReporterParams,
   type ReporterParams,
-} from '@coze-workflow/test-run';
-import Tea from '@coze-arch/tea';
-import { WorkflowExeStatus } from '@coze-arch/bot-api/workflow_api';
+} from '@newcoze-workflow/test-run';
+import Tea from '@newcoze-arch/tea';
+import { WorkflowExeStatus } from '@newcoze-arch/bot-api/workflow_api';
 
 import { WorkflowGlobalStateEntity } from '../entities';
 

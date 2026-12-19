@@ -17,9 +17,9 @@
 import { useMemo, useState, useEffect, useRef } from 'react';
 
 import { TextArea } from '@coze-arch/coze-design';
-import { Tooltip } from '@coze-arch/bot-semi';
-import { IconToastError } from '@coze-arch/bot-icons';
-import { CommonE2e } from '@coze-data/e2e';
+import { Tooltip } from '@newcoze-arch/bot-semi';
+import { IconToastError } from '@newcoze-arch/bot-icons';
+import { CommonE2e } from '@newcoze-data/e2e';
 
 import {
   type TableViewRecord,

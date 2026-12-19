@@ -16,8 +16,8 @@
 
 import { type ReactNode, useState } from 'react';
 
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
-import { I18n } from '@coze-arch/i18n';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozSkill,
   IconCozUserPermission,
@@ -27,8 +27,8 @@ import {
   NavModal,
   PluginPermissionManageList,
   PermissionManageTitle,
-} from '@coze-agent-ide/space-bot/component';
-import { OperateTypeEnum, ToolPane } from '@coze-agent-ide/debug-tool-list';
+} from '@newcoze-agent-ide/space-bot/component';
+import { OperateTypeEnum, ToolPane } from '@newcoze-agent-ide/debug-tool-list';
 
 import { SkillsNav, SkillsNavItem } from './skills-nav';
 

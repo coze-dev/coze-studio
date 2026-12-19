@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import {
   type ForwardedRef,
   forwardRef,
@@ -31,16 +31,16 @@ import {
   type MockDataInfo,
   FORMAT_SPACE_SETTING,
   parseToolSchema,
-} from '@coze-studio/mockset-shared';
-import { Skeleton } from '@coze-arch/bot-semi';
+} from '@newcoze/mockset-shared';
+import { Skeleton } from '@newcoze-arch/bot-semi';
 import type {
   editor as monacoEditorNameSpace,
   Monaco,
-} from '@coze-arch/bot-monaco-editor/types';
+} from '@newcoze-arch/bot-monaco-editor/types';
 import {
   Editor as MonacoEditor,
   DiffEditor,
-} from '@coze-arch/bot-monaco-editor';
+} from '@newcoze-arch/bot-monaco-editor';
 
 import lightTheme from './light-theme-editor.module.less';
 import s from './editor.module.less';

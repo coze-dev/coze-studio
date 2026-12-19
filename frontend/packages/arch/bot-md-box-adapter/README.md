@@ -1,4 +1,4 @@
-# @coze-arch/bot-md-box-adapter
+# @newcoze-arch/bot-md-box-adapter
 
 > Project template for react component with storybook.
 

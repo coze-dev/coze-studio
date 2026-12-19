@@ -53,15 +53,15 @@ if command -v goimports >/dev/null 2>&1; then
         -path "*/mock/*" -prune -o \
         -path "*_mock.go" -prune -o \
         -path "*/dal/model*" -prune -o \
-        -name "*.go" -exec goimports -w -local "github.com/coze-dev/coze-studio" {} \;
+        -name "*.go" -exec goimports -w -local "github.com/newcoze/newcoze" {} \;
 else
     echo "⚠️ goimports not found, skipping Go file formatting."
 fi
 
 echo "🛠  Building Go project..."
-rm -rf "$BIN_DIR/opencoze"
+rm -rf "$BIN_DIR/newcoze"
 cd $BACKEND_DIR &&
-    go build -ldflags="-s -w" -o "$BIN_DIR/opencoze" main.go
+    go build -ldflags="-s -w" -o "$BIN_DIR/newcoze" main.go
 
 # 添加构建失败检查
 if [ $? -ne 0 ]; then
@@ -92,7 +92,7 @@ cp -r "$BACKEND_DIR/static" "$RESOURCES_DIR"
 for arg in "$@"; do
     if [[ "$arg" == "-start" ]]; then
         echo "🚀 Starting Go service..."
-        cd $BIN_DIR && ./opencoze "$@"
+        cd $BIN_DIR && ./newcoze "$@"
         exit 0
     fi
 done

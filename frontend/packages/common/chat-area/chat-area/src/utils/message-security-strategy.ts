@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type Reporter } from '@coze-arch/logger';
+import { type Reporter } from '@newcoze-arch/logger';
 
 import { type Message } from '../store/types';
 import { type ChatActionLockService } from '../service/chat-action-lock';

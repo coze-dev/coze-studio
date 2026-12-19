@@ -27,7 +27,7 @@ import {
   ensureDir,
   readYamlFile,
 } from '../src/index';
-// eslint-disable-next-line @coze-arch/no-batch-import-or-export
+// eslint-disable-next-line @newcoze-arch/no-batch-import-or-export
 import * as fileEnhance from '../src/index';
 
 vi.mock('yaml', () => ({ parse: vi.fn() }));

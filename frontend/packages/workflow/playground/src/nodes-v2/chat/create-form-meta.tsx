@@ -20,7 +20,7 @@ import {
   ValidateTrigger,
   type FormMetaV2,
 } from '@flowgram-adapter/free-layout-editor';
-import { type InputValueVO } from '@coze-workflow/base';
+import { type InputValueVO } from '@newcoze-workflow/base';
 
 import { fireNodeTitleChange } from '@/nodes-v2/materials/fire-node-title-change';
 import { createValueExpressionInputValidate } from '@/nodes-v2/materials/create-value-expression-input-validate';

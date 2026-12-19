@@ -20,8 +20,8 @@ import {
   type FieldArrayRenderProps,
   type FieldState,
 } from '@flowgram-adapter/free-layout-editor';
-import { ValueExpression } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+import { ValueExpression } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { SortableList } from '@/components/sortable-list';
 

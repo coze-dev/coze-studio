@@ -25,15 +25,15 @@ import (
 
 	"github.com/getkin/kin-openapi/openapi3"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/app/bot_common"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/plugin/consts"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/plugin/model"
-	"github.com/coze-dev/coze-studio/backend/domain/plugin/dto"
-	"github.com/coze-dev/coze-studio/backend/domain/plugin/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/plugin/repository"
-	"github.com/coze-dev/coze-studio/backend/pkg/errorx"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
-	"github.com/coze-dev/coze-studio/backend/types/errno"
+	"github.com/newcoze/newcoze/backend/api/model/app/bot_common"
+	"github.com/newcoze/newcoze/backend/crossdomain/plugin/consts"
+	"github.com/newcoze/newcoze/backend/crossdomain/plugin/model"
+	"github.com/newcoze/newcoze/backend/domain/plugin/dto"
+	"github.com/newcoze/newcoze/backend/domain/plugin/entity"
+	"github.com/newcoze/newcoze/backend/domain/plugin/repository"
+	"github.com/newcoze/newcoze/backend/pkg/errorx"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/types/errno"
 )
 
 func (p *pluginServiceImpl) BindAgentTools(ctx context.Context, agentID int64, bindTools []*model.BindToolInfo) (err error) {
@@ -248,8 +248,8 @@ func (p *pluginServiceImpl) UpdateBotDefaultParams(ctx context.Context, req *dto
 	}
 
 	if req.Responses != nil {
-		newRespRef, ok := req.Responses[strconv.Itoa(http.StatusOK)]
-		if !ok {
+		newRespRef := req.Responses.Value(strconv.Itoa(http.StatusOK))
+		if newRespRef == nil {
 			return fmt.Errorf("the '%d' status code is not defined in responses", http.StatusOK)
 		}
 		newMIMEType, ok := newRespRef.Value.Content[consts.MediaTypeJson]
@@ -261,10 +261,10 @@ func (p *pluginServiceImpl) UpdateBotDefaultParams(ctx context.Context, req *dto
 			op.Responses = model.DefaultOpenapi3Responses()
 		}
 
-		oldRespRef, ok := op.Responses[strconv.Itoa(http.StatusOK)]
-		if !ok {
-			oldRespRef = model.DefaultOpenapi3Responses()[strconv.Itoa(http.StatusOK)]
-			op.Responses[strconv.Itoa(http.StatusOK)] = oldRespRef
+		oldRespRef := op.Responses.Value(strconv.Itoa(http.StatusOK))
+		if oldRespRef == nil {
+			oldRespRef = model.DefaultOpenapi3Responses().Value(strconv.Itoa(http.StatusOK))
+			op.Responses.Set(strconv.Itoa(http.StatusOK), oldRespRef)
 		}
 
 		if oldRespRef.Value.Content == nil {
@@ -393,8 +393,8 @@ func mergeMediaSchema(ctx context.Context, dest, src *openapi3.Schema) (*openapi
 
 	dest.Default = src.Default
 
-	switch dest.Type {
-	case openapi3.TypeObject:
+	switch {
+	case dest.Type.Is(openapi3.TypeObject):
 		for k, dv := range dest.Properties {
 			sv, ok := src.Properties[k]
 			if !ok {
@@ -411,7 +411,7 @@ func mergeMediaSchema(ctx context.Context, dest, src *openapi3.Schema) (*openapi
 
 		return dest, nil
 
-	case openapi3.TypeArray:
+	case dest.Type.Is(openapi3.TypeArray):
 		nv, err := mergeMediaSchema(ctx, dest.Items.Value, src.Items.Value)
 		if err != nil {
 			return nil, err
@@ -426,13 +426,14 @@ func mergeMediaSchema(ctx context.Context, dest, src *openapi3.Schema) (*openapi
 	}
 }
 
-func mergeResponseBody(ctx context.Context, dest, src openapi3.Responses) (openapi3.Responses, error) {
-	if len(dest) == 0 || len(src) == 0 {
+func mergeResponseBody(ctx context.Context, dest, src *openapi3.Responses) (*openapi3.Responses, error) {
+	if dest == nil || src == nil || dest.Len() == 0 || src.Len() == 0 {
 		return src, nil
 	}
 
-	for code, dr := range dest {
-		sr := src[code]
+	for _, code := range dest.Keys() {
+		dr := dest.Value(code)
+		sr := src.Value(code)
 		if dr == nil || sr == nil {
 			continue
 		}

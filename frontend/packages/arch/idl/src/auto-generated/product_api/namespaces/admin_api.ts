@@ -220,7 +220,7 @@ export interface CustomerCase {
   description?: string;
   /** 行业标签 */
   industry_tag?: string;
-  /** 平台标签：归属于 Coze/罗盘/... */
+  /** 平台标签：归属于 Newcoze/罗盘/... */
   platform_tag?: string;
   /** 文档路径（用于跳转到站内文档） */
   doc_path?: string;
@@ -339,7 +339,7 @@ export interface GetBotScoreListResponse {
 export interface GetCustomerCaseTagData {
   /** 行业标签 */
   industry_tags?: Array<string>;
-  /** 平台标签：归属于 Coze/罗盘/... */
+  /** 平台标签：归属于 Newcoze/罗盘/... */
   platform_tags?: Array<string>;
 }
 

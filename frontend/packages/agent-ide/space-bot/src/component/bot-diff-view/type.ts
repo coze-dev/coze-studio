@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type DiffDisplayNode } from '@coze-arch/bot-api/dp_manage_api';
+import { type DiffDisplayNode } from '@newcoze-arch/bot-api/dp_manage_api';
 
 export interface FlatDiffDisplayNode extends DiffDisplayNode {
   level?: number;

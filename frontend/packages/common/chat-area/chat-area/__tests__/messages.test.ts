@@ -23,7 +23,7 @@ vi.mock(
 );
 
 import Mock from 'mockjs';
-import { ContentType, Scene, type Message } from '@coze-common/chat-core';
+import { ContentType, Scene, type Message } from '@newcoze-common/chat-core';
 import { describe, expect, it, vi } from 'vitest';
 import { type MessagesStore, createMessagesStore } from '../src/store/messages';
 
@@ -39,11 +39,11 @@ import { renderHook } from '@testing-library/react-hooks';
 import { useCreatePluginStoreSet } from '../src/hooks/context/use-create-plugin-store';
 import { createPluginStore } from '../src/store/plugins';
 
-vi.mock('@coze-common/chat-core', () => ({
+vi.mock('@newcoze-common/chat-core', () => ({
   ContentType: vi.fn(),
   VerboseMsgType: vi.fn(),
   Scene: {
-    CozeHome: 3,
+    NewcozeHome: 3,
   },
   messageSource: vi.fn(),
 }));
@@ -54,11 +54,11 @@ vi.mock('@coze-arch/coze-design', () => ({
   },
 }));
 
-vi.mock('@coze-arch/bot-api/memory', () => ({
+vi.mock('@newcoze-arch/bot-api/memory', () => ({
   BotTableRWMode: {
     LimitedReadWrite: 1,
     ReadOnly: 2,
-    CozeHome: 3,
+    NewcozeHome: 3,
   },
   messageSource: vi.fn(),
 }));
@@ -244,7 +244,7 @@ beforeEach(() => {
   const { result } = renderHook(() =>
     useCreatePluginStoreSet({
       mark: 'test',
-      scene: Scene.CozeHome,
+      scene: Scene.NewcozeHome,
     }),
   );
   const pluginStore = createPluginStore('unit-test');

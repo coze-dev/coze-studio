@@ -14,6 +14,6 @@
  * limitations under the License.
  */
 
-import { useInit } from '@coze-agent-ide/space-bot/hook';
+import { useInit } from '@newcoze-agent-ide/space-bot/hook';
 
 export const useInitAgent = useInit;

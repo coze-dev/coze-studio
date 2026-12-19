@@ -16,7 +16,7 @@
 
 import React from 'react';
 
-import { ProductEntityType } from '@coze-arch/bot-api/product_api';
+import { ProductEntityType } from '@newcoze-arch/bot-api/product_api';
 
 import { PluginFilter, TemplateFilter } from './components';
 

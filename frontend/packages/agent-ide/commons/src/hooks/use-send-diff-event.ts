@@ -16,7 +16,7 @@
 
 import { useParams } from 'react-router-dom';
 
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
 export const useSendDiffEvent = () => {
   const params = useParams();
   const spaceId = params.space_id || '';

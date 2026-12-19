@@ -16,9 +16,9 @@
 
 import { useState } from 'react';
 
-import { localStorageService } from '@coze-foundation/local-storage';
+import { localStorageService } from '@newcoze-foundation/local-storage';
 
-const SESSION_HIDDEN_KEY = 'coze-promptkit-recommend-pannel-hidden-key';
+const SESSION_HIDDEN_KEY = 'newcoze-promptkit-recommend-pannel-hidden-key';
 
 export const useSetSessionVisiblePersist = (key: string) => {
   const [isSessionVisible, setIsSessionVisible] = useState(isKeyExist(key));

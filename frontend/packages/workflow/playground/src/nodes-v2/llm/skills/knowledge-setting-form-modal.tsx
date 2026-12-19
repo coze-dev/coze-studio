@@ -20,8 +20,8 @@ import { omit } from 'lodash-es';
 import {
   RagModeConfiguration,
   type IDataSetInfo,
-} from '@coze-data/knowledge-modal-base';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-data/knowledge-modal-base';
+import { I18n } from '@newcoze-arch/i18n';
 import { Button, Modal } from '@coze-arch/coze-design';
 
 import { type KnowledgeGlobalSetting } from './types';

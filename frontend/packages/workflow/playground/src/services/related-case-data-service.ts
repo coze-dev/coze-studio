@@ -16,13 +16,13 @@
 
 import { inject, injectable } from 'inversify';
 import type { WorkflowJSON } from '@flowgram-adapter/free-layout-editor';
-import { getTestDataByTestset, FieldName } from '@coze-workflow/test-run';
-import { StandardNodeType } from '@coze-workflow/base';
-import { userStoreService } from '@coze-studio/user-store';
-import { IntelligenceType } from '@coze-arch/idl/intelligence_api';
-import { ComponentType } from '@coze-arch/idl/debugger_api';
-import { typeSafeJSONParse } from '@coze-arch/bot-utils';
-import { debuggerApi } from '@coze-arch/bot-api';
+import { getTestDataByTestset, FieldName } from '@newcoze-workflow/test-run';
+import { StandardNodeType } from '@newcoze-workflow/base';
+import { userStoreService } from '@newcoze/user-store';
+import { IntelligenceType } from '@newcoze-arch/idl/intelligence_api';
+import { ComponentType } from '@newcoze-arch/idl/debugger_api';
+import { typeSafeJSONParse } from '@newcoze-arch/bot-utils';
+import { debuggerApi } from '@newcoze-arch/bot-api';
 
 import { WorkflowGlobalStateEntity } from '@/entities';
 
@@ -82,8 +82,8 @@ export class RelatedCaseDataService {
         connectorUID: userInfo?.user_id_str,
       },
       bizComponentSubject: {
-        componentType: ComponentType.CozeStartNode,
-        parentComponentType: ComponentType.CozeWorkflow,
+        componentType: ComponentType.NewcozeStartNode,
+        parentComponentType: ComponentType.NewcozeWorkflow,
         componentID: startNode?.id,
         parentComponentID: this.globalState.workflowId,
       },

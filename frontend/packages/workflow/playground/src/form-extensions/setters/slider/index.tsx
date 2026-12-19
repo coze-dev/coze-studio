@@ -21,7 +21,7 @@ import {
   type SetterComponentProps,
   type SetterExtension,
 } from '@flowgram-adapter/free-layout-editor';
-import { useNodeTestId } from '@coze-workflow/base';
+import { useNodeTestId } from '@newcoze-workflow/base';
 import { Slider as UISlider } from '@coze-arch/coze-design';
 
 type SelectProps = SetterComponentProps;

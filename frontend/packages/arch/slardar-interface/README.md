@@ -1,10 +1,10 @@
-# @coze-studio/slardar-interface
+# @newcoze/slardar-interface
 
 > TypeScript interface definitions for Slardar monitoring and error reporting
 
 ## Overview
 
-`@coze-studio/slardar-interface` provides standardized TypeScript interface definitions for integrating with Slardar monitoring services. This package serves as a contract layer that defines the structure and behavior of Slardar instances used throughout the Coze Studio ecosystem.
+`@newcoze/slardar-interface` provides standardized TypeScript interface definitions for integrating with Slardar monitoring services. This package serves as a contract layer that defines the structure and behavior of Slardar instances used throughout the Newcoze ecosystem.
 
 ## Features
 
@@ -24,7 +24,7 @@ Since this is a workspace package, add it to your `package.json`:
 ```json
 {
   "dependencies": {
-    "@coze-studio/slardar-interface": "workspace:*"
+    "@newcoze/slardar-interface": "workspace:*"
   }
 }
 ```
@@ -38,7 +38,7 @@ rush update
 ### Basic Usage
 
 ```typescript
-import type { Slardar, SlardarConfig, SlardarInstance } from '@coze-studio/slardar-interface';
+import type { Slardar, SlardarConfig, SlardarInstance } from '@newcoze/slardar-interface';
 
 // Implementing a Slardar instance
 class MySlardarImplementation implements Slardar {
@@ -237,17 +237,17 @@ None - this package only provides TypeScript interface definitions.
 
 ### Development Dependencies
 
-- `@coze-arch/eslint-config` - Shared ESLint configuration
-- `@coze-arch/ts-config` - Shared TypeScript configuration
-- `@coze-arch/vitest-config` - Shared Vitest configuration
+- `@newcoze-arch/eslint-config` - Shared ESLint configuration
+- `@newcoze-arch/ts-config` - Shared TypeScript configuration
+- `@newcoze-arch/vitest-config` - Shared Vitest configuration
 - `@types/node` - Node.js type definitions
 - `@vitest/coverage-v8` - Coverage reporting
 - `vitest` - Testing framework
 
 ## Related Packages
 
-- `@coze-studio/slardar-adapter` - Adapter implementation using these interfaces
-- `@coze-studio/default-slardar` - Default Slardar implementation
+- `@newcoze/slardar-adapter` - Adapter implementation using these interfaces
+- `@newcoze/default-slardar` - Default Slardar implementation
 
 ## License
 
@@ -255,4 +255,4 @@ Apache-2.0
 
 ---
 
-> This package is part of the Coze Studio monorepo and provides foundational type definitions for Slardar monitoring integration.
+> This package is part of the Newcoze monorepo and provides foundational type definitions for Slardar monitoring integration.

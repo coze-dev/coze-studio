@@ -15,8 +15,8 @@
  */
 
 import { merge } from 'lodash-es';
-import { type BotInfoForUpdate } from '@coze-arch/idl/playground_api';
-import { DebounceTime, type HostedObserverConfig } from '@coze-studio/autosave';
+import { type BotInfoForUpdate } from '@newcoze-arch/idl/playground_api';
+import { DebounceTime, type HostedObserverConfig } from '@newcoze/autosave';
 
 import { type TTSInfo, type VoicesInfo } from '@/types/skill';
 import { transformVo2Dto } from '@/store/bot-skill/transform';

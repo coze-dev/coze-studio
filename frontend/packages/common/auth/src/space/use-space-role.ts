@@ -15,7 +15,7 @@
  */
 
 import { useShallow } from 'zustand/react/shallow';
-import { useSpace } from '@coze-arch/foundation-sdk';
+import { useSpace } from '@newcoze-arch/foundation-sdk';
 
 import { useSpaceAuthStore } from './store';
 

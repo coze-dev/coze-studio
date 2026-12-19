@@ -14,15 +14,15 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import React, { type PropsWithChildren, type ReactNode, useMemo } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
 import { nanoid } from 'nanoid';
 import classNames from 'classnames';
-import { useMultiAgentStore } from '@coze-studio/bot-detail-store/multi-agent';
-import { SideSheet, Tooltip } from '@coze-arch/bot-semi';
-import { IconCollapse } from '@coze-arch/bot-icons';
+import { useMultiAgentStore } from '@newcoze/bot-detail-store/multi-agent';
+import { SideSheet, Tooltip } from '@newcoze-arch/bot-semi';
+import { IconCollapse } from '@newcoze-arch/bot-icons';
 
 import styles from './index.module.less';
 

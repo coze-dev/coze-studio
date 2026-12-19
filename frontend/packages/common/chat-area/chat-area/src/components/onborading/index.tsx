@@ -19,8 +19,8 @@ import { useRef, useState } from 'react';
 import { useShallow } from 'zustand/react/shallow';
 import classNames from 'classnames';
 import { useSize } from 'ahooks';
-import { OnBoarding as UIKitOnBoarding } from '@coze-common/chat-uikit';
-import { SuggestedQuestionsShowMode } from '@coze-arch/bot-api/developer_api';
+import { OnBoarding as UIKitOnBoarding } from '@newcoze-common/chat-uikit';
+import { SuggestedQuestionsShowMode } from '@newcoze-arch/bot-api/developer_api';
 
 import { Wrapper } from '../wrapper';
 import { type ComponentTypesMap } from '../types';

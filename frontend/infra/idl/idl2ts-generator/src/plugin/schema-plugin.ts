@@ -20,7 +20,7 @@ import {
   on,
   before,
   after,
-} from '@coze-arch/idl2ts-plugin';
+} from '@newcoze-arch/idl2ts-plugin';
 import {
   type EnumDefinition,
   isServiceDefinition,
@@ -52,7 +52,7 @@ import {
   getTypeFromDynamicJsonAnnotation,
   getSchemaRootByPath,
   getOutputName,
-} from '@coze-arch/idl2ts-helper';
+} from '@newcoze-arch/idl2ts-helper';
 
 import {
   type Contexts,
@@ -300,7 +300,7 @@ export class SchemaPlugin implements IPlugin {
     return target;
   }
 }
-// import { SyntaxType } from "@coze-arch/idl-parser";
+// import { SyntaxType } from "@newcoze-arch/idl-parser";
 
 function getBaseTypeConverts(i64Type: string) {
   let newType = 'number';

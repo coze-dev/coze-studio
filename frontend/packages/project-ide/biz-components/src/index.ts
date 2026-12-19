@@ -15,17 +15,17 @@
  */
 
 export {
-  ResourceFolderCoze,
+  ResourceFolderNewcoze,
   type BizResourceType,
   BizResourceTypeEnum,
-  type ResourceFolderCozeProps,
+  type ResourceFolderNewcozeProps,
   createResourceFolderPlugin,
   BizResourceContextMenuBtnType,
   type BizResourceTree,
   VARIABLE_RESOURCE_ID,
   CustomResourceFolderShortcutService,
-} from './resource-folder-coze';
+} from './resource-folder-newcoze';
 export { usePrimarySidebarStore } from './stores';
 export * from './hooks';
-export { ProjectResourceGroupType } from '@coze-arch/bot-api/plugin_develop';
-export { validateNameConflict } from './resource-folder-coze/utils';
+export { ProjectResourceGroupType } from '@newcoze-arch/bot-api/plugin_develop';
+export { validateNameConflict } from './resource-folder-newcoze/utils';

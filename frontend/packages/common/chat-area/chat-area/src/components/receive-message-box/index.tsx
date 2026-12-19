@@ -19,8 +19,8 @@ import { memo } from 'react';
 import { useShallow } from 'zustand/react/shallow';
 import { isEqual } from 'lodash-es';
 import classNames from 'classnames';
-import { MessageBox as UIKitMessageBox } from '@coze-common/chat-uikit';
-import { ContentType } from '@coze-common/chat-core';
+import { MessageBox as UIKitMessageBox } from '@newcoze-common/chat-uikit';
+import { ContentType } from '@newcoze-common/chat-core';
 
 import { type ComponentTypesMap } from '../types';
 import { PluginAsyncQuote } from '../plugin-async-quote';

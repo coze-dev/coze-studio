@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type ChatAreaEventCallback } from '@coze-common/chat-area';
+import { type ChatAreaEventCallback } from '@newcoze-common/chat-area';
 export interface PluginBizContext {
   onInitialError: () => void;
   onImageClick?: ChatAreaEventCallback['onImageClick'];

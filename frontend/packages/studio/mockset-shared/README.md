@@ -1,4 +1,4 @@
-# @coze-studio/mockset-shared
+# @newcoze/mockset-shared
 
 > Project template for react component with storybook.
 

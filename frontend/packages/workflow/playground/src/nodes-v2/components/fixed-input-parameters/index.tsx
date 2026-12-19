@@ -20,13 +20,13 @@ import {
   type FieldArrayRenderProps,
   type FieldRenderProps,
 } from '@flowgram-adapter/free-layout-editor';
-import { variableUtils } from '@coze-workflow/variable';
+import { variableUtils } from '@newcoze-workflow/variable';
 import {
   ViewVariableType,
   type InputValueVO,
   type ValueExpression,
   type VariableTypeDTO,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import { ValueExpressionInput } from '@/nodes-v2/components/value-expression-input';
 import { FormItemFeedback } from '@/nodes-v2/components/form-item-feedback';

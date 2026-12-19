@@ -16,11 +16,11 @@
 
 import { type ReactNode } from 'react';
 
-import { type CommonFieldProps } from '@coze-arch/bot-semi/Form';
+import { type CommonFieldProps } from '@newcoze-arch/bot-semi/Form';
 import {
   type CaseDataDetail,
   type CaseDataBase,
-} from '@coze-arch/bot-api/debugger_api';
+} from '@newcoze-arch/bot-api/debugger_api';
 
 export type TestsetData = CaseDataDetail;
 export type TestsetDatabase = CaseDataBase;

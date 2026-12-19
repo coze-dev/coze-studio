@@ -20,12 +20,12 @@ import {
   handleAPIErrorEvent,
   removeAPIErrorEvent,
   APIErrorEvent,
-} from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api';
 
 import { useCheckLoginBase } from '../factory';
 import { useUserStore } from '../../store/user';
 
-vi.mock('@coze-arch/bot-api', () => ({
+vi.mock('@newcoze-arch/bot-api', () => ({
   handleAPIErrorEvent: vi.fn(),
   removeAPIErrorEvent: vi.fn(),
   APIErrorEvent: { UNAUTHORIZED: 'UNAUTHORIZED' },

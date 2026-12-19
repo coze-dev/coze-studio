@@ -54,7 +54,7 @@ export enum BotMode {
 
 export enum BotSource {
   Doubao = 0,
-  Coze = 1,
+  Newcoze = 1,
 }
 
 export enum ContextMode {

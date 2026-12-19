@@ -16,7 +16,7 @@
 
 import React from 'react';
 
-// eslint-disable-next-line @coze-arch/max-line-per-function
+// eslint-disable-next-line @newcoze-arch/max-line-per-function
 export function RecommendNoResultDark(props: React.SVGProps<SVGSVGElement>) {
   return (
     <svg

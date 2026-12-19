@@ -15,7 +15,7 @@
  */
 
 /* eslint-disable max-lines-per-function */
-/* eslint @coze-arch/max-line-per-function: ["error", {"max": 500}] */
+/* eslint @newcoze-arch/max-line-per-function: ["error", {"max": 500}] */
 /* eslint-disable complexity */
 import { type FC, useEffect } from 'react';
 
@@ -51,14 +51,14 @@ import {
   type DevelopProps,
   useProjectCopyPolling,
   useCardActions,
-} from '@coze-studio/workspace-base/develop';
-import { useSpaceStore } from '@coze-foundation/space-store-adapter';
+} from '@newcoze/workspace-base/develop';
+import { useSpaceStore } from '@newcoze-foundation/space-store-adapter';
 import {
   IntelligenceType,
   search,
   SearchScope,
-} from '@coze-arch/idl/intelligence_api';
-import { I18n, type I18nKeysNoOptionsType } from '@coze-arch/i18n';
+} from '@newcoze-arch/idl/intelligence_api';
+import { I18n, type I18nKeysNoOptionsType } from '@newcoze-arch/i18n';
 import { IconCozLoading, IconCozPlus } from '@coze-arch/coze-design/icons';
 import {
   Button,
@@ -67,8 +67,8 @@ import {
   Select,
   Spin,
 } from '@coze-arch/coze-design';
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
-import { SpaceType } from '@coze-arch/bot-api/developer_api';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
+import { SpaceType } from '@newcoze-arch/bot-api/developer_api';
 
 export const Develop: FC<DevelopProps> = ({ spaceId }) => {
   const isPersonal = useSpaceStore(

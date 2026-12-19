@@ -15,7 +15,7 @@
  */
 
 import { type FormDataTypeName } from '@flowgram-adapter/free-layout-editor';
-import { type ViewVariableType } from '@coze-workflow/base';
+import { type ViewVariableType } from '@newcoze-workflow/base';
 
 export interface OutputType {
   name: string;

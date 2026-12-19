@@ -17,15 +17,15 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
-import { I18n } from '@coze-arch/i18n';
-import { UIButton } from '@coze-arch/bot-semi';
-import { PluginDevelopApi } from '@coze-arch/bot-api';
-import { type PluginInfoProps } from '@coze-studio/plugin-shared';
+import { I18n } from '@newcoze-arch/i18n';
+import { UIButton } from '@newcoze-arch/bot-semi';
+import { PluginDevelopApi } from '@newcoze-arch/bot-api';
+import { type PluginInfoProps } from '@newcoze/plugin-shared';
 import {
   checkOutPluginContext,
   unlockOutPluginContext,
   usePluginStore,
-} from '@coze-studio/bot-plugin-store';
+} from '@newcoze/bot-plugin-store';
 
 import {
   CreateFormPluginModal,

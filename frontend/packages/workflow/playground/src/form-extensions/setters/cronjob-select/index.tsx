@@ -20,10 +20,10 @@ import {
   type SetterComponentProps,
   type SetterExtension,
 } from '@flowgram-adapter/free-layout-editor';
-import { cronJobTranslator } from '@coze-workflow/components';
-import { CronJobType, type CronJobValue } from '@coze-workflow/nodes';
-import { ValueExpressionType, ValueExpression } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+import { cronJobTranslator } from '@newcoze-workflow/components';
+import { CronJobType, type CronJobValue } from '@newcoze-workflow/nodes';
+import { ValueExpressionType, ValueExpression } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 import { Select } from '@coze-arch/coze-design';
 
 import { Text } from '@/form-extensions/components/text';

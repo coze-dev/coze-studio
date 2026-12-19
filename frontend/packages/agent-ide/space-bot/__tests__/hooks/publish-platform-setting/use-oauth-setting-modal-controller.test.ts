@@ -18,13 +18,13 @@ import { renderHook } from '@testing-library/react-hooks';
 
 import { useOauthSettingModalController } from '@/hook/publish-platform-setting/use-oauth-setting-modal-controller';
 
-vi.mock('@coze-arch/bot-api', () => ({
+vi.mock('@newcoze-arch/bot-api', () => ({
   connectorApi: {
     GetOauthConfigSchema: vi.fn().mockResolvedValue({
       oauth_schema: {
         title_text: '填写自定义渠道 oauth 配置信息',
         start_text:
-          '按照[**自定义渠道配置流程**](https://www.coze.cn/docs/guides/isv_connector)配置并注册自定义渠道，支持 Bot 发布至自定义渠道',
+          '按照[**自定义渠道配置流程**](https://www.newcoze.com/docs/guides/isv_connector)配置并注册自定义渠道，支持 Bot 发布至自定义渠道',
         schema_area: {
           schema_list: [
             {

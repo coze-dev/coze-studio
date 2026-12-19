@@ -23,7 +23,7 @@ import '@testing-library/jest-dom';
 import { EditHeaderRender } from '../../../src/components/renders/edit-header-render';
 
 // simulated dependency
-vi.mock('@coze-arch/bot-semi', () => {
+vi.mock('@newcoze-arch/bot-semi', () => {
   const uiButton = ({ children, onClick, ...props }: any) => (
     <button data-testid="button" onClick={onClick} {...props}>
       {children}
@@ -64,7 +64,7 @@ vi.mock('@coze-arch/bot-semi', () => {
   };
 });
 
-vi.mock('@coze-arch/bot-icons', () => {
+vi.mock('@newcoze-arch/bot-icons', () => {
   const iconDeleteOutline = () => <div data-testid="delete-icon" />;
   const iconToastError = () => <div data-testid="error-icon" />;
 

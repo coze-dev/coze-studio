@@ -15,7 +15,7 @@
  */
 
 import { cloneDeep, uniqBy } from 'lodash-es';
-import { DebounceTime, type HostedObserverConfig } from '@coze-studio/autosave';
+import { DebounceTime, type HostedObserverConfig } from '@newcoze/autosave';
 
 import type { WorkFlowItemType } from '@/types/skill';
 import { type BotSkillStore, useBotSkillStore } from '@/store/bot-skill';

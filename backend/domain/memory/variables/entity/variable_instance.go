@@ -24,11 +24,11 @@ import (
 	"strings"
 	"time"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/data/variable/kvmemory"
-	"github.com/coze-dev/coze-studio/backend/api/model/data/variable/project_memory"
-	variables "github.com/coze-dev/coze-studio/backend/crossdomain/variables/model"
-	"github.com/coze-dev/coze-studio/backend/pkg/errorx"
-	"github.com/coze-dev/coze-studio/backend/types/errno"
+	"github.com/newcoze/newcoze/backend/api/model/data/variable/kvmemory"
+	"github.com/newcoze/newcoze/backend/api/model/data/variable/project_memory"
+	variables "github.com/newcoze/newcoze/backend/crossdomain/variables/model"
+	"github.com/newcoze/newcoze/backend/pkg/errorx"
+	"github.com/newcoze/newcoze/backend/types/errno"
 )
 
 type UserVariableMeta struct {

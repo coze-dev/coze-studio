@@ -15,13 +15,13 @@
  */
 
 import { isEqual } from 'lodash-es';
-import { safeJSONParse } from '@coze-arch/bot-utils';
+import { safeJSONParse } from '@newcoze-arch/bot-utils';
 import {
   type BizCtx,
   type ComponentSubject,
   TrafficScene,
   type MockSet,
-} from '@coze-arch/bot-api/debugger_api';
+} from '@newcoze-arch/bot-api/debugger_api';
 
 import { type BasicMockSetInfo, type BizCtxInfo } from '../interface';
 import { REAL_DATA_MOCKSET } from '../const';
@@ -38,7 +38,7 @@ export function isCurrent(sItem: BasicMockSetInfo, tItem: BasicMockSetInfo) {
   const { ext: compExt, ...baseCompBizCxt } = compBizCtx || {};
   const isCurrentScene = isSameScene(baseBizCtx, baseCompBizCxt);
   const isWorkflowExt =
-    bizCtx?.trafficScene !== TrafficScene.CozeWorkflowDebug ||
+    bizCtx?.trafficScene !== TrafficScene.NewcozeWorkflowDebug ||
     isSameWorkflowTool(
       ext?.mockSubjectInfo || '',
       compExt?.mockSubjectInfo || '',
@@ -70,15 +70,15 @@ export function getPluginInfo(
   const extMockSubjectInfo = safeJSONParse(ext?.mockSubjectInfo || '{}');
   const { componentID, parentComponentID } = mockSubjectInfo;
   switch (trafficScene) {
-    case TrafficScene.CozeWorkflowDebug:
+    case TrafficScene.NewcozeWorkflowDebug:
       return {
         spaceID: bizSpaceID,
         toolID: extMockSubjectInfo?.componentID,
         pluginID: extMockSubjectInfo?.parentComponentID,
       };
-    case TrafficScene.CozeSingleAgentDebug:
-    case TrafficScene.CozeMultiAgentDebug:
-    case TrafficScene.CozeToolDebug:
+    case TrafficScene.NewcozeSingleAgentDebug:
+    case TrafficScene.NewcozeMultiAgentDebug:
+    case TrafficScene.NewcozeToolDebug:
     default:
       return {
         spaceID: bizSpaceID,
@@ -95,11 +95,11 @@ export function getMockSubjectInfo(
   const { ext, trafficScene } = bizCtx || {};
   const extMockSubjectInfo = safeJSONParse(ext?.mockSubjectInfo || '{}');
   switch (trafficScene) {
-    case TrafficScene.CozeWorkflowDebug:
+    case TrafficScene.NewcozeWorkflowDebug:
       return extMockSubjectInfo;
-    case TrafficScene.CozeSingleAgentDebug:
-    case TrafficScene.CozeMultiAgentDebug:
-    case TrafficScene.CozeToolDebug:
+    case TrafficScene.NewcozeSingleAgentDebug:
+    case TrafficScene.NewcozeMultiAgentDebug:
+    case TrafficScene.NewcozeToolDebug:
     default:
       return mockSubjectInfo;
   }
@@ -117,13 +117,13 @@ export function getEnvironment() {
 
 export function getUsedScene(scene?: TrafficScene): 'bot' | 'agent' | 'flow' {
   switch (scene) {
-    case TrafficScene.CozeSingleAgentDebug:
+    case TrafficScene.NewcozeSingleAgentDebug:
       return 'bot';
-    case TrafficScene.CozeMultiAgentDebug:
+    case TrafficScene.NewcozeMultiAgentDebug:
       return 'agent';
-    case TrafficScene.CozeWorkflowDebug:
+    case TrafficScene.NewcozeWorkflowDebug:
       return 'flow';
-    case TrafficScene.CozeToolDebug:
+    case TrafficScene.NewcozeToolDebug:
       return 'bot';
     default:
       return 'bot';

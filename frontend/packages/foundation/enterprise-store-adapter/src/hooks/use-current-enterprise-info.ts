@@ -17,7 +17,7 @@
 /**
  * The @file open-source version does not provide enterprise management functions for the time being. The methods exported in this file are for future expansion.
  */
-import { type GetEnterpriseResponseData } from '@coze-arch/bot-api/pat_permission_api';
+import { type GetEnterpriseResponseData } from '@newcoze-arch/bot-api/pat_permission_api';
 
 import { useEnterpriseStore } from '../stores/enterprise';
 

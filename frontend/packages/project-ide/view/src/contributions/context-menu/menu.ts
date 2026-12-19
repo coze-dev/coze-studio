@@ -25,7 +25,7 @@
 |----------------------------------------------------------------------------*/
 import { inject, injectable } from 'inversify';
 import { logger } from '@flowgram-adapter/common';
-import { CommandRegistry, ShortcutsService } from '@coze-project-ide/core';
+import { CommandRegistry, ShortcutsService } from '@newcoze-project-ide/core';
 
 import { HoverService } from '../../services/hover-service';
 import { Widget } from '../../lumino/widgets';

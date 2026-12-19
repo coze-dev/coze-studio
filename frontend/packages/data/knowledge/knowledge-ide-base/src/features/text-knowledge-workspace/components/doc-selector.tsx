@@ -14,14 +14,14 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { useState } from 'react';
 
 import classNames from 'classnames';
 import { useDebounceFn } from 'ahooks';
-import { KnowledgeE2e } from '@coze-data/e2e';
-import { logger } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
+import { KnowledgeE2e } from '@newcoze-data/e2e';
+import { logger } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozEdit } from '@coze-arch/coze-design/icons';
 import {
   Popover,
@@ -31,8 +31,8 @@ import {
   TextArea,
   Search,
 } from '@coze-arch/coze-design';
-import { type OptionProps } from '@coze-arch/bot-semi/Select';
-import { type FormatType } from '@coze-arch/bot-api/knowledge';
+import { type OptionProps } from '@newcoze-arch/bot-semi/Select';
+import { type FormatType } from '@newcoze-arch/bot-api/knowledge';
 
 import styles from '../styles/index.module.less';
 

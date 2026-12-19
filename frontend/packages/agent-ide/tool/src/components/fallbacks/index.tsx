@@ -16,9 +16,9 @@
 
 import { type FC, useState } from 'react';
 
-import { getSlardarInstance } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
-import { IconInfoCircle } from '@coze-arch/bot-icons';
+import { getSlardarInstance } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
+import { IconInfoCircle } from '@newcoze-arch/bot-icons';
 
 import styles from './index.module.less';
 

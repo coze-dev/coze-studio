@@ -18,7 +18,7 @@ import type { JSONSchema7, JSONSchema7TypeName } from 'json-schema';
 import {
   TrafficScene,
   type ComponentSubject,
-} from '@coze-arch/bot-api/debugger_api';
+} from '@newcoze-arch/bot-api/debugger_api';
 
 import { type BizCtxInfo } from '../types/interface';
 import {
@@ -236,7 +236,7 @@ export function getPluginInfo(
   const extMockSubjectInfo = safeJSONParse(ext?.mockSubjectInfo || '{}');
   const { componentID, parentComponentID } = mockSubjectInfo;
   switch (trafficScene) {
-    case TrafficScene.CozeWorkflowDebug:
+    case TrafficScene.NewcozeWorkflowDebug:
       return {
         spaceID: bizSpaceID,
         // @ts-expect-error - skip
@@ -244,9 +244,9 @@ export function getPluginInfo(
         // @ts-expect-error - skip
         pluginID: extMockSubjectInfo?.parentComponentID,
       };
-    case TrafficScene.CozeSingleAgentDebug:
-    case TrafficScene.CozeMultiAgentDebug:
-    case TrafficScene.CozeToolDebug:
+    case TrafficScene.NewcozeSingleAgentDebug:
+    case TrafficScene.NewcozeMultiAgentDebug:
+    case TrafficScene.NewcozeToolDebug:
     default:
       return {
         spaceID: bizSpaceID,
@@ -263,11 +263,11 @@ export function getMockSubjectInfo(
   const { ext, trafficScene } = bizCtx || {};
   const extMockSubjectInfo = safeJSONParse(ext?.mockSubjectInfo || '{}');
   switch (trafficScene) {
-    case TrafficScene.CozeWorkflowDebug:
+    case TrafficScene.NewcozeWorkflowDebug:
       return extMockSubjectInfo;
-    case TrafficScene.CozeSingleAgentDebug:
-    case TrafficScene.CozeMultiAgentDebug:
-    case TrafficScene.CozeToolDebug:
+    case TrafficScene.NewcozeSingleAgentDebug:
+    case TrafficScene.NewcozeMultiAgentDebug:
+    case TrafficScene.NewcozeToolDebug:
     default:
       return mockSubjectInfo;
   }

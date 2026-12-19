@@ -18,12 +18,12 @@ import {
   type GetBotVersionInfoData,
   GetBotVersionScene,
   type GetDraftBotInfoAgwData,
-} from '@coze-arch/idl/playground_api';
+} from '@newcoze-arch/idl/playground_api';
 import {
   MonetizationEntityType,
   type BotMonetizationConfigData,
-} from '@coze-arch/bot-api/benefit';
-import { benefitApi, PlaygroundApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/benefit';
+import { benefitApi, PlaygroundApi } from '@newcoze-arch/bot-api';
 
 export const getBotDataService = async (params: {
   scene: 'bot' | 'market';

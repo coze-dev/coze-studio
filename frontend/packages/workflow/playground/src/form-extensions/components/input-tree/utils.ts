@@ -15,7 +15,7 @@
  */
 
 import { nanoid } from 'nanoid';
-import { type InputValueVO, ViewVariableType } from '@coze-workflow/base';
+import { type InputValueVO, ViewVariableType } from '@newcoze-workflow/base';
 
 import { type TreeNodeCustomData } from './types';
 

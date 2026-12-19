@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { SkillKeyEnum } from '@coze-agent-ide/tool-config';
-import { OpenBlockEvent } from '@coze-arch/bot-utils';
+import { SkillKeyEnum } from '@newcoze-agent-ide/tool-config';
+import { OpenBlockEvent } from '@newcoze-arch/bot-utils';
 type IOpenBlockEventToToolKey = Record<string, SkillKeyEnum>;
 
 // Module folding, the mapping between related events and module primary keys

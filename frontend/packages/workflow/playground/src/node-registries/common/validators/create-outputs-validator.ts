@@ -15,8 +15,8 @@
  */
 
 import { type Validate } from '@flowgram-adapter/free-layout-editor';
-import { outputTreeValidator } from '@coze-workflow/nodes';
-import { type ViewVariableMeta } from '@coze-workflow/base';
+import { outputTreeValidator } from '@newcoze-workflow/nodes';
+import { type ViewVariableMeta } from '@newcoze-workflow/base';
 export interface OutputsValidatorOptions {
   uniqueName?: boolean;
 }

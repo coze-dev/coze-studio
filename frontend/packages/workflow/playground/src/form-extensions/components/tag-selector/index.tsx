@@ -18,7 +18,7 @@ import React, { useRef, useState } from 'react';
 
 import { escape } from 'lodash-es';
 import cls from 'classnames';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozTrashCan,
   IconCozCheckMarkFill,
@@ -29,8 +29,8 @@ import {
   Tooltip,
   type SelectProps,
 } from '@coze-arch/coze-design';
-import { type RenderSelectedItemFn } from '@coze-arch/bot-semi/Select';
-import { type Select as SemiSelect } from '@coze-arch/bot-semi';
+import { type RenderSelectedItemFn } from '@newcoze-arch/bot-semi/Select';
+import { type Select as SemiSelect } from '@newcoze-arch/bot-semi';
 
 import { useSlotNode } from './use-slot-node';
 
@@ -165,7 +165,7 @@ const TagSelector: React.FC<Props> = props => {
             <Checkbox checked={selected} disabled={readonly} />
           ) : null}
           {!multiple && selected ? (
-            <IconCozCheckMarkFill style={{ color: 'rgba(78, 64, 229, 1)' }} />
+            <IconCozCheckMarkFill style={{ color: 'rgba(35, 75, 242, 1)' }} />
           ) : null}
         </div>
         <div className={cls(wrapClassName)}>

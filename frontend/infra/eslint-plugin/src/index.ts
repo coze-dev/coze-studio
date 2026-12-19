@@ -45,38 +45,38 @@ export const flowPreset = {
     recommended: [
       {
         rules: {
-          '@coze-arch/tsx-no-leaked-render': 'warn',
-          '@coze-arch/no-pkg-dir-import': 'error',
-          '@coze-arch/no-duplicated-deps': 'error',
+          '@newcoze-arch/tsx-no-leaked-render': 'warn',
+          '@newcoze-arch/no-pkg-dir-import': 'error',
+          '@newcoze-arch/no-duplicated-deps': 'error',
           // Relative applications with more than 4 layers are not allowed
-          '@coze-arch/no-deep-relative-import': [
+          '@newcoze-arch/no-deep-relative-import': [
             'error',
             {
               max: 4,
             },
           ],
-          '@coze-arch/package-require-author': 'error',
+          '@newcoze-arch/package-require-author': 'error',
           // Function code lines should not exceed 150.
-          '@coze-arch/max-line-per-function': [
+          '@newcoze-arch/max-line-per-function': [
             'error',
             {
               max: 150,
             },
           ],
-          '@coze-arch/no-new-error': 'off',
-          '@coze-arch/no-batch-import-or-export': 'error',
-          '@coze-arch/no-empty-catch': 'error',
-          '@coze-arch/use-error-in-catch': 'warn',
+          '@newcoze-arch/no-new-error': 'off',
+          '@newcoze-arch/no-batch-import-or-export': 'error',
+          '@newcoze-arch/no-empty-catch': 'error',
+          '@newcoze-arch/use-error-in-catch': 'warn',
         },
       },
       {
         files: ['package.json'],
-        processor: '@coze-arch/json-processor',
+        processor: '@newcoze-arch/json-processor',
         rules: {
           // TODO: It needs to be refactored to parse json directly, otherwise the global rules will take effect on the file'package.js' processed by the processor.
           //https://github.com/eslint/json
-          '@coze-arch/package-require-author': 'error',
-          '@coze-arch/package-disallow-deps': 'error',
+          '@newcoze-arch/package-require-author': 'error',
+          '@newcoze-arch/package-disallow-deps': 'error',
           // Close the prettier rule because there is a bug in the rule lint package.js
           'prettier/prettier': 'off',
         },

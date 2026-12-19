@@ -14,13 +14,13 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
-import { BotTableRWMode } from '@coze-arch/bot-api/memory';
+import { I18n } from '@newcoze-arch/i18n';
+import { BotTableRWMode } from '@newcoze-arch/bot-api/memory';
 import {
   type BackgroundImageInfo,
   SuggestedQuestionsShowMode,
   SuggestReplyMode,
-} from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-api/developer_api';
 
 import {
   type VoicesInfo,

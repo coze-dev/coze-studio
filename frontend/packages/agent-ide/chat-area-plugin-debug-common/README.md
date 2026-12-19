@@ -1,4 +1,4 @@
-# @coze-agent-ide/chat-area-plugin-debug-common
+# @newcoze-agent-ide/chat-area-plugin-debug-common
 
 > Project template for react component with storybook.
 

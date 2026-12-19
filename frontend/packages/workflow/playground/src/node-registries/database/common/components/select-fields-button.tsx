@@ -16,9 +16,9 @@
 
 import { useEffect } from 'react';
 
-import { useNodeTestId, type DatabaseField } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
-import { useToggle } from '@coze-arch/hooks';
+import { useNodeTestId, type DatabaseField } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
+import { useToggle } from '@newcoze-arch/hooks';
 import { Dropdown, Tooltip } from '@coze-arch/coze-design';
 
 import { DataTypeTag } from '@/node-registries/common/components';

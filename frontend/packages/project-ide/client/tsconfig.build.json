@@ -1,6 +1,6 @@
 {
   "$schema": "https://json.schemastore.org/tsconfig",
-  "extends": "@coze-arch/ts-config/tsconfig.web.json",
+  "extends": "@newcoze-arch/ts-config/tsconfig.web.json",
   "compilerOptions": {
     "baseUrl": "./",
     "paths": {},
@@ -16,19 +16,19 @@
   "include": ["./src", "./src/**/*.json"],
   "references": [
     {
-      "path": "../../common/flowgram-adapter/common/tsconfig.build.json"
+      "path": "..\\..\\..\\config\\eslint-config\\tsconfig.build.json"
     },
     {
-      "path": "../../../config/eslint-config/tsconfig.build.json"
+      "path": "..\\..\\..\\config\\ts-config\\tsconfig.build.json"
     },
     {
-      "path": "../../../config/ts-config/tsconfig.build.json"
+      "path": "..\\..\\common\\flowgram-adapter\\common\\tsconfig.build.json"
     },
     {
-      "path": "../core/tsconfig.build.json"
+      "path": "..\\core\\tsconfig.build.json"
     },
     {
-      "path": "../view/tsconfig.build.json"
+      "path": "..\\view\\tsconfig.build.json"
     }
   ]
 }

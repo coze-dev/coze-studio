@@ -23,9 +23,9 @@ import {
   type FlowRendererContribution,
   FlowRendererKey,
   type FlowRendererRegistry,
-} from '@coze-workflow/render';
-import { WorkflowRenderKey } from '@coze-workflow/nodes';
-import { StandardNodeType } from '@coze-workflow/base';
+} from '@newcoze-workflow/render';
+import { WorkflowRenderKey } from '@newcoze-workflow/nodes';
+import { StandardNodeType } from '@newcoze-workflow/base';
 
 import { WorkflowSaveService } from '../services';
 import { SubCanvasRender } from '../components/sub-canvas';

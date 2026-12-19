@@ -21,8 +21,8 @@ import cs from 'classnames';
 import {
   type ScrollViewController,
   ScrollView,
-} from '@coze-common/scroll-view';
-import { Layout } from '@coze-common/chat-uikit-shared';
+} from '@newcoze-common/scroll-view';
+import { Layout } from '@newcoze-common/chat-uikit-shared';
 
 import { OnboardingContent } from '../onborading';
 import { MessageGroup } from '../message-group';

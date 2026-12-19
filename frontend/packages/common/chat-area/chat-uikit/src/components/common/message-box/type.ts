@@ -22,7 +22,7 @@ import {
   type IContentConfigs,
   type IMessage,
   type GetBotInfo,
-} from '@coze-common/chat-uikit-shared';
+} from '@newcoze-common/chat-uikit-shared';
 
 import { type UserLabelInfo } from '../user-label';
 

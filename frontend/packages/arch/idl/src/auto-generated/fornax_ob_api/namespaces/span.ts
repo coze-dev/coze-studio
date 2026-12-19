@@ -46,7 +46,7 @@ export enum SpanType {
   VectorStore = 13,
   VectorRetriever = 14,
   Agent = 15,
-  CozeBot = 16,
+  NewcozeBot = 16,
   LLMCall = 17,
 }
 
@@ -97,7 +97,7 @@ export interface AttrBase {
   fornax_psm_first_span?: string;
 }
 
-export interface AttrCozeBot {
+export interface AttrNewcozeBot {
   bot_id: string;
   bot_version: string;
   bot_space_id: string;
@@ -173,7 +173,7 @@ Value is UNIX Epoch time in nanoseconds since 00:00:00 UTC on 1 January 1970. */
   /** 废弃，不返回任何值 */
   custom_span_type?: string;
   attr_agent?: AttrAgent;
-  attr_coze_bot?: AttrCozeBot;
+  attr_newcoze_bot?: AttrNewcozeBot;
   service_meta?: Record<string, string>;
   /** 是否是加密数据 */
   is_encryption_data?: boolean;

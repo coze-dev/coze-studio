@@ -16,7 +16,7 @@
 
 import { useCallback } from 'react';
 
-import { WorkflowMode } from '@coze-workflow/base/api';
+import { WorkflowMode } from '@newcoze-workflow/base/api';
 import { useService } from '@flowgram-adapter/free-layout-editor';
 
 import { WorkflowRunService } from '@/services';

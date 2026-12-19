@@ -69,7 +69,7 @@ const globalFlag = vi.hoisted(() => ({
   persistError: vi.fn(),
 }));
 
-vi.mock('@coze-arch/logger', () => ({
+vi.mock('@newcoze-arch/logger', () => ({
   ErrorBoundary: props => <MyErrorBoundary {...props} />,
   logger: {
     persist: {
@@ -78,7 +78,7 @@ vi.mock('@coze-arch/logger', () => ({
   },
 }));
 
-vi.mock('@coze-arch/i18n', () => ({
+vi.mock('@newcoze-arch/i18n', () => ({
   I18n: {
     t: vi.fn().mockImplementation((title: string) => title),
   },

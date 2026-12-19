@@ -26,7 +26,7 @@ import {
   sendTeaEvent,
   type EVENT_NAMES,
   type ParamsTypeDefine,
-} from '@coze-arch/bot-tea';
+} from '@newcoze-arch/bot-tea';
 
 /** Subsequent consideration of generalized packaging, adding parameters such as delay time and exposure ratio */
 type TeaExposureProps<TEventName extends EVENT_NAMES> = {

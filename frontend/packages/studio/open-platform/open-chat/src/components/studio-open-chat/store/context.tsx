@@ -32,7 +32,7 @@ import { useUpdateEffect } from 'ahooks';
 
 import { ChatSdkError, SDKErrorCode } from '@/util/error';
 import {
-  type CozeChatConfig,
+  type NewcozeChatConfig,
   type StudioChatProviderProps,
 } from '@/types/props';
 import { OpenApiSource } from '@/types/open';
@@ -47,7 +47,7 @@ export const ChatPropsContext = createContext<{
   store?: ChatStore;
 }>({});
 interface CProps extends StudioChatProviderProps {
-  chatConfig: CozeChatConfig;
+  chatConfig: NewcozeChatConfig;
 }
 export const ChatPropsProvider: FC<{
   children: ReactNode;
@@ -77,10 +77,10 @@ export const ChatPropsProvider: FC<{
   const appPropsState = useMemo(() => {
     // 这里是当有会话列表这个功能时，需要通过注入 openRequestInit 的方式注入会话列表中选择了的会话 id 和 选取 id
     const openRequestInit: StudioChatProviderProps['openRequestInit'] =
-      async cozeApi => {
+      async newcozeApi => {
         let res;
         if (typeof appProps.openRequestInit === 'function') {
-          res = await appProps.openRequestInit(cozeApi);
+          res = await appProps.openRequestInit(newcozeApi);
         } else if (appProps.openRequestInit) {
           res = appProps.openRequestInit;
         }

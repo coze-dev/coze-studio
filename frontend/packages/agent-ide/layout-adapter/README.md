@@ -1,4 +1,4 @@
-# @coze-agent-ide/layout-adapter
+# @newcoze-agent-ide/layout-adapter
 
 > Project template for react component with storybook.
 

@@ -14,13 +14,13 @@
  * limitations under the License.
  */
 
-import { ContentType, type MessageContent } from '@coze-common/chat-core';
-import { type ShortCutCommand } from '@coze-common/chat-area-plugins-chat-shortcuts';
-import { type MixInitResponse, type ChatMessage } from '@coze-common/chat-area';
+import { ContentType, type MessageContent } from '@newcoze-common/chat-core';
+import { type ShortCutCommand } from '@newcoze-common/chat-area-plugins-chat-shortcuts';
+import { type MixInitResponse, type ChatMessage } from '@newcoze-common/chat-area';
 import {
   type EnterMessage,
   type RoleType,
-  type ContentType as CozeApiContentType,
+  type ContentType as NewcozeApiContentType,
   type ObjectStringItem,
 } from '@coze/api';
 
@@ -171,12 +171,12 @@ class MessageConverterToSdk {
     return messageList
       ?.reverse()
       .map(item => {
-        const cozeMessage = this.convertMessage(item);
-        //(alias) type CozeApiContentType = "text" | "card" | "object_string"
+        const newcozeMessage = this.convertMessage(item);
+        //(alias) type NewcozeApiContentType = "text" | "card" | "object_string"
 
-        if (cozeMessage?.content_type === 'object_string') {
+        if (newcozeMessage?.content_type === 'object_string') {
           const contentObj = catchParse(
-            cozeMessage.content as unknown as string,
+            newcozeMessage.content as unknown as string,
           ) as ObjectStringItem[];
           const contentTemp = contentObj?.map(item2 => {
             if (item2.type === 'image' || item2.type === 'file') {
@@ -188,15 +188,15 @@ class MessageConverterToSdk {
             return item2;
           });
           if (contentTemp?.length === 1 && contentTemp[0]?.type === 'text') {
-            cozeMessage.content_type = 'text' as CozeApiContentType;
-            cozeMessage.content = contentTemp[0].text;
+            newcozeMessage.content_type = 'text' as NewcozeApiContentType;
+            newcozeMessage.content = contentTemp[0].text;
           } else if (contentTemp?.length > 0) {
-            cozeMessage.content = JSON.stringify(contentTemp);
+            newcozeMessage.content = JSON.stringify(contentTemp);
           } else {
             return null;
           }
         }
-        return cozeMessage;
+        return newcozeMessage;
       })
       .filter(item => !!item);
   }

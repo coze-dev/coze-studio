@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 
 export const DEFAULT_CONVERSATION_NAME = 'Default';
 
@@ -37,10 +37,10 @@ export const DEFAULT_CONNECTOR = {
   connectorName: I18n.t('workflow_saved_database'),
 };
 
-export const COZE_CONNECTOR_ID = '10000010';
+export const NEWCOZE_CONNECTOR_ID = '10000010';
 export const API_CONNECTOR_ID = '1024';
 export const CHAT_SDK_CONNECTOR_ID = '999';
-export const COZE_CONNECTOR_IDS = [COZE_CONNECTOR_ID, '10000122', '10000129'];
+export const NEWCOZE_CONNECTOR_IDS = [NEWCOZE_CONNECTOR_ID, '10000122', '10000129'];
 /**
  * Conversation that does not exist
  */
@@ -50,7 +50,7 @@ export const DISABLED_CONVERSATION = '0';
  * Only show these online channels, other backends do not support @qiangshunliang.
  */
 export const ALLOW_CONNECTORS = [
-  COZE_CONNECTOR_ID,
+  NEWCOZE_CONNECTOR_ID,
   API_CONNECTOR_ID,
   CHAT_SDK_CONNECTOR_ID,
 ];

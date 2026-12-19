@@ -14,10 +14,10 @@
  * limitations under the License.
  */
 
-/// <reference types='@coze-arch/bot-typings' />
+/// <reference types='@newcoze-arch/bot-typings' />
 
 interface Window {
-  CozeWebSDK: {
+  NewcozeWebSDK: {
     WebChatClient: unknown;
     WebCardRuntime: unknown;
     WebMdBoxRuntime: unknown;

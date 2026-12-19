@@ -23,7 +23,7 @@ import (
 
 	"github.com/cloudwego/eino/schema"
 
-	"github.com/coze-dev/coze-studio/backend/domain/agent/singleagent/entity"
+	"github.com/newcoze/newcoze/backend/domain/agent/singleagent/entity"
 )
 
 const (

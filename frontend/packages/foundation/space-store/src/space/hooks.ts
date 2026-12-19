@@ -16,9 +16,9 @@
 
 import { useEffect, useState } from 'react';
 
-import { useSpaceStore } from '@coze-foundation/space-store-adapter';
-import { useCurrentEnterpriseInfo } from '@coze-foundation/enterprise-store-adapter';
-import { type BotSpace } from '@coze-arch/bot-api/developer_api';
+import { useSpaceStore } from '@newcoze-foundation/space-store-adapter';
+import { useCurrentEnterpriseInfo } from '@newcoze-foundation/enterprise-store-adapter';
+import { type BotSpace } from '@newcoze-arch/bot-api/developer_api';
 
 export const useRefreshSpaces = (refresh?: boolean) => {
   const [loading, setLoading] = useState(true);

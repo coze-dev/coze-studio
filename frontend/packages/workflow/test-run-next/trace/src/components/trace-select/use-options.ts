@@ -19,8 +19,8 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 
 import dayjs from 'dayjs';
 import { useMemoizedFn } from 'ahooks';
-import { workflowApi } from '@coze-workflow/base';
-import { SpanStatus, type Span } from '@coze-arch/bot-api/workflow_api';
+import { workflowApi } from '@newcoze-workflow/base';
+import { SpanStatus, type Span } from '@newcoze-arch/bot-api/workflow_api';
 
 import { useTraceListStore } from '../../contexts';
 import { MAX_TRACE_LENGTH, MAX_TRACE_TIME } from '../../constants';
@@ -80,7 +80,7 @@ export const useOptions = (workflowId: string) => {
             next.unshift(first);
           }
         }
-        // eslint-disable-next-line @coze-arch/no-empty-catch -- no error required
+        // eslint-disable-next-line @newcoze-arch/no-empty-catch -- no error required
       } catch {
         // No error required
       }

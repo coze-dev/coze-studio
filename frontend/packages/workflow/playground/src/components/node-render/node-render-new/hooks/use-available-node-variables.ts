@@ -18,7 +18,7 @@ import { useEffect, startTransition } from 'react';
 
 import type { FlowNodeEntity } from '@flowgram-adapter/free-layout-editor';
 import { useRefresh } from '@flowgram-adapter/free-layout-editor';
-import { FlowNodeVariableData } from '@coze-workflow/variable';
+import { FlowNodeVariableData } from '@newcoze-workflow/variable';
 
 import { useVariableService } from '@/hooks';
 

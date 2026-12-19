@@ -29,13 +29,13 @@ enum ProductEntityType {
     WorkflowTemplateV2  = 23, // workflow template
     ImageflowTemplateV2 = 25, // Image stream template (this type has been offline and merged into workflow, but historical data will be preserved, and the front end will be treated as workflow display)
     ProjectTemplate     = 26, // project template
-    CozeToken        = 50, // Coze token products, theoretically there will only be one
+    NewcozeToken        = 50, // Newcoze token products, theoretically there will only be one
     MsgCredit        = 55, // Subscribe to the traffic package of credit, theoretically there will only be one
     SubsMsgCredit    = 60, // There is only one subscription product in theory
     Common           = 99,
     Topic = 101 // Special Topics (Compatible with previous designs)
 
-    SaasPlugin = 901 // Saas plugin,the plugins from coze saas
+    SaasPlugin = 901 // Saas plugin,the plugins from newcoze saas
 }
 
 enum SortType {

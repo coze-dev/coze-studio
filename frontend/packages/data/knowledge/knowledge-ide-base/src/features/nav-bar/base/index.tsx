@@ -15,7 +15,7 @@
  */
 
 import { useShallow } from 'zustand/react/shallow';
-import { useKnowledgeStore } from '@coze-data/knowledge-stores';
+import { useKnowledgeStore } from '@newcoze-data/knowledge-stores';
 
 import { ImportKnowledgeSourceButton } from '@/features/import-knowledge-source-button/base';
 import { KnowledgeIDENavBar as KnowledgeIDENavBarComponent } from '@/components/knowledge-nav-bar';

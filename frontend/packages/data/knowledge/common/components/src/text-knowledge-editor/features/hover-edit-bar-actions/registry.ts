@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { FeatureRegistry } from '@coze-data/feature-register';
+import { FeatureRegistry } from '@newcoze-data/feature-register';
 
 import { type HoverEditBarActionModule } from './module';
 

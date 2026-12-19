@@ -16,14 +16,14 @@
 
 import { useShallow } from 'zustand/react/shallow';
 import { cloneDeep } from 'lodash-es';
-import { type ContentType } from '@coze-common/chat-uikit';
+import { type ContentType } from '@newcoze-common/chat-uikit';
 import {
   type TextAndFileMixMessageProps,
   type SendMessageOptions,
   type NormalizedMessageProps,
   type UploadPluginInterface,
-} from '@coze-common/chat-core';
-import { type SendFileMessagePayload } from '@coze-common/chat-uikit-shared';
+} from '@newcoze-common/chat-core';
+import { type SendFileMessagePayload } from '@newcoze-common/chat-uikit-shared';
 
 import { useChatCore } from '../../context/use-chat-core';
 import { useChatAreaStoreSet } from '../../context/use-chat-area-context';

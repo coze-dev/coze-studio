@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
-import { type RuleItem } from '@coze-arch/bot-semi/Form';
+import { I18n } from '@newcoze-arch/i18n';
+import { type RuleItem } from '@newcoze-arch/bot-semi/Form';
 
 export const REAL_DATA_ID = '0';
 

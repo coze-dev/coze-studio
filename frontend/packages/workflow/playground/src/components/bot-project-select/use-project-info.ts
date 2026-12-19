@@ -15,8 +15,8 @@
  */
 
 import { useQuery } from '@tanstack/react-query';
-import { IntelligenceType } from '@coze-arch/idl/intelligence_api';
-import { intelligenceApi, MemoryApi } from '@coze-arch/bot-api';
+import { IntelligenceType } from '@newcoze-arch/idl/intelligence_api';
+import { intelligenceApi, MemoryApi } from '@newcoze-arch/bot-api';
 
 export const useProjectInfo = (projectId?: string) => {
   const { isLoading, data: variableList } = useQuery({

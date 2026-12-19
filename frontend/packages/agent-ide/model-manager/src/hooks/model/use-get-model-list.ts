@@ -16,17 +16,17 @@
 
 import { uniq } from 'lodash-es';
 import { useRequest } from 'ahooks';
-import { useMultiAgentStore } from '@coze-studio/bot-detail-store/multi-agent';
-import { useModelStore as useBotDetailModelStore } from '@coze-studio/bot-detail-store/model';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
-import { SpaceApi } from '@coze-arch/bot-space-api';
-import { CustomError } from '@coze-arch/bot-error';
-import { BotMode, ModelScene } from '@coze-arch/bot-api/developer_api';
-import { useBotEditor } from '@coze-agent-ide/bot-editor-context-store';
+import { useMultiAgentStore } from '@newcoze/bot-detail-store/multi-agent';
+import { useModelStore as useBotDetailModelStore } from '@newcoze/bot-detail-store/model';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
+import { SpaceApi } from '@newcoze-arch/bot-space-api';
+import { CustomError } from '@newcoze-arch/bot-error';
+import { BotMode, ModelScene } from '@newcoze-arch/bot-api/developer_api';
+import { useBotEditor } from '@newcoze-agent-ide/bot-editor-context-store';
 import {
   useBotCreatorContext,
   BotCreatorScene,
-} from '@coze-agent-ide/bot-creator-context';
+} from '@newcoze-agent-ide/bot-creator-context';
 
 import { ReportEventNames } from '../../report-events/report-event-names';
 

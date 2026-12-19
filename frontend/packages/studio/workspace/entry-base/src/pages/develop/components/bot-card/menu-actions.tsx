@@ -17,16 +17,16 @@
 import { useNavigate } from 'react-router-dom';
 import { useRef, type FC } from 'react';
 
-import { cozeMitt } from '@coze-common/coze-mitt';
-import { logger } from '@coze-arch/logger';
-import { type User } from '@coze-arch/idl/intelligence_api';
-import { I18n } from '@coze-arch/i18n';
+import { newcozeMitt } from '@newcoze-common/newcoze-mitt';
+import { logger } from '@newcoze-arch/logger';
+import { type User } from '@newcoze-arch/idl/intelligence_api';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozWarningCircleFill } from '@coze-arch/coze-design/icons';
 import { Menu, Toast, Tooltip } from '@coze-arch/coze-design';
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
-import { useUIModal } from '@coze-arch/bot-semi';
-import { CustomError } from '@coze-arch/bot-error';
-import { DeveloperApi } from '@coze-arch/bot-api';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
+import { useUIModal } from '@newcoze-arch/bot-semi';
+import { CustomError } from '@newcoze-arch/bot-error';
+import { DeveloperApi } from '@newcoze-arch/bot-api';
 
 export interface MenuCommonProps {
   id: string;
@@ -129,7 +129,7 @@ export const MenuCopyBot: FC<MenuCopyBotProps> = ({
   return (
     <Tooltip
       trigger={disabled ? 'custom' : 'hover'}
-      content={I18n.t('coze_copy_to_tips_1')}
+      content={I18n.t('newcoze_copy_to_tips_1')}
     >
       <Menu.Item
         data-testid="bot-card.copy"
@@ -182,7 +182,7 @@ export const MenuDeleteBot: FC<MenuDeleteBotProps> = ({
         showClose: false,
       });
       onDeleteSuccess?.();
-      cozeMitt.emit('refreshFavList', {
+      newcozeMitt.emit('refreshFavList', {
         id,
         numDelta: -1,
       });

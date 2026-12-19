@@ -16,22 +16,22 @@
 
 /**
  * PostCSS 插件：为 Semi 组件类名和 CSS 变量添加前缀
- * 解决 coze-design 里 hardcode 的 .semi-xxx 类名与 prefixCls 不匹配导致样式失效问题
+ * 解决 newcoze-design 里 hardcode 的 .semi-xxx 类名与 prefixCls 不匹配导致样式失效问题
  * 兼容多类名、嵌套、伪类、组合选择器等复杂情况
  *
- * 注意：本插件应在 coze-design 的样式被引入后生效，确保所有 .semi-xxx 都能被正确加前缀
+ * 注意：本插件应在 newcoze-design 的样式被引入后生效，确保所有 .semi-xxx 都能被正确加前缀
  *
  * 已添加调试代码，可通过环境变量 DEBUG_SEMI_CSS_VAR_PLUGIN 控制输出
  */
 
 import type { PluginCreator } from 'postcss';
 
-export const PREFIX_CLASS = 'coze-chat-sdk-semi';
+export const PREFIX_CLASS = 'newcoze-chat-sdk-semi';
 const CSS_VAR_PREFIX = `${PREFIX_CLASS}-`;
 const SEMI_CLASS_PREFIX = 'semi-';
 const CUSTOM_CLASS_PREFIX = `${PREFIX_CLASS}-`;
 
-// 处理选择器，将 .semi-xxx 替换为 .coze-chat-sdk-semi-xxx
+// 处理选择器，将 .semi-xxx 替换为 .newcoze-chat-sdk-semi-xxx
 function processSelector(selector: string): string {
   // 只处理 .semi-xxx（不管前面有无其它类名、伪类、组合等）
   // 例如：.semi-button、.semi-button-primary:hover、.foo .semi-button.bar

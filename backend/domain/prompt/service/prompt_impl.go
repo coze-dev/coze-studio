@@ -20,10 +20,10 @@ import (
 	"context"
 	"strings"
 
-	"github.com/coze-dev/coze-studio/backend/domain/prompt/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/prompt/internal/official"
-	"github.com/coze-dev/coze-studio/backend/domain/prompt/repository"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/slices"
+	"github.com/newcoze/newcoze/backend/domain/prompt/entity"
+	"github.com/newcoze/newcoze/backend/domain/prompt/internal/official"
+	"github.com/newcoze/newcoze/backend/domain/prompt/repository"
+	"github.com/newcoze/newcoze/backend/pkg/lang/slices"
 )
 
 type promptService struct {

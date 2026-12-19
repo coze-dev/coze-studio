@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type IPlugin, type Program, on } from '@coze-arch/idl2ts-plugin';
+import { type IPlugin, type Program, on } from '@newcoze-arch/idl2ts-plugin';
 import {
   type Identifier,
   type FunctionDefinition,
@@ -36,7 +36,7 @@ import {
   getAstFromNamespace,
   getSchemaRootByPath,
   getAnnotation,
-} from '@coze-arch/idl2ts-helper';
+} from '@newcoze-arch/idl2ts-helper';
 
 import { type Contexts, HOOK, type IProcessMetaItemCtx } from '../context';
 

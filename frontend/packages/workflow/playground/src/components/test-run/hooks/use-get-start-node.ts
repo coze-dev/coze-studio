@@ -16,8 +16,8 @@
 
 import { useCallback } from 'react';
 
-import { StandardNodeType } from '@coze-workflow/base';
-import { type ViewVariableMeta } from '@coze-workflow/base';
+import { StandardNodeType } from '@newcoze-workflow/base';
+import { type ViewVariableMeta } from '@newcoze-workflow/base';
 import { type FormModelV2 } from '@flowgram-adapter/free-layout-editor';
 import { FlowNodeFormData } from '@flowgram-adapter/free-layout-editor';
 import { useService } from '@flowgram-adapter/free-layout-editor';

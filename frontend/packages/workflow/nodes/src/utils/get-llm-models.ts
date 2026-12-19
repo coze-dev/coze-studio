@@ -19,16 +19,16 @@ import {
   captureException,
   RESPONSE_FORMAT_NAME,
   ResponseFormat,
-} from '@coze-workflow/base';
-import { logger } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
-import { ModelScene } from '@coze-arch/bot-api/playground_api';
+} from '@newcoze-workflow/base';
+import { logger } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
+import { ModelScene } from '@newcoze-arch/bot-api/playground_api';
 import {
   type GetTypeListRequest,
   type Model,
   type ModelParameter,
-} from '@coze-arch/bot-api/developer_api';
-import { DeveloperApi as developerApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/developer_api';
+import { DeveloperApi as developerApi } from '@newcoze-arch/bot-api';
 
 import { getLLMModelIds } from './get-llm-model-ids';
 

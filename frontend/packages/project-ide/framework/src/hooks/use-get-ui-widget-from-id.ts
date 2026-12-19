@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { URI, useIDEService, WidgetManager } from '@coze-project-ide/client';
+import { URI, useIDEService, WidgetManager } from '@newcoze-project-ide/client';
 
 import { type ProjectIDEWidget } from '../widgets/project-ide-widget';
 import { URI_SCHEME } from '../constants';

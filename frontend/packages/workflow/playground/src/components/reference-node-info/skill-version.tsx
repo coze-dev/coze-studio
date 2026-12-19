@@ -18,7 +18,7 @@ import React, { useMemo } from 'react';
 
 import semver from 'semver';
 import { toString } from 'lodash-es';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { useNodeVersionService } from '@/hooks/node-version';
 import { useGlobalState } from '@/hooks';

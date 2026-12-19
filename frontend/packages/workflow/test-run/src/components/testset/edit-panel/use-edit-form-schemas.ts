@@ -16,8 +16,8 @@
 
 import { isNil } from 'lodash-es';
 import { useRequest } from 'ahooks';
-import { type CaseDataDetail } from '@coze-arch/bot-api/debugger_api';
-import { debuggerApi } from '@coze-arch/bot-api';
+import { type CaseDataDetail } from '@newcoze-arch/bot-api/debugger_api';
+import { debuggerApi } from '@newcoze-arch/bot-api';
 
 import { useTestsetManageStore } from '../use-testset-manage-store';
 import {

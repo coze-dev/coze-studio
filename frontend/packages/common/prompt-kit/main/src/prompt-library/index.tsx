@@ -19,25 +19,25 @@ import { useEffect, useRef, useState } from 'react';
 import classNames from 'classnames';
 import { useEditor } from '@coze-editor/editor/react';
 import { type EditorAPI } from '@coze-editor/editor/preset-prompt';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozPlus } from '@coze-arch/coze-design/icons';
 import { Modal, type ModalProps, Search, Button } from '@coze-arch/coze-design';
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
-import { PlaygroundApi } from '@coze-arch/bot-api';
-import { LibraryBlockWidget } from '@coze-common/editor-plugins/library-insert';
-import { InputSlotWidget } from '@coze-common/editor-plugins/input-slot';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
+import { PlaygroundApi } from '@newcoze-arch/bot-api';
+import { LibraryBlockWidget } from '@newcoze-common/editor-plugins/library-insert';
+import { InputSlotWidget } from '@newcoze-common/editor-plugins/input-slot';
 import {
   PromptEditorRender,
   PromptEditorProvider,
-} from '@coze-common/prompt-kit-base/editor';
-import { usePromptConfiguratorModal } from '@coze-common/prompt-kit-adapter/create-prompt';
+} from '@newcoze-common/prompt-kit-base/editor';
+import { usePromptConfiguratorModal } from '@newcoze-common/prompt-kit-adapter/create-prompt';
 
 import { type LibraryInfo, getLibraryListByCategory } from './library-request';
 import { LibraryList, type InfiniteListRef } from './library-list';
 import { CopyPrompt, InsertToEditor, PromptDiff } from './footer-actions';
 import { EmptyPrompt } from './empty';
 
-import '@coze-common/prompt-kit-base/shared/css';
+import '@newcoze-common/prompt-kit-base/shared/css';
 import styles from './index.module.less';
 
 const getTabLabelMap = (isPersonal: boolean) => ({
@@ -95,7 +95,7 @@ interface PromptLibraryProps extends ModalProps {
   onCancel?: () => void;
 }
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 export const PromptLibrary = ({
   spaceId,
   onCancel,

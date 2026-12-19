@@ -17,8 +17,8 @@
 import isFunction from 'lodash-es/isFunction';
 import { isNil } from 'lodash-es';
 import { useCurrentEntity } from '@flowgram-adapter/free-layout-editor';
-import { variableUtils } from '@coze-workflow/variable';
-import { WorkflowNodeData } from '@coze-workflow/nodes';
+import { variableUtils } from '@newcoze-workflow/variable';
+import { WorkflowNodeData } from '@newcoze-workflow/nodes';
 import {
   type InputValueVO,
   type RefExpressionContent,
@@ -30,7 +30,7 @@ import {
   ValueExpression,
   type VariableTypeDTO,
   type VariableMetaDTO,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import { useAvailableNodeVariables } from '../hooks/use-available-node-variables';
 import { type VariableTagProps } from './variable-tag-list';
@@ -72,6 +72,9 @@ export function useInputParametersVariableTags(
       input,
     }));
   }
+
+  // Tolerate malformed entries (e.g. null / undefined slots) left by older drafts.
+  inputParameters = inputParameters.filter(Boolean);
 
   const variableTags = inputParameters.map(
     ({ name, input }): VariableTagProps => {

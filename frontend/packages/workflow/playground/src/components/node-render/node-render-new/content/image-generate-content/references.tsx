@@ -15,8 +15,8 @@
  */
 
 import { get } from 'lodash-es';
-import { useWorkflowNode } from '@coze-workflow/base';
-import { I18n, type I18nKeysNoOptionsType } from '@coze-arch/i18n';
+import { useWorkflowNode } from '@newcoze-workflow/base';
+import { I18n, type I18nKeysNoOptionsType } from '@newcoze-arch/i18n';
 
 import { Field, OverflowTagList } from '../../fields';
 import { Icon } from './icon';

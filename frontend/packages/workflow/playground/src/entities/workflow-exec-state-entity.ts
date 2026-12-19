@@ -14,15 +14,15 @@
  * limitations under the License.
  */
 
-import { type ValidateError } from '@coze-workflow/base/services';
+import { type ValidateError } from '@newcoze-workflow/base/services';
 import {
   type GetWorkFlowProcessData,
   WorkflowExeHistoryStatus,
   type NodeResult,
   type NodeEvent,
   type EventType,
-} from '@coze-workflow/base/api';
-import { type WorkflowExecStatus } from '@coze-workflow/base';
+} from '@newcoze-workflow/base/api';
+import { type WorkflowExecStatus } from '@newcoze-workflow/base';
 import { ConfigEntity } from '@flowgram-adapter/free-layout-editor';
 
 export type NodeError = ValidateError;

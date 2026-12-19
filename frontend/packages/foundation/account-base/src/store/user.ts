@@ -19,8 +19,8 @@ import { create } from 'zustand';
 import {
   type UserAuthInfo,
   type UserLabel,
-} from '@coze-arch/bot-api/developer_api';
-import { DeveloperApi, PlaygroundApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/developer_api';
+import { DeveloperApi, PlaygroundApi } from '@newcoze-arch/bot-api';
 
 import { type UserInfo } from '../types';
 

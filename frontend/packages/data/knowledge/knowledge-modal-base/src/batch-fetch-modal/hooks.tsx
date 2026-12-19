@@ -15,11 +15,11 @@
  */
 
 import { useRequest } from 'ahooks';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { I18n } from '@coze-arch/i18n';
-import { KnowledgeApi } from '@coze-arch/bot-api';
-import { useDataModalWithCoze } from '@coze-data/utils';
-import { DataNamespace, dataReporter } from '@coze-data/reporter';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { I18n } from '@newcoze-arch/i18n';
+import { KnowledgeApi } from '@newcoze-arch/bot-api';
+import { useDataModalWithNewcoze } from '@newcoze-data/utils';
+import { DataNamespace, dataReporter } from '@newcoze-data/reporter';
 
 import {
   useBatchCheckboxDoc,
@@ -62,7 +62,7 @@ export const useBatchFetchModal = (props: TBatchFetchModalProps) => {
     },
   );
 
-  const { modal, open, close } = useDataModalWithCoze({
+  const { modal, open, close } = useDataModalWithNewcoze({
     title: I18n.t('knowledge_optimize_008'),
     centered: true,
     cancelText: I18n.t('Cancel'),

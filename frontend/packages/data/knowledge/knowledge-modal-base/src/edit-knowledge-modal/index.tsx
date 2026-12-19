@@ -17,17 +17,17 @@
 import { useCallback, useRef, useState } from 'react';
 
 import {
-  CozeFormTextArea,
-  CozeInputWithCountField,
-  useDataModalWithCoze,
-} from '@coze-data/utils';
-import { KnowledgeE2e } from '@coze-data/e2e';
+  NewcozeFormTextArea,
+  NewcozeInputWithCountField,
+  useDataModalWithNewcoze,
+} from '@newcoze-data/utils';
+import { KnowledgeE2e } from '@newcoze-data/e2e';
 import {
   PictureUpload,
   type RenderAutoGenerateParams,
-} from '@coze-common/biz-components/picture-upload';
-import { I18n } from '@coze-arch/i18n';
-import { FileBizType, IconType } from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-common/biz-components/picture-upload';
+import { I18n } from '@newcoze-arch/i18n';
+import { FileBizType, IconType } from '@newcoze-arch/bot-api/developer_api';
 import { Form } from '@coze-arch/coze-design';
 
 import { DATA_REFACTOR_CLASS_NAME } from '../constant';
@@ -68,7 +68,7 @@ export function useEditKnowledgeModal(props: UseEditKnowledgeModalProps) {
   };
 
   const { open, close, modal, disableOk, enableOk, canOk } =
-    useDataModalWithCoze({
+    useDataModalWithNewcoze({
       title: I18n.t('datasets_editProfile_title'),
       cancelText: I18n.t('Cancel'),
       centered: true,
@@ -121,7 +121,7 @@ export function useEditKnowledgeModal(props: UseEditKnowledgeModalProps) {
             }
           }}
         >
-          <CozeInputWithCountField
+          <NewcozeInputWithCountField
             data-testid={KnowledgeE2e.KnowledgeEditModalNameInput}
             field="name"
             label={I18n.t('datasets_model_create_name')}
@@ -135,7 +135,7 @@ export function useEditKnowledgeModal(props: UseEditKnowledgeModalProps) {
             placeholder={I18n.t('datasets_model_create_name_placeholder')}
             validate={validateNL2SqlName}
           />
-          <CozeFormTextArea
+          <NewcozeFormTextArea
             data-testid={KnowledgeE2e.KnowledgeEditModalDescInput}
             field="description"
             label={I18n.t('datasets_model_create_description')}

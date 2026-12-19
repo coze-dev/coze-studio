@@ -15,7 +15,7 @@
  */
 
 /* eslint-disable complexity */
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { useCallback, useEffect, useState, useRef } from 'react';
 
 import {

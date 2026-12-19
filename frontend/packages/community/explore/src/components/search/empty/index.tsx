@@ -14,10 +14,10 @@
  * limitations under the License.
  */
 
-import { SearchNoResult } from '@coze-studio/components/search-no-result';
-import { type EmptyProps } from '@coze-community/components';
-import { ResponsiveList } from '@coze-arch/responsive-kit';
-import { I18n } from '@coze-arch/i18n';
+import { SearchNoResult } from '@newcoze/components/search-no-result';
+import { type EmptyProps } from '@newcoze-community/components';
+import { ResponsiveList } from '@newcoze-arch/responsive-kit';
+import { I18n } from '@newcoze-arch/i18n';
 import { Button } from '@coze-arch/coze-design';
 
 import { SearchSkeleton } from '../search-card';

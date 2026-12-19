@@ -18,27 +18,27 @@ import { type FC, useState } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
 import { useRequest } from 'ahooks';
-import { usePageRuntimeStore } from '@coze-studio/bot-detail-store/page-runtime';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
+import { usePageRuntimeStore } from '@newcoze/bot-detail-store/page-runtime';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
 import {
   REPORT_EVENTS as ReportEventNames,
   createReportEvent,
-} from '@coze-arch/report-events';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-arch/report-events';
+import { I18n } from '@newcoze-arch/i18n';
 import { Button } from '@coze-arch/coze-design';
-import { openNewWindow, getParamsFromQuery } from '@coze-arch/bot-utils';
-import { BotPageFromEnum } from '@coze-arch/bot-typings/common';
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
-import { useSpaceList, useSpaceStore } from '@coze-arch/bot-studio-store';
-import { SpaceApi } from '@coze-arch/bot-space-api';
-import { type Size } from '@coze-arch/bot-semi/Button';
-import { UIButton, Toast } from '@coze-arch/bot-semi';
-import { CustomError } from '@coze-arch/bot-error';
+import { openNewWindow, getParamsFromQuery } from '@newcoze-arch/bot-utils';
+import { BotPageFromEnum } from '@newcoze-arch/bot-typings/common';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
+import { useSpaceList, useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { SpaceApi } from '@newcoze-arch/bot-space-api';
+import { type Size } from '@newcoze-arch/bot-semi/Button';
+import { UIButton, Toast } from '@newcoze-arch/bot-semi';
+import { CustomError } from '@newcoze-arch/bot-error';
 import {
   ProductEntityType,
   type ProductMetaInfo,
-} from '@coze-arch/bot-api/product_api';
-import { DeveloperApi, PlaygroundApi, ProductApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/product_api';
+import { DeveloperApi, PlaygroundApi, ProductApi } from '@newcoze-arch/bot-api';
 
 import { SelectSpaceModal } from '../select-space-modal';
 
@@ -55,9 +55,9 @@ interface DuplicateBotProps {
   pageFrom?: BotPageFromEnum;
   version?: string;
   buttonSize?: Size;
-  enableCozeDesign?: boolean;
+  enableNewcozeDesign?: boolean;
   /**
-   * CozeDesign only takes effect in the case of
+   * NewcozeDesign only takes effect in the case of
    */
   isBlock?: boolean;
   eventCallbacks?: Partial<{
@@ -76,7 +76,7 @@ export const DuplicateBot: FC<DuplicateBotProps> = ({
   pageFrom,
   version,
   buttonSize,
-  enableCozeDesign,
+  enableNewcozeDesign,
   isBlock,
   eventCallbacks,
 }) => {
@@ -293,7 +293,7 @@ export const DuplicateBot: FC<DuplicateBotProps> = ({
 
   return (
     <>
-      {enableCozeDesign ? (
+      {enableNewcozeDesign ? (
         <Button
           type="primary"
           theme="solid"

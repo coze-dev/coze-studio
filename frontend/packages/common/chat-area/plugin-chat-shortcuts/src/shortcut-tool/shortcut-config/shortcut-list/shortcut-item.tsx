@@ -16,16 +16,16 @@
 
 import { type FC, useEffect, useRef } from 'react';
 
-import type { ShortCutCommand } from '@coze-agent-ide/tool-config';
+import type { ShortCutCommand } from '@newcoze-agent-ide/tool-config';
 import {
   ToolItem,
   ToolItemActionEdit,
   ToolItemActionDelete,
   ToolItemActionDrag,
-} from '@coze-agent-ide/tool';
-import { type ConnectDnd } from '@coze-studio/components';
-import { I18n } from '@coze-arch/i18n';
-import { UIModal } from '@coze-arch/bot-semi';
+} from '@newcoze-agent-ide/tool';
+import { type ConnectDnd } from '@newcoze/components';
+import { I18n } from '@newcoze-arch/i18n';
+import { UIModal } from '@newcoze-arch/bot-semi';
 
 import style from '../index.module.less';
 import DefaultShortcutIcon from '../../../assets/shortcut-icon-default.svg';

@@ -15,12 +15,12 @@
  */
 
 import { useShallow } from 'zustand/react/shallow';
-import { useBotSkillStore } from '@coze-studio/bot-detail-store/bot-skill';
-import { type WorkFlowItemType } from '@coze-studio/bot-detail-store';
-import { FormatType } from '@coze-arch/idl/knowledge';
-import { WorkflowMode } from '@coze-arch/idl/developer_api';
-import { useDatasetStore } from '@coze-data/knowledge-data-set-for-agent';
-import { type ILibraryItem } from '@coze-common/editor-plugins/library-insert';
+import { useBotSkillStore } from '@newcoze/bot-detail-store/bot-skill';
+import { type WorkFlowItemType } from '@newcoze/bot-detail-store';
+import { FormatType } from '@newcoze-arch/idl/knowledge';
+import { WorkflowMode } from '@newcoze-arch/idl/developer_api';
+import { useDatasetStore } from '@newcoze-data/knowledge-data-set-for-agent';
+import { type ILibraryItem } from '@newcoze-common/editor-plugins/library-insert';
 
 const useAddPluginLibrary = () => {
   const { pluginApis, updateSkillPluginApis } = useBotSkillStore(

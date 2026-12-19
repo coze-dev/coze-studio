@@ -19,8 +19,8 @@ import React, { useCallback, useRef } from 'react';
 
 import { useEditor } from '@coze-editor/editor/react';
 import type { EditorAPI } from '@coze-editor/editor/preset-prompt';
-import type { TreeNodeData } from '@coze-arch/bot-semi/Tree';
-import { Tree } from '@coze-arch/bot-semi';
+import type { TreeNodeData } from '@newcoze-arch/bot-semi/Tree';
+import { Tree } from '@newcoze-arch/bot-semi';
 
 import styles from '../style.module.less';
 import { useDeepEqualMemo } from '../../../expression/shared';

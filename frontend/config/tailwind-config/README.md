@@ -1,6 +1,6 @@
-# @coze-arch/tailwind-config
+# @newcoze-arch/tailwind-config
 
-A comprehensive Tailwind CSS configuration package for the Coze design system, providing consistent theming, color palettes, and semantic design tokens across all applications.
+A comprehensive Tailwind CSS configuration package for the Newcoze design system, providing consistent theming, color palettes, and semantic design tokens across all applications.
 
 ## Features
 
@@ -18,7 +18,7 @@ A comprehensive Tailwind CSS configuration package for the Coze design system, p
 
 ```bash
 # Install the package in your workspace
-pnpm add @coze-arch/tailwind-config@workspace:*
+pnpm add @newcoze-arch/tailwind-config@workspace:*
 
 # Update Rush to install dependencies
 rush update
@@ -29,10 +29,10 @@ rush update
 In your `tailwind.config.js`:
 
 ```javascript
-const cozeConfig = require('@coze-arch/tailwind-config');
+const newcozeConfig = require('@newcoze-arch/tailwind-config');
 
 module.exports = {
-  ...cozeConfig,
+  ...newcozeConfig,
   content: [
     './src/**/*.{js,ts,jsx,tsx}',
     // your content paths
@@ -40,24 +40,24 @@ module.exports = {
   // extend or override as needed
   theme: {
     extend: {
-      ...cozeConfig.theme.extend,
+      ...newcozeConfig.theme.extend,
       // your custom extensions
     },
   },
 };
 ```
 
-### Using the Coze Plugin
+### Using the Newcoze Plugin
 
 For semantic utilities and CSS variables:
 
 ```javascript
-const cozePlugin = require('@coze-arch/tailwind-config/coze');
+const newcozePlugin = require('@newcoze-arch/tailwind-config/newcoze');
 
 module.exports = {
   // ... your config
   plugins: [
-    cozePlugin,
+    newcozePlugin,
     // other plugins
   ],
 };
@@ -68,7 +68,7 @@ module.exports = {
 Convert design tokens to Tailwind configuration:
 
 ```javascript
-import { designTokenToTailwindConfig, getPackagesContents } from '@coze-arch/tailwind-config/design-token';
+import { designTokenToTailwindConfig, getPackagesContents } from '@newcoze-arch/tailwind-config/design-token';
 
 const tokenConfig = designTokenToTailwindConfig(yourDesignTokens);
 
@@ -135,9 +135,9 @@ The default export provides a complete Tailwind configuration with:
 'text-24px'            // 24px
 ```
 
-### Coze Plugin
+### Newcoze Plugin
 
-The Coze plugin adds semantic utility classes and CSS variables:
+The Newcoze plugin adds semantic utility classes and CSS variables:
 
 ```javascript
 // Semantic foreground classes
@@ -201,7 +201,7 @@ const contents = getPackagesContents();
 ```
 src/
 ├── index.js           # Main Tailwind configuration
-├── coze.js           # Coze plugin with semantic utilities
+├── newcoze.js           # Newcoze plugin with semantic utilities
 ├── design-token.ts   # Design token conversion utilities
 ├── light.js          # Light theme CSS variables
 └── dark.js           # Dark theme CSS variables
@@ -213,15 +213,15 @@ The package uses CSS variables for theming:
 
 ```css
 :root {
-  --coze-brand-5: 81, 71, 255;
-  --coze-fg-3: 15, 21, 40;
-  --coze-bg-1: 247, 247, 252;
+  --newcoze-brand-5: 81, 71, 255;
+  --newcoze-fg-3: 15, 21, 40;
+  --newcoze-bg-1: 247, 247, 252;
 }
 
 .dark {
-  --coze-brand-5: 166, 166, 255;
-  --coze-fg-3: 255, 255, 255;
-  --coze-bg-1: 24, 28, 43;
+  --newcoze-brand-5: 166, 166, 255;
+  --newcoze-fg-3: 255, 255, 255;
+  --newcoze-bg-1: 24, 28, 43;
 }
 ```
 
@@ -229,11 +229,11 @@ Colors are defined as RGB values to support alpha transparency:
 
 ```css
 .text-brand-5 {
-  color: rgba(var(--coze-brand-5), 1);
+  color: rgba(var(--newcoze-brand-5), 1);
 }
 
 .bg-brand-1 {
-  background-color: rgba(var(--coze-brand-1), var(--coze-brand-1-alpha));
+  background-color: rgba(var(--newcoze-brand-1), var(--newcoze-brand-1-alpha));
 }
 ```
 
@@ -242,7 +242,7 @@ Colors are defined as RGB values to support alpha transparency:
 1. Add the RGB values to `light.js` and `dark.js`
 2. Add alpha values for transparency support
 3. Update the main configuration in `index.js`
-4. Add semantic classes to `coze.js` if needed
+4. Add semantic classes to `newcoze.js` if needed
 
 ### Testing
 
@@ -267,10 +267,10 @@ pnpm build
 
 ### Development Dependencies
 
-- **@coze-arch/eslint-config** (workspace:*) - Shared ESLint configuration
-- **@coze-arch/ts-config** (workspace:*) - Shared TypeScript configuration
+- **@newcoze-arch/eslint-config** (workspace:*) - Shared ESLint configuration
+- **@newcoze-arch/ts-config** (workspace:*) - Shared TypeScript configuration
 - **@types/node** (^18) - Node.js type definitions
 
 ## License
 
-This package is part of the Coze architecture and follows the project's licensing terms.
+This package is part of the Newcoze architecture and follows the project's licensing terms.

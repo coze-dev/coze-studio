@@ -17,19 +17,19 @@
 import { useRef } from 'react';
 
 import { useHover } from 'ahooks';
-import { MessageFeedbackType } from '@coze-common/chat-core';
+import { MessageFeedbackType } from '@newcoze-common/chat-core';
 import {
   useChatAreaLayout,
   useLatestSectionId,
   useMessageBoxContext,
-} from '@coze-common/chat-area';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-common/chat-area';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozThumbsup,
   IconCozThumbsupFill,
 } from '@coze-arch/coze-design/icons';
 import { Tooltip, IconButton } from '@coze-arch/coze-design';
-import { Layout } from '@coze-common/chat-uikit-shared';
+import { Layout } from '@newcoze-common/chat-uikit-shared';
 
 import { getShowFeedback } from '../../utils/get-show-feedback';
 import { useReportMessageFeedback } from '../../hooks/use-report-message-feedback';

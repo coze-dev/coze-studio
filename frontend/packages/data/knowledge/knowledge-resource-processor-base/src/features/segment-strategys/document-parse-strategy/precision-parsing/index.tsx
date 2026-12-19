@@ -16,8 +16,8 @@
 
 import { merge, omit } from 'lodash-es';
 import classNames from 'classnames';
-import { type ParsingStrategy, ParsingType } from '@coze-arch/idl/knowledge';
-import { I18n } from '@coze-arch/i18n';
+import { type ParsingStrategy, ParsingType } from '@newcoze-arch/idl/knowledge';
+import { I18n } from '@newcoze-arch/i18n';
 import { Radio, Divider, type FormApi } from '@coze-arch/coze-design';
 
 import { type PDFDocumentFilterValue } from '@/features/knowledge-type/text/interface';

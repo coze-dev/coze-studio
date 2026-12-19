@@ -15,7 +15,7 @@
  */
 
 import { set, get } from 'lodash-es';
-import { useWorkflowNode, StandardNodeType } from '@coze-workflow/base';
+import { useWorkflowNode, StandardNodeType } from '@newcoze-workflow/base';
 
 import { useWorkflowDetailModalStore } from './use-workflow-detail-modal-store';
 import { type DatabaseDetailTab } from './types';

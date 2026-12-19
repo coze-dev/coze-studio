@@ -14,11 +14,11 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { useCallback, useEffect, useRef, useState } from 'react';
 
 import { useUnmount } from 'ahooks';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Toast } from '@coze-arch/coze-design';
 
 import ImageUploader, { ImgUploadErrNo } from './image-uploader';

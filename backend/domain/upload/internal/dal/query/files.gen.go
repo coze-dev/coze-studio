@@ -32,7 +32,7 @@ import (
 
 	"gorm.io/plugin/dbresolver"
 
-	"github.com/coze-dev/coze-studio/backend/domain/upload/internal/dal/model"
+	"github.com/newcoze/newcoze/backend/domain/upload/internal/dal/model"
 )
 
 func newFiles(db *gorm.DB, opts ...gen.DOOption) files {
@@ -52,7 +52,7 @@ func newFiles(db *gorm.DB, opts ...gen.DOOption) files {
 	_files.Source = field.NewInt32(tableName, "source")
 	_files.CreatorID = field.NewString(tableName, "creator_id")
 	_files.ContentType = field.NewString(tableName, "content_type")
-	_files.CozeAccountID = field.NewInt64(tableName, "coze_account_id")
+	_files.NewcozeAccountID = field.NewInt64(tableName, "newcoze_account_id")
 	_files.CreatedAt = field.NewInt64(tableName, "created_at")
 	_files.UpdatedAt = field.NewInt64(tableName, "updated_at")
 	_files.DeletedAt = field.NewField(tableName, "deleted_at")
@@ -76,7 +76,7 @@ type files struct {
 	Source        field.Int32  // source：1 from API,
 	CreatorID     field.String // creator id
 	ContentType   field.String // content type
-	CozeAccountID field.Int64  // coze account id
+	NewcozeAccountID field.Int64  // newcoze account id
 	CreatedAt     field.Int64  // Create Time in Milliseconds
 	UpdatedAt     field.Int64  // Update Time in Milliseconds
 	DeletedAt     field.Field  // Delete Time
@@ -105,7 +105,7 @@ func (f *files) updateTableName(table string) *files {
 	f.Source = field.NewInt32(table, "source")
 	f.CreatorID = field.NewString(table, "creator_id")
 	f.ContentType = field.NewString(table, "content_type")
-	f.CozeAccountID = field.NewInt64(table, "coze_account_id")
+	f.NewcozeAccountID = field.NewInt64(table, "newcoze_account_id")
 	f.CreatedAt = field.NewInt64(table, "created_at")
 	f.UpdatedAt = field.NewInt64(table, "updated_at")
 	f.DeletedAt = field.NewField(table, "deleted_at")
@@ -135,7 +135,7 @@ func (f *files) fillFieldMap() {
 	f.fieldMap["source"] = f.Source
 	f.fieldMap["creator_id"] = f.CreatorID
 	f.fieldMap["content_type"] = f.ContentType
-	f.fieldMap["coze_account_id"] = f.CozeAccountID
+	f.fieldMap["newcoze_account_id"] = f.NewcozeAccountID
 	f.fieldMap["created_at"] = f.CreatedAt
 	f.fieldMap["updated_at"] = f.UpdatedAt
 	f.fieldMap["deleted_at"] = f.DeletedAt

@@ -21,7 +21,7 @@ import {
   type Program,
   on,
   after,
-} from '@coze-arch/idl2ts-plugin';
+} from '@newcoze-arch/idl2ts-plugin';
 import {
   type EnumDefinition,
   isStructDefinition,
@@ -66,7 +66,7 @@ import {
   getFieldsAlias,
   SyntaxType,
   type UnifyStatement,
-} from '@coze-arch/idl2ts-helper';
+} from '@newcoze-arch/idl2ts-helper';
 import * as t from '@babel/types';
 
 import { type Options } from '../types';

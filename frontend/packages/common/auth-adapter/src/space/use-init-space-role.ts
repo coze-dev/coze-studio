@@ -21,8 +21,8 @@
 import { useEffect } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
-import { SpaceRoleType } from '@coze-arch/idl/developer_api';
-import { useSpaceAuthStore } from '@coze-common/auth';
+import { SpaceRoleType } from '@newcoze-arch/idl/developer_api';
+import { useSpaceAuthStore } from '@newcoze-common/auth';
 
 export function useInitSpaceRole(spaceId: string) {
   const { setIsReady, setRoles, isReady } = useSpaceAuthStore(

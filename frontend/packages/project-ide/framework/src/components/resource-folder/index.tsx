@@ -17,7 +17,7 @@
 /* eslint-disable complexity */
 /* eslint-disable max-lines */
 /* eslint-disable max-lines-per-function */
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 
 import ReactDOM from 'react-dom';
 import React, {

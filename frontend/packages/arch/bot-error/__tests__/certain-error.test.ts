@@ -16,7 +16,7 @@
 
 import { type Mock } from 'vitest';
 import { isAxiosError } from 'axios';
-import { isApiError } from '@coze-arch/bot-http';
+import { isApiError } from '@newcoze-arch/bot-http';
 
 import {
   getErrorName,
@@ -25,7 +25,7 @@ import {
 } from '../src/certain-error';
 import { isCustomError, isChunkError } from '../src';
 
-vi.mock('@coze-arch/logger', () => ({
+vi.mock('@newcoze-arch/logger', () => ({
   logger: {
     info: vi.fn(),
     createLoggerWith: vi.fn(() => ({
@@ -47,7 +47,7 @@ vi.mock('axios', async () => {
     isAxiosError: vi.fn(),
   };
 });
-vi.mock('@coze-arch/bot-http', () => ({
+vi.mock('@newcoze-arch/bot-http', () => ({
   isApiError: vi.fn(),
 }));
 vi.mock('../src/custom-error', () => ({

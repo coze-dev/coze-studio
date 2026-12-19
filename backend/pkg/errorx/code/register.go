@@ -17,7 +17,7 @@
 package code
 
 import (
-	"github.com/coze-dev/coze-studio/backend/pkg/errorx/internal"
+	"github.com/newcoze/newcoze/backend/pkg/errorx/internal"
 )
 
 type RegisterOptionFn = internal.RegisterOption

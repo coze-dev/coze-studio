@@ -1,4 +1,4 @@
-# @coze-agent-ide/chat-background-shared
+# @newcoze-agent-ide/chat-background-shared
 
 > Project template for react component with storybook.
 

@@ -23,7 +23,7 @@ import {
   type ViewVariableMeta,
   type ViewVariableType,
   WorkflowNode,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 export const getLeftRightVariable = (params: {
   node: WorkflowNodeEntity;

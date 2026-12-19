@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import FornaxApiService from '@coze-arch/idl/fornax_api';
+import FornaxApiService from '@newcoze-arch/idl/fornax_api';
 
 import { axiosInstance, type BotAPIRequestConfig } from './axios';
 

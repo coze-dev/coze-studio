@@ -20,8 +20,8 @@ import {
   useService,
   WorkflowDocument,
 } from '@flowgram-adapter/free-layout-editor';
-import { WorkflowNodeRefVariablesData } from '@coze-workflow/variable';
-import { WorkflowNodeData } from '@coze-workflow/nodes';
+import { WorkflowNodeRefVariablesData } from '@newcoze-workflow/variable';
+import { WorkflowNodeData } from '@newcoze-workflow/nodes';
 import {
   StandardNodeType,
   CONVERSATION_NODES,
@@ -30,7 +30,7 @@ import {
   WorkflowMode,
   ValueExpression,
   CONVERSATION_NAME,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import { TestFormType } from '../constants';
 import {

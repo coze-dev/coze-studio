@@ -19,7 +19,7 @@ import React from 'react';
 import classNames from 'classnames';
 import { IconCozAddNode } from '@coze-arch/coze-design/icons';
 import { IconButton, type ButtonProps } from '@coze-arch/coze-design';
-import { IconAdd } from '@coze-arch/bot-icons';
+import { IconAdd } from '@newcoze-arch/bot-icons';
 
 import styles from './index.module.less';
 

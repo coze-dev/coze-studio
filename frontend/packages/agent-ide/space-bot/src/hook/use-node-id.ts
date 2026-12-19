@@ -31,7 +31,7 @@ export function useCurrentNodeId() {
   try {
     // eslint-disable-next-line react-hooks/rules-of-hooks -- no conditional call to hook
     nodeId = useCurrentEntity().id;
-    // eslint-disable-next-line @coze-arch/use-error-in-catch -- SDK meets expected errors, no additional processing required
+    // eslint-disable-next-line @newcoze-arch/use-error-in-catch -- SDK meets expected errors, no additional processing required
   } catch {
     nodeId = undefined;
   }

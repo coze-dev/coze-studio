@@ -16,8 +16,8 @@
 
 import { useLocation } from 'react-router-dom';
 
-import { useIsLogined } from '@coze-arch/foundation-sdk';
-import { useRouteConfig } from '@coze-arch/bot-hooks';
+import { useIsLogined } from '@newcoze-arch/foundation-sdk';
+import { useRouteConfig } from '@newcoze-arch/bot-hooks';
 
 export const useHasSider = () => {
   const config = useRouteConfig();

@@ -16,7 +16,7 @@
 
 import { type ReactNode } from 'react';
 
-import { type RoleType } from '@coze-arch/idl/social_api';
+import { type RoleType } from '@newcoze-arch/idl/social_api';
 
 export enum MessageGenerateMode {
   FixedContent = 0,

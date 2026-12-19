@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { ModelStyle } from '@coze-arch/bot-api/developer_api';
-import { type ModelPresetValues } from '@coze-agent-ide/bot-editor-context-store';
+import { ModelStyle } from '@newcoze-arch/bot-api/developer_api';
+import { type ModelPresetValues } from '@newcoze-agent-ide/bot-editor-context-store';
 
 import { primitiveExhaustiveCheck } from '../exhaustive-check';
 

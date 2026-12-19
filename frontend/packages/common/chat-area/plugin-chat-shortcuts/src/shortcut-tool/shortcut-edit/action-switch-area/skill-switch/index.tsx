@@ -17,8 +17,8 @@
 import React, { type FC } from 'react';
 
 import cls from 'classnames';
-import { I18n } from '@coze-arch/i18n';
-import { Form } from '@coze-arch/bot-semi';
+import { I18n } from '@newcoze-arch/i18n';
+import { Form } from '@newcoze-arch/bot-semi';
 
 import style from '../../index.module.less';
 import FieldLabel from '../../components/field-label';

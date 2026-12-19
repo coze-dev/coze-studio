@@ -19,20 +19,20 @@ import { useEffect, type FC } from 'react';
 import { useShallow } from 'zustand/react/shallow';
 import classNames from 'classnames';
 import { useSafeState } from 'ahooks';
-import { useWorkflowPublishedModel } from '@coze-agent-ide/space-bot/hook';
-import { useBotSkillStore } from '@coze-studio/bot-detail-store/bot-skill';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
+import { useWorkflowPublishedModel } from '@newcoze-agent-ide/space-bot/hook';
+import { useBotSkillStore } from '@newcoze/bot-detail-store/bot-skill';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
 import {
   type WorkFlowItemType,
   useBotDetailIsReadonly,
-} from '@coze-studio/bot-detail-store';
-import { useReportTti } from '@coze-arch/report-tti';
-import { PluginType, WorkflowMode } from '@coze-arch/idl/developer_api';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze/bot-detail-store';
+import { useReportTti } from '@newcoze-arch/report-tti';
+import { PluginType, WorkflowMode } from '@newcoze-arch/idl/developer_api';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozPlus } from '@coze-arch/coze-design/icons';
-import { CustomError } from '@coze-arch/bot-error';
-import { PluginDevelopApi } from '@coze-arch/bot-api';
-import { WorkflowCard } from '@coze-agent-ide/workflow-as-agent-adapter';
+import { CustomError } from '@newcoze-arch/bot-error';
+import { PluginDevelopApi } from '@newcoze-arch/bot-api';
+import { WorkflowCard } from '@newcoze-agent-ide/workflow-as-agent-adapter';
 
 import { useBotWorkFlowListModal } from './use-agent-workflow-modal';
 const addCardStyle = classNames(

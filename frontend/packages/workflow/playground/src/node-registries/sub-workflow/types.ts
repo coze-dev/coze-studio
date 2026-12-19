@@ -25,7 +25,7 @@ import {
   type ReleasedWorkflow,
   type WorkflowDetailInfoData,
   type DTODefine,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import type { NodeMeta, SettingOnErrorDTO, SettingOnErrorVO } from '@/typing';
 

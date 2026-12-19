@@ -15,7 +15,7 @@
  */
 
 import { type Validate } from '@flowgram-adapter/free-layout-editor';
-import { settingOnErrorValidator } from '@coze-workflow/nodes';
+import { settingOnErrorValidator } from '@newcoze-workflow/nodes';
 
 /**
  * exception setting check

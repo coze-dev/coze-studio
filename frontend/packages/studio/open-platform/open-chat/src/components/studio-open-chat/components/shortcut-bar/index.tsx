@@ -21,9 +21,9 @@ import {
   ShortcutBar as ChatAreaShortcutBar,
   getUIModeByBizScene,
   type ShortCutCommand,
-} from '@coze-common/chat-area-plugins-chat-shortcuts';
-import { type ChatInputIntegrationController } from '@coze-common/chat-area';
-import { ToolType } from '@coze-arch/idl/playground_api';
+} from '@newcoze-common/chat-area-plugins-chat-shortcuts';
+import { type ChatInputIntegrationController } from '@newcoze-common/chat-area';
+import { ToolType } from '@newcoze-arch/idl/playground_api';
 
 import { useChatAppStore } from '../../store';
 import { useIsShowBackground } from '../../hooks/use-is-show-background';

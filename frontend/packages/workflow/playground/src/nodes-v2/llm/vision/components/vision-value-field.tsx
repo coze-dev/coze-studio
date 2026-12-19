@@ -20,7 +20,7 @@ import {
   Field,
   type FieldRenderProps,
 } from '@flowgram-adapter/free-layout-editor';
-import { type ValueExpression, ViewVariableType } from '@coze-workflow/base';
+import { type ValueExpression, ViewVariableType } from '@newcoze-workflow/base';
 
 import { ValueExpressionInput } from '@/nodes-v2/components/value-expression-input';
 import { FormItemFeedback } from '@/nodes-v2/components/form-item-feedback';

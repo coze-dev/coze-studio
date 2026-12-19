@@ -18,7 +18,7 @@ import {
   getArrayItemKey,
   getMockValue,
   ROOT_KEY,
-} from '@coze-studio/mockset-shared';
+} from '@newcoze/mockset-shared';
 
 import {
   MockDataStatus,

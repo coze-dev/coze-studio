@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type NodeResult } from '@coze-workflow/base';
-import { logger } from '@coze-arch/logger';
+import { type NodeResult } from '@newcoze-workflow/base';
+import { logger } from '@newcoze-arch/logger';
 
 interface Extra {
   response_extra: { variable_select: number[] };

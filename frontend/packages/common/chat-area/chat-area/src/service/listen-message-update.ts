@@ -17,9 +17,9 @@
 import ChatCore, {
   type SdkMessageEvent,
   type SdkPullingStatusEvent,
-} from '@coze-common/chat-core';
-import { type Reporter } from '@coze-arch/logger';
-import { APIErrorEvent, emitAPIErrorEvent } from '@coze-arch/bot-http';
+} from '@newcoze-common/chat-core';
+import { type Reporter } from '@newcoze-arch/logger';
+import { APIErrorEvent, emitAPIErrorEvent } from '@newcoze-arch/bot-http';
 import { Toast } from '@coze-arch/coze-design';
 
 import { getIsSuggestion } from '../utils/suggestions';
@@ -41,7 +41,7 @@ import { type ChatAreaEventCallback } from '../context/chat-area-context/chat-ar
 import { getShouldDropMessage } from './ignore-message';
 import {
   ChatBusinessErrorCode,
-  CozeTokenInsufficient,
+  NewcozeTokenInsufficient,
   isToastErrorMessage,
   parseErrorInfoFromErrorMessage,
 } from './helper/parse-error-info';
@@ -51,7 +51,7 @@ type PullStatus = SdkPullingStatusEvent['data']['pullingStatus'];
 const statusToForceUpdateFinish: PullStatus[] = ['success', 'error', 'timeout'];
 const statusToReportError: PullStatus[] = ['error', 'timeout'];
 
-// eslint-disable-next-line max-lines-per-function, @coze-arch/max-line-per-function -- message
+// eslint-disable-next-line max-lines-per-function, @newcoze-arch/max-line-per-function -- message
 export const listenMessageUpdate = (param: {
   chatCore: ChatCore;
   /**
@@ -168,11 +168,11 @@ export const listenMessageUpdate = (param: {
       if (
         errorInfo?.code &&
         [
-          CozeTokenInsufficient.COZE_TOKEN_INSUFFICIENT,
-          CozeTokenInsufficient.COZE_TOKEN_INSUFFICIENT_WORKFLOW,
+          NewcozeTokenInsufficient.NEWCOZE_TOKEN_INSUFFICIENT,
+          NewcozeTokenInsufficient.NEWCOZE_TOKEN_INSUFFICIENT_WORKFLOW,
         ].includes(errorInfo.code)
       ) {
-        emitAPIErrorEvent(APIErrorEvent.COZE_TOKEN_INSUFFICIENT);
+        emitAPIErrorEvent(APIErrorEvent.NEWCOZE_TOKEN_INSUFFICIENT);
         return;
       }
 

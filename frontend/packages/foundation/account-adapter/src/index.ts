@@ -32,7 +32,7 @@ export {
   usernameRegExpValidate,
   type UserInfo,
   type LoginStatus,
-} from '@coze-foundation/account-base';
+} from '@newcoze-foundation/account-base';
 export {
   refreshUserInfo,
   logout,

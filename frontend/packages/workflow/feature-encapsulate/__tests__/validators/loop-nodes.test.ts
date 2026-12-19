@@ -15,7 +15,7 @@
  */
 
 import { describe, it, expect, beforeEach } from 'vitest';
-import { StandardNodeType } from '@coze-workflow/base';
+import { StandardNodeType } from '@newcoze-workflow/base';
 import { WorkflowDocument } from '@flowgram-adapter/free-layout-editor';
 
 import { baseMock } from '../workflow.mock';

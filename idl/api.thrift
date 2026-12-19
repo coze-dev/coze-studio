@@ -19,7 +19,7 @@ include "./admin/config.thrift"
 
 
 
-namespace go coze
+namespace go newcoze
 
 service IntelligenceService extends intelligence.IntelligenceService {}
 service ConversationService extends conversation_service.ConversationService {}

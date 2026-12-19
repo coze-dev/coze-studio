@@ -15,9 +15,9 @@
  */
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
-import { isGlobalVariableKey } from '@coze-workflow/variable';
-import { getSortedInputParameters } from '@coze-workflow/nodes';
-import { ValueExpressionType } from '@coze-workflow/base';
+import { isGlobalVariableKey } from '@newcoze-workflow/variable';
+import { getSortedInputParameters } from '@newcoze-workflow/nodes';
+import { ValueExpressionType } from '@newcoze-workflow/base';
 
 import { isStaticObjectRef } from '@/components/test-run/utils/is-static-object-ref';
 

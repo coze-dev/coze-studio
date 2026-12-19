@@ -15,7 +15,7 @@
  */
 
 import { type WorkflowNodeEntity } from '@flowgram-adapter/free-layout-editor';
-import { type IFormSchema } from '@coze-workflow/test-run-next';
+import { type IFormSchema } from '@newcoze-workflow/test-run-next';
 /**
  * At present, the type location imported from flow-sdk in the project is rather confusing
  * Test run all closed to kit

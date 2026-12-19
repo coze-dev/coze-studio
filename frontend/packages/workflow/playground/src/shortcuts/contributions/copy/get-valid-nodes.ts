@@ -19,7 +19,7 @@ import type {
   WorkflowNodeEntity,
   WorkflowNodeMeta,
 } from '@flowgram-adapter/free-layout-editor';
-import { StandardNodeType } from '@coze-workflow/base';
+import { StandardNodeType } from '@newcoze-workflow/base';
 
 /** Get available nodes */
 export const getValidNodes = (

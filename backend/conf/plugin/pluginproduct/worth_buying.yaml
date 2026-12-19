@@ -74,4 +74,4 @@ paths:
           description: ""
       summary: 帮助用户查询商品的优惠信息，根据用户输入的商品相关提问，返回商品概况、价格、购买渠道、性价比推荐等信息，并给出优惠商品的链接地址
 servers:
-  - url: https://open.smzdm.com/byte/coze
+  - url: https://open.smzdm.com/byte/newcoze

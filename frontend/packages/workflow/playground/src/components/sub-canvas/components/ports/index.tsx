@@ -20,8 +20,8 @@ import {
   WorkflowNodePortsData,
   useNodeRender,
 } from '@flowgram-adapter/free-layout-editor';
-import { WorkflowPortRender } from '@coze-workflow/render';
-import { useNodeTestId } from '@coze-workflow/base';
+import { WorkflowPortRender } from '@newcoze-workflow/render';
+import { useNodeTestId } from '@newcoze-workflow/base';
 
 import { useSubCanvasRenderProps } from '../../hooks';
 

@@ -14,12 +14,12 @@
  * limitations under the License.
  */
 
-import { type PluginRegistryEntry } from '@coze-common/chat-area';
+import { type PluginRegistryEntry } from '@newcoze-common/chat-area';
 
 import { type PluginBizContext } from './types/biz-context';
 import { BizPlugin } from './plugin';
 
-export const getCozeSdkPlugin = (props: PluginBizContext) => {
+export const getNewcozeSdkPlugin = (props: PluginBizContext) => {
   // eslint-disable-next-line @typescript-eslint/naming-convention
   const WebsdkChatExtraBodyPlugin: PluginRegistryEntry<PluginBizContext> = {
     /**

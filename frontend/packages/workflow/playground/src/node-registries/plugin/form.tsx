@@ -15,7 +15,7 @@
  */
 
 import { useShallow } from 'zustand/react/shallow';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { type FormRenderProps } from '@flowgram-adapter/free-layout-editor';
 
 import { Batch } from '@/nodes-v2/components/batch/batch';

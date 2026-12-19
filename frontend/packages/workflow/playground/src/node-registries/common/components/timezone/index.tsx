@@ -18,10 +18,10 @@ import { useMemo, type FC } from 'react';
 
 import { cloneDeep, find, noop } from 'lodash-es';
 import classNames from 'classnames';
-import { type LiteralExpression } from '@coze-workflow/base';
-import { ValueExpressionType } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
+import { type LiteralExpression } from '@newcoze-workflow/base';
+import { ValueExpressionType } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
 import {
   Cascader,
   Highlight,
@@ -100,8 +100,8 @@ export const Timezone: FC<TimezoneProps> = ({
   };
 
   const filterSorter = (
-    first: CascaderData,
-    second: CascaderData,
+    first: CascaderData[],
+    second: CascaderData[],
     inputValue: string,
   ) => {
     if (
@@ -111,10 +111,8 @@ export const Timezone: FC<TimezoneProps> = ({
       second.length > 1
     ) {
       const keyword: string = (inputValue || '').toLowerCase();
-      const firstLabelLowerCase: string = (first[1].label || '').toLowerCase();
-      const secondLabelLowerCase: string = (
-        second[1].label || ''
-      ).toLowerCase();
+      const firstLabelLowerCase: string = String(first[1].label ?? '').toLowerCase();
+      const secondLabelLowerCase: string = String(second[1].label ?? '').toLowerCase();
       const firstLabelArray = firstLabelLowerCase.split(' ');
       const secondLabelArray = secondLabelLowerCase.split(' ');
       if (firstLabelArray.findIndex(e => e === keyword) === 0) {
@@ -153,7 +151,7 @@ export const Timezone: FC<TimezoneProps> = ({
             sourceString={labelString}
             searchWords={[inputValue]}
             highlightStyle={{
-              color: 'var(--light-usage-primary-color-primary, #4d53e8)',
+              color: 'var(--light-usage-primary-color-primary, #2b5cff)',
               backgroundColor: 'transparent',
             }}
           />

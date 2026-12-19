@@ -14,10 +14,10 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozDebug } from '@coze-arch/coze-design/icons';
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
-import { OperateTypeEnum, ToolPane } from '@coze-agent-ide/debug-tool-list';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
+import { OperateTypeEnum, ToolPane } from '@newcoze-agent-ide/debug-tool-list';
 
 import { useEvaluationPanelStore } from '@/store/evaluation-panel';
 

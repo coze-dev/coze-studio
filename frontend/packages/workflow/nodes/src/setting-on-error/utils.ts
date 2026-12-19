@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type StandardNodeType } from '@coze-workflow/base';
+import { type StandardNodeType } from '@newcoze-workflow/base';
 
 import {
   SETTING_ON_ERROR_DYNAMIC_PORT_NODES,

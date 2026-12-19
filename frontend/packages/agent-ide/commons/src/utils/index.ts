@@ -15,11 +15,11 @@
  */
 
 import dayjs from 'dayjs';
-import { userStoreService } from '@coze-studio/user-store';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
-import { sendTeaEvent, type EVENT_NAMES } from '@coze-arch/bot-tea';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { SpaceType } from '@coze-arch/bot-api/developer_api';
+import { userStoreService } from '@newcoze/user-store';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
+import { sendTeaEvent, type EVENT_NAMES } from '@newcoze-arch/bot-tea';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { SpaceType } from '@newcoze-arch/bot-api/developer_api';
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export function sendTeaEventInBot(event: EVENT_NAMES, params?: any) {

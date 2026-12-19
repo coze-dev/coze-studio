@@ -18,9 +18,9 @@ import { type FC } from 'react';
 
 import cn from 'classnames';
 import { useBoolean } from 'ahooks';
-import { I18n } from '@coze-arch/i18n';
-import { type ButtonProps } from '@coze-arch/bot-semi/Button';
-import { Button, Typography } from '@coze-arch/bot-semi';
+import { I18n } from '@newcoze-arch/i18n';
+import { type ButtonProps } from '@newcoze-arch/bot-semi/Button';
+import { Button, Typography } from '@newcoze-arch/bot-semi';
 
 import styles from './index.module.less';
 

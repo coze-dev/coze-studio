@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { useForm, observer } from '@coze-workflow/test-run/formily';
-import { I18n } from '@coze-arch/i18n';
+import { useForm, observer } from '@newcoze-workflow/test-run/formily';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozInfoCircle } from '@coze-arch/coze-design/icons';
 import { Popover, Switch, Typography } from '@coze-arch/coze-design';
 

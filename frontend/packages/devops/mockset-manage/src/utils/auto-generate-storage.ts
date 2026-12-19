@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { PluginMockDataGenerateMode } from '@coze-arch/bot-tea';
+import { PluginMockDataGenerateMode } from '@newcoze-arch/bot-tea';
 
 const LOCAL_STORAGE_KEY = 'mockset_auto_generate_latest_choice';
 

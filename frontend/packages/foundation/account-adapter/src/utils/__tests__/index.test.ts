@@ -26,11 +26,11 @@ import {
   refreshUserInfoBase,
   logoutBase,
   checkLoginBase,
-} from '@coze-foundation/account-base';
+} from '@newcoze-foundation/account-base';
 import { passportApi } from '../../passport-api';
 
 // Mock dependencies
-vi.mock('@coze-foundation/account-base', () => ({
+vi.mock('@newcoze-foundation/account-base', () => ({
   refreshUserInfoBase: vi.fn(),
   logoutBase: vi.fn(),
   checkLoginBase: vi.fn(),

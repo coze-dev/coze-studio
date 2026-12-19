@@ -15,7 +15,7 @@
  */
 
 import { type VariableProviderAbilityOptions } from '@flowgram-adapter/free-layout-editor';
-import { type ViewVariableType } from '@coze-workflow/base';
+import { type ViewVariableType } from '@newcoze-workflow/base';
 
 export {
   ValueExpressionType,
@@ -25,7 +25,7 @@ export {
   type ValueExpression,
   type ValueExpressionDTO,
   type RefExpression,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 export type VariableProviderParser = VariableProviderAbilityOptions['parse'];
 

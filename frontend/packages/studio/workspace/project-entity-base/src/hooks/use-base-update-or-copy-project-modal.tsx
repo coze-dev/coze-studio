@@ -17,15 +17,15 @@
 import { useState } from 'react';
 
 import { useRequest } from 'ahooks';
-import { appendCopySuffix } from '@coze-studio/components';
+import { appendCopySuffix } from '@newcoze/components';
 import {
   type IntelligenceBasicInfo,
   type User,
-} from '@coze-arch/idl/intelligence_api';
-import { I18n } from '@coze-arch/i18n';
-import { intelligenceApi } from '@coze-arch/bot-api';
-import { type RenderAutoGenerateParams } from '@coze-common/biz-components/picture-upload';
-import { botInputLengthService } from '@coze-agent-ide/bot-input-length-limit';
+} from '@newcoze-arch/idl/intelligence_api';
+import { I18n } from '@newcoze-arch/i18n';
+import { intelligenceApi } from '@newcoze-arch/bot-api';
+import { type RenderAutoGenerateParams } from '@newcoze-common/biz-components/picture-upload';
+import { botInputLengthService } from '@newcoze-agent-ide/bot-input-length-limit';
 
 import { commonProjectFormValid } from '../utils/common-project-form-valid';
 import { ProjectFormModal } from '../components/project-form-modal';

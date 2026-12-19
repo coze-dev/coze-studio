@@ -17,7 +17,7 @@
 import {
   type IEventCallbacks,
   type IMessage,
-} from '@coze-common/chat-uikit-shared';
+} from '@newcoze-common/chat-uikit-shared';
 
 interface RenderNodeBaseProps extends Pick<IEventCallbacks, 'onCardSendMsg'> {
   isDisable: boolean | undefined;

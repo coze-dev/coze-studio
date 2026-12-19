@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { ViewVariableType } from '@coze-workflow/base';
+import { ViewVariableType } from '@newcoze-workflow/base';
 
 // eslint-disable-next-line @typescript-eslint/naming-convention
 export const ObjectLikeTypes = [

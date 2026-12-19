@@ -18,8 +18,8 @@ import { createWithEqualityFn } from 'zustand/traditional';
 import { shallow } from 'zustand/shallow';
 import { debounce } from 'lodash-es';
 import { inject, injectable } from 'inversify';
-import { workflowApi } from '@coze-workflow/base';
-import { type ChatFlowRole } from '@coze-arch/bot-api/workflow_api';
+import { workflowApi } from '@newcoze-workflow/base';
+import { type ChatFlowRole } from '@newcoze-arch/bot-api/workflow_api';
 
 import { WorkflowGlobalStateEntity } from '@/entities';
 

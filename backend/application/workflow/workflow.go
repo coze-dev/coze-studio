@@ -30,47 +30,47 @@ import (
 	xmaps "golang.org/x/exp/maps"
 	"golang.org/x/sync/errgroup"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/app/bot_common"
-	"github.com/coze-dev/coze-studio/backend/api/model/data/database/table"
-	"github.com/coze-dev/coze-studio/backend/api/model/playground"
-	pluginAPI "github.com/coze-dev/coze-studio/backend/api/model/plugin_develop"
-	common "github.com/coze-dev/coze-studio/backend/api/model/plugin_develop/common"
-	resource "github.com/coze-dev/coze-studio/backend/api/model/resource/common"
-	"github.com/coze-dev/coze-studio/backend/api/model/workflow"
-	"github.com/coze-dev/coze-studio/backend/application/base/ctxutil"
-	appknowledge "github.com/coze-dev/coze-studio/backend/application/knowledge"
-	appmemory "github.com/coze-dev/coze-studio/backend/application/memory"
-	appplugin "github.com/coze-dev/coze-studio/backend/application/plugin"
-	"github.com/coze-dev/coze-studio/backend/application/user"
-	"github.com/coze-dev/coze-studio/backend/bizpkg/debugutil"
-	crossknowledge "github.com/coze-dev/coze-studio/backend/crossdomain/knowledge"
-	model "github.com/coze-dev/coze-studio/backend/crossdomain/knowledge/model"
-	crosspermission "github.com/coze-dev/coze-studio/backend/crossdomain/permission"
-	pluginConsts "github.com/coze-dev/coze-studio/backend/crossdomain/plugin/consts"
-	crossuser "github.com/coze-dev/coze-studio/backend/crossdomain/user"
-	workflowModel "github.com/coze-dev/coze-studio/backend/crossdomain/workflow/model"
-	"github.com/coze-dev/coze-studio/backend/domain/permission"
-	"github.com/coze-dev/coze-studio/backend/domain/plugin/dto"
-	search "github.com/coze-dev/coze-studio/backend/domain/search/entity"
-	domainWorkflow "github.com/coze-dev/coze-studio/backend/domain/workflow"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/entity/vo"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/plugin"
-	"github.com/coze-dev/coze-studio/backend/infra/idgen"
-	"github.com/coze-dev/coze-studio/backend/infra/imagex"
-	"github.com/coze-dev/coze-studio/backend/infra/storage"
-	"github.com/coze-dev/coze-studio/backend/pkg/errorx"
-	"github.com/coze-dev/coze-studio/backend/pkg/i18n"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/conv"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/maps"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/slices"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ternary"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
-	"github.com/coze-dev/coze-studio/backend/pkg/safego"
-	"github.com/coze-dev/coze-studio/backend/pkg/sonic"
-	"github.com/coze-dev/coze-studio/backend/types/consts"
-	"github.com/coze-dev/coze-studio/backend/types/errno"
+	"github.com/newcoze/newcoze/backend/api/model/app/bot_common"
+	"github.com/newcoze/newcoze/backend/api/model/data/database/table"
+	"github.com/newcoze/newcoze/backend/api/model/playground"
+	pluginAPI "github.com/newcoze/newcoze/backend/api/model/plugin_develop"
+	common "github.com/newcoze/newcoze/backend/api/model/plugin_develop/common"
+	resource "github.com/newcoze/newcoze/backend/api/model/resource/common"
+	"github.com/newcoze/newcoze/backend/api/model/workflow"
+	"github.com/newcoze/newcoze/backend/application/base/ctxutil"
+	appknowledge "github.com/newcoze/newcoze/backend/application/knowledge"
+	appmemory "github.com/newcoze/newcoze/backend/application/memory"
+	appplugin "github.com/newcoze/newcoze/backend/application/plugin"
+	"github.com/newcoze/newcoze/backend/application/user"
+	"github.com/newcoze/newcoze/backend/bizpkg/debugutil"
+	crossknowledge "github.com/newcoze/newcoze/backend/crossdomain/knowledge"
+	model "github.com/newcoze/newcoze/backend/crossdomain/knowledge/model"
+	crosspermission "github.com/newcoze/newcoze/backend/crossdomain/permission"
+	pluginConsts "github.com/newcoze/newcoze/backend/crossdomain/plugin/consts"
+	crossuser "github.com/newcoze/newcoze/backend/crossdomain/user"
+	workflowModel "github.com/newcoze/newcoze/backend/crossdomain/workflow/model"
+	"github.com/newcoze/newcoze/backend/domain/permission"
+	"github.com/newcoze/newcoze/backend/domain/plugin/dto"
+	search "github.com/newcoze/newcoze/backend/domain/search/entity"
+	domainWorkflow "github.com/newcoze/newcoze/backend/domain/workflow"
+	"github.com/newcoze/newcoze/backend/domain/workflow/entity"
+	"github.com/newcoze/newcoze/backend/domain/workflow/entity/vo"
+	"github.com/newcoze/newcoze/backend/domain/workflow/plugin"
+	"github.com/newcoze/newcoze/backend/infra/idgen"
+	"github.com/newcoze/newcoze/backend/infra/imagex"
+	"github.com/newcoze/newcoze/backend/infra/storage"
+	"github.com/newcoze/newcoze/backend/pkg/errorx"
+	"github.com/newcoze/newcoze/backend/pkg/i18n"
+	"github.com/newcoze/newcoze/backend/pkg/lang/conv"
+	"github.com/newcoze/newcoze/backend/pkg/lang/maps"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/pkg/lang/slices"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ternary"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/pkg/safego"
+	"github.com/newcoze/newcoze/backend/pkg/sonic"
+	"github.com/newcoze/newcoze/backend/types/consts"
+	"github.com/newcoze/newcoze/backend/types/errno"
 )
 
 type ApplicationService struct {
@@ -557,7 +557,7 @@ func (w *ApplicationService) TestRun(ctx context.Context, req *workflow.WorkFlow
 		Mode:         workflowModel.ExecuteModeDebug,
 		AppID:        appID,
 		AgentID:      agentID,
-		ConnectorID:  consts.CozeConnectorID,
+		ConnectorID:  consts.NewcozeConnectorID,
 		ConnectorUID: strconv.FormatInt(uID, 10),
 		TaskType:     workflowModel.TaskTypeForeground,
 		SyncPattern:  workflowModel.SyncPatternAsync,
@@ -628,7 +628,7 @@ func (w *ApplicationService) NodeDebug(ctx context.Context, req *workflow.Workfl
 		Mode:         workflowModel.ExecuteModeNodeDebug,
 		AppID:        appID,
 		AgentID:      agentID,
-		ConnectorID:  consts.CozeConnectorID,
+		ConnectorID:  consts.NewcozeConnectorID,
 		ConnectorUID: strconv.FormatInt(uID, 10),
 		TaskType:     workflowModel.TaskTypeForeground,
 		SyncPattern:  workflowModel.SyncPatternAsync,

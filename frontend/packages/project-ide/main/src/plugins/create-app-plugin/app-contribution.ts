@@ -22,7 +22,7 @@ import {
   type LifecycleContribution,
   LayoutRestorer,
   Emitter,
-} from '@coze-project-ide/framework';
+} from '@newcoze-project-ide/framework';
 
 import { WidgetEventService } from './widget-event-service';
 import { ProjectInfoService } from './project-info-service';

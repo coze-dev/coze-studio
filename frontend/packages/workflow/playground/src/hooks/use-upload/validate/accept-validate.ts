@@ -15,7 +15,7 @@
  */
 
 import mime from 'mime-types';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { getFileExtension } from '../utils';
 

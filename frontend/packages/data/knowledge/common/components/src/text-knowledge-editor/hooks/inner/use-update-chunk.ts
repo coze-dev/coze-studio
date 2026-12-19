@@ -15,8 +15,8 @@
  */
 
 import { useRequest } from 'ahooks';
-import { CustomError } from '@coze-arch/bot-error';
-import { KnowledgeApi } from '@coze-arch/bot-api';
+import { CustomError } from '@newcoze-arch/bot-error';
+import { KnowledgeApi } from '@newcoze-arch/bot-api';
 
 export const useUpdateChunk = () => {
   const { runAsync: updateSlice, loading: updateLoading } = useRequest(

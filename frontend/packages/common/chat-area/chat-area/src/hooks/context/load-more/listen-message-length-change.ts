@@ -16,7 +16,7 @@
 
 import { useEffect, useMemo, useRef } from 'react';
 
-import { useImperativeLayoutEffect } from '@coze-common/chat-hooks';
+import { useImperativeLayoutEffect } from '@newcoze-common/chat-hooks';
 
 import { type MessagesStore } from '../../../store/messages';
 

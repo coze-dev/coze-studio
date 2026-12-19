@@ -20,15 +20,15 @@ import React, { useEffect, useRef } from 'react';
 import { nanoid } from 'nanoid';
 import classNames from 'classnames';
 import { useUpdateEffect, useSize } from 'ahooks';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Toast } from '@coze-arch/coze-design';
-import { typeSafeJSONParse } from '@coze-arch/bot-utils';
+import { typeSafeJSONParse } from '@newcoze-arch/bot-utils';
 import {
   type FileItem as SemiFileItem,
   type RenderFileItemProps,
-} from '@coze-arch/bot-semi/Upload';
-import { Upload } from '@coze-arch/bot-semi';
-import { usePersistCallback } from '@coze-arch/hooks';
+} from '@newcoze-arch/bot-semi/Upload';
+import { Upload } from '@newcoze-arch/bot-semi';
+import { usePersistCallback } from '@newcoze-arch/hooks';
 
 import {
   useUpload,

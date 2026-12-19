@@ -42,7 +42,7 @@ import {
   type IChatInputProps,
   type InputMode,
   Layout,
-} from '@coze-common/chat-uikit-shared';
+} from '@newcoze-common/chat-uikit-shared';
 
 import { AudioRecord } from '../audio-record';
 import { UIKitTooltip } from '../../common';
@@ -79,7 +79,7 @@ export interface InputRefObject {
 }
 
 export const ChatInput = forwardRef<InputRefObject, IChatInputProps>(
-  // eslint-disable-next-line complexity, @coze-arch/max-line-per-function, max-lines-per-function
+  // eslint-disable-next-line complexity, @newcoze-arch/max-line-per-function, max-lines-per-function
   (props, ref) => {
     const {
       onBeforeSubmit,

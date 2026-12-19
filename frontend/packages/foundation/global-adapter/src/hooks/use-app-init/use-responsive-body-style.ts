@@ -16,8 +16,8 @@
 
 import { useEffect } from 'react';
 
-import { setMobileBody, setPCBody } from '@coze-arch/bot-utils';
-import { useIsResponsiveByRouteConfig } from '@coze-arch/bot-hooks';
+import { setMobileBody, setPCBody } from '@newcoze-arch/bot-utils';
+import { useIsResponsiveByRouteConfig } from '@newcoze-arch/bot-hooks';
 
 export const useSetResponsiveBodyStyle = () => {
   const isResponsive = useIsResponsiveByRouteConfig();

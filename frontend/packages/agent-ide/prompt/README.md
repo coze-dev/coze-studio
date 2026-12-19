@@ -1,4 +1,4 @@
-# @coze-agent-ide/prompt
+# @newcoze-agent-ide/prompt
 
 > Project template for react component with storybook.
 

@@ -16,8 +16,8 @@
 
 import { type ReactNode } from 'react';
 
-import { type DraftProjectCopyRequest } from '@coze-arch/idl/intelligence_api';
-import { type RenderAutoGenerateParams } from '@coze-common/biz-components/picture-upload';
+import { type DraftProjectCopyRequest } from '@newcoze-arch/idl/intelligence_api';
+import { type RenderAutoGenerateParams } from '@newcoze-common/biz-components/picture-upload';
 
 import {
   type ModifyUploadValueType,

@@ -17,14 +17,14 @@
 import React, { useEffect } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Space } from '@coze-arch/coze-design';
 import {
   PluginType,
   ProductEntityType,
   ProductPaidType,
-} from '@coze-arch/bot-api/product_api';
-import { ProductApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/product_api';
+import { ProductApi } from '@newcoze-arch/bot-api';
 
 import {
   OFFICIAL_VALUE,
@@ -32,7 +32,7 @@ import {
   PAID_PLUGIN_VALUE,
 } from '../../constant';
 import { FilterGroupCheckbox, Divider } from '../../../filter-group';
-// eslint-disable-next-line @coze-arch/no-deep-relative-import
+// eslint-disable-next-line @newcoze-arch/no-deep-relative-import
 import { useSearchStore } from '../../../../../pages/search/search-store';
 
 import styles from './index.module.less';

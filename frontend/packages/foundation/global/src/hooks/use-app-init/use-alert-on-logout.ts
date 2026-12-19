@@ -16,9 +16,9 @@
 
 import { useRef } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Modal } from '@coze-arch/coze-design';
-import { useAlterOnLogout as useAlertOnLogoutImpl } from '@coze-foundation/account-adapter';
+import { useAlterOnLogout as useAlertOnLogoutImpl } from '@newcoze-foundation/account-adapter';
 
 export const useAlertOnLogout = () => {
   const alertRef = useRef(false);

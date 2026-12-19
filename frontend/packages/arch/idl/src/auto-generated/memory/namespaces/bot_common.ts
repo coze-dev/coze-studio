@@ -68,7 +68,7 @@ export enum BotSpecies {
   /** bot种类
 从flow创建 */
   Default = 0,
-  /** 从coze创建 */
+  /** 从newcoze创建 */
   Function = 1,
 }
 
@@ -109,12 +109,12 @@ export enum KnowledgeShowSourceMode {
 }
 
 export enum KnowledgeType {
-  Coze = 0,
+  Newcoze = 0,
   Volcano = 1,
 }
 
 export enum KnowledgeTypeMode {
-  Coze = 0,
+  Newcoze = 0,
   Volcano = 1,
 }
 

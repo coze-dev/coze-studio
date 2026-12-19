@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/* eslint @coze-arch/max-line-per-function: "warn" */
+/* eslint @newcoze-arch/max-line-per-function: "warn" */
 import { useLayoutEffect, useState } from 'react';
 
 import { useInjector, useLatest } from '@coze-editor/editor/react';

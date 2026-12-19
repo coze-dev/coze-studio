@@ -29,7 +29,7 @@ import {
   OptionsService,
   compareURI,
   addPreservedSearchParams,
-} from '@coze-project-ide/framework';
+} from '@newcoze-project-ide/framework';
 
 @injectable()
 export class WidgetEventService {

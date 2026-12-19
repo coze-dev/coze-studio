@@ -21,11 +21,11 @@ import (
 
 	"gorm.io/gorm"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/admin/config"
-	"github.com/coze-dev/coze-studio/backend/bizpkg/config/base"
-	"github.com/coze-dev/coze-studio/backend/bizpkg/config/knowledge"
-	"github.com/coze-dev/coze-studio/backend/bizpkg/config/modelmgr"
-	"github.com/coze-dev/coze-studio/backend/infra/storage"
+	"github.com/newcoze/newcoze/backend/api/model/admin/config"
+	"github.com/newcoze/newcoze/backend/bizpkg/config/base"
+	"github.com/newcoze/newcoze/backend/bizpkg/config/knowledge"
+	"github.com/newcoze/newcoze/backend/bizpkg/config/modelmgr"
+	"github.com/newcoze/newcoze/backend/infra/storage"
 )
 
 type BasicConfiguration = config.BasicConfiguration

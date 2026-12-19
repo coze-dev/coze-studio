@@ -16,7 +16,7 @@
 
 import { type ReactElement } from 'react';
 
-import { ViewVariableType } from '@coze-workflow/base';
+import { ViewVariableType } from '@newcoze-workflow/base';
 import {
   IconCozNumber,
   IconCozString,

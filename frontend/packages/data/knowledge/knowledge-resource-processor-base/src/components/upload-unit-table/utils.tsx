@@ -17,9 +17,9 @@
 import {
   EntityStatus,
   UploadStatus,
-} from '@coze-data/knowledge-resource-processor-core';
-import { WebStatus } from '@coze-arch/idl/knowledge';
-import { Image } from '@coze-arch/bot-semi';
+} from '@newcoze-data/knowledge-resource-processor-core';
+import { WebStatus } from '@newcoze-arch/idl/knowledge';
+import { Image } from '@newcoze-arch/bot-semi';
 import {
   IconUploadPDF,
   IconUploadCSV,
@@ -29,8 +29,8 @@ import {
   IconUploadXLS,
   IconUploadTextUrl,
   IconUploadMD,
-} from '@coze-arch/bot-icons';
-import { FormatType } from '@coze-arch/bot-api/knowledge';
+} from '@newcoze-arch/bot-icons';
+import { FormatType } from '@newcoze-arch/bot-api/knowledge';
 
 import { ProcessStatus } from '../../types';
 

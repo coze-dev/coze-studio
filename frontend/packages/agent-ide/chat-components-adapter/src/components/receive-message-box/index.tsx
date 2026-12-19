@@ -18,14 +18,14 @@ import React from 'react';
 
 import { isEqual } from 'lodash-es';
 import classNames from 'classnames';
-import { useChatBackgroundState } from '@coze-studio/bot-detail-store';
-import { MessageBox as UIKitMessageBox } from '@coze-common/chat-uikit';
+import { useChatBackgroundState } from '@newcoze/bot-detail-store';
+import { MessageBox as UIKitMessageBox } from '@newcoze-common/chat-uikit';
 import {
   type ComponentTypesMap,
   useBotInfoWithSenderId,
   PluginAsyncQuote,
   getReceiveMessageBoxTheme,
-} from '@coze-common/chat-area';
+} from '@newcoze-common/chat-area';
 
 import styles from './index.module.less';
 

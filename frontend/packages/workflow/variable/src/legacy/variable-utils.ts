@@ -22,7 +22,7 @@ import { nanoid } from '@flowgram-adapter/free-layout-editor';
 import type {
   InputTypeValueDTO,
   ObjectRefExpression,
-} from '@coze-workflow/base/src/types';
+} from '@newcoze-workflow/base/src/types';
 import {
   BatchMode,
   type InputValueDTO,
@@ -39,7 +39,7 @@ import {
   type LiteralExpression,
   type InputTypeValueVO,
   reporter,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import { type GetKeyPathCtx } from '../core/types';
 import { type WorkflowVariableService } from './workflow-variable-service';

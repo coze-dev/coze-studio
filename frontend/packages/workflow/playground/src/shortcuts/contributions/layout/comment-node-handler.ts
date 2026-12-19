@@ -19,7 +19,7 @@ import type {
   LayoutStore,
 } from '@flowgram-adapter/free-layout-editor';
 import { FlowNodeBaseType } from '@flowgram-adapter/free-layout-editor';
-import { StandardNodeType } from '@coze-workflow/base';
+import { StandardNodeType } from '@newcoze-workflow/base';
 
 import { QuadTree } from './quad-tree';
 

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type SuggestedQuestionsShowMode } from '@coze-arch/bot-api/playground_api';
+import { type SuggestedQuestionsShowMode } from '@newcoze-arch/bot-api/playground_api';
 
 export interface BotInputLengthConfig {
   /** Length of Agent Name */

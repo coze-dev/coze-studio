@@ -15,15 +15,15 @@
  */
 
 import { describe, it, expect, vi, beforeEach } from 'vitest';
-import { ItemType } from '@coze-arch/bot-api/developer_api';
-import { PlaygroundApi } from '@coze-arch/bot-api';
+import { ItemType } from '@newcoze-arch/bot-api/developer_api';
+import { PlaygroundApi } from '@newcoze-arch/bot-api';
 
 import { useBotInfoStore } from '../../../src/store/bot-info';
 import { saveFetcher } from '../../../src/save-manager/utils/save-fetcher';
 import { saveRequest } from '../../../src/save-manager/auto-save/request';
 
 // simulated dependency
-vi.mock('@coze-arch/bot-api', () => ({
+vi.mock('@newcoze-arch/bot-api', () => ({
   PlaygroundApi: {
     UpdateDraftBotInfoAgw: vi.fn(),
   },

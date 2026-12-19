@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { FetchStreamErrorCode, fetchStream } from '@coze-arch/fetch-stream';
+import { FetchStreamErrorCode, fetchStream } from '@newcoze-arch/fetch-stream';
 
 import { ABORT_HTTP_CHUNK_MESSAGE } from '../constant';
 import { RequestScene } from '../../request-manager/types';

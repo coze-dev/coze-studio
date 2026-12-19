@@ -19,11 +19,11 @@ import React, { type ReactNode, useMemo } from 'react';
 import {
   BizResourceContextMenuBtnType,
   BizResourceTypeEnum,
-  type ResourceFolderCozeProps,
-} from '@coze-project-ide/biz-components';
-import { validateNameConflict } from '@coze-project-ide/biz-components';
-import { I18n } from '@coze-arch/i18n';
-import { ResType } from '@coze-arch/bot-api/plugin_develop';
+  type ResourceFolderNewcozeProps,
+} from '@newcoze-project-ide/biz-components';
+import { validateNameConflict } from '@newcoze-project-ide/biz-components';
+import { I18n } from '@newcoze-arch/i18n';
+import { ResType } from '@newcoze-arch/bot-api/plugin_develop';
 import {
   IconCozDatabase,
   IconCozKnowledge,
@@ -34,7 +34,7 @@ import useImportData from './use-import-data';
 import useDatabaseResource from './use-database-resource';
 
 type UseDataResourceReturn = Pick<
-  ResourceFolderCozeProps,
+  ResourceFolderNewcozeProps,
   | 'onCustomCreate'
   | 'onDelete'
   | 'onChangeName'

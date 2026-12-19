@@ -18,13 +18,12 @@ package model
 
 import (
 	"net/http"
-	"strconv"
 
 	"github.com/getkin/kin-openapi/openapi3"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/plugin_develop/common"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/plugin/consts"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/api/model/plugin_develop/common"
+	"github.com/newcoze/newcoze/backend/crossdomain/plugin/consts"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
 )
 
 func NewDefaultPluginManifest() *PluginManifest {
@@ -41,7 +40,7 @@ func NewDefaultPluginManifest() *PluginManifest {
 			consts.ParamInHeader: {
 				{
 					Name:  "User-Agent",
-					Value: "Coze/1.0",
+					Value: "Newcoze/1.0",
 				},
 			},
 			consts.ParamInQuery: {},
@@ -55,29 +54,27 @@ func NewDefaultOpenapiDoc() *Openapi3T {
 		Info: &openapi3.Info{
 			Version: "v1",
 		},
-		Paths:   openapi3.Paths{},
+		Paths:   openapi3.NewPaths(),
 		Servers: openapi3.Servers{},
 	}
 }
 
-func DefaultOpenapi3Responses() openapi3.Responses {
-	return openapi3.Responses{
-		strconv.Itoa(http.StatusOK): {
-			Value: &openapi3.Response{
-				Description: ptr.Of("description is required"),
-				Content: openapi3.Content{
-					consts.MediaTypeJson: &openapi3.MediaType{
-						Schema: &openapi3.SchemaRef{
-							Value: &openapi3.Schema{
-								Type:       openapi3.TypeObject,
-								Properties: map[string]*openapi3.SchemaRef{},
-							},
+func DefaultOpenapi3Responses() *openapi3.Responses {
+	return openapi3.NewResponses(openapi3.WithStatus(http.StatusOK, &openapi3.ResponseRef{
+		Value: &openapi3.Response{
+			Description: ptr.Of("description is required"),
+			Content: openapi3.Content{
+				consts.MediaTypeJson: &openapi3.MediaType{
+					Schema: &openapi3.SchemaRef{
+						Value: &openapi3.Schema{
+							Type:       &openapi3.Types{openapi3.TypeObject},
+							Properties: map[string]*openapi3.SchemaRef{},
 						},
 					},
 				},
 			},
 		},
-	}
+	}))
 }
 
 func DefaultOpenapi3RequestBody() *openapi3.RequestBodyRef {
@@ -87,7 +84,7 @@ func DefaultOpenapi3RequestBody() *openapi3.RequestBodyRef {
 				consts.MediaTypeJson: {
 					Schema: &openapi3.SchemaRef{
 						Value: &openapi3.Schema{
-							Type:       openapi3.TypeObject,
+							Type:       &openapi3.Types{openapi3.TypeObject},
 							Properties: map[string]*openapi3.SchemaRef{},
 						},
 					},

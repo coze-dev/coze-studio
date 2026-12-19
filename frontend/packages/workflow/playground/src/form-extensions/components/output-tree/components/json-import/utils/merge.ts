@@ -15,7 +15,7 @@
  */
 
 import { nanoid } from 'nanoid';
-import { traverse, type TraverseContext } from '@coze-workflow/base';
+import { traverse, type TraverseContext } from '@newcoze-workflow/base';
 
 import type { TreeNodeCustomData } from '../../custom-tree-node/type';
 

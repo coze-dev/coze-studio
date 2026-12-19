@@ -16,7 +16,7 @@
 
 import { useEffect, useState } from 'react';
 
-import { Editor as MonacoEditor } from '@coze-arch/bot-monaco-editor';
+import { Editor as MonacoEditor } from '@newcoze-arch/bot-monaco-editor';
 
 interface EditorPros {
   mode: 'yaml' | 'json' | 'javascript';

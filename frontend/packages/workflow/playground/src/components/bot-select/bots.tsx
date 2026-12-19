@@ -17,15 +17,15 @@
 import React, { useEffect, useState, useRef, useMemo } from 'react';
 
 import { debounce } from 'lodash-es';
-import { PUBLIC_SPACE_ID } from '@coze-workflow/base/constants';
-import { concatTestId } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
-import { Typography, Spin, Avatar, Select } from '@coze-arch/bot-semi';
+import { PUBLIC_SPACE_ID } from '@newcoze-workflow/base/constants';
+import { concatTestId } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
+import { Typography, Spin, Avatar, Select } from '@newcoze-arch/bot-semi';
 import {
   ListBotDraftType,
   PublishStatus,
-} from '@coze-arch/bot-api/developer_api';
-import { DeveloperApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/developer_api';
+import { DeveloperApi } from '@newcoze-arch/bot-api';
 import { IconSearch } from '@douyinfe/semi-icons';
 
 import { useGlobalState } from '../../hooks';

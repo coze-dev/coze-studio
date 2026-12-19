@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
-import { I18n } from '@coze-arch/i18n';
+/* eslint-disable @newcoze-arch/max-line-per-function */
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozArrowDown, IconCozPalette } from '@coze-arch/coze-design/icons';
 import { Tooltip } from '@coze-arch/coze-design';
 

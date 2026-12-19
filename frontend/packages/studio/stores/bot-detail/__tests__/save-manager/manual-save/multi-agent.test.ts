@@ -15,8 +15,8 @@
  */
 
 import { describe, it, expect, vi, beforeEach } from 'vitest';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { PlaygroundApi } from '@coze-arch/bot-api';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { PlaygroundApi } from '@newcoze-arch/bot-api';
 
 import { useMultiAgentStore } from '../../../src/store/multi-agent';
 import { useBotInfoStore } from '../../../src/store/bot-info';
@@ -30,14 +30,14 @@ import {
 } from '../../../src/save-manager/manual-save/multi-agent';
 
 // simulated dependency
-vi.mock('@coze-arch/bot-api', () => ({
+vi.mock('@newcoze-arch/bot-api', () => ({
   PlaygroundApi: {
     UpdateAgentV2: vi.fn(),
     UpdateMultiAgent: vi.fn(),
   },
 }));
 
-vi.mock('@coze-arch/bot-studio-store', () => ({
+vi.mock('@newcoze-arch/bot-studio-store', () => ({
   useSpaceStore: {
     getState: vi.fn(),
   },

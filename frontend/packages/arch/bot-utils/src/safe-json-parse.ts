@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { logger, reporter } from '@coze-arch/logger';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { logger, reporter } from '@newcoze-arch/logger';
 
 /**
  * @Deprecated This is actually unsafe, please use typeSafeJSONParse instead

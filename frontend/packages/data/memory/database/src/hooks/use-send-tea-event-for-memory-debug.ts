@@ -16,8 +16,8 @@
 
 import { useParams } from 'react-router-dom';
 
-import { type DynamicParams } from '@coze-arch/bot-typings/teamspace';
-import { sendTeaEvent, EVENT_NAMES } from '@coze-arch/bot-tea';
+import { type DynamicParams } from '@newcoze-arch/bot-typings/teamspace';
+import { sendTeaEvent, EVENT_NAMES } from '@newcoze-arch/bot-tea';
 
 export const useSendTeaEventForMemoryDebug = (p: { isStore: boolean }) => {
   const { isStore = false } = p;

@@ -14,5 +14,5 @@
  * limitations under the License.
  */
 
-export * from '@coze-arch/idl/app_builder';
-export { default as default } from '@coze-arch/idl/app_builder';
+export * from '@newcoze-arch/idl/app_builder';
+export { default as default } from '@newcoze-arch/idl/app_builder';

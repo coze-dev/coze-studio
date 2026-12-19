@@ -18,7 +18,7 @@ import { RouterProvider } from 'react-router-dom';
 
 import { createRoot } from 'react-dom/client';
 import browserClient from '@slardar/web'; // The default introduction is the CN region
-import { reporter } from '@coze-arch/logger';
+import { reporter } from '@newcoze-arch/logger';
 
 import { router } from '@/router';
 

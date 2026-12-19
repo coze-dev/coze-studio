@@ -19,7 +19,7 @@ import {
   type InputValueVO,
   type ViewVariableTreeNode,
   type NodeDataDTO,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 const isEmptyArrayOrNil = (value: unknown) =>
   // eslint-disable-next-line eqeqeq

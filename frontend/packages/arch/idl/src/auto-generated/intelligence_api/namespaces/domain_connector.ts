@@ -68,12 +68,12 @@ export enum ConnectorClassification {
   APIOrSDK = 1,
   /** 社交平台 */
   SocialPlatform = 2,
-  /** Coze商店/模板 */
-  Coze = 3,
+  /** Newcoze商店/模板 */
+  Newcoze = 3,
   /** 小程序 */
   MiniProgram = 4,
   /** MCP扩展库 */
-  CozeSpaceExtensionLibrary = 5,
+  NewcozeSpaceExtensionLibrary = 5,
 }
 
 export enum ConnectorStatus {

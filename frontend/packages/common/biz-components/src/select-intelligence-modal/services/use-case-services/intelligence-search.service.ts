@@ -21,8 +21,8 @@ import {
   SearchScope,
   IntelligenceType,
   BotMode,
-} from '@coze-arch/idl/intelligence_api';
-import { intelligenceApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/idl/intelligence_api';
+import { intelligenceApi } from '@newcoze-arch/bot-api';
 
 export interface IntelligenceList {
   list: IntelligenceData[];

@@ -16,7 +16,7 @@
 
 import { useEffect } from 'react';
 
-import { logger, type SlardarInstance } from '@coze-arch/logger';
+import { logger, type SlardarInstance } from '@newcoze-arch/logger';
 
 import { ReportEventNames } from './const';
 import {

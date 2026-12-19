@@ -16,14 +16,14 @@
 
 import { useEffect, type RefObject } from 'react';
 
-import { type WorkflowPlaygroundRef } from '@coze-workflow/playground';
+import { type WorkflowPlaygroundRef } from '@newcoze-workflow/playground';
 import {
   useIDEParams,
   useIDENavigate,
   useCurrentWidget,
   getURLByURI,
   type ProjectIDEWidget,
-} from '@coze-project-ide/framework';
+} from '@newcoze-project-ide/framework';
 
 export const useRefresh = (ref: RefObject<WorkflowPlaygroundRef>) => {
   const widget = useCurrentWidget<ProjectIDEWidget>();

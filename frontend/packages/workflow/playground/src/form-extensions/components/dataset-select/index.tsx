@@ -16,18 +16,18 @@
 
 import { useCallback, useMemo, useState, useEffect, useRef } from 'react';
 
-import { BindBizType } from '@coze-workflow/base/api';
+import { BindBizType } from '@newcoze-workflow/base/api';
 import {
   StandardNodeType,
   useWorkflowNode,
   useNodeTestId,
-} from '@coze-workflow/base';
-import { FilterKnowledgeType } from '@coze-data/knowledge-modal-base';
-import { useKnowledgeListModal } from '@coze-data/knowledge-modal-adapter';
-import { useBizWorkflowKnowledgeIDEFullScreenModal } from '@coze-data/knowledge-ide-adapter';
-import { I18n } from '@coze-arch/i18n';
-import { ConfigProvider } from '@coze-arch/bot-semi';
-import { DatasetStatus } from '@coze-arch/bot-api/knowledge';
+} from '@newcoze-workflow/base';
+import { FilterKnowledgeType } from '@newcoze-data/knowledge-modal-base';
+import { useKnowledgeListModal } from '@newcoze-data/knowledge-modal-adapter';
+import { useBizWorkflowKnowledgeIDEFullScreenModal } from '@newcoze-data/knowledge-ide-adapter';
+import { I18n } from '@newcoze-arch/i18n';
+import { ConfigProvider } from '@newcoze-arch/bot-semi';
+import { DatasetStatus } from '@newcoze-arch/bot-api/knowledge';
 import { Button } from '@coze-arch/coze-design';
 
 import { useGlobalState, useDataSetInfos, useSpaceId } from '@/hooks';

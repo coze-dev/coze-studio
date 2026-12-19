@@ -18,7 +18,7 @@ import { useMemo, useRef, useState } from 'react';
 
 import classNames from 'classnames';
 import { useHover } from 'ahooks';
-import { ImagePreview } from '@coze-arch/bot-semi';
+import { ImagePreview } from '@newcoze-arch/bot-semi';
 
 import { DeleteFileButton } from '../delete-file-button';
 import { FileStatus, type FileData } from '../../../store/types';

@@ -16,7 +16,7 @@
 
 import React, { type CSSProperties } from 'react';
 
-import { type Model } from '@coze-arch/bot-api/developer_api';
+import { type Model } from '@newcoze-arch/bot-api/developer_api';
 
 import {
   ModelSelectV2,

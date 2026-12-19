@@ -18,11 +18,11 @@
 import { useState } from 'react';
 
 import { nanoid } from 'nanoid';
-import { workflowApi } from '@coze-workflow/base/api';
-import { type ViewVariableType } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
-import { upLoadFile } from '@coze-arch/bot-utils';
-import { CustomError } from '@coze-arch/bot-error';
+import { workflowApi } from '@newcoze-workflow/base/api';
+import { type ViewVariableType } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
+import { upLoadFile } from '@newcoze-arch/bot-utils';
+import { CustomError } from '@newcoze-arch/bot-error';
 import { Toast } from '@coze-arch/coze-design';
 
 import { validate } from './validate';

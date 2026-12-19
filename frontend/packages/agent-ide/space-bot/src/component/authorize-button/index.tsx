@@ -14,16 +14,16 @@
  * limitations under the License.
  */
 
-import { type ConnectorConfigStatus } from '@coze-arch/idl/intelligence_api';
-import { I18n } from '@coze-arch/i18n';
+import { type ConnectorConfigStatus } from '@newcoze-arch/idl/intelligence_api';
+import { I18n } from '@newcoze-arch/i18n';
 import { Button, type ButtonProps } from '@coze-arch/coze-design';
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
-import { useUIModal, UIButton, Typography } from '@coze-arch/bot-semi';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
+import { useUIModal, UIButton, Typography } from '@newcoze-arch/bot-semi';
 import {
   AuthStatus,
   type AuthLoginInfo,
   ConfigStatus,
-} from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-api/developer_api';
 import { IconAlertCircle } from '@douyinfe/semi-icons';
 
 import {
@@ -42,9 +42,9 @@ export interface AuthorizeButtonProps {
   revokeSuccess: (id: string) => void;
   authInfo: AuthLoginInfo;
   isMouseIn?: boolean;
-  /** Whether to use the Button component of Coze 2.0, the default is false */
+  /** Whether to use the Button component of Newcoze 2.0, the default is false */
   isV2?: boolean;
-  /** Custom Coze 2.0 Button props */
+  /** Custom Newcoze 2.0 Button props */
   v2ButtonProps?: ButtonProps;
   onBeforeAuthRedirect?: (
     parameters: Pick<AuthorizeButtonProps, 'id' | 'authInfo' | 'origin'>,

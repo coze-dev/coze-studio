@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import FornaxPromptService from '@coze-arch/idl/prompt_api';
+import FornaxPromptService from '@newcoze-arch/idl/prompt_api';
 
 import { axiosInstance, type BotAPIRequestConfig } from './axios';
 

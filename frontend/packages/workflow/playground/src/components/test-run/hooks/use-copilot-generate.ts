@@ -16,7 +16,7 @@
 
 import { useCallback, useEffect, useRef, useState } from 'react';
 
-import { workflowApi, CopilotType } from '@coze-workflow/base';
+import { workflowApi, CopilotType } from '@newcoze-workflow/base';
 import { type FlowNodeEntity } from '@flowgram-adapter/free-layout-editor';
 
 import { useGlobalState } from '@/hooks/use-global-state';

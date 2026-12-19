@@ -15,7 +15,7 @@
  */
 
 import { useMutation, type DefaultError } from '@tanstack/react-query';
-import { MemoryApi } from '@coze-arch/bot-api';
+import { MemoryApi } from '@newcoze-arch/bot-api';
 
 import { useCurrentDatabaseID } from '@/hooks';
 

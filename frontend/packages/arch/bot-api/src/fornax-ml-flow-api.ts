@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import FornaxMlFlowService from '@coze-arch/idl/fornax_ml_flow';
+import FornaxMlFlowService from '@newcoze-arch/idl/fornax_ml_flow';
 
 import { axiosInstance, type BotAPIRequestConfig } from './axios';
 

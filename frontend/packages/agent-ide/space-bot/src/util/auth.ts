@@ -16,13 +16,13 @@
 
 import { isEmpty } from 'lodash-es';
 import { useRequest } from 'ahooks';
-import { withSlardarIdButton } from '@coze-studio/bot-utils';
-import { logger } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
-import { CustomError } from '@coze-arch/bot-error';
-import { type AuthLoginInfo } from '@coze-arch/bot-api/developer_api';
-import { DeveloperApi } from '@coze-arch/bot-api';
-import { connector2Redirect } from '@coze-foundation/account-adapter';
+import { withSlardarIdButton } from '@newcoze/bot-utils';
+import { logger } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
+import { CustomError } from '@newcoze-arch/bot-error';
+import { type AuthLoginInfo } from '@newcoze-arch/bot-api/developer_api';
+import { DeveloperApi } from '@newcoze-arch/bot-api';
+import { connector2Redirect } from '@newcoze-foundation/account-adapter';
 import { Toast } from '@coze-arch/coze-design';
 
 export const useRevokeAuth = ({

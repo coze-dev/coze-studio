@@ -14,10 +14,10 @@
  * limitations under the License.
  */
 
-import type ChatCore from '@coze-common/chat-core';
-import { type GetHistoryMessageResponse } from '@coze-common/chat-core';
-import { RateLimit } from '@coze-common/chat-area-utils';
-import type { Reporter } from '@coze-arch/logger';
+import type ChatCore from '@newcoze-common/chat-core';
+import { type GetHistoryMessageResponse } from '@newcoze-common/chat-core';
+import { RateLimit } from '@newcoze-common/chat-area-utils';
+import type { Reporter } from '@newcoze-arch/logger';
 
 import { type LoadMoreEnvTools } from '../../../service/load-more/load-more-env-tools';
 import { fixHistoryMessageList } from '../../../service/fix-message/fix-history-message-list';

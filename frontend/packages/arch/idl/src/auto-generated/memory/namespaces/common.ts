@@ -46,7 +46,7 @@ export enum DataSetStatus {
 }
 
 export enum DatasetType {
-  Coze = 0,
+  Newcoze = 0,
   Volcano = 1,
 }
 
@@ -168,7 +168,7 @@ export interface DataSetInfo {
   /** 处理失败的文件 */
   failed_file_list?: Array<string>;
   format_type?: FormatType;
-  /** 0=coze知识库 1=火山知识库 */
+  /** 0=newcoze知识库 1=火山知识库 */
   dataset_type?: DatasetType;
   /** storage_config详细信息 */
   storage_config?: StorageConfig;

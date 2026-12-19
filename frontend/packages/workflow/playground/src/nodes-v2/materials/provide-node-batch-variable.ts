@@ -21,7 +21,7 @@ import {
   type Effect,
   DataEvent,
 } from '@flowgram-adapter/free-layout-editor';
-import { parseNodeBatchByInputList } from '@coze-workflow/variable';
+import { parseNodeBatchByInputList } from '@newcoze-workflow/variable';
 function createEffect(
   batchModePath: string,
   batchInputListPath: string,

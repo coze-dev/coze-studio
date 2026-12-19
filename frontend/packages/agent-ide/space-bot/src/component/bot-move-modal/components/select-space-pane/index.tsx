@@ -17,9 +17,9 @@
 import React, { useState } from 'react';
 
 import { size } from 'lodash-es';
-import { I18n } from '@coze-arch/i18n';
-import { useSpaceList } from '@coze-arch/bot-studio-store';
-import { type BotSpace, SpaceType } from '@coze-arch/bot-api/developer_api';
+import { I18n } from '@newcoze-arch/i18n';
+import { useSpaceList } from '@newcoze-arch/bot-studio-store';
+import { type BotSpace, SpaceType } from '@newcoze-arch/bot-api/developer_api';
 
 import { SelectorItem } from '../selector-item';
 

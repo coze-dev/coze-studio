@@ -15,7 +15,7 @@
  */
 
 import { create } from 'zustand';
-import type { ILibraryList } from '@coze-common/editor-plugins/library-insert';
+import type { ILibraryList } from '@newcoze-common/editor-plugins/library-insert';
 
 interface LibrariesStore {
   libraries: ILibraryList;

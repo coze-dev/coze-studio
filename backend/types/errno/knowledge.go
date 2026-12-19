@@ -16,7 +16,7 @@
 
 package errno
 
-import "github.com/coze-dev/coze-studio/backend/pkg/errorx/code"
+import "github.com/newcoze/newcoze/backend/pkg/errorx/code"
 
 // Knowledge: 105 000 000 ~ 105 999 999
 const (

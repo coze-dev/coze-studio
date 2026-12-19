@@ -16,15 +16,15 @@
 
 /* eslint-disable @typescript-eslint/naming-convention  */
 import { isObject } from 'lodash-es';
-import { type ContentType, type Message } from '@coze-common/chat-core';
-import { globalVars } from '@coze-arch/web-context';
+import { type ContentType, type Message } from '@newcoze-common/chat-core';
+import { globalVars } from '@newcoze-arch/web-context';
 import {
   type ReportEvent,
   REPORT_EVENTS as ReportEventNames,
   createReportEvent,
-} from '@coze-arch/report-events';
-import { reporter } from '@coze-arch/logger';
-import { CustomError } from '@coze-arch/bot-error';
+} from '@newcoze-arch/report-events';
+import { reporter } from '@newcoze-arch/logger';
+import { CustomError } from '@newcoze-arch/bot-error';
 
 // This code is copied from apps/bot/src/store/socket/utils.ts, and you can also consider unification in the future.
 const hasSuggestion = (ext?: unknown) =>

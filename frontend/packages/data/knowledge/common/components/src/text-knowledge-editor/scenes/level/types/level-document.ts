@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-import { type ILevelSegment } from '@coze-data/knowledge-stores';
+import { type ILevelSegment } from '@newcoze-data/knowledge-stores';
 
-import { type Chunk } from '@coze-data/knowledge-common-components/text-knowledge-editor';
+import { type Chunk } from '@newcoze-data/knowledge-common-components/text-knowledge-editor';
 
 export type LevelDocumentChunk = ILevelSegment & Chunk;
 

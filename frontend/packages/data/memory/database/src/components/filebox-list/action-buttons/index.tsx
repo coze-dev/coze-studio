@@ -14,19 +14,19 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { useRef, type FC } from 'react';
 
-import { usePageRuntimeStore } from '@coze-studio/bot-detail-store/page-runtime';
-import { DataNamespace, dataReporter } from '@coze-data/reporter';
+import { usePageRuntimeStore } from '@newcoze/bot-detail-store/page-runtime';
+import { DataNamespace, dataReporter } from '@newcoze-data/reporter';
 import {
   GrabElementType,
   PublicEventNames,
   publicEventCenter,
-} from '@coze-common/chat-area-plugin-message-grab';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { I18n } from '@coze-arch/i18n';
-import { type SpaceProps } from '@coze-arch/bot-semi/Space';
+} from '@newcoze-common/chat-area-plugin-message-grab';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { I18n } from '@newcoze-arch/i18n';
+import { type SpaceProps } from '@newcoze-arch/bot-semi/Space';
 import {
   UIIconButton,
   UIToast,
@@ -38,20 +38,20 @@ import {
   UIDropdown,
   UIDropdownMenu,
   UIDropdownItem,
-} from '@coze-arch/bot-semi';
+} from '@newcoze-arch/bot-semi';
 import {
   IconCopy,
   IconMore,
   IconQuotation,
   IconWaringRed,
-} from '@coze-arch/bot-icons';
-import { type FileVO } from '@coze-arch/bot-api/filebox';
-import { fileboxApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-icons';
+import { type FileVO } from '@newcoze-arch/bot-api/filebox';
+import { fileboxApi } from '@newcoze-arch/bot-api';
 
 import { FileBoxListType, type UseBotStore } from '../types';
 import wrapperStyle from '../index.module.less';
 import { type Result } from '../hooks/use-file-list';
-import { COZE_CONNECTOR_ID } from '../const';
+import { NEWCOZE_CONNECTOR_ID } from '../const';
 
 import s from './index.module.less';
 
@@ -115,7 +115,7 @@ export const ActionButtons: FC<ActionButtonsProps> = props => {
             uris: [uri],
             detail_page_id: '',
             bot_id: botId,
-            connector_id: COZE_CONNECTOR_ID,
+            connector_id: NEWCOZE_CONNECTOR_ID,
           });
           UIToast.success(I18n.t(isImage ? 'filebox_0016' : 'filebox_0024'));
           reloadAsync();
@@ -177,7 +177,7 @@ export const ActionButtons: FC<ActionButtonsProps> = props => {
             },
             detail_page_id: '',
             bot_id: botId,
-            connector_id: COZE_CONNECTOR_ID,
+            connector_id: NEWCOZE_CONNECTOR_ID,
           });
           UIToast.success(I18n.t('Update_success'));
           reloadAsync();

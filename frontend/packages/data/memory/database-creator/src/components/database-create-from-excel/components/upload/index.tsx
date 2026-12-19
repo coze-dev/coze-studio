@@ -17,10 +17,10 @@
 import { useCallback, type FC } from 'react';
 
 import { nanoid } from 'nanoid';
-import { DataNamespace, dataReporter } from '@coze-data/reporter';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { I18n } from '@coze-arch/i18n';
-import { type UploadProps, type FileItem } from '@coze-arch/bot-semi/Upload';
+import { DataNamespace, dataReporter } from '@newcoze-data/reporter';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { I18n } from '@newcoze-arch/i18n';
+import { type UploadProps, type FileItem } from '@newcoze-arch/bot-semi/Upload';
 import {
   UIIconButton,
   UITable,
@@ -29,24 +29,24 @@ import {
   Upload as SemiUpload,
   Toast,
   Tooltip,
-} from '@coze-arch/bot-semi';
+} from '@newcoze-arch/bot-semi';
 import {
   IconDeleteOutline,
   IconUploadFileFail,
   IconUploadFileSuccess,
-} from '@coze-arch/bot-icons';
+} from '@newcoze-arch/bot-icons';
 import {
   ColumnType,
   type GetTableSchemaInfoResponse,
   BotTableRWMode,
   type FieldItemType,
-} from '@coze-arch/bot-api/memory';
+} from '@newcoze-arch/bot-api/memory';
 import {
   FileBizType,
   type UploadFileResponse,
   type UploadFileData,
-} from '@coze-arch/bot-api/developer_api';
-import { DeveloperApi, MemoryApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/developer_api';
+import { DeveloperApi, MemoryApi } from '@newcoze-arch/bot-api';
 
 import { type SheetItem } from '../../types';
 import { useStepStore } from '../../store/step';

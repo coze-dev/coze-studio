@@ -16,8 +16,8 @@
 
 import { useEffect, useState } from 'react';
 
-import { PUBLIC_SPACE_ID } from '@coze-workflow/base/constants';
-import { workflowApi } from '@coze-workflow/base';
+import { PUBLIC_SPACE_ID } from '@newcoze-workflow/base/constants';
+import { workflowApi } from '@newcoze-workflow/base';
 
 import { useGlobalState } from './use-global-state';
 

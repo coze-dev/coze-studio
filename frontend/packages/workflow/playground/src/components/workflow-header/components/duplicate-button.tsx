@@ -17,13 +17,13 @@
 import { useCallback, useState } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
-import { WorkflowExecStatus } from '@coze-workflow/base';
-import { SelectSpaceModal } from '@coze-studio/components';
-import { I18n } from '@coze-arch/i18n';
+import { WorkflowExecStatus } from '@newcoze-workflow/base';
+import { SelectSpaceModal } from '@newcoze/components';
+import { I18n } from '@newcoze-arch/i18n';
 import { Toast, Tooltip } from '@coze-arch/coze-design';
-import { openNewWindow } from '@coze-arch/bot-utils';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { UIButton } from '@coze-arch/bot-semi';
+import { openNewWindow } from '@newcoze-arch/bot-utils';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { UIButton } from '@newcoze-arch/bot-semi';
 import { IconCopyStroked } from '@douyinfe/semi-icons';
 
 import styles from '../index.module.less';

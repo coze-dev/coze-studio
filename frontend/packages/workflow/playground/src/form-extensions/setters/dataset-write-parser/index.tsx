@@ -16,7 +16,7 @@
 
 import React, { type FC } from 'react';
 
-import type { OptionItem, RadioType } from '@coze-arch/bot-semi/Radio';
+import type { OptionItem, RadioType } from '@newcoze-arch/bot-semi/Radio';
 import type {
   SetterComponentProps,
   SetterOrDecoratorContext,

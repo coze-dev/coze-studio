@@ -16,10 +16,10 @@
 
 import { type FC } from 'react';
 
-// eslint-disable-next-line @coze-arch/no-pkg-dir-import
-import { type AgentModalTabKey } from '@coze-agent-ide/tool-config/src/types';
-import { AbilityScope } from '@coze-agent-ide/tool-config';
-import { UITabsModal } from '@coze-arch/bot-semi';
+// eslint-disable-next-line @newcoze-arch/no-pkg-dir-import
+import { type AgentModalTabKey } from '@newcoze-agent-ide/tool-config/src/types';
+import { AbilityScope } from '@newcoze-agent-ide/tool-config';
+import { UITabsModal } from '@newcoze-arch/bot-semi';
 import { type ModalProps } from '@douyinfe/semi-foundation/lib/es/modal/modalFoundation';
 
 import { ToolContainer } from '../tool-container';

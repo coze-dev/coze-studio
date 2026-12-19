@@ -19,7 +19,7 @@ import {
   type IFileCardTooltipsCopyWritingConfig,
   type IFileInfo,
   type Layout,
-} from '@coze-common/chat-uikit-shared';
+} from '@newcoze-common/chat-uikit-shared';
 
 export interface IFileCardProps {
   file: IFileInfo;

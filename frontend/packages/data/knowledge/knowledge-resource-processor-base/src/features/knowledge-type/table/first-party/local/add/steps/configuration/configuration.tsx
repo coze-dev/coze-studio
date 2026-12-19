@@ -19,11 +19,11 @@ import { IllustrationNoResult } from '@douyinfe/semi-illustrations';
 import {
   type ContentProps,
   FooterBtnStatus,
-} from '@coze-data/knowledge-resource-processor-core';
-import { KnowledgeE2e } from '@coze-data/e2e';
-import { I18n } from '@coze-arch/i18n';
-import { UIEmpty } from '@coze-arch/bot-semi';
-import { TableDataType } from '@coze-arch/bot-api/knowledge';
+} from '@newcoze-data/knowledge-resource-processor-core';
+import { KnowledgeE2e } from '@newcoze-data/e2e';
+import { I18n } from '@newcoze-arch/i18n';
+import { UIEmpty } from '@newcoze-arch/bot-semi';
+import { TableDataType } from '@newcoze-arch/bot-api/knowledge';
 
 import { useOptFromQuery, tableSettingsToString } from '@/utils';
 import {

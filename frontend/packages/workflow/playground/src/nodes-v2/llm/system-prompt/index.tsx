@@ -17,8 +17,8 @@
 import React, { useCallback } from 'react';
 
 import { useForm, useRefresh } from '@flowgram-adapter/free-layout-editor';
-import type { ILibraryItem } from '@coze-common/editor-plugins/library-insert';
-import type { InputValueVO } from '@coze-workflow/base';
+import type { ILibraryItem } from '@newcoze-common/editor-plugins/library-insert';
+import type { InputValueVO } from '@newcoze-workflow/base';
 
 import { addSKillFromLibrary } from '@/nodes-v2/llm/utils';
 

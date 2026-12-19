@@ -1,10 +1,10 @@
-# @coze-workflow/test-run-next
+# @newcoze-workflow/test-run-next
 
 Workflow TestRun 入口包
 
 ## Overview
 
-This package is part of the Coze Studio monorepo and provides workflow functionality. It includes component, hook, store.
+This package is part of the Newcoze monorepo and provides workflow functionality. It includes component, hook, store.
 
 ## Getting Started
 
@@ -15,7 +15,7 @@ Add this package to your `package.json`:
 ```json
 {
   "dependencies": {
-    "@coze-workflow/test-run-next": "workspace:*"
+    "@newcoze-workflow/test-run-next": "workspace:*"
   }
 }
 ```
@@ -29,7 +29,7 @@ rush update
 ### Usage
 
 ```typescript
-import { /* exported functions/components */ } from '@coze-workflow/test-run-next';
+import { /* exported functions/components */ } from '@newcoze-workflow/test-run-next';
 
 // Example usage
 // TODO: Add specific usage examples
@@ -87,7 +87,7 @@ This package is built with:
 
 ## Contributing
 
-This package is part of the Coze Studio monorepo. Please follow the monorepo contribution guidelines.
+This package is part of the Newcoze monorepo. Please follow the monorepo contribution guidelines.
 
 ## License
 

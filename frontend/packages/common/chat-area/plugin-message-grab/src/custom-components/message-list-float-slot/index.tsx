@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type MessageListFloatSlot } from '@coze-common/chat-area';
+import { type MessageListFloatSlot } from '@newcoze-common/chat-area';
 
 import { GrabMenu } from './grab-menu';
 import { FloatMenu } from './float-menu';

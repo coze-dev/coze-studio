@@ -15,7 +15,7 @@
  */
 
 import EventEmitter from 'eventemitter3';
-import { type FetchSteamConfig } from '@coze-arch/fetch-stream';
+import { type FetchSteamConfig } from '@newcoze-arch/fetch-stream';
 
 import { safeJSONParse } from '../../shared/utils/safe-json-parse';
 import { type ChunkRaw } from '../../message/types';

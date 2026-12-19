@@ -1,4 +1,4 @@
-# @coze-agent-ide/workflow-as-agent-adapter
+# @newcoze-agent-ide/workflow-as-agent-adapter
 
 > Project template for react component with storybook.
 

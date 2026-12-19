@@ -20,7 +20,7 @@ import { type SchemaObject } from 'ajv';
 import {
   type LiteralExpression,
   type ViewVariableType,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 import { type SelectProps } from '@coze-arch/coze-design';
 
 export type LiteralValueType = LiteralExpression['content'] | null;

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type NodeEvent } from '@coze-arch/bot-api/workflow_api';
+import { type NodeEvent } from '@newcoze-arch/bot-api/workflow_api';
 
 import { useQuestionForm } from './use-question-form';
 

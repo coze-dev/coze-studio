@@ -15,7 +15,7 @@
  */
 
 /* eslint-disable @typescript-eslint/no-namespace */
-// eslint-disable-next-line @coze-arch/no-batch-import-or-export
+// eslint-disable-next-line @newcoze-arch/no-batch-import-or-export
 export * from './share/typings';
 
 import { type TPointerEvent, type TPointerEventInfo } from 'fabric';

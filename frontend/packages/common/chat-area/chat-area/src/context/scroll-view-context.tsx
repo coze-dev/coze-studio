@@ -16,7 +16,7 @@
 
 import { createContext } from 'react';
 
-import { type ScrollViewController } from '@coze-common/scroll-view';
+import { type ScrollViewController } from '@newcoze-common/scroll-view';
 
 interface ScrollViewContext {
   getScrollView: (() => ScrollViewController) | null;

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { useWorkflowNode } from '@coze-workflow/base';
+import { useWorkflowNode } from '@newcoze-workflow/base';
 
 /**
  * Get the database ID selected by the database node

@@ -17,4 +17,4 @@
 export {
   BackgroundConfigContent,
   type BackgroundConfigContentProps,
-} from '@coze-agent-ide/chat-background-config-content';
+} from '@newcoze-agent-ide/chat-background-config-content';

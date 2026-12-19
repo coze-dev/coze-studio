@@ -17,7 +17,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
 
 import semver from 'semver';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { type FlowNodeEntity } from '@flowgram-adapter/free-layout-editor';
 
 import {

@@ -18,11 +18,11 @@ import React, { type FC, useEffect, useRef } from 'react';
 
 import { isObject, isString, omit } from 'lodash-es';
 import cs from 'classnames';
-import { typeSafeJsonParse } from '@coze-common/chat-area-utils';
+import { typeSafeJsonParse } from '@newcoze-common/chat-area-utils';
 import {
   LinkType,
   type MdBoxLinkProps,
-} from '@coze-arch/bot-md-box-adapter/lazy';
+} from '@newcoze-arch/bot-md-box-adapter/lazy';
 
 import { useOnboardingContext } from '../../../context/onboarding';
 import { useUiKitMessageBoxContext } from '../../../context/message-box';
@@ -49,7 +49,7 @@ const isCocoLink = (link: string) => {
 };
 
 /** Components replaced by linked elements */
-export const CozeLink: FC<
+export const NewcozeLink: FC<
   MdBoxLinkProps & {
     onLinkElementEnter?: (params: {
       element: HTMLElement;
@@ -60,7 +60,7 @@ export const CozeLink: FC<
       link: string;
     }) => void;
   }
-  // eslint-disable-next-line @coze-arch/max-line-per-function
+  // eslint-disable-next-line @newcoze-arch/max-line-per-function
 > = ({
   className,
   style,

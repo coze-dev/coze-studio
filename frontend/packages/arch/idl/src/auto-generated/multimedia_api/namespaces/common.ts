@@ -198,7 +198,7 @@ export interface VoiceDetail {
   create_time?: number;
   /** 更新时间unix时间戳 */
   update_time?: number;
-  /** Coze 配置ID, only for Coze */
+  /** Newcoze 配置ID, only for Newcoze */
   configuration_id?: Int64;
   /** 模型的类型 */
   model_type?: ModelType;

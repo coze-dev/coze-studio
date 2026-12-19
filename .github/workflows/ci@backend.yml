@@ -4,21 +4,21 @@ on:
   pull_request:
     paths:
       - 'backend/**'
-      - 'docker/atlas/**'
+      - 'docker/volumes/postgres/**'
       - '.github/workflows/ci@backend.yml'
   push:
     branches:
       - main
     paths:
       - 'backend/**'
-      - 'docker/atlas/**'
+      - 'docker/volumes/postgres/**'
       - '.github/workflows/ci@backend.yml'
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
 
 env:
-  DEFAULT_GO_VERSION: "1.24"
+  DEFAULT_GO_VERSION: "1.27"
 
 jobs:
   backend-unit-test:
@@ -50,7 +50,7 @@ jobs:
           character set server: 'utf8mb4'
           collation server: 'utf8mb4_general_ci'
           mysql version: '8.4.5'
-          mysql database: 'opencoze'
+          mysql database: 'newcoze'
           mysql root password: 'root'
 
       - name: Verify MySQL Startup
@@ -74,7 +74,7 @@ jobs:
         with:
           timeout_minutes: 10
           max_attempts: 20
-          command: mysql -h 127.0.0.1 -P 3306 -u root -proot opencoze < docker/volumes/mysql/schema.sql
+          command: mysql -h 127.0.0.1 -P 3306 -u root -proot newcoze < docker/volumes/mysql/schema.sql
 
       - name: Run Go Test
         run: |
@@ -90,8 +90,8 @@ jobs:
       - name: Upload coverage to Codecov
         uses: codecov/codecov-action@v5
         with:
-          name: coze-studio-backend
-          env_vars: GOLANG,Coze-Studio,BACKEND
+          name: newcoze-backend
+          env_vars: GOLANG,Newcoze,BACKEND
           fail_ci_if_error: 'false'
           files: ${{ env.COVERAGE_FILE }}
           token: ${{ secrets.CODECOV_TOKEN }}

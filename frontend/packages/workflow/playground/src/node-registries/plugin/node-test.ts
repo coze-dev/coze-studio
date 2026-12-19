@@ -15,8 +15,8 @@
  */
 
 import { FlowNodeFormData } from '@flowgram-adapter/free-layout-editor';
-import { WorkflowNodeData } from '@coze-workflow/nodes';
-import { type StandardNodeType } from '@coze-workflow/base';
+import { WorkflowNodeData } from '@newcoze-workflow/nodes';
+import { type StandardNodeType } from '@newcoze-workflow/base';
 
 import { generateParametersToProperties } from '@/test-run-kit';
 import { type NodeTestMeta } from '@/test-run-kit';

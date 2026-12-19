@@ -22,7 +22,7 @@ import {
   FlowNodeFormData,
   type FormModelV2,
 } from '@flowgram-adapter/free-layout-editor';
-import { type WorkflowVariableService } from '@coze-workflow/variable';
+import { type WorkflowVariableService } from '@newcoze-workflow/variable';
 
 export const variablesChangeEffects = [
   createEffectOptions<Effect>(DataEvent.onValueChange, params => {

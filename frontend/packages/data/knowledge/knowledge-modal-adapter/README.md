@@ -1,4 +1,4 @@
-# @coze-data/knowledge-modal-adapter
+# @newcoze-data/knowledge-modal-adapter
 
 > Project template for react component with storybook.
 

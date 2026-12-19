@@ -25,8 +25,8 @@ import React, {
 
 import { omit } from 'lodash-es';
 import { useUpdateEffect } from 'ahooks';
-import { type DropdownProps } from '@coze-arch/bot-semi/Dropdown';
-import { UIDragModal, UIModal, type UIModalProps } from '@coze-arch/bot-semi';
+import { type DropdownProps } from '@newcoze-arch/bot-semi/Dropdown';
+import { UIDragModal, UIModal, type UIModalProps } from '@newcoze-arch/bot-semi';
 
 import {
   DebugDropdownButton,

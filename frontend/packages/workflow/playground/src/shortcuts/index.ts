@@ -22,5 +22,5 @@ export {
   WorkflowClipboardSource,
   WorkflowClipboardNodeJSON,
 } from './type';
-// eslint-disable-next-line @coze-arch/no-batch-import-or-export -- no duplicate declaration
+// eslint-disable-next-line @newcoze-arch/no-batch-import-or-export -- no duplicate declaration
 export * from './contributions';

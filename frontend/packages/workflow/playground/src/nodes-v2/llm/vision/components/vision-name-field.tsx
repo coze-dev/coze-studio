@@ -23,8 +23,8 @@ import {
   type FieldArrayRenderProps,
   type FieldRenderProps,
 } from '@flowgram-adapter/free-layout-editor';
-import { ViewVariableType, type InputValueVO } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+import { ViewVariableType, type InputValueVO } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozInfoCircle } from '@coze-arch/coze-design/icons';
 import { Tooltip } from '@coze-arch/coze-design';
 

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type ViewVariableTreeNode } from '@coze-workflow/base';
+import { type ViewVariableTreeNode } from '@newcoze-workflow/base';
 
 import { ERROR_BODY_NAME, IS_SUCCESS_NAME } from '../constants';
 import { generateErrorBodyMeta, generateIsSuccessMeta } from './generate-meta';

@@ -17,8 +17,8 @@
 /* eslint-disable @typescript-eslint/consistent-type-assertions */
 import { type FC } from 'react';
 
-import { type InputValueVO, ViewVariableType } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+import { type InputValueVO, ViewVariableType } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { InputsField } from '@/node-registries/common/fields';
 

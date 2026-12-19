@@ -14,11 +14,11 @@
  * limitations under the License.
  */
 
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { I18n } from '@coze-arch/i18n';
-import { UIModal } from '@coze-arch/bot-semi';
-import { CustomError } from '@coze-arch/bot-error';
-import { PluginDevelopApi } from '@coze-arch/bot-api';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { I18n } from '@newcoze-arch/i18n';
+import { UIModal } from '@newcoze-arch/bot-semi';
+import { CustomError } from '@newcoze-arch/bot-error';
+import { PluginDevelopApi } from '@newcoze-arch/bot-api';
 
 import { getPluginErrorMessage } from '../utils/error';
 import { ROLE_TAG_TEXT_MAP } from '../types';

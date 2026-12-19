@@ -17,7 +17,7 @@
 import { useEffect } from 'react';
 
 import { useCurrentEntity } from '@flowgram-adapter/free-layout-editor';
-import { useWorkflowNode } from '@coze-workflow/base';
+import { useWorkflowNode } from '@newcoze-workflow/base';
 
 import { useDependencyService } from '@/hooks';
 

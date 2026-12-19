@@ -1,6 +1,6 @@
 {
   "$schema": "https://json.schemastore.org/tsconfig",
-  "extends": "@coze-arch/ts-config/tsconfig.web.json",
+  "extends": "@newcoze-arch/ts-config/tsconfig.web.json",
   "compilerOptions": {
     "types": [],
     "strictNullChecks": true,
@@ -11,25 +11,25 @@
   "include": ["src"],
   "references": [
     {
-      "path": "../bot-api/tsconfig.build.json"
+      "path": "..\\..\\..\\config\\eslint-config\\tsconfig.build.json"
     },
     {
-      "path": "../bot-typings/tsconfig.build.json"
+      "path": "..\\..\\..\\config\\ts-config\\tsconfig.build.json"
     },
     {
-      "path": "../../../config/eslint-config/tsconfig.build.json"
+      "path": "..\\..\\..\\config\\vitest-config\\tsconfig.build.json"
     },
     {
-      "path": "../../../config/ts-config/tsconfig.build.json"
+      "path": "..\\bot-api\\tsconfig.build.json"
     },
     {
-      "path": "../../../config/vitest-config/tsconfig.build.json"
+      "path": "..\\bot-typings\\tsconfig.build.json"
     },
     {
-      "path": "../logger/tsconfig.build.json"
+      "path": "..\\logger\\tsconfig.build.json"
     },
     {
-      "path": "../tea/tsconfig.build.json"
+      "path": "..\\tea\\tsconfig.build.json"
     }
   ]
 }

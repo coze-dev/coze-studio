@@ -1083,16 +1083,16 @@ export default class CardService<T> {
   }
 
   /**
-   * POST /api/card_builder/agent/coze_api_trigger
+   * POST /api/card_builder/agent/newcoze_api_trigger
    *
    * 转发非流式api调用
    */
-  AgentTriggerCozeAPI(
-    req: card.AgentTriggerCozeAPIRequest,
+  AgentTriggerNewcozeAPI(
+    req: card.AgentTriggerNewcozeAPIRequest,
     options?: T,
-  ): Promise<card.AgentTriggerCozeAPIResponse> {
+  ): Promise<card.AgentTriggerNewcozeAPIResponse> {
     const _req = req;
-    const url = this.genBaseURL('/api/card_builder/agent/coze_api_trigger');
+    const url = this.genBaseURL('/api/card_builder/agent/newcoze_api_trigger');
     const method = 'POST';
     const data = {
       scene: _req['scene'],

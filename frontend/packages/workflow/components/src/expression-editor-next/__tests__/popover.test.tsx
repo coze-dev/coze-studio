@@ -24,7 +24,7 @@ vi.mock('../popover/hooks/use-tree', () => {
   };
 });
 
-vi.mock('@coze-arch/bot-semi', async () => {
+vi.mock('@newcoze-arch/bot-semi', async () => {
   const { forwardRef } = (await vi.importActual('react')) as any;
   return {
     Popover({ content }) {

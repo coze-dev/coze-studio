@@ -18,8 +18,8 @@ import React, { useCallback, useMemo, useState, type ReactNode } from 'react';
 
 import { isObject, toString, isNil } from 'lodash-es';
 import copy from 'copy-to-clipboard';
-import { logger } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
+import { logger } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozCopy, IconCozCheckMark } from '@coze-arch/coze-design/icons';
 import { IconButton, Toast, Tooltip } from '@coze-arch/coze-design';
 

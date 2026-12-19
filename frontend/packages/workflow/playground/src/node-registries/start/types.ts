@@ -14,12 +14,12 @@
  * limitations under the License.
  */
 
-import { type TriggerForm } from '@coze-workflow/nodes';
+import { type TriggerForm } from '@newcoze-workflow/nodes';
 import {
   type ViewVariableMeta,
   type VariableMetaDTO,
   type NodeDataDTO as BaseNodeDataDTO,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 export type FormData = {
   outputs: Array<ViewVariableMeta & { isPreset?: boolean; enabled?: boolean }>;
   inputs?: {

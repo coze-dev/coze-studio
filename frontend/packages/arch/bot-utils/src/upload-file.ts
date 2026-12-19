@@ -15,16 +15,16 @@
  */
 
 /* eslint-disable @typescript-eslint/naming-convention */
-import { userStoreService } from '@coze-studio/user-store';
+import { userStoreService } from '@newcoze/user-store';
 import {
   getUploader as initUploader,
-  type CozeUploader,
+  type NewcozeUploader,
   type Config as BytedUploaderConfig,
-} from '@coze-studio/uploader-adapter';
-import { type developer_api } from '@coze-arch/bot-api/developer_api';
-import { DeveloperApi, workflowApi } from '@coze-arch/bot-api';
+} from '@newcoze/uploader-adapter';
+import { type developer_api } from '@newcoze-arch/bot-api/developer_api';
+import { DeveloperApi, workflowApi } from '@newcoze-arch/bot-api';
 
-export type BytedUploader = CozeUploader;
+export type BytedUploader = NewcozeUploader;
 
 interface Inform {
   uploadResult: {

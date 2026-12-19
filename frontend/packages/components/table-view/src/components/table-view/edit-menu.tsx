@@ -17,7 +17,7 @@
 import { type CSSProperties, useEffect } from 'react';
 
 import classNames from 'classnames';
-import { I18n, type I18nKeysNoOptionsType } from '@coze-arch/i18n';
+import { I18n, type I18nKeysNoOptionsType } from '@newcoze-arch/i18n';
 import {
   Menu,
   Divider,

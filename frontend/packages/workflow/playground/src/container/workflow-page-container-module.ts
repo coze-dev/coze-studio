@@ -30,12 +30,12 @@ import { bindContributions } from '@flowgram-adapter/common';
 import {
   TestRunService,
   TestRunReporterService,
-} from '@coze-workflow/test-run/plugins';
+} from '@newcoze-workflow/test-run/plugins';
 import {
   FlowRendererContribution,
   WorkflowShortcutsContribution,
-} from '@coze-workflow/render';
-import { ValidationService } from '@coze-workflow/base/services';
+} from '@newcoze-workflow/render';
+import { ValidationService } from '@newcoze-workflow/base/services';
 
 import {
   bindShortcuts,

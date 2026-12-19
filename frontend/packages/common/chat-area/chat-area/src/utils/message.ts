@@ -18,9 +18,9 @@ import {
   ContentType,
   type MessageSource,
   messageSource,
-} from '@coze-common/chat-core';
-import { safeAsyncThrow } from '@coze-common/chat-area-utils';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-common/chat-core';
+import { safeAsyncThrow } from '@newcoze-common/chat-area-utils';
+import { I18n } from '@newcoze-arch/i18n';
 import { Toast } from '@coze-arch/coze-design';
 
 import {
@@ -277,8 +277,8 @@ export const getIsCardDisabled = (
 
 const getToastI18nMap = () => ({
   VOICE_NOT_RECOGNIZE: I18n.t('chat_voice_input_toast_no_content_recognized'),
-  TOKEN_INSUFFICIENT_VOICE: I18n.t('coze_free_credits_insufficient'),
-  PRO_TOKEN_INSUFFICIENT_VOICE: I18n.t('coze_pro_payment_overdue'),
+  TOKEN_INSUFFICIENT_VOICE: I18n.t('newcoze_free_credits_insufficient'),
+  PRO_TOKEN_INSUFFICIENT_VOICE: I18n.t('newcoze_pro_payment_overdue'),
 });
 export const toastBySendMessageResult = (
   result: 'LOCKED' | undefined | keyof ReturnType<typeof getToastI18nMap>,

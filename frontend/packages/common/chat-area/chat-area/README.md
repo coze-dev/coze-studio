@@ -1,4 +1,4 @@
-# @coze-common/chat-area
+# @newcoze-common/chat-area
 
 Chat area 核心逻辑
 

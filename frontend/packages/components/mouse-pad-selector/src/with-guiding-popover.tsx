@@ -16,8 +16,8 @@
 
 import { useState } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
-import { Button, Popover, Typography } from '@coze-arch/bot-semi';
+import { I18n } from '@newcoze-arch/i18n';
+import { Button, Popover, Typography } from '@newcoze-arch/bot-semi';
 
 import { PadIcon } from '../src/icons/pad';
 import { MouseIcon } from '../src/icons/mouse';

@@ -1,4 +1,4 @@
-# @coze-common/prompt-kit-adapter
+# @newcoze-common/prompt-kit-adapter
 
 > Project template for react component with storybook.
 

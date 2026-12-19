@@ -15,18 +15,18 @@
  */
 
 import { type Mock } from 'vitest';
-import { type GetDraftBotInfoAgwData } from '@coze-arch/idl/playground_api';
-import { SpaceApiV2 } from '@coze-arch/bot-space-api';
+import { type GetDraftBotInfoAgwData } from '@newcoze-arch/idl/playground_api';
+import { SpaceApiV2 } from '@newcoze-arch/bot-space-api';
 import {
   AgentType,
   MultiAgentSessionType,
   type PluginApi,
   SuggestReplyMode,
   BotMode,
-} from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-api/developer_api';
 import { LineType } from '@flowgram-adapter/free-layout-editor';
 
-// eslint-disable-next-line @coze-arch/no-batch-import-or-export
+// eslint-disable-next-line @newcoze-arch/no-batch-import-or-export
 import * as findAgentModule from '../../src/utils/find-agent';
 import { useMultiAgentStore } from '../../src/store/multi-agent';
 import { useBotDetailStoreSet } from '../../src/store/index';
@@ -157,7 +157,7 @@ const edge2 = {
   targetNodeID: 'fake agent id 2',
 };
 
-vi.mock('@coze-arch/bot-space-api', () => ({
+vi.mock('@newcoze-arch/bot-space-api', () => ({
   SpaceApiV2: {
     MGetBotByVersion: vi.fn(),
   },

@@ -15,18 +15,18 @@
  */
 
 /* eslint-disable max-lines-per-function -- code migration */
-/* eslint-disable @coze-arch/max-line-per-function -- code migration */
+/* eslint-disable @newcoze-arch/max-line-per-function -- code migration */
 import { useEffect, useRef } from 'react';
 
 import { nanoid } from 'nanoid';
 import axios, { type Canceler } from 'axios';
-import { logger } from '@coze-arch/logger';
+import { logger } from '@newcoze-arch/logger';
 import {
   type BizCtx,
   type MockSet,
   type MockSetBinding,
-} from '@coze-arch/bot-api/debugger_api';
-import { debuggerApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/debugger_api';
+import { debuggerApi } from '@newcoze-arch/bot-api';
 
 import { isSameScene } from '../utils';
 import { MockTrafficEnabled } from '../const';

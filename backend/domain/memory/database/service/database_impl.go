@@ -33,31 +33,31 @@ import (
 	"github.com/tealeg/xlsx/v3"
 	"gorm.io/gorm"
 
-	"github.com/coze-dev/coze-studio/backend/infra/cache"
+	"github.com/newcoze/newcoze/backend/infra/cache"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/app/bot_common"
-	"github.com/coze-dev/coze-studio/backend/api/model/data/database/table"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/database/model"
-	database "github.com/coze-dev/coze-studio/backend/crossdomain/database/model"
-	crossvariables "github.com/coze-dev/coze-studio/backend/crossdomain/variables"
-	entity2 "github.com/coze-dev/coze-studio/backend/domain/memory/database/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/memory/database/internal/convertor"
-	"github.com/coze-dev/coze-studio/backend/domain/memory/database/internal/dal/query"
-	"github.com/coze-dev/coze-studio/backend/domain/memory/database/internal/physicaltable"
-	"github.com/coze-dev/coze-studio/backend/domain/memory/database/internal/sheet"
-	"github.com/coze-dev/coze-studio/backend/domain/memory/database/repository"
-	"github.com/coze-dev/coze-studio/backend/infra/idgen"
-	"github.com/coze-dev/coze-studio/backend/infra/rdb"
-	entity3 "github.com/coze-dev/coze-studio/backend/infra/rdb/entity"
-	"github.com/coze-dev/coze-studio/backend/infra/sqlparser"
-	sqlparsercontract "github.com/coze-dev/coze-studio/backend/infra/sqlparser"
-	"github.com/coze-dev/coze-studio/backend/infra/storage"
-	"github.com/coze-dev/coze-studio/backend/pkg/errorx"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/slices"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
-	"github.com/coze-dev/coze-studio/backend/types/consts"
-	"github.com/coze-dev/coze-studio/backend/types/errno"
+	"github.com/newcoze/newcoze/backend/api/model/app/bot_common"
+	"github.com/newcoze/newcoze/backend/api/model/data/database/table"
+	"github.com/newcoze/newcoze/backend/crossdomain/database/model"
+	database "github.com/newcoze/newcoze/backend/crossdomain/database/model"
+	crossvariables "github.com/newcoze/newcoze/backend/crossdomain/variables"
+	entity2 "github.com/newcoze/newcoze/backend/domain/memory/database/entity"
+	"github.com/newcoze/newcoze/backend/domain/memory/database/internal/convertor"
+	"github.com/newcoze/newcoze/backend/domain/memory/database/internal/dal/query"
+	"github.com/newcoze/newcoze/backend/domain/memory/database/internal/physicaltable"
+	"github.com/newcoze/newcoze/backend/domain/memory/database/internal/sheet"
+	"github.com/newcoze/newcoze/backend/domain/memory/database/repository"
+	"github.com/newcoze/newcoze/backend/infra/idgen"
+	"github.com/newcoze/newcoze/backend/infra/rdb"
+	entity3 "github.com/newcoze/newcoze/backend/infra/rdb/entity"
+	"github.com/newcoze/newcoze/backend/infra/sqlparser"
+	sqlparsercontract "github.com/newcoze/newcoze/backend/infra/sqlparser"
+	"github.com/newcoze/newcoze/backend/infra/storage"
+	"github.com/newcoze/newcoze/backend/pkg/errorx"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/pkg/lang/slices"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/types/consts"
+	"github.com/newcoze/newcoze/backend/types/errno"
 )
 
 type databaseService struct {
@@ -517,12 +517,12 @@ func (d databaseService) AddDatabaseRecord(ctx context.Context, req *AddDatabase
 	for index, recordMap := range req.Records {
 		convertedRecord := make(map[string]interface{})
 
-		cid := consts.CozeConnectorID
+		cid := consts.NewcozeConnectorID
 		if req.ConnectorID != nil {
 			cid = *req.ConnectorID
 		}
-		convertedRecord[database.DefaultUidColName] = req.UserID
-		convertedRecord[database.DefaultCidColName] = cid
+		convertedRecord[database.DefaultUidColName] = strconv.FormatInt(req.UserID, 10)
+		convertedRecord[database.DefaultCidColName] = strconv.FormatInt(cid, 10)
 		convertedRecord[database.DefaultCreateTimeColName] = time.Now()
 		convertedRecord[database.DefaultIDColName] = ids[index]
 
@@ -1098,10 +1098,11 @@ func (d databaseService) executeCustomSQL(ctx context.Context, req *ExecuteSQLRe
 	}
 	insertResult := make([]map[string]interface{}, 0)
 	if operation == sqlparsercontract.OperationTypeInsert {
-		cid := consts.CozeConnectorID
+		cid := consts.NewcozeConnectorID
 		if req.ConnectorID != nil {
 			cid = *req.ConnectorID
 		}
+		cidStr := strconv.FormatInt(cid, 10)
 		nums, err := sqlparser.New().GetInsertDataNums(parsedSQL)
 		if err != nil {
 			return nil, err
@@ -1127,7 +1128,7 @@ func (d databaseService) executeCustomSQL(ctx context.Context, req *ExecuteSQLRe
 			parsedSQL, _, err = sqlparser.New().AddColumnsToInsertSQL(parsedSQL, []sqlparsercontract.ColumnValue{
 				{
 					ColName: database.DefaultCidColName,
-					Value:   cid,
+					Value:   cidStr,
 				},
 				{
 					ColName: database.DefaultUidColName,
@@ -1159,7 +1160,7 @@ func (d databaseService) executeCustomSQL(ctx context.Context, req *ExecuteSQLRe
 				for i := 0; i < nums; i++ {
 					newParams = append(newParams, params[i*paramsPerRow:(i+1)*paramsPerRow]...)
 					if !existingCols[database.DefaultCidColName] {
-						newParams = append(newParams, cid)
+						newParams = append(newParams, cidStr)
 					}
 					if !existingCols[database.DefaultUidColName] {
 						newParams = append(newParams, req.UserID)
@@ -1275,7 +1276,7 @@ func (d databaseService) executeInsertSQL(ctx context.Context, req *ExecuteSQLRe
 	for index, upsertRow := range req.UpsertRows {
 		rowData := make(map[string]interface{})
 
-		cid := consts.CozeConnectorID
+		cid := consts.NewcozeConnectorID
 		if req.ConnectorID != nil {
 			cid = *req.ConnectorID
 		}
@@ -1283,7 +1284,7 @@ func (d databaseService) executeInsertSQL(ctx context.Context, req *ExecuteSQLRe
 		if req.UserID != "" {
 			rowData[database.DefaultUidColName] = req.UserID
 		}
-		rowData[database.DefaultCidColName] = cid
+		rowData[database.DefaultCidColName] = strconv.FormatInt(cid, 10)
 		rowData[database.DefaultCreateTimeColName] = time.Now()
 		rowData[database.DefaultIDColName] = ids[index]
 
@@ -2214,7 +2215,7 @@ func validateCustomSQL(sql string) error {
 		return fmt.Errorf("JOIN queries are not allowed")
 	}
 
-	dangerousTables := []string{"INFORMATION_SCHEMA", "MYSQL.", "PERFORMANCE_SCHEMA", "SYS."}
+	dangerousTables := []string{"INFORMATION_SCHEMA", "MYSQL.", "PERFORMANCE_SCHEMA", "SYS.", "PG_CATALOG.", "PG_TOAST."}
 	for _, t := range dangerousTables {
 		if strings.Contains(upperSQL, t) {
 			return fmt.Errorf("access to system tables is not allowed")
@@ -2236,7 +2237,7 @@ func validateCustomSQL(sql string) error {
 }
 
 func validateParsedSQL(parsedSQL string) error {
-	tableNamePattern := regexp.MustCompile(`(?i)\b(FROM|JOIN|INTO|UPDATE)\s+` + "`?" + `(\w+)` + "`?")
+	tableNamePattern := regexp.MustCompile(`(?i)\b(FROM|JOIN|INTO|UPDATE)\s+` + "[`\"]?" + `(\w+)` + "[`\"]?")
 	matches := tableNamePattern.FindAllStringSubmatch(parsedSQL, -1)
 
 	for _, match := range matches {

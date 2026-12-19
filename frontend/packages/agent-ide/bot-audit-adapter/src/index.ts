@@ -16,4 +16,4 @@
 
 export { botInfoAudit, useBotInfoAuditor } from './hooks/use-bot-audit';
 
-export { AuditErrorMessage } from '@coze-studio/bot-audit-base';
+export { AuditErrorMessage } from '@newcoze/bot-audit-base';

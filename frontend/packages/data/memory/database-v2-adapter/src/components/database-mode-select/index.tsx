@@ -16,8 +16,8 @@
 
 import React, { type FC } from 'react';
 
-import { type CommonexcludeType } from '@coze-arch/bot-semi/Form';
-import { type BotTableRWMode } from '@coze-arch/bot-api/memory';
+import { type CommonexcludeType } from '@newcoze-arch/bot-semi/Form';
+import { type BotTableRWMode } from '@newcoze-arch/bot-api/memory';
 import { type CommonFieldProps, withField } from '@coze-arch/coze-design';
 export interface DatabaseModeSelectProps {
   disabled?: boolean;

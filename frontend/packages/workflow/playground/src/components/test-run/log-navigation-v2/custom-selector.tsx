@@ -18,8 +18,8 @@ import React, { useState, useMemo, useRef, useEffect } from 'react';
 
 import { isUndefined } from 'lodash-es';
 import cls from 'classnames';
-import { type NodeResult } from '@coze-workflow/base/api';
-import { Popover, Typography } from '@coze-arch/bot-semi';
+import { type NodeResult } from '@newcoze-workflow/base/api';
+import { Popover, Typography } from '@newcoze-arch/bot-semi';
 import { IconChevronDownStroked, IconAlertCircle } from '@douyinfe/semi-icons';
 
 import { NavigateItemDisabled, DisabledType } from './navigate-item-disabled';

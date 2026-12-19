@@ -16,8 +16,8 @@
 
 import { useMemo } from 'react';
 
-import { type UnitType } from '@coze-data/knowledge-resource-processor-core';
-import { FormatType } from '@coze-arch/bot-api/knowledge';
+import { type UnitType } from '@newcoze-data/knowledge-resource-processor-core';
+import { FormatType } from '@newcoze-arch/bot-api/knowledge';
 
 import { type ImportKnowledgeRadioSourceFeatureRegistry } from '../import-knowledge-sources/radio/registry';
 import { KnowledgeSourceRadioGroup as KnowledgeSourceRadioGroupComponent } from '../../components/knowledge-source-radio-group';

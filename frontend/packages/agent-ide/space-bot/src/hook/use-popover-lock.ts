@@ -16,7 +16,7 @@
 
 import { type Dispatch, type SetStateAction, useState } from 'react';
 
-import { type PopoverProps } from '@coze-arch/bot-semi/Popover';
+import { type PopoverProps } from '@newcoze-arch/bot-semi/Popover';
 
 export const usePopoverLock = ({
   defaultLocked,

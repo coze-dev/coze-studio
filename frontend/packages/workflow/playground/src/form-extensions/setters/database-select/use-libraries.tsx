@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type WorkflowDatabase } from '@coze-workflow/base';
+import { type WorkflowDatabase } from '@newcoze-workflow/base';
 
 import { useCurrentDatabaseQuery } from '@/hooks';
 import { type Library } from '@/form-extensions/components/library-select';

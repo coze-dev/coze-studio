@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { StandardNodeType } from '@coze-workflow/base/types';
+import { StandardNodeType } from '@newcoze-workflow/base/types';
 import { type WorkflowJSON } from '@flowgram-adapter/free-layout-editor';
 
 export const baseMock = {

@@ -15,8 +15,8 @@
  */
 
 import { type FlowNodeEntity } from '@flowgram-adapter/free-layout-editor';
-import { type WorkflowNodeRegistry } from '@coze-workflow/nodes';
-import { type StandardNodeType } from '@coze-workflow/base';
+import { type WorkflowNodeRegistry } from '@newcoze-workflow/nodes';
+import { type StandardNodeType } from '@newcoze-workflow/base';
 
 import { NODE_V2_TYPES, NODES_V2 } from '@/nodes-v2/constants';
 

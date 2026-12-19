@@ -32,22 +32,22 @@ import {
   type WorkflowJSON,
 } from '@flowgram-adapter/free-layout-editor';
 import { Emitter, type Disposable } from '@flowgram-adapter/common';
-import { GlobalVariableService } from '@coze-workflow/variable';
-import { WorkflowNodesService } from '@coze-workflow/nodes';
-import { useWorkflowStore } from '@coze-workflow/base/store';
-import { OperateType, WorkflowMode } from '@coze-workflow/base/api';
+import { GlobalVariableService } from '@newcoze-workflow/variable';
+import { WorkflowNodesService } from '@newcoze-workflow/nodes';
+import { useWorkflowStore } from '@newcoze-workflow/base/store';
+import { OperateType, WorkflowMode } from '@newcoze-workflow/base/api';
 import {
   StandardNodeType,
   type WorkflowNodeJSON,
   reporter,
-} from '@coze-workflow/base';
-import { userStoreService } from '@coze-studio/user-store';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { logger } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
-import { getFlags } from '@coze-arch/bot-flags';
-import { CustomError } from '@coze-arch/bot-error';
-import { type Model } from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-workflow/base';
+import { userStoreService } from '@newcoze/user-store';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { logger } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
+import { getFlags } from '@newcoze-arch/bot-flags';
+import { CustomError } from '@newcoze-arch/bot-error';
+import { type Model } from '@newcoze-arch/bot-api/developer_api';
 
 import { WorkflowModelsService } from '@/services/workflow-models-service';
 import { TriggerService } from '@/services/trigger-service';

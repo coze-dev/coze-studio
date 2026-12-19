@@ -15,7 +15,7 @@
  */
 
 import { describe, it, expect } from 'vitest';
-import { WorkflowMode } from '@coze-arch/bot-api/workflow_api';
+import { WorkflowMode } from '@newcoze-arch/bot-api/workflow_api';
 
 import { isGeneralWorkflow } from '../../src/utils/is-general-workflow';
 

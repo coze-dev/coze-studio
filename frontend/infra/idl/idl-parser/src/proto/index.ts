@@ -19,7 +19,7 @@
 import * as path from 'path';
 import * as fs from 'fs';
 import { parse as protoParse } from 'proto-parser';
-import { logAndThrowError } from '../utils';
+import { logAndThrowError, getPosixPath } from '../utils';
 import {
   type ProtoDocument,
   type ProtoError,
@@ -190,7 +190,7 @@ export function parse(source: string) {
 
   if ((document as ProtoError).syntaxType === SyntaxType.ProtoError) {
     const { line, message } = document as ProtoError;
-    const fullMessage = `${message}(${filePath}:${line}:0)`;
+    const fullMessage = `${message}(${getPosixPath(filePath)}:${line}:0)`;
     logAndThrowError(fullMessage);
   }
 

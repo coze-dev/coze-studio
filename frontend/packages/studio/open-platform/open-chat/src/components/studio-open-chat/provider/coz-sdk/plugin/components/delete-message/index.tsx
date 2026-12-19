@@ -21,8 +21,8 @@ import {
   useChatAreaStoreSet,
   useIsDeleteMessageLock,
   useMessageBoxContext,
-} from '@coze-common/chat-area';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-common/chat-area';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozTrashCan } from '@coze-arch/coze-design/icons';
 import { IconButton, Tooltip } from '@coze-arch/coze-design';
 
@@ -48,12 +48,12 @@ export const DeleteMessage: React.FC<PropsWithChildren<DeleteMessageProps>> = ({
   const { chatConfig } = useChatAppProps();
   const deleteMessage = useDeleteMessage();
   const conversationId = useGlobalInitStore(state => state.conversationId);
-  const { messageId, cozeApiMessageId, isShowDelete } = useCurMessageInfo();
+  const { messageId, newcozeApiMessageId, isShowDelete } = useCurMessageInfo();
   const trigger =
     chatConfig.ui?.base?.layout === Layout.MOBILE ? 'custom' : 'hover';
 
-  if (!cozeApiMessageId || !isShowDelete || !messageId) {
-    // cozeApiMessageId 不存在的话，说明该条数据有问题，在openApi数据中不存在该条数据，是手工创造的
+  if (!newcozeApiMessageId || !isShowDelete || !messageId) {
+    // newcozeApiMessageId 不存在的话，说明该条数据有问题，在openApi数据中不存在该条数据，是手工创造的
     return null;
   }
 

@@ -89,7 +89,7 @@ export interface AlbumInfo {
   user_id: Int64;
   bot_id: Int64;
   conversation_id: Int64;
-  /** 相册创建业务方类型，人工分配给 coze、豆包、cici、Plugin 等上传业务方的标识 */
+  /** 相册创建业务方类型，人工分配给 newcoze、豆包、cici、Plugin 等上传业务方的标识 */
   biz_type: string;
   /** 相册创建业务方 ID，例如对 Plugin 来说是 PluginID */
   biz_id: string;
@@ -387,7 +387,7 @@ export interface PageIsWritableRequest {
   dpid: string;
   /** 不依赖前端传递，根据 detail_page_id 读取 abase 缓存后获取 */
   UserID?: string;
-  /** 渠道 id：coze，豆包，cici */
+  /** 渠道 id：newcoze，豆包，cici */
   cid?: string;
   bid?: string;
   Base?: base.Base;
@@ -405,7 +405,7 @@ export interface PublicBatchDeleteFilesRequest {
   /** 不依赖前端传递，根据 detail_page_id 读取 abase 缓存后获取 */
   UserID?: string;
   bot_id?: string;
-  /** 渠道 id：coze，豆包，cici */
+  /** 渠道 id：newcoze，豆包，cici */
   connector_id?: string;
   /** 详情页 id */
   detail_page_id: string;
@@ -425,7 +425,7 @@ export interface PublicBatchRemovePhotosRequest {
   /** 不依赖前端传递，根据 detail_page_id 读取 abase 缓存后获取 */
   UserID?: string;
   bot_id?: string;
-  /** 渠道 id：coze，豆包，cici */
+  /** 渠道 id：newcoze，豆包，cici */
   connector_id?: string;
   /** 详情页 id */
   detail_page_id: string;
@@ -446,7 +446,7 @@ export interface PublicDeleteAlbumRequest {
   /** 不依赖前端传递，根据 detail_page_id 读取 abase 缓存后获取 */
   UserID?: string;
   bot_id?: string;
-  /** 渠道 id：coze，豆包，cici */
+  /** 渠道 id：newcoze，豆包，cici */
   connector_id?: string;
   /** 详情页 id */
   detail_page_id: string;
@@ -464,7 +464,7 @@ export interface PublicUpdateFileRequest {
   /** 不依赖前端传递，根据 detail_page_id 读取 abase 缓存后获取 */
   UserID?: string;
   bot_id?: string;
-  /** 渠道 id：coze，豆包，cici */
+  /** 渠道 id：newcoze，豆包，cici */
   connector_id?: string;
   /** 详情页 id */
   detail_page_id: string;
@@ -513,13 +513,13 @@ export interface ReqCommonBaseInfo {
   user_id: Int64;
   /** 会话ID */
   'X-AIPlugin-Conversation-ID': Int64;
-  /** 业务方类型，人工分配给 coze、豆包、cici、Plugin 等上传业务方的标识 */
+  /** 业务方类型，人工分配给 newcoze、豆包、cici、Plugin 等上传业务方的标识 */
   biz_type: string;
   /** 业务方 ID，例如对 Plugin 来说是 PluginID */
   biz_id: string;
   /** 机器人ID */
   'X-AIPlugin-Bot-ID': Int64;
-  /** 插件调用 FileBox API 时，由于 coze 平台要求，无法传递 UserID，但传递 SessionID，并提供通过 SessionID 解析 UserID 的接口 */
+  /** 插件调用 FileBox API 时，由于 newcoze 平台要求，无法传递 UserID，但传递 SessionID，并提供通过 SessionID 解析 UserID 的接口 */
   'X-Temp-OpenID'?: string;
   /** 用户原始对话内容 */
   query: string;

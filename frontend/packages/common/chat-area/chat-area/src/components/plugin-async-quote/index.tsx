@@ -16,11 +16,11 @@
 
 import { type FC } from 'react';
 
-import { safeJSONParse } from '@coze-common/chat-uikit';
-import { type MixMessageContent } from '@coze-common/chat-core';
-import { ContentType, messageSource } from '@coze-common/chat-core';
-import { I18n } from '@coze-arch/i18n';
-import { type IMessage } from '@coze-common/chat-uikit-shared';
+import { safeJSONParse } from '@newcoze-common/chat-uikit';
+import { type MixMessageContent } from '@newcoze-common/chat-core';
+import { ContentType, messageSource } from '@newcoze-common/chat-core';
+import { I18n } from '@newcoze-arch/i18n';
+import { type IMessage } from '@newcoze-common/chat-uikit-shared';
 
 import styles from './index.module.less';
 

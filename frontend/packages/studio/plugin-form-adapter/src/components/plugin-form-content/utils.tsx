@@ -16,18 +16,18 @@
 
 import { useEffect, useState } from 'react';
 
-import { type PluginInfoProps } from '@coze-studio/plugin-shared';
-import { type UploadValue } from '@coze-common/biz-components';
-import { I18n } from '@coze-arch/i18n';
-import { safeJSONParse } from '@coze-arch/bot-utils';
+import { type PluginInfoProps } from '@newcoze/plugin-shared';
+import { type UploadValue } from '@newcoze-common/biz-components';
+import { I18n } from '@newcoze-arch/i18n';
+import { safeJSONParse } from '@newcoze-arch/bot-utils';
 import {
   type commonParamSchema,
   type CreationMethod,
   ParameterLocation,
   type PluginType,
   type PluginMetaInfo,
-} from '@coze-arch/bot-api/plugin_develop';
-import { PluginDevelopApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/plugin_develop';
+import { PluginDevelopApi } from '@newcoze-arch/bot-api';
 
 import { type FormState } from './hooks';
 

@@ -16,11 +16,11 @@
 
 import { type FC } from 'react';
 
-import { type ImageMixItem } from '@coze-common/chat-core';
+import { type ImageMixItem } from '@newcoze-common/chat-core';
 import {
   type IOnImageClickParams,
   type IMessage,
-} from '@coze-common/chat-uikit-shared';
+} from '@newcoze-common/chat-uikit-shared';
 
 import { SingleImageContentWithAutoSize } from '../single-image-content/auto-size';
 import { ImageBox } from '../image-content/image-box';

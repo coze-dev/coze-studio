@@ -17,26 +17,26 @@
 import React, { type FC, useState } from 'react';
 
 import cs from 'classnames';
-import { type WorkFlowItemType } from '@coze-studio/bot-detail-store';
-import { I18n } from '@coze-arch/i18n';
+import { type WorkFlowItemType } from '@newcoze/bot-detail-store';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   Typography,
   Toast,
   Popover,
   UIButton,
   Tooltip,
-} from '@coze-arch/bot-semi';
+} from '@newcoze-arch/bot-semi';
 import {
   IconAdd,
   IconInfo,
   IconPluginsSelected,
   IconWorkflowsSelected,
-} from '@coze-arch/bot-icons';
+} from '@newcoze-arch/bot-icons';
 import {
   type PluginApi,
   type PluginParameter,
   ToolType,
-} from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-api/developer_api';
 
 import style from '../../index.module.less';
 import ActionButton from '../../components/action-button';

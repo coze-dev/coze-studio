@@ -17,7 +17,7 @@
 import {
   type ViewVariableTreeNode,
   type StandardNodeType,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 import { type NodeContext } from '@flowgram-adapter/free-layout-editor';
 
 import { formatModelData } from '../utils';

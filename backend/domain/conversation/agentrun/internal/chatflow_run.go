@@ -26,17 +26,17 @@ import (
 
 	"github.com/cloudwego/eino/schema"
 
-	agentrun "github.com/coze-dev/coze-studio/backend/crossdomain/agentrun/model"
-	message "github.com/coze-dev/coze-studio/backend/crossdomain/message/model"
-	crossworkflow "github.com/coze-dev/coze-studio/backend/crossdomain/workflow"
-	"github.com/coze-dev/coze-studio/backend/domain/conversation/agentrun/entity"
-	msgEntity "github.com/coze-dev/coze-studio/backend/domain/conversation/message/entity"
-	"github.com/coze-dev/coze-studio/backend/infra/imagex"
-	"github.com/coze-dev/coze-studio/backend/pkg/errorx"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
-	"github.com/coze-dev/coze-studio/backend/pkg/safego"
-	"github.com/coze-dev/coze-studio/backend/types/errno"
+	agentrun "github.com/newcoze/newcoze/backend/crossdomain/agentrun/model"
+	message "github.com/newcoze/newcoze/backend/crossdomain/message/model"
+	crossworkflow "github.com/newcoze/newcoze/backend/crossdomain/workflow"
+	"github.com/newcoze/newcoze/backend/domain/conversation/agentrun/entity"
+	msgEntity "github.com/newcoze/newcoze/backend/domain/conversation/message/entity"
+	"github.com/newcoze/newcoze/backend/infra/imagex"
+	"github.com/newcoze/newcoze/backend/pkg/errorx"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/pkg/safego"
+	"github.com/newcoze/newcoze/backend/types/errno"
 )
 
 func (art *AgentRuntime) ChatflowRun(ctx context.Context, imagex imagex.ImageX) (err error) {
@@ -56,7 +56,7 @@ func (art *AgentRuntime) ChatflowRun(ctx context.Context, imagex imagex.ImageX) 
 
 	executeConfig := crossworkflow.ExecuteConfig{
 		ID:           wfID,
-		Operator:     art.GetRunMeta().CozeUID,
+		Operator:     art.GetRunMeta().NewcozeUID,
 		ConnectorID:  art.GetRunMeta().ConnectorID,
 		ConnectorUID: art.GetRunMeta().UserID,
 		AgentID:      ptr.Of(art.GetRunMeta().AgentID),

@@ -15,7 +15,7 @@
  */
 
 import { useCurrentEntity } from '@flowgram-adapter/free-layout-editor';
-import { type WorkflowVariableService } from '@coze-workflow/variable';
+import { type WorkflowVariableService } from '@newcoze-workflow/variable';
 
 import { useVariableService } from '@/hooks';
 

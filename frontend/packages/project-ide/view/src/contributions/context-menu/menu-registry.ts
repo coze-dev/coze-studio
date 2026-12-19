@@ -17,7 +17,7 @@
 import type React from 'react';
 
 import { inject, injectable } from 'inversify';
-import { type LifecycleContribution } from '@coze-project-ide/core';
+import { type LifecycleContribution } from '@newcoze-project-ide/core';
 
 import { type Menu, MenuFactory } from './menu';
 import { type CanHandle, ContextMenu } from './context-menu';

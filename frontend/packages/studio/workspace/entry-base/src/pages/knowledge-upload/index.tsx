@@ -20,16 +20,16 @@ import qs from 'qs';
 import {
   KnowledgeParamsStoreProvider,
   type IKnowledgeParams,
-} from '@coze-data/knowledge-stores';
+} from '@newcoze-data/knowledge-stores';
 import {
   OptType,
   UnitType,
-} from '@coze-data/knowledge-resource-processor-core';
+} from '@newcoze-data/knowledge-resource-processor-core';
 import {
   getUploadConfig,
   KnowledgeResourceProcessor,
-} from '@coze-data/knowledge-resource-processor-adapter';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
+} from '@newcoze-data/knowledge-resource-processor-adapter';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
 
 export const KnowledgeUploadPage = () => {
   const navigate = useNavigate();

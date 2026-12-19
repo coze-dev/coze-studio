@@ -14,11 +14,11 @@
  * limitations under the License.
  */
 
-import { userStoreService } from '@coze-studio/user-store';
+import { userStoreService } from '@newcoze/user-store';
 import {
   createReportEvent,
   REPORT_EVENTS as ReportEventNames,
-} from '@coze-arch/report-events';
+} from '@newcoze-arch/report-events';
 
 const useNormalPlatformController = () => {
   const userAuthInfos = userStoreService.useUserAuthInfo();

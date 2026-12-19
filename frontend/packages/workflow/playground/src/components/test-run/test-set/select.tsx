@@ -20,7 +20,7 @@ import {
   TestsetSelect as OriginTestsetSelect,
   type TestsetData,
   type TestsetSelectProps as OriginTestsetSelectProps,
-} from '@coze-devops/testset-manage';
+} from '@newcoze-devops/testset-manage';
 
 import { generateTestsetData } from '../utils/generate-testset-data';
 import { Provider } from './provider';

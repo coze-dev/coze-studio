@@ -17,9 +17,9 @@
 import { type CSSProperties } from 'react';
 
 import classNames from 'classnames';
-import { I18n } from '@coze-arch/i18n';
-import { RadioGroup } from '@coze-arch/bot-semi';
-import { ModelStyle } from '@coze-arch/bot-api/developer_api';
+import { I18n } from '@newcoze-arch/i18n';
+import { RadioGroup } from '@newcoze-arch/bot-semi';
+import { ModelStyle } from '@newcoze-arch/bot-api/developer_api';
 
 import styles from './index.module.less';
 export interface PresetRadioOption {

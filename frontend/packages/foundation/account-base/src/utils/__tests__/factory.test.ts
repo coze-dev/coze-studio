@@ -15,14 +15,14 @@
  */
 
 import { describe, it, expect, vi, beforeEach, type Mock } from 'vitest';
-import { setUserInfoContext } from '@coze-arch/logger';
+import { setUserInfoContext } from '@newcoze-arch/logger';
 
 import { refreshUserInfoBase, logoutBase, checkLoginBase } from '../factory';
 import { type UserInfo } from '../../types';
 import { useUserStore } from '../../store/user';
 
 // Mock dependencies
-vi.mock('@coze-arch/logger', () => ({
+vi.mock('@newcoze-arch/logger', () => ({
   setUserInfoContext: vi.fn(),
 }));
 

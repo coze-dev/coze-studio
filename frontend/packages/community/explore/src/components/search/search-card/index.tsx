@@ -23,11 +23,11 @@ import {
   TemplateCard,
   type TemplateCardProps,
   TemplateCardSkeleton,
-} from '@coze-community/components';
+} from '@newcoze-community/components';
 import {
   ProductEntityType,
   type ProductInfo,
-} from '@coze-arch/bot-api/product_api';
+} from '@newcoze-arch/bot-api/product_api';
 
 interface SearchCardProps {
   detail: ProductInfo;

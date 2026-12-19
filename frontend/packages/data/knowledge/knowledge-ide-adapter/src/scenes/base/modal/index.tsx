@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-import { type IKnowledgeParams } from '@coze-data/knowledge-stores';
-import { useKnowledgeIDEFullScreenModal as useKnowledgeIDEFullScreenModalBase } from '@coze-data/knowledge-ide-base/layout/base/modal';
-import { type KnowledgeIDENavBarProps } from '@coze-data/knowledge-ide-base/components/knowledge-nav-bar';
+import { type IKnowledgeParams } from '@newcoze-data/knowledge-stores';
+import { useKnowledgeIDEFullScreenModal as useKnowledgeIDEFullScreenModalBase } from '@newcoze-data/knowledge-ide-base/layout/base/modal';
+import { type KnowledgeIDENavBarProps } from '@newcoze-data/knowledge-ide-base/components/knowledge-nav-bar';
 
 import { BaseKnowledgeIDE } from '../index';
 

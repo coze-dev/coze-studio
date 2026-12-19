@@ -15,25 +15,25 @@
  */
 
 import { type Mock } from 'vitest';
-import { userStoreService } from '@coze-studio/user-store';
+import { userStoreService } from '@newcoze/user-store';
 
 import { upLoadFile } from '../src/upload-file';
 
-vi.mock('@coze-arch/bot-api', () => ({
+vi.mock('@newcoze-arch/bot-api', () => ({
   DeveloperApi: {
     GetUploadAuthToken: vi.fn(() =>
       Promise.resolve({ data: { service_id: '', upload_host: '' } }),
     ),
   },
 }));
-vi.mock('@coze-studio/user-store', () => ({
+vi.mock('@newcoze/user-store', () => ({
   userStoreService: {
     getUserInfo: vi.fn(() => ({
       user_id_str: '',
     })),
   },
 }));
-vi.mock('@coze-studio/uploader-adapter', () => {
+vi.mock('@newcoze/uploader-adapter', () => {
   class MockUploader {
     userId: string;
     constructor({ userId }) {

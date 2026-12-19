@@ -16,7 +16,7 @@
 
 import { devtools } from 'zustand/middleware';
 import { create } from 'zustand';
-import { type DocumentInfo, type Dataset } from '@coze-arch/bot-api/knowledge';
+import { type DocumentInfo, type Dataset } from '@newcoze-arch/bot-api/knowledge';
 
 import {
   createLevelSegmentsSlice,

@@ -19,7 +19,7 @@ import { vi } from 'vitest';
 import { basicApi } from '../src/basic-api';
 import { axiosInstance } from '../src/axios';
 
-vi.mock('@coze-arch/idl/basic_api', () => ({
+vi.mock('@newcoze-arch/idl/basic_api', () => ({
   default: vi.fn().mockImplementation(r => r),
 }));
 

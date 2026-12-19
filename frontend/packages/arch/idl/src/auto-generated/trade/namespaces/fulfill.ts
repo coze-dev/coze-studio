@@ -22,7 +22,7 @@
 export type Int64 = string | number;
 
 export enum FulfillType {
-  CozeTokenCharge = 1,
+  NewcozeTokenCharge = 1,
 }
 
 export interface GoodsInfo {

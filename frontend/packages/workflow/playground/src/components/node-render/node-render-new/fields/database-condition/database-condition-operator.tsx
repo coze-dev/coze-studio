@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type DatabaseConditionOperator } from '@coze-workflow/base';
+import { type DatabaseConditionOperator } from '@newcoze-workflow/base';
 
 import { ConditionOperatorMap } from '@/constants/condition-operator-map';
 

@@ -15,7 +15,7 @@
  */
 
 import { isNil } from 'lodash-es';
-import { NodeType, DependencyOrigin } from '@coze-common/resource-tree';
+import { NodeType, DependencyOrigin } from '@newcoze-common/resource-tree';
 
 export const navigateResource = ({
   info,

@@ -16,11 +16,11 @@
 
 import { devtools } from 'zustand/middleware';
 import { create } from 'zustand';
-import { ProjectResourceGroupType } from '@coze-arch/bot-api/plugin_develop';
-import { PluginDevelopApi } from '@coze-arch/bot-api';
+import { ProjectResourceGroupType } from '@newcoze-arch/bot-api/plugin_develop';
+import { PluginDevelopApi } from '@newcoze-arch/bot-api';
 
 import { resTypeDTOToVO } from '@/utils';
-import { type BizResourceTree } from '@/resource-folder-coze/type';
+import { type BizResourceTree } from '@/resource-folder-newcoze/type';
 
 export interface PrimarySidebarActions {
   updateGroupExpand: (
@@ -62,7 +62,7 @@ export interface PrimarySidebarState {
    */
   selectedResource?: string;
   /**
-   * Can you close the popover sidebar? It is not allowed to close when the right-click menu is opened, for consumption by the ResourceFolderCoze component
+   * Can you close the popover sidebar? It is not allowed to close when the right-click menu is opened, for consumption by the ResourceFolderNewcoze component
    */
   canClosePopover?: boolean;
 }

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type ILevelSegmentsSlice } from '@coze-data/knowledge-stores';
+import { type ILevelSegmentsSlice } from '@newcoze-data/knowledge-stores';
 
 import {
   type UploadTextStore,

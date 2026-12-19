@@ -1,0 +1,5 @@
+allowBuilds:
+  esbuild: true
+  '@swc/core': true
+  core-js: true
+  sharp: true

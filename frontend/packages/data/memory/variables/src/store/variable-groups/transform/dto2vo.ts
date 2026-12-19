@@ -18,13 +18,13 @@ import { nanoid } from 'nanoid';
 import {
   exhaustiveCheckSimple,
   safeAsyncThrow,
-} from '@coze-common/chat-area-utils';
-import { typeSafeJSONParse } from '@coze-arch/bot-utils';
+} from '@newcoze-common/chat-area-utils';
+import { typeSafeJSONParse } from '@newcoze-arch/bot-utils';
 import {
   type project_memory as ProjectMemory,
   VariableChannel,
   VariableType,
-} from '@coze-arch/bot-api/memory';
+} from '@newcoze-arch/bot-api/memory';
 
 import {
   VariableTypeDTO,

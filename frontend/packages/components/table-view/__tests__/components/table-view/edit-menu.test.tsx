@@ -27,7 +27,7 @@ import {
 } from '../../../src/components/table-view/edit-menu';
 
 // simulated dependency
-vi.mock('@coze-arch/i18n', () => ({
+vi.mock('@newcoze-arch/i18n', () => ({
   I18n: {
     t: (key: string, options?: any) => {
       if (key === 'table_view_002' && options?.n) {

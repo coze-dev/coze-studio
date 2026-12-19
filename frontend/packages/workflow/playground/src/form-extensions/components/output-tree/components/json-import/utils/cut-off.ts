@@ -14,12 +14,12 @@
  * limitations under the License.
  */
 
-import { ViewVariableType } from '@coze-workflow/base';
+import { ViewVariableType } from '@newcoze-workflow/base';
 import {
   traverse,
   type TraverseContext,
   type TraverseHandler,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import type { TreeNodeCustomData } from '../../custom-tree-node/type';
 

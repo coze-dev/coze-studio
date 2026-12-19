@@ -18,16 +18,16 @@ import { useRef, type FC, useState, useMemo } from 'react';
 
 import { nanoid } from 'nanoid';
 import classnames from 'classnames';
-import { DataNamespace, dataReporter } from '@coze-data/reporter';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { I18n } from '@coze-arch/i18n';
-import { Form } from '@coze-arch/bot-semi';
+import { DataNamespace, dataReporter } from '@newcoze-data/reporter';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { I18n } from '@newcoze-arch/i18n';
+import { Form } from '@newcoze-arch/bot-semi';
 import {
   ColumnType,
   type GetTableSchemaInfoResponse,
   type FieldItemType,
-} from '@coze-arch/bot-api/memory';
-import { MemoryApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/memory';
+import { MemoryApi } from '@newcoze-arch/bot-api';
 
 import { type ExcelValue } from '../../types';
 import { useStepStore } from '../../store/step';

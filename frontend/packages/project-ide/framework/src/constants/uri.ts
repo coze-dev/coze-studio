@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-import { URI } from '@coze-project-ide/client';
+import { URI } from '@newcoze-project-ide/client';
 
-export const URI_SCHEME = 'coze-project';
+export const URI_SCHEME = 'newcoze-project';
 
 export const TOP_BAR_URI = new URI(`${URI_SCHEME}:///top-bar`);
 export const MAIN_PANEL_DEFAULT_URI = new URI(`${URI_SCHEME}:///default`);

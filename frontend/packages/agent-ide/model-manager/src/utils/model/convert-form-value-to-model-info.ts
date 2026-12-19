@@ -17,7 +17,7 @@
 import {
   type ShortMemPolicy,
   type ModelInfo,
-} from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-api/developer_api';
 
 export const convertFormValueToModelInfo = (
   values: Record<string, unknown>,

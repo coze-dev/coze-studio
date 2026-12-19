@@ -20,8 +20,8 @@ import type {
   SetterComponentProps,
   SetterOrDecoratorContext,
 } from '@flowgram-adapter/free-layout-editor';
-import type { SeperatorType } from '@coze-data/knowledge-resource-processor-base/types';
-import type { OptionItem, RadioType } from '@coze-arch/bot-semi/Radio';
+import type { SeperatorType } from '@newcoze-data/knowledge-resource-processor-base/types';
+import type { OptionItem, RadioType } from '@newcoze-arch/bot-semi/Radio';
 
 import { DatasetWriteChunk as BaseDatasetWriteChunk } from '@/form-extensions/components/dataset-write-chunk';
 

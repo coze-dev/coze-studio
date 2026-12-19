@@ -19,7 +19,7 @@ import { get, set } from 'lodash-es';
 import {
   type IFormSchema,
   TestFormFieldName,
-} from '@coze-workflow/test-run-next';
+} from '@newcoze-workflow/test-run-next';
 
 import { visitNodeLeaf } from './visit-node-leaf';
 import { getJsonModeFieldDefaultValue } from './get-json-mode-field-default-value';

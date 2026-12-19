@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { userStoreService } from '@coze-studio/user-store';
-import { type UserSenderInfo } from '@coze-common/chat-area';
+import { userStoreService } from '@newcoze/user-store';
+import { type UserSenderInfo } from '@newcoze-common/chat-area';
 
 export const useUserSenderInfo = () => {
   const userLabel = userStoreService.useUserLabel();

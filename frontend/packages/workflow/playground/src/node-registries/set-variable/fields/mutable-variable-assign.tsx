@@ -15,7 +15,7 @@
  */
 
 import { useCurrentEntity } from '@flowgram-adapter/free-layout-editor';
-import { type RefExpression, useNodeTestId } from '@coze-workflow/base';
+import { type RefExpression, useNodeTestId } from '@newcoze-workflow/base';
 
 import { MutableVariableAssign } from '@/form-extensions/components/mutable-variable-assign';
 import { useField, withField } from '@/form';

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type NodeResult } from '@coze-workflow/base';
+import { type NodeResult } from '@newcoze-workflow/base';
 
 /**
  * Log images business logic is too heavy, this period will not draw

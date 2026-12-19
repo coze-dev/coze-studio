@@ -16,9 +16,9 @@
 
 import { useState } from 'react';
 
-import { useBotSkillStore } from '@coze-studio/bot-detail-store/bot-skill';
-import { I18n } from '@coze-arch/i18n';
-import { Tag, Tooltip } from '@coze-arch/bot-semi';
+import { useBotSkillStore } from '@newcoze/bot-detail-store/bot-skill';
+import { I18n } from '@newcoze-arch/i18n';
+import { Tag, Tooltip } from '@newcoze-arch/bot-semi';
 import { IconChevronRight } from '@douyinfe/semi-icons';
 
 import { MemoryTemplateModal } from './memory-template-modal';

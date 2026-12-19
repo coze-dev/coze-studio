@@ -18,10 +18,10 @@ import { type FC, type ReactNode, useReducer } from 'react';
 
 import { merge } from 'lodash-es';
 import { produce } from 'immer';
-import { userStoreService } from '@coze-studio/user-store';
-import { I18n } from '@coze-arch/i18n';
-import { uploadFileV2 } from '@coze-arch/bot-utils';
-import { FileTypeEnum, getFileInfo } from '@coze-studio/file-kit/logic';
+import { userStoreService } from '@newcoze/user-store';
+import { I18n } from '@newcoze-arch/i18n';
+import { uploadFileV2 } from '@newcoze-arch/bot-utils';
+import { FileTypeEnum, getFileInfo } from '@newcoze/file-kit/logic';
 import { Upload, Toast, type UploadProps } from '@coze-arch/coze-design';
 
 interface PluginFileUploadProps {

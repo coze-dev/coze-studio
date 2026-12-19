@@ -19,7 +19,7 @@ vi.mock('@/client', () => ({
   WebChatClient: vi.fn(),
 }));
 
-vi.mock('@coze-studio/open-chat', () => ({
+vi.mock('@newcoze/open-chat', () => ({
   default: vi.fn(),
 }));
 

@@ -65,7 +65,7 @@ export const wait = (ms: number) =>
     setTimeout(r, ms);
   });
 
-import { reporter as infraReporter } from '@coze-arch/logger';
+import { reporter as infraReporter } from '@newcoze-arch/logger';
 
 /**
  * The slardar reporting instance used by the process

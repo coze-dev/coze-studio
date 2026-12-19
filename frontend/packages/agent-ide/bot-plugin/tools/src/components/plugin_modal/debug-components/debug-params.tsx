@@ -16,15 +16,15 @@
 
 import React, { useMemo, useRef, useState } from 'react';
 
-import { withSlardarIdButton } from '@coze-studio/bot-utils';
-import { I18n } from '@coze-arch/i18n';
-import { UIButton, Toast } from '@coze-arch/bot-semi';
+import { withSlardarIdButton } from '@newcoze/bot-utils';
+import { I18n } from '@newcoze-arch/i18n';
+import { UIButton, Toast } from '@newcoze-arch/bot-semi';
 import {
   DebugExampleStatus,
   PluginType,
   type APIParameter,
-} from '@coze-arch/bot-api/plugin_develop';
-import { PluginDevelopApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/plugin_develop';
+import { PluginDevelopApi } from '@newcoze-arch/bot-api';
 
 import {
   transformTreeToObj,

@@ -18,7 +18,7 @@ import {
   isRequireInfoInterruptMessage,
   WriteableMessageLifeCycleService,
   type OnBeforeDistributeMessageIntoMemberSetContent,
-} from '@coze-common/chat-area';
+} from '@newcoze-common/chat-area';
 
 export class ResumeMessageLifeCycleService extends WriteableMessageLifeCycleService<unknown> {
   onBeforeDistributeMessageIntoMemberSet(

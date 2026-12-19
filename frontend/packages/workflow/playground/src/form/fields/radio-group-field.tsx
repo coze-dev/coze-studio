@@ -16,7 +16,7 @@
 
 import React from 'react';
 
-import { useNodeTestId } from '@coze-workflow/base';
+import { useNodeTestId } from '@newcoze-workflow/base';
 import {
   Radio,
   RadioGroup,

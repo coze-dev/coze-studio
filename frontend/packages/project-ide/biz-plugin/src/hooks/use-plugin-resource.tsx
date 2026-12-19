@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import React, { type ReactNode, useCallback, useState } from 'react';
 
 import {
@@ -22,31 +22,31 @@ import {
   type ResourceType,
   useProjectId,
   useSpaceId,
-} from '@coze-project-ide/framework';
+} from '@newcoze-project-ide/framework';
 import {
   BizResourceContextMenuBtnType,
   type BizResourceType,
   BizResourceTypeEnum,
-  type ResourceFolderCozeProps,
+  type ResourceFolderNewcozeProps,
   useOpenResource,
   usePrimarySidebarStore,
-} from '@coze-project-ide/biz-components';
-import { I18n } from '@coze-arch/i18n';
-// import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { ResourceCopyScene } from '@coze-arch/bot-api/plugin_develop';
-import { PluginDevelopApi } from '@coze-arch/bot-api';
-import { From } from '@coze-agent-ide/plugin-shared';
+} from '@newcoze-project-ide/biz-components';
+import { I18n } from '@newcoze-arch/i18n';
+// import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { ResourceCopyScene } from '@newcoze-arch/bot-api/plugin_develop';
+import { PluginDevelopApi } from '@newcoze-arch/bot-api';
+import { From } from '@newcoze-agent-ide/plugin-shared';
 import {
   CreateFormPluginModal,
   usePluginApisModal,
-} from '@coze-agent-ide/bot-plugin/component';
+} from '@newcoze-agent-ide/bot-plugin/component';
 import { Toast } from '@coze-arch/coze-design';
 
 import { useResourceOperation } from './use-resource-operation';
 // import { useImportLibraryPlugin } from './use-import-library-plugin';
 
 type UsePluginResourceReturn = Pick<
-  ResourceFolderCozeProps,
+  ResourceFolderNewcozeProps,
   | 'onCustomCreate'
   | 'onDelete'
   | 'onChangeName'
@@ -73,7 +73,7 @@ const usePluginResource = (): UsePluginResourceReturn => {
 
   const [showFormPluginModel, setShowFormPluginModel] = useState(false);
 
-  const onCustomCreate: ResourceFolderCozeProps['onCustomCreate'] = (
+  const onCustomCreate: ResourceFolderNewcozeProps['onCustomCreate'] = (
     resourceType,
     subType,
   ) => {

@@ -22,7 +22,7 @@ import {
   OpenerService,
   type URI,
   useIDEService,
-} from '@coze-project-ide/core';
+} from '@newcoze-project-ide/core';
 
 import { codicon } from '../../utils';
 import { type ActivityBarItem, LayoutPanelType } from '../../types/view';

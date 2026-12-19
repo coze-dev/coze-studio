@@ -15,15 +15,15 @@
  */
 
 import { cloneDeep } from 'lodash-es';
-import { type BotPluginWorkFlowItem } from '@coze-workflow/components';
-import { StandardNodeType } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+import { type BotPluginWorkFlowItem } from '@newcoze-workflow/components';
+import { StandardNodeType } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   NodePanelSearchType,
   type NodePanelPlugin,
   type NodePanelSearchResponse,
   type Workflow,
-} from '@coze-arch/bot-api/workflow_api';
+} from '@newcoze-arch/bot-api/workflow_api';
 
 import {
   NodeSearchSectionType,

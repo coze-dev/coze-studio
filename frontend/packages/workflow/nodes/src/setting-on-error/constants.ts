@@ -15,7 +15,7 @@
  */
 
 /* eslint-disable @typescript-eslint/no-magic-numbers */
-import { StandardNodeType } from '@coze-workflow/base';
+import { StandardNodeType } from '@newcoze-workflow/base';
 
 /**
  * Nodes using V2 version exception settings

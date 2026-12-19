@@ -23,8 +23,8 @@ import {
 import {
   isSettingOnErrorDynamicPort,
   SETTING_ON_ERROR_PORT,
-} from '@coze-workflow/nodes';
-import { type StandardNodeType } from '@coze-workflow/base';
+} from '@newcoze-workflow/nodes';
+import { type StandardNodeType } from '@newcoze-workflow/base';
 
 import { Port } from '../port';
 

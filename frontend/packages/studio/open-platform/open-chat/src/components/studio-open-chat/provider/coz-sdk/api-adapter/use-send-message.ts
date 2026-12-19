@@ -17,9 +17,9 @@
 import { useRef } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
-import { type SceneConfig } from '@coze-common/chat-core';
-import { type UserSenderInfo } from '@coze-common/chat-area';
-import i18n from '@coze-arch/i18n/intl';
+import { type SceneConfig } from '@newcoze-common/chat-core';
+import { type UserSenderInfo } from '@newcoze-common/chat-area';
+import i18n from '@newcoze-arch/i18n/intl';
 
 import { openApiHostByRegionWithToken } from '@/util/env';
 import { catchParse } from '@/util';
@@ -63,10 +63,10 @@ export const useSendMessageAdapter = (
             parameters: refChatConfig.current.botInfo?.parameters,
             shortcuts: shortcutsRef.current,
           });
-          Object.keys(debug?.cozeApiRequestHeader || {}).forEach(key => {
+          Object.keys(debug?.newcozeApiRequestHeader || {}).forEach(key => {
             requestConfig.headers.push([
               key,
-              debug?.cozeApiRequestHeader?.[key] || '',
+              debug?.newcozeApiRequestHeader?.[key] || '',
             ]);
           });
           requestConfig.headers.push([

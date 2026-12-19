@@ -14,14 +14,14 @@
  * limitations under the License.
  */
 
-import { createReportEvent } from '@coze-arch/report-events';
+import { createReportEvent } from '@newcoze-arch/report-events';
 
 import { messageReportEvent } from '../src/message-report';
 
 const TEST_LOG_ID = 'test_log_id';
 const TEST_BOT_ID = 'test_bot_id';
 
-vi.mock('@coze-arch/web-context', () => ({
+vi.mock('@newcoze-arch/web-context', () => ({
   globalVars: {
     LAST_EXECUTE_ID: 'test_log_id',
   },
@@ -29,9 +29,9 @@ vi.mock('@coze-arch/web-context', () => ({
 const mockAddDurationPoint = vi.fn();
 const mockSuccess = vi.fn();
 const mockError = vi.fn();
-vi.mock('@coze-arch/report-events', async () => {
+vi.mock('@newcoze-arch/report-events', async () => {
   const actual: Record<string, unknown> = await vi.importActual(
-    '@coze-arch/report-events',
+    '@newcoze-arch/report-events',
   );
   return {
     ...actual,
@@ -42,10 +42,10 @@ vi.mock('@coze-arch/report-events', async () => {
     })),
   };
 });
-vi.mock('@coze-arch/logger', () => ({
+vi.mock('@newcoze-arch/logger', () => ({
   reporter: vi.fn(),
 }));
-vi.mock('@coze-arch/bot-error', () => ({}));
+vi.mock('@newcoze-arch/bot-error', () => ({}));
 
 describe('message-report', () => {
   afterEach(() => {

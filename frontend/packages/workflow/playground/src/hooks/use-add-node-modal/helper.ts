@@ -15,10 +15,10 @@
  */
 
 import semver from 'semver';
-import { type ApiNodeDataDTO } from '@coze-workflow/nodes';
-import { type BotPluginWorkFlowItem } from '@coze-workflow/components';
-import { BlockInput } from '@coze-workflow/base';
-import { type PluginFrom } from '@coze-arch/bot-api/playground_api';
+import { type ApiNodeDataDTO } from '@newcoze-workflow/nodes';
+import { type BotPluginWorkFlowItem } from '@newcoze-workflow/components';
+import { BlockInput } from '@newcoze-workflow/base';
+import { type PluginFrom } from '@newcoze-arch/bot-api/playground_api';
 
 interface PluginApi {
   name: string;
@@ -69,7 +69,7 @@ export const createApiNodeInfo = (
     },
   };
 
-  // 开源版本，如果选择来自 Coze.cn 插件，设置 pluginSource 为 1
+  // 开源版本，如果选择来自 Newcoze.cn 插件，设置 pluginSource 为 1
   if (IS_OPEN_SOURCE) {
     result.data.inputs.pluginFrom = plugin_from;
   }

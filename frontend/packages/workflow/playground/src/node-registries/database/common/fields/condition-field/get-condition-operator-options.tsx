@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { ViewVariableType } from '@coze-workflow/base';
-import { type ConditionOperator } from '@coze-workflow/base';
+import { ViewVariableType } from '@newcoze-workflow/base';
+import { type ConditionOperator } from '@newcoze-workflow/base';
 
 import { ConditionOperatorMap } from '@/constants/condition-operator-map';
 

@@ -16,8 +16,8 @@
 
 import { type FC, useEffect, useState, useMemo } from 'react';
 
-import { WorkflowMode } from '@coze-arch/bot-api/workflow_api';
-import { type WidgetContext } from '@coze-project-ide/framework';
+import { WorkflowMode } from '@newcoze-arch/bot-api/workflow_api';
+import { type WidgetContext } from '@newcoze-project-ide/framework';
 
 import { WORKFLOW_SUB_TYPE_ICON_MAP } from '../constants';
 

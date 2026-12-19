@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { Icon } from '@coze-arch/bot-semi';
+import { Icon } from '@newcoze-arch/bot-semi';
 
 import { ReactComponent as ExcelSVG } from '../../../assets/icon_wiki-excel_colorful.svg';
 import { ReactComponent as CSVSVG } from '../../../assets/icon_wiki-csv_colorful.svg';

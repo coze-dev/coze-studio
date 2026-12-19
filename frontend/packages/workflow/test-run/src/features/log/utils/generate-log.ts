@@ -18,12 +18,12 @@
 
 import { isFunction, isString, isObject } from 'lodash-es';
 import { type FlowNodeEntity } from '@flowgram-adapter/free-layout-editor';
-import { WorkflowNodeData } from '@coze-workflow/nodes';
-import type { NodeResult } from '@coze-workflow/base/api';
-import { type StandardNodeType } from '@coze-workflow/base';
-import { LogObjSpecialKey } from '@coze-common/json-viewer';
-import { I18n } from '@coze-arch/i18n';
-import { MockHitStatus } from '@coze-arch/bot-api/debugger_api';
+import { WorkflowNodeData } from '@newcoze-workflow/nodes';
+import type { NodeResult } from '@newcoze-workflow/base/api';
+import { type StandardNodeType } from '@newcoze-workflow/base';
+import { LogObjSpecialKey } from '@newcoze-common/json-viewer';
+import { I18n } from '@newcoze-arch/i18n';
+import { MockHitStatus } from '@newcoze-arch/bot-api/debugger_api';
 
 import { type Log, type LogValueType, type OutputLog } from '../types';
 import {

@@ -17,16 +17,16 @@
 import { useEffect, useState } from 'react';
 
 import { nanoid } from 'nanoid';
-import { transSliceContentOutput } from '@coze-data/knowledge-modal-base';
+import { transSliceContentOutput } from '@newcoze-data/knowledge-modal-base';
 import {
   DocumentEditor,
   useInitEditor,
   EditorToolbar,
   type Chunk,
-} from '@coze-data/knowledge-common-components/text-knowledge-editor';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-data/knowledge-common-components/text-knowledge-editor';
+import { I18n } from '@newcoze-arch/i18n';
 import { Form, Input, Modal, Toast } from '@coze-arch/coze-design';
-import { MemoryApi } from '@coze-arch/bot-api';
+import { MemoryApi } from '@newcoze-arch/bot-api';
 
 import { useGetWebInfo } from './hooks/get-web-info';
 import { editorToolbarActionRegistry } from './editor-toolbar-actions-contributes';

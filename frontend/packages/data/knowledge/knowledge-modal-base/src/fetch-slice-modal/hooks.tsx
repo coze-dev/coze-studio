@@ -15,12 +15,12 @@
  */
 
 import { useRequest } from 'ahooks';
-import { useDataModalWithCoze } from '@coze-data/utils';
-import { DataNamespace, dataReporter } from '@coze-data/reporter';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { I18n } from '@coze-arch/i18n';
-import { type DocumentInfo } from '@coze-arch/bot-api/knowledge';
-import { KnowledgeApi } from '@coze-arch/bot-api';
+import { useDataModalWithNewcoze } from '@newcoze-data/utils';
+import { DataNamespace, dataReporter } from '@newcoze-data/reporter';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { I18n } from '@newcoze-arch/i18n';
+import { type DocumentInfo } from '@newcoze-arch/bot-api/knowledge';
+import { KnowledgeApi } from '@newcoze-arch/bot-api';
 
 export interface IDeleteUnitModalProps {
   documentInfo: DocumentInfo;
@@ -54,7 +54,7 @@ export const useFetchSliceModal = ({
       manual: true,
     },
   );
-  const { modal, open, close } = useDataModalWithCoze({
+  const { modal, open, close } = useDataModalWithNewcoze({
     width: 320,
     title: I18n.t('knowledge_optimize_005'),
     cancelText: I18n.t('Cancel'),

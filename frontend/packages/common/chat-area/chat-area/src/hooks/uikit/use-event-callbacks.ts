@@ -16,13 +16,13 @@
 
 import { useShallow } from 'zustand/react/shallow';
 import copy from 'copy-to-clipboard';
-import { isFile } from '@coze-common/chat-uikit';
-import { I18n } from '@coze-arch/i18n';
-import { UIToast } from '@coze-arch/bot-semi';
+import { isFile } from '@newcoze-common/chat-uikit';
+import { I18n } from '@newcoze-arch/i18n';
+import { UIToast } from '@newcoze-arch/bot-semi';
 import {
   type IEventCallbacks,
   type SendTextMessagePayload,
-} from '@coze-common/chat-uikit-shared';
+} from '@newcoze-common/chat-uikit-shared';
 
 import {
   useChatAreaContext,

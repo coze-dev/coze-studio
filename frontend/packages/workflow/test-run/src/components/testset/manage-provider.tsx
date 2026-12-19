@@ -22,7 +22,7 @@ import {
   type BizCtx,
   type ComponentSubject,
   type CaseDataDetail,
-} from '@coze-arch/bot-api/debugger_api';
+} from '@newcoze-arch/bot-api/debugger_api';
 
 import { validateTestsetSchema } from '../../utils';
 import type {
@@ -88,8 +88,8 @@ const createTestsetManageState = (initState: Partial<TestsetManageState>) => {
       ...bizCtx,
     },
     bizComponentSubject: {
-      componentType: ComponentType.CozeStartNode,
-      parentComponentType: ComponentType.CozeWorkflow,
+      componentType: ComponentType.NewcozeStartNode,
+      parentComponentType: ComponentType.NewcozeWorkflow,
       ...bizComponentSubject,
     },
 

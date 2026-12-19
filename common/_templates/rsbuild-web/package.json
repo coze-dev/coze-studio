@@ -17,7 +17,7 @@
     "test:cov": "vitest --run --passWithNoTests --coverage"
   },
   "dependencies": {
-    "@coze-arch/logger": "workspace:*",
+    "@newcoze-arch/logger": "workspace:*",
     "react": "~18.2.0",
     "react-dom": "~18.2.0",
     "react-error-boundary": "^4.0.9",
@@ -25,10 +25,10 @@
     "zustand": "^4.4.7"
   },
   "devDependencies": {
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/stylelint-config": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
-    "@coze-arch/vitest-config": "workspace:*",
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/stylelint-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/vitest-config": "workspace:*",
     "@rsbuild/core": "^0.2.18",
     "@rsbuild/plugin-react": "^0.2.18",
     "@slardar/web": "1.7.0",

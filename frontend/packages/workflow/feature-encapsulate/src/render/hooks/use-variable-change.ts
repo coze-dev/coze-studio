@@ -16,7 +16,7 @@
 
 import { useEffect, useState } from 'react';
 
-import { FlowNodeVariableData } from '@coze-workflow/variable';
+import { FlowNodeVariableData } from '@newcoze-workflow/variable';
 
 export const useVariableChange = nodes => {
   const [version, setVersion] = useState(0);

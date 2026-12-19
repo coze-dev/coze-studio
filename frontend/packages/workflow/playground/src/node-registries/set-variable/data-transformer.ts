@@ -15,14 +15,14 @@
  */
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
-import { variableUtils } from '@coze-workflow/variable';
+import { variableUtils } from '@newcoze-workflow/variable';
 import {
   ValueExpressionType,
   type NodeDataDTO,
   type RefExpression,
   type ValueExpression,
   type ValueExpressionDTO,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 /**
  * Node Backend Data - > Frontend Form Data

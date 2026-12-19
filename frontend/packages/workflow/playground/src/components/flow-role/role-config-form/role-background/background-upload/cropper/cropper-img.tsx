@@ -19,8 +19,8 @@ import React, { type RefObject } from 'react';
 
 import { debounce } from 'lodash-es';
 import classNames from 'classnames';
-import { WithRuleImgBackground } from '@coze-common/chat-uikit';
-import { type BackgroundImageDetail } from '@coze-arch/bot-api/developer_api';
+import { WithRuleImgBackground } from '@newcoze-common/chat-uikit';
+import { type BackgroundImageDetail } from '@newcoze-arch/bot-api/developer_api';
 
 import { useCropperImg } from './use-crop-image';
 import { CropperCover } from './cropper-cover';
@@ -75,7 +75,7 @@ export const CropperImg: React.FC<CropperProps> = ({
     <div
       className={`${classNames(
         s['cropper-container'],
-      )} outline outline-1 outline-[#0607091A] hover:outline-[#4E40E5]`}
+      )} outline outline-1 outline-[#0607091A] hover:outline-[#234BF2]`}
       style={{ background: themeColor, height: size.height, width: size.width }}
     >
       <CropperCover mode={mode} loading={loading} hasUrl={!!url} />

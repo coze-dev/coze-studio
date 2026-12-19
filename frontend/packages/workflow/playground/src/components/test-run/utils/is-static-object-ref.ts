@@ -18,7 +18,7 @@ import {
   type ObjectRefExpression,
   type InputValueVO,
   ValueExpressionType,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 interface InputObjectRefVO extends InputValueVO {
   input: ObjectRefExpression;

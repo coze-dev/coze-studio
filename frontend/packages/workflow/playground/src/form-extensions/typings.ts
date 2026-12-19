@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import type { StandardNodeType, ViewVariableMeta } from '@coze-workflow/base';
+import type { StandardNodeType, ViewVariableMeta } from '@newcoze-workflow/base';
 
 export type VariableMetaWithNode = ViewVariableMeta & {
   nodeTitle?: string;

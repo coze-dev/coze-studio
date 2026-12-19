@@ -15,7 +15,7 @@
  */
 
 import { produce } from 'immer';
-import { safeAsyncThrow } from '@coze-common/chat-area-utils';
+import { safeAsyncThrow } from '@newcoze-common/chat-area-utils';
 
 import { type SetStateInternal } from '../helper-type';
 import { type MessageStoreState, type UpdateMessage } from '../../messages';

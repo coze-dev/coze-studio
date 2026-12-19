@@ -17,7 +17,7 @@
 import { forwardRef } from 'react';
 
 import {
-  InputNumber as CozeInputNumber,
+  InputNumber as NewcozeInputNumber,
   type InputNumberProps,
 } from '@coze-arch/coze-design';
 
@@ -25,7 +25,7 @@ export const InputNumber = forwardRef<InputNumberProps, InputNumberProps>(
   props => {
     const { onChange, min, max, value, ...rest } = props;
     return (
-      <CozeInputNumber
+      <NewcozeInputNumber
         {...rest}
         min={min}
         max={max}

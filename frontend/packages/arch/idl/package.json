@@ -1,5 +1,5 @@
 {
-  "name": "@coze-arch/idl",
+  "name": "@newcoze-arch/idl",
   "version": "0.0.1",
   "description": "idl descriptions ",
   "license": "Apache-2.0",
@@ -66,7 +66,7 @@
     "./prompt_record_api": "./src/auto-generated/prompt_record_api/index.ts",
     "./resource": "./src/auto-generated/resource/index.ts",
     "./social_api": "./src/auto-generated/social_api/index.ts",
-    "./stone_coze_space": "./src/auto-generated/stone_coze_space/index.ts",
+    "./stone_newcoze_space": "./src/auto-generated/stone_newcoze_space/index.ts",
     "./stone_fornax_evaluation": "./src/auto-generated/stone_fornax_evaluation/index.ts",
     "./trade": "./src/auto-generated/trade/index.ts",
     "./trade_operation": "./src/auto-generated/trade_operation/index.ts",
@@ -257,8 +257,8 @@
       "social_api": [
         "./src/auto-generated/social_api/index.ts"
       ],
-      "stone_coze_space": [
-        "./src/auto-generated/stone_coze_space/index.ts"
+      "stone_newcoze_space": [
+        "./src/auto-generated/stone_newcoze_space/index.ts"
       ],
       "stone_fornax_evaluation": [
         "./src/auto-generated/stone_fornax_evaluation/index.ts"
@@ -286,9 +286,9 @@
     "test:cov": "exit 0"
   },
   "devDependencies": {
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
-    "@types/node": "^18"
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
+    "@types/node": "^18.19.130"
   }
 }
 

@@ -17,7 +17,7 @@
 import { useMemo } from 'react';
 
 import { type EditorAPI as ExpressionEditorAPI } from '@coze-editor/editor/preset-expression';
-import { type Tree } from '@coze-arch/bot-semi';
+import { type Tree } from '@newcoze-arch/bot-semi';
 
 import { applyNode, getOptionInfoFromDOM, selectNodeByIndex } from '../shared';
 import { useLatest } from '../../shared';

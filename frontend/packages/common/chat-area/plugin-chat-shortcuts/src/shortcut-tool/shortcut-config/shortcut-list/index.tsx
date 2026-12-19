@@ -17,9 +17,9 @@
 import { type FC } from 'react';
 
 import cls from 'classnames';
-import { type ShortCutCommand } from '@coze-agent-ide/tool-config';
-import { ToolItemList } from '@coze-agent-ide/tool';
-import { SortableList } from '@coze-studio/components/sortable-list';
+import { type ShortCutCommand } from '@newcoze-agent-ide/tool-config';
+import { ToolItemList } from '@newcoze-agent-ide/tool';
+import { SortableList } from '@newcoze/components/sortable-list';
 
 import style from '../index.module.less';
 import { ShortcutItem } from './shortcut-item';

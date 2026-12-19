@@ -16,7 +16,7 @@
 
 import { getModelClassSortList } from '../src/utils/model/get-model-class-sort-list';
 
-vi.mock('@coze-studio/bot-detail-store', () => ({}));
+vi.mock('@newcoze/bot-detail-store', () => ({}));
 
 describe('get-model-class-sort-list', () => {
   it('should sort correctly', () => {

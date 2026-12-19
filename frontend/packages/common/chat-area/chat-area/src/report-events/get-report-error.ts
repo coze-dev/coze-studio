@@ -14,4 +14,4 @@
  * limitations under the License.
  */
 
-export { getReportError } from '@coze-common/chat-area-utils';
+export { getReportError } from '@newcoze-common/chat-area-utils';

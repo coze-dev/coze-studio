@@ -16,7 +16,7 @@
 
 /* eslint-disable max-lines-per-function */
 /* eslint-disable max-lines -- to be split */
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import {
   type FC,
   useEffect,
@@ -33,13 +33,13 @@ import {
   useUpdateEffect,
   useDocumentVisibility,
 } from 'ahooks';
-import { FilterKnowledgeType } from '@coze-data/utils';
-import { DataNamespace, dataReporter } from '@coze-data/reporter';
-import { type UnitType } from '@coze-data/knowledge-resource-processor-core';
-import { BotE2e } from '@coze-data/e2e';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { I18n } from '@coze-arch/i18n';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
+import { FilterKnowledgeType } from '@newcoze-data/utils';
+import { DataNamespace, dataReporter } from '@newcoze-data/reporter';
+import { type UnitType } from '@newcoze-data/knowledge-resource-processor-core';
+import { BotE2e } from '@newcoze-data/e2e';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { I18n } from '@newcoze-arch/i18n';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
 import {
   UIButton,
   UIEmpty,
@@ -47,15 +47,15 @@ import {
   Spin,
   UISearch,
   Divider,
-} from '@coze-arch/bot-semi';
+} from '@newcoze-arch/bot-semi';
 import {
   OrderField,
   type Dataset,
   DatasetScopeType,
   FormatType,
-} from '@coze-arch/bot-api/knowledge';
-import { SpaceType } from '@coze-arch/bot-api/developer_api';
-import { KnowledgeApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/knowledge';
+import { SpaceType } from '@newcoze-arch/bot-api/developer_api';
+import { KnowledgeApi } from '@newcoze-arch/bot-api';
 import { Input } from '@coze-arch/coze-design';
 
 import { DATA_REFACTOR_CLASS_NAME } from '../../constant';

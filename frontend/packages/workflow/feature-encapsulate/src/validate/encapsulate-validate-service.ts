@@ -15,7 +15,7 @@
  */
 
 import { inject, injectable } from 'inversify';
-import { type StandardNodeType } from '@coze-workflow/base/types';
+import { type StandardNodeType } from '@newcoze-workflow/base/types';
 import {
   type WorkflowJSON,
   type WorkflowNodeEntity,

@@ -16,8 +16,8 @@
 
 import React from 'react';
 
-import { I18n } from '@coze-arch/i18n';
-import { UIEmpty, Spin } from '@coze-arch/bot-semi';
+import { I18n } from '@newcoze-arch/i18n';
+import { UIEmpty, Spin } from '@newcoze-arch/bot-semi';
 import { IllustrationFailure } from '@douyinfe/semi-illustrations';
 
 import { type EmptyProps } from '../../type';

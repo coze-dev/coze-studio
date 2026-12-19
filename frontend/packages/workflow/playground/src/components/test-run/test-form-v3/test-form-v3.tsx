@@ -20,8 +20,8 @@ import {
   TestRunForm,
   TestRunFormProvider,
   isFormSchemaPropertyEmpty,
-} from '@coze-workflow/test-run-next';
-import { InputFormEmpty } from '@coze-workflow/test-run';
+} from '@newcoze-workflow/test-run-next';
+import { InputFormEmpty } from '@newcoze-workflow/test-run';
 
 import { type WorkflowNodeEntity } from '@/test-run-kit';
 

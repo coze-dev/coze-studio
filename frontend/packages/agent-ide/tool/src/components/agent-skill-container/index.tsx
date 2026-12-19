@@ -17,7 +17,7 @@
 import { ErrorBoundary } from 'react-error-boundary';
 import { type FC, type PropsWithChildren } from 'react';
 
-import { AbilityScope, type AgentSkillKey } from '@coze-agent-ide/tool-config';
+import { AbilityScope, type AgentSkillKey } from '@newcoze-agent-ide/tool-config';
 
 import { AbilityConfigContextProvider } from '../../context/ability-config-context';
 

@@ -1064,7 +1064,7 @@ export interface AttrUserInput {
   push_uuid: string;
   /** 建议消息 */
   suggestions: string;
-  /** 对话场景，仅Coze平台上报，取值homebot, draftbot, bot_detailpage */
+  /** 对话场景，仅Newcoze平台上报，取值homebot, draftbot, bot_detailpage */
   dialog_scene: string;
   /** 消息唯一标识 */
   message_id: string;

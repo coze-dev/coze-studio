@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { ProjectResourceActionKey } from '@coze-arch/bot-api/plugin_develop';
+import { ProjectResourceActionKey } from '@newcoze-arch/bot-api/plugin_develop';
 
 export const workflowActions = [
   {

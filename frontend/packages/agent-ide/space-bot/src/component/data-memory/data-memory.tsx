@@ -17,21 +17,21 @@
 import { useParams } from 'react-router-dom';
 import React, { type FC, useState, useEffect } from 'react';
 
-import { SkillKeyEnum } from '@coze-agent-ide/tool-config';
+import { SkillKeyEnum } from '@newcoze-agent-ide/tool-config';
 import {
   AddButton,
   ToolContentBlock,
   useToolValidData,
   type ToolEntryCommonProps,
-} from '@coze-agent-ide/tool';
-import { useBotSkillStore } from '@coze-studio/bot-detail-store/bot-skill';
-import { useBotDetailIsReadonly } from '@coze-studio/bot-detail-store';
-import { I18n } from '@coze-arch/i18n';
-import { OpenBlockEvent, emitEvent } from '@coze-arch/bot-utils';
-import { type DynamicParams } from '@coze-arch/bot-typings/teamspace';
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
-import { useDefaultExPandCheck } from '@coze-arch/bot-hooks';
-import { DataErrorBoundary, DataNamespace } from '@coze-data/reporter';
+} from '@newcoze-agent-ide/tool';
+import { useBotSkillStore } from '@newcoze/bot-detail-store/bot-skill';
+import { useBotDetailIsReadonly } from '@newcoze/bot-detail-store';
+import { I18n } from '@newcoze-arch/i18n';
+import { OpenBlockEvent, emitEvent } from '@newcoze-arch/bot-utils';
+import { type DynamicParams } from '@newcoze-arch/bot-typings/teamspace';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
+import { useDefaultExPandCheck } from '@newcoze-arch/bot-hooks';
+import { DataErrorBoundary, DataNamespace } from '@newcoze-data/reporter';
 
 import { MemoryList } from './memory-list';
 import { MemoryAddModal } from './memory-add-modal';

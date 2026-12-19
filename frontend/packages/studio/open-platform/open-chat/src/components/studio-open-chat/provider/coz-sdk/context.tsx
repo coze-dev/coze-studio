@@ -22,44 +22,44 @@ import React, {
   type FC,
 } from 'react';
 
-import { type TokenManager } from '@coze-common/chat-core';
+import { type TokenManager } from '@newcoze-common/chat-core';
 import { type CozeAPI } from '@coze/api';
 
 import { useApiClient } from './use-api-client';
 
 interface ContextValue {
-  cozeApiSdk: CozeAPI;
+  newcozeApiSdk: CozeAPI;
   tokenManager: TokenManager;
   refreshToken?: () => Promise<string>;
   refMessageListLeft?: React.RefObject<Record<string, unknown>>;
 }
 // @ts-expect-error: 先不检查
-export const ChatCozeSdkContext = createContext<ContextValue>({});
-export const ChatCozeSdkProvider: FC<{ children: ReactNode }> = ({
+export const ChatNewcozeSdkContext = createContext<ContextValue>({});
+export const ChatNewcozeSdkProvider: FC<{ children: ReactNode }> = ({
   children,
 }) => {
   const refMessageListLeft = useRef<Record<string, unknown>>({});
-  const { tokenManagerClient, cozeApiClient, refreshToken } = useApiClient();
+  const { tokenManagerClient, newcozeApiClient, refreshToken } = useApiClient();
 
   return (
-    <ChatCozeSdkContext.Provider
+    <ChatNewcozeSdkContext.Provider
       value={{
-        cozeApiSdk: cozeApiClient,
+        newcozeApiSdk: newcozeApiClient,
         tokenManager: tokenManagerClient,
         refMessageListLeft,
         refreshToken,
       }}
     >
       {children}
-    </ChatCozeSdkContext.Provider>
+    </ChatNewcozeSdkContext.Provider>
   );
 };
 
-export const useChatCozeSdk = (): ContextValue => {
-  const { cozeApiSdk, tokenManager, refMessageListLeft, refreshToken } =
-    useContext(ChatCozeSdkContext);
+export const useChatNewcozeSdk = (): ContextValue => {
+  const { newcozeApiSdk, tokenManager, refMessageListLeft, refreshToken } =
+    useContext(ChatNewcozeSdkContext);
   return {
-    cozeApiSdk,
+    newcozeApiSdk,
     tokenManager,
     refMessageListLeft,
     refreshToken,

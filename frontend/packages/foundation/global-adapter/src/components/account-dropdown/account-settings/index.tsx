@@ -14,12 +14,12 @@
  * limitations under the License.
  */
 
-import { PatBody } from '@coze-studio/open-auth';
+import { PatBody } from '@newcoze/open-auth';
 import {
   useAccountSettings as useBaseAccountSettings,
   UserInfoPanel,
-} from '@coze-foundation/account-ui-base';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-foundation/account-ui-base';
+import { I18n } from '@newcoze-arch/i18n';
 
 export const useAccountSettings = () => {
   const tabs = [

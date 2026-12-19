@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type KnowledgeIDEBaseLayoutProps } from '@coze-data/knowledge-ide-base/layout';
-import { type KnowledgeIDENavBarProps } from '@coze-data/knowledge-ide-base/components/knowledge-nav-bar';
+import { type KnowledgeIDEBaseLayoutProps } from '@newcoze-data/knowledge-ide-base/layout';
+import { type KnowledgeIDENavBarProps } from '@newcoze-data/knowledge-ide-base/components/knowledge-nav-bar';
 
 export interface BaseKnowledgeIDEProps {
   navBarProps?: Partial<KnowledgeIDENavBarProps>;

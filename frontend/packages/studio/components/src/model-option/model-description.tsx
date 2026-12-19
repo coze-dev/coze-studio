@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { MdBoxLazy } from '@coze-arch/bot-md-box-adapter/lazy';
-import { type ModelDescGroup } from '@coze-arch/bot-api/developer_api';
+import { MdBoxLazy } from '@newcoze-arch/bot-md-box-adapter/lazy';
+import { type ModelDescGroup } from '@newcoze-arch/bot-api/developer_api';
 
 export const ModelDescription: React.FC<{
   descriptionGroupList: ModelDescGroup[];

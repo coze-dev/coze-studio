@@ -24,10 +24,10 @@ import {
   Avatar,
   type TagProps,
 } from '@coze-arch/coze-design';
-import { Popover } from '@coze-arch/bot-semi';
-import { IconInfo } from '@coze-arch/bot-icons';
-import { useFlags } from '@coze-arch/bot-flags';
-import { type ModelDescGroup } from '@coze-arch/bot-api/developer_api';
+import { Popover } from '@newcoze-arch/bot-semi';
+import { IconInfo } from '@newcoze-arch/bot-icons';
+import { useFlags } from '@newcoze-arch/bot-flags';
+import { type ModelDescGroup } from '@newcoze-arch/bot-api/developer_api';
 
 const LazyModelDescription = lazy(async () => {
   const { ModelDescription } = await import('./model-description');

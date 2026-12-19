@@ -24,7 +24,7 @@ vi.mock('ahooks', () => ({
   useInViewport: vi.fn(),
 }));
 
-vi.mock('@coze-arch/bot-tea', () => ({
+vi.mock('@newcoze-arch/bot-tea', () => ({
   sendTeaEvent: vi.fn(),
   EVENT_NAMES: {
     page_view: 'page_view',
@@ -32,7 +32,7 @@ vi.mock('@coze-arch/bot-tea', () => ({
 }));
 
 import { useInViewport } from 'ahooks';
-import { sendTeaEvent, EVENT_NAMES } from '@coze-arch/bot-tea';
+import { sendTeaEvent, EVENT_NAMES } from '@newcoze-arch/bot-tea';
 
 describe('useExposure', () => {
   const mockTarget = { current: document.createElement('div') };

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { PrivateScopeProvider } from '@coze-workflow/variable';
+import { PrivateScopeProvider } from '@newcoze-workflow/variable';
 
 import { NodeConfigForm } from '@/node-registries/common/components';
 

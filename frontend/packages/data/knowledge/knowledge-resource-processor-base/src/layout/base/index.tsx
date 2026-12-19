@@ -20,12 +20,12 @@ import classNames from 'classnames';
 import {
   useDataCallbacks,
   useKnowledgeParams,
-} from '@coze-data/knowledge-stores';
+} from '@newcoze-data/knowledge-stores';
 import {
   DataErrorBoundary,
   DataNamespace,
   ErrorFallbackComponent,
-} from '@coze-data/reporter';
+} from '@newcoze-data/reporter';
 import {
   Upload,
   OptType,
@@ -33,11 +33,11 @@ import {
   type UploadBaseState,
   type UploadConfig,
   type UploadBaseAction,
-} from '@coze-data/knowledge-resource-processor-core';
-import { useGetKnowledgeListInfo } from '@coze-data/knowledge-common-hooks/use-case';
-import { useReportTti } from '@coze-arch/report-tti';
-import { I18n } from '@coze-arch/i18n';
-import { renderHtmlTitle } from '@coze-arch/bot-utils';
+} from '@newcoze-data/knowledge-resource-processor-core';
+import { useGetKnowledgeListInfo } from '@newcoze-data/knowledge-common-hooks/use-case';
+import { useReportTti } from '@newcoze-arch/report-tti';
+import { I18n } from '@newcoze-arch/i18n';
+import { renderHtmlTitle } from '@newcoze-arch/bot-utils';
 import { Layout } from '@coze-arch/coze-design';
 
 import { UploadActionNavbar } from '@/components/upload-navbar';

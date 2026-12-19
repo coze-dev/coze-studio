@@ -19,19 +19,19 @@ import { useEffect, useRef } from 'react';
 import dayjs from 'dayjs';
 import classNames from 'classnames';
 import { useHover } from 'ahooks';
-import { useChatBackgroundState } from '@coze-studio/bot-detail-store';
+import { useChatBackgroundState } from '@newcoze/bot-detail-store';
 import {
   type ComponentTypesMap,
   useMessageBoxContext,
-} from '@coze-common/chat-area';
+} from '@newcoze-common/chat-area';
 import {
   CopyTextMessage,
   DeleteMessage,
   RegenerateMessage,
   QuoteMessage,
-} from '@coze-common/chat-answer-action';
-import { I18n } from '@coze-arch/i18n';
-import { Space, UITag } from '@coze-arch/bot-semi';
+} from '@newcoze-common/chat-answer-action';
+import { I18n } from '@newcoze-arch/i18n';
+import { Space, UITag } from '@newcoze-arch/bot-semi';
 
 import s from './index.module.less';
 

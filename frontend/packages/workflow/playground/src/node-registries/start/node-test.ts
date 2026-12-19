@@ -18,8 +18,8 @@ import { FlowNodeFormData } from '@flowgram-adapter/free-layout-editor';
 import {
   generateInputJsonSchema,
   ViewVariableType,
-} from '@coze-workflow/variable';
-import { getSortedInputParameters } from '@coze-workflow/nodes';
+} from '@newcoze-workflow/variable';
+import { getSortedInputParameters } from '@newcoze-workflow/nodes';
 
 import {
   generateField,

@@ -14,13 +14,13 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/use-error-in-catch */
+/* eslint-disable @newcoze-arch/use-error-in-catch */
 import {
   refreshUserInfoBase,
   logoutBase,
   checkLoginBase,
   type Connector2Redirect,
-} from '@coze-foundation/account-base';
+} from '@newcoze-foundation/account-base';
 
 import { passportApi } from '../passport-api';
 

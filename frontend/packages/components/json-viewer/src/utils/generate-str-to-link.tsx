@@ -17,7 +17,7 @@
 import { type ReactNode } from 'react';
 
 import { isString } from 'lodash-es';
-import { Typography } from '@coze-arch/bot-semi';
+import { Typography } from '@newcoze-arch/bot-semi';
 
 import { generateStrAvoidEscape } from './generate-str-avoid-escape';
 

@@ -16,7 +16,7 @@
 
 import { useEffect, useRef } from 'react';
 
-import { type GetWorkFlowProcessData } from '@coze-arch/idl/workflow_api';
+import { type GetWorkFlowProcessData } from '@newcoze-arch/idl/workflow_api';
 import { useService } from '@flowgram-adapter/free-layout-editor';
 
 import { TestRunState } from '../services/workflow-run-service';

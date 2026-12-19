@@ -21,7 +21,7 @@ import {
   type URI,
   type LabelHandler,
   HoverService,
-} from '@coze-project-ide/client';
+} from '@newcoze-project-ide/client';
 import { Tooltip } from '@coze-arch/coze-design';
 
 // Custom IDE HoverService style

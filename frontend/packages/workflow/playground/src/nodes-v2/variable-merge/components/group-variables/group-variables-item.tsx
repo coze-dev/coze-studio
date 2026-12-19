@@ -26,7 +26,7 @@ import { IconHandle } from '@douyinfe/semi-icons';
 import {
   type ViewVariableType,
   type ValueExpression,
-} from '@coze-workflow/variable';
+} from '@newcoze-workflow/variable';
 import { IconCozMinus } from '@coze-arch/coze-design/icons';
 import { IconButton } from '@coze-arch/coze-design';
 

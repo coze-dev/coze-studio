@@ -25,13 +25,13 @@ import (
 	"github.com/getkin/kin-openapi/openapi3"
 	gonanoid "github.com/matoous/go-nanoid"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/app/bot_common"
-	productAPI "github.com/coze-dev/coze-studio/backend/api/model/marketplace/product_public_api"
-	"github.com/coze-dev/coze-studio/backend/api/model/plugin_develop/common"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/plugin/consts"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/plugin/convert"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/slices"
+	"github.com/newcoze/newcoze/backend/api/model/app/bot_common"
+	productAPI "github.com/newcoze/newcoze/backend/api/model/marketplace/product_public_api"
+	"github.com/newcoze/newcoze/backend/api/model/plugin_develop/common"
+	"github.com/newcoze/newcoze/backend/crossdomain/plugin/consts"
+	"github.com/newcoze/newcoze/backend/crossdomain/plugin/convert"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/pkg/lang/slices"
 )
 
 type ToolInfo struct {
@@ -106,8 +106,8 @@ func (t ToolInfo) GetResponseOpenapiSchema() (*openapi3.Schema, error) {
 		return nil, fmt.Errorf("operation is required")
 	}
 
-	resp, ok := op.Responses[strconv.Itoa(http.StatusOK)]
-	if !ok || resp == nil || resp.Value == nil || len(resp.Value.Content) == 0 {
+	resp := op.Responses.Value(strconv.Itoa(http.StatusOK))
+	if resp == nil || resp.Value == nil || len(resp.Value.Content) == 0 {
 		return nil, fmt.Errorf("response status '200' not found")
 	}
 
@@ -183,11 +183,11 @@ func (t ToolInfo) ToReqAPIParameter() ([]*common.APIParameter, error) {
 		paramVal := param.Value
 		schemaVal := paramVal.Schema.Value
 
-		if schemaVal.Type == openapi3.TypeObject {
+		if schemaVal.Type.Is(openapi3.TypeObject) {
 			return nil, fmt.Errorf("the type of parameter '%s' cannot be 'object'", paramVal.Name)
 		}
 
-		if schemaVal.Type == openapi3.TypeArray {
+		if schemaVal.Type.Is(openapi3.TypeArray) {
 			if paramVal.In == openapi3.ParameterInPath {
 				return nil, fmt.Errorf("the type of field '%s' cannot be 'array'", paramVal.Name)
 			}
@@ -195,7 +195,7 @@ func (t ToolInfo) ToReqAPIParameter() ([]*common.APIParameter, error) {
 				return nil, fmt.Errorf("the item schema of field '%s' is required", paramVal.Name)
 			}
 			item := schemaVal.Items.Value
-			if item.Type == openapi3.TypeObject || item.Type == openapi3.TypeArray {
+			if item.Type.Is(openapi3.TypeObject) || item.Type.Is(openapi3.TypeArray) {
 				return nil, fmt.Errorf("the item type of parameter '%s' cannot be 'object' or 'array'", paramVal.Name)
 			}
 		}
@@ -262,9 +262,9 @@ func (t ToolInfo) toAPIParameter(paramMeta paramMetaInfo, sc *openapi3.Schema) (
 		return nil, fmt.Errorf("schema is required")
 	}
 
-	apiType, ok := convert.ToThriftParamType(strings.ToLower(sc.Type))
+	apiType, ok := convert.ToThriftParamType(strings.ToLower(SchemaTypeName(sc)))
 	if !ok {
-		return nil, fmt.Errorf("the type '%s' of filed '%s' is invalid", sc.Type, paramMeta.name)
+		return nil, fmt.Errorf("the type '%s' of filed '%s' is invalid", SchemaTypeString(sc), paramMeta.name)
 	}
 	location, ok := convert.ToThriftHTTPParamLocation(consts.HTTPParamLocation(paramMeta.location))
 	if !ok {
@@ -317,7 +317,7 @@ func (t ToolInfo) toAPIParameter(paramMeta paramMetaInfo, sc *openapi3.Schema) (
 		}
 	}
 
-	switch sc.Type {
+	switch SchemaTypeName(sc) {
 	case openapi3.TypeObject:
 		if len(sc.Properties) == 0 {
 			return apiParam, nil
@@ -389,12 +389,12 @@ func (t ToolInfo) ToPluginParameters() ([]*common.PluginParameter, error) {
 		paramVal := prop.Value
 		schemaVal := paramVal.Schema.Value
 
-		if schemaVal.Type == openapi3.TypeObject {
+		if schemaVal.Type.Is(openapi3.TypeObject) {
 			return nil, fmt.Errorf("the type of parameter '%s' cannot be 'object'", paramVal.Name)
 		}
 
 		var arrayItemType string
-		if schemaVal.Type == openapi3.TypeArray {
+		if schemaVal.Type.Is(openapi3.TypeArray) {
 			if paramVal.In == openapi3.ParameterInPath {
 				return nil, fmt.Errorf("the type of field '%s' cannot be 'array'", paramVal.Name)
 			}
@@ -402,11 +402,11 @@ func (t ToolInfo) ToPluginParameters() ([]*common.PluginParameter, error) {
 				return nil, fmt.Errorf("the item schema of field '%s' is required", paramVal.Name)
 			}
 			item := schemaVal.Items.Value
-			if item.Type == openapi3.TypeObject || item.Type == openapi3.TypeArray {
+			if item.Type.Is(openapi3.TypeObject) || item.Type.Is(openapi3.TypeArray) {
 				return nil, fmt.Errorf("the item type of parameter '%s' cannot be 'object' or 'array'", paramVal.Name)
 			}
 
-			arrayItemType = item.Type
+			arrayItemType = SchemaTypeName(item)
 		}
 
 		if disabledParam(schemaVal) {
@@ -430,7 +430,7 @@ func (t ToolInfo) ToPluginParameters() ([]*common.PluginParameter, error) {
 			Name:          paramVal.Name,
 			Desc:          paramVal.Description,
 			Required:      paramVal.Required,
-			Type:          schemaVal.Type,
+			Type:          SchemaTypeName(schemaVal),
 			SubType:       arrayItemType,
 			Format:        assistType,
 			SubParameters: []*common.PluginParameter{},
@@ -502,14 +502,14 @@ func toPluginParameter(paramMeta paramMetaInfo, sc *openapi3.Schema) (*common.Pl
 
 	pluginParam := &common.PluginParameter{
 		Name:          paramMeta.name,
-		Type:          sc.Type,
+		Type:          SchemaTypeName(sc),
 		Desc:          paramMeta.desc,
 		Required:      paramMeta.required,
 		Format:        assistType,
 		SubParameters: []*common.PluginParameter{},
 	}
 
-	switch sc.Type {
+	switch SchemaTypeName(sc) {
 	case openapi3.TypeObject:
 		if len(sc.Properties) == 0 {
 			return pluginParam, nil
@@ -544,9 +544,9 @@ func toPluginParameter(paramMeta paramMetaInfo, sc *openapi3.Schema) (*common.Pl
 		}
 
 		item := sc.Items.Value
-		pluginParam.SubType = item.Type
+		pluginParam.SubType = SchemaTypeName(item)
 
-		if item.Type != openapi3.TypeObject {
+		if !item.Type.Is(openapi3.TypeObject) {
 			return pluginParam, nil
 		}
 
@@ -643,7 +643,7 @@ type ExecuteToolResponse struct {
 	TrimmedResp string
 	RawResp     string
 
-	RespSchema openapi3.Responses
+	RespSchema *openapi3.Responses
 }
 
 type ToolInterruptEvent struct {

@@ -16,13 +16,13 @@
 
 import { type PropsWithChildren, type FC } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
-import { UIButton } from '@coze-arch/bot-semi';
+import { I18n } from '@newcoze-arch/i18n';
+import { UIButton } from '@newcoze-arch/bot-semi';
 import {
   useHasError,
   checkLogin,
   useLoginStatus,
-} from '@coze-foundation/account-adapter';
+} from '@newcoze-foundation/account-adapter';
 
 import { LoadingContainer } from '../loading-container';
 

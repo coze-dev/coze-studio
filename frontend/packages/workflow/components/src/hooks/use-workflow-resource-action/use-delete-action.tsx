@@ -16,10 +16,10 @@
 
 import React, { useState } from 'react';
 
-import { DeleteAction, DeleteType, workflowApi } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
-import { CustomError } from '@coze-arch/bot-error';
-import { type ResourceInfo, ResType } from '@coze-arch/bot-api/plugin_develop';
+import { DeleteAction, DeleteType, workflowApi } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
+import { CustomError } from '@newcoze-arch/bot-error';
+import { type ResourceInfo, ResType } from '@newcoze-arch/bot-api/plugin_develop';
 import { Modal, Toast } from '@coze-arch/coze-design';
 
 import { reporter, wait } from '@/utils';
@@ -30,7 +30,7 @@ import {
   type DeleteModalConfig,
 } from './type';
 
-// eslint-disable-next-line @coze-arch/max-line-per-function
+// eslint-disable-next-line @newcoze-arch/max-line-per-function
 export const useDeleteAction = (
   props: CommonActionProps,
 ): DeleteActionReturn => {

@@ -16,7 +16,7 @@
 
 import { useMemo } from 'react';
 
-import { type SceneConfig } from '@coze-common/chat-core';
+import { type SceneConfig } from '@newcoze-common/chat-core';
 
 export const useClearMessageContextAdapter = (): SceneConfig =>
   useMemo(() => {

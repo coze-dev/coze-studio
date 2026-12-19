@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { useSpace } from '@coze-arch/foundation-sdk';
+import { useSpace } from '@newcoze-arch/foundation-sdk';
 
 import { useSpaceRole } from '../space/use-space-role';
 import { useProjectRole } from './use-project-role';

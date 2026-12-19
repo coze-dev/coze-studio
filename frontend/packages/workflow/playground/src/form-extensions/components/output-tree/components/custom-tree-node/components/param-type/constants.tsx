@@ -16,7 +16,7 @@
 
 import { type ReactNode } from 'react';
 
-import { ViewVariableType } from '@coze-workflow/base/types';
+import { ViewVariableType } from '@newcoze-workflow/base/types';
 import {
   IconCozNumber,
   IconCozNumberBracket,

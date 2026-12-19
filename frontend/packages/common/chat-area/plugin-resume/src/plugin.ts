@@ -18,7 +18,7 @@ import {
   PluginMode,
   PluginName,
   WriteableChatAreaPlugin,
-} from '@coze-common/chat-area';
+} from '@newcoze-common/chat-area';
 
 import { ResumeRenderLifeCycleService } from './life-cycle-service/render-life-cycle-service';
 import { ResumeMessageLifeCycleService } from './life-cycle-service/message-life-cycle-service';

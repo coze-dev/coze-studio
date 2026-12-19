@@ -72,10 +72,10 @@ export enum CommonUnit {
   GB = 203,
 }
 
-export enum CozeAccountType {
-  CozeAccountTypeUnknown = 0,
-  CozeAccountTypePersonal = 1,
-  CozeAccountTypeOrganization = 2,
+export enum NewcozeAccountType {
+  NewcozeAccountTypeUnknown = 0,
+  NewcozeAccountTypePersonal = 1,
+  NewcozeAccountTypeOrganization = 2,
 }
 
 export enum InstanceStatus {

@@ -16,8 +16,8 @@
 
 import { useMemo } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
-import { VCSCanvasType } from '@coze-arch/bot-api/workflow_api';
+import { I18n } from '@newcoze-arch/i18n';
+import { VCSCanvasType } from '@newcoze-arch/bot-api/workflow_api';
 
 import { useGlobalState } from '@/hooks';
 

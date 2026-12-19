@@ -16,7 +16,7 @@
 
 import React, { useEffect, type FC } from 'react';
 
-import { type PluginRegistryEntry } from '@coze-common/chat-area';
+import { type PluginRegistryEntry } from '@newcoze-common/chat-area';
 
 import { type StudioChatProviderProps } from '@/types/props';
 
@@ -24,7 +24,7 @@ import { ChatPropsProvider } from '../store/context';
 import { useChatAppProps, useChatAppStore } from '../store';
 import { getChatCommonPlugin } from '../plugin';
 import { useGetTheme } from '../hooks/use-get-theme';
-import { ChatProvider as ChatProviderCozeSdk } from './coz-sdk/chat-provider';
+import { ChatProvider as ChatProviderNewcozeSdk } from './coz-sdk/chat-provider';
 
 const ChatProvider: FC<{
   children: React.ReactNode;
@@ -45,14 +45,14 @@ const ChatProvider: FC<{
     onThemeChange?.(theme);
   }, [theme]);
   return (
-    <ChatProviderCozeSdk
+    <ChatProviderNewcozeSdk
       plugins={[
         commonChatPlugin as PluginRegistryEntry<unknown>,
         ...(plugins || []),
       ]}
     >
       {children}
-    </ChatProviderCozeSdk>
+    </ChatProviderNewcozeSdk>
   );
 };
 

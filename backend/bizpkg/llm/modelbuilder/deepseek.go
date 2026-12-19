@@ -21,8 +21,8 @@ import (
 
 	"github.com/cloudwego/eino-ext/components/model/deepseek"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/admin/config"
-	"github.com/coze-dev/coze-studio/backend/api/model/app/bot_common"
+	"github.com/newcoze/newcoze/backend/api/model/admin/config"
+	"github.com/newcoze/newcoze/backend/api/model/app/bot_common"
 )
 
 type deepseekModelBuilder struct {

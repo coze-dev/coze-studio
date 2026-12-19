@@ -17,14 +17,14 @@
 import { useState, type ReactNode } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
-import { I18n } from '@coze-arch/i18n';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozCheckMarkCircleFill,
   IconCozInfoCircleFill,
 } from '@coze-arch/coze-design/icons';
 import { Tag, Popover, Divider } from '@coze-arch/coze-design';
-import { ConnectorDynamicStatus } from '@coze-arch/bot-api/developer_api';
+import { ConnectorDynamicStatus } from '@newcoze-arch/bot-api/developer_api';
 
 import s from '../bot-status/style.module.less';
 import { renderWarningContent } from '../bot-status/origin-status';

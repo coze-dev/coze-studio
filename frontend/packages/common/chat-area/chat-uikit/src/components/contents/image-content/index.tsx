@@ -21,7 +21,7 @@ import { Image } from '@coze-arch/coze-design';
 import {
   type IOnImageClickParams,
   type IBaseContentProps,
-} from '@coze-common/chat-uikit-shared';
+} from '@newcoze-common/chat-uikit-shared';
 
 import { safeJSONParse } from '../../../utils/safe-json-parse';
 import { isImage } from '../../../utils/is-image';

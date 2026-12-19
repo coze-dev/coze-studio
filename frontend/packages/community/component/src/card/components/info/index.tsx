@@ -17,9 +17,9 @@
 import { type FC } from 'react';
 
 import cls from 'classnames';
-import { AvatarName } from '@coze-studio/components';
-import { type explore } from '@coze-studio/api-schema';
-import { type UserInfo as ProductUserInfo } from '@coze-arch/bot-api/product_api';
+import { AvatarName } from '@newcoze/components';
+import { type explore } from '@newcoze/api-schema';
+import { type UserInfo as ProductUserInfo } from '@newcoze-arch/bot-api/product_api';
 import { Typography } from '@coze-arch/coze-design';
 
 type UserInfo = explore.product_common.UserInfo | ProductUserInfo;

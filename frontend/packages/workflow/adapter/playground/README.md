@@ -1,4 +1,4 @@
-# @coze-workflow/playground-adapter
+# @newcoze-workflow/playground-adapter
 
 > Project template for react component with storybook.
 

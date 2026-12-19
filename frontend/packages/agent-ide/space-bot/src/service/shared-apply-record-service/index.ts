@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type IApplyMetadata } from '@coze-common/md-editor-adapter';
+import { type IApplyMetadata } from '@newcoze-common/md-editor-adapter';
 
 import { type EditorApplyDataSetField, type EditorApplyDataSet } from './type';
 export class EditorSharedApplyRecordService {

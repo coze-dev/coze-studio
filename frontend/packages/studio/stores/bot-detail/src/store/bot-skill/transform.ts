@@ -20,8 +20,8 @@ import { isNumber, mapValues } from 'lodash-es';
 import {
   type PluginStatus,
   type PluginType,
-} from '@coze-arch/idl/plugin_develop';
-import { BotTableRWMode } from '@coze-arch/idl/memory';
+} from '@newcoze-arch/idl/plugin_develop';
+import { BotTableRWMode } from '@newcoze-arch/idl/memory';
 import {
   type Int64,
   type PluginInfo,
@@ -49,9 +49,9 @@ import {
   type LayoutInfo,
   DisablePromptCalling,
   type PluginFrom,
-} from '@coze-arch/bot-api/playground_api';
-import { SuggestReplyMode } from '@coze-arch/bot-api/developer_api';
-import { type ShortCutStruct } from '@coze-agent-ide/tool-config';
+} from '@newcoze-arch/bot-api/playground_api';
+import { SuggestReplyMode } from '@newcoze-arch/bot-api/developer_api';
+import { type ShortCutStruct } from '@newcoze-agent-ide/tool-config';
 
 import {
   type WorkFlowItemType,

@@ -23,7 +23,7 @@ import {
   type ButtonProps,
   type SemiButton,
 } from '@coze-arch/coze-design';
-import { type URI } from '@coze-project-ide/client';
+import { type URI } from '@newcoze-project-ide/client';
 
 import { type BaseResourceContextMenuBtnType } from './hooks/use-right-click-panel/constant';
 import { type CREATE_RESOURCE_ID } from './hooks/use-create-edit-resource';

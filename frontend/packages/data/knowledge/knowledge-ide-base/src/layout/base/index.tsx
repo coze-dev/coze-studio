@@ -17,17 +17,17 @@
 import { useEffect, useState } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
-import { DataErrorBoundary, DataNamespace } from '@coze-data/reporter';
+import { DataErrorBoundary, DataNamespace } from '@newcoze-data/reporter';
 import {
   useDataCallbacks,
   useKnowledgeStore,
-} from '@coze-data/knowledge-stores';
-import { useReportTti } from '@coze-arch/report-tti';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-data/knowledge-stores';
+import { useReportTti } from '@newcoze-arch/report-tti';
+import { I18n } from '@newcoze-arch/i18n';
 import { Layout } from '@coze-arch/coze-design';
-import { renderHtmlTitle } from '@coze-arch/bot-utils';
-import { type DocumentInfo, type Dataset } from '@coze-arch/bot-api/knowledge';
-import { FormatType } from '@coze-arch/bot-api/knowledge';
+import { renderHtmlTitle } from '@newcoze-arch/bot-utils';
+import { type DocumentInfo, type Dataset } from '@newcoze-arch/bot-api/knowledge';
+import { FormatType } from '@newcoze-arch/bot-api/knowledge';
 
 import { type ProgressMap } from '@/types';
 import { usePollingTaskProgress } from '@/service';

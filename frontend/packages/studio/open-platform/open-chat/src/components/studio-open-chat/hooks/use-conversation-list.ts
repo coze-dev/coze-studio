@@ -63,14 +63,14 @@ export const useConversationList = (
   } = useChatAppProps();
 
   const {
-    cozeApiSdk,
+    newcozeApiSdk,
     currentConversationInfo,
     updateCurrentConversationInfo,
     conversations,
     updateConversations,
   } = useChatAppStore(
     useShallow(state => ({
-      cozeApiSdk: state.cozeApi,
+      newcozeApiSdk: state.newcozeApi,
       conversations: state.conversations,
       updateCurrentConversationInfo: state.updateCurrentConversationInfo,
       currentConversationInfo: state.currentConversationInfo,
@@ -85,11 +85,11 @@ export const useConversationList = (
     ExtendedListConversationReq
   >({
     requestFn: async params => {
-      if (!cozeApiSdk || !botId) {
+      if (!newcozeApiSdk || !botId) {
         return { data: [], has_more: false };
       }
       try {
-        const result = await cozeApiSdk.conversations.list(params);
+        const result = await newcozeApiSdk.conversations.list(params);
         return {
           data: result.conversations,
           has_more: result.has_more,
@@ -107,7 +107,7 @@ export const useConversationList = (
     },
     pageSize,
     initialPageNum,
-    autoLoad: !!cozeApiSdk && !!botId,
+    autoLoad: !!newcozeApiSdk && !!botId,
   });
 
   useEffect(() => {
@@ -118,7 +118,7 @@ export const useConversationList = (
 
   useEffect(() => {
     if (!currentConversationInfo && data.length > 0) {
-      const chatContainer = document.querySelector('.coze-chat-sdk');
+      const chatContainer = document.querySelector('.newcoze-chat-sdk');
       let info: ChatState['currentConversationInfo'] = {
         ...data[0],
         conversationListVisible: false,

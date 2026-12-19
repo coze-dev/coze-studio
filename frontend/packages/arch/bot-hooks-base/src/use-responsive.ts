@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { useMediaQuery, ScreenRange } from '@coze-arch/responsive-kit';
+import { useMediaQuery, ScreenRange } from '@newcoze-arch/responsive-kit';
 
 import { useRouteConfig } from './use-route-config';
 

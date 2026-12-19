@@ -20,7 +20,7 @@ import {
   type UserAuthInfo,
   type UserLabel,
   type BotSpace,
-} from '@coze-arch/idl/developer_api';
+} from '@newcoze-arch/idl/developer_api';
 import { type DropDownMenuItemItem } from '@coze-arch/coze-design';
 
 export {

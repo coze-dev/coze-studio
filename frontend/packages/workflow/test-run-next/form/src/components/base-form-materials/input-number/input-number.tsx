@@ -17,7 +17,9 @@
 import { useRef, useEffect } from 'react';
 
 import clsx from 'clsx';
-import BigNumber, { type BigNumber as IBigNumber } from 'bignumber.js';
+import BigNumber from 'bignumber.js';
+
+type IBigNumber = InstanceType<typeof BigNumber>;
 import {
   IconCozArrowDownFill,
   IconCozArrowUpFill,

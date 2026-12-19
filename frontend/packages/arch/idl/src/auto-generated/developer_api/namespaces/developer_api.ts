@@ -378,7 +378,7 @@ export enum ContextContentType {
 }
 
 export enum CreationMethod {
-  COZE = 0,
+  NEWCOZE = 0,
   IDE = 1,
 }
 
@@ -946,7 +946,7 @@ export enum Scene {
   Default = 0,
   Explore = 1,
   BotStore = 2,
-  CozeHome = 3,
+  NewcozeHome = 3,
   Playground = 4,
   /** 评测平台 */
   Evaluation = 5,
@@ -1906,15 +1906,15 @@ export interface ChatMessageMetaInfo {
 export interface ChatRequest {
   bot_id?: string;
   conversation_id: string;
-  /** coze 不使用 openapi参数 */
+  /** newcoze 不使用 openapi参数 */
   bot_version?: string;
-  /** coze 不使用 openapi参数 */
+  /** newcoze 不使用 openapi参数 */
   user?: string;
   query: string;
-  /** coze 不使用 openapi参数 */
+  /** newcoze 不使用 openapi参数 */
   chat_history?: Array<ChatMessage>;
   extra?: Record<string, string>;
-  /** coze不使用 openapi参数 */
+  /** newcoze不使用 openapi参数 */
   stream?: boolean;
   custom_variables?: Record<string, string>;
   /** 草稿bot or 线上bot */
@@ -1927,7 +1927,7 @@ export interface ChatRequest {
   regen_message_id?: string;
   /** 前端本地的message_id 在extra_info 里面透传返回 */
   local_message_id?: string;
-  /** 使用的bot模版 代替bot_id bot_version draft_mode参数， coze home使用 preset_bot="coze_home" */
+  /** 使用的bot模版 代替bot_id bot_version draft_mode参数， newcoze home使用 preset_bot="newcoze_home" */
   preset_bot?: string;
   insert_history_message_list?: Array<string>;
   device_id?: string;
@@ -2167,7 +2167,7 @@ export interface CopyWorkflowV2Response {
   data?: CopyWorkflowV2Data;
 }
 
-export interface CozeCardInfo {
+export interface NewcozeCardInfo {
   card_id?: string;
   draft_card_id?: string;
   name?: string;
@@ -3332,7 +3332,7 @@ export interface GetConversationParticipantsReadIndexResponse {
 export interface GetConversationRequest {
   bot_id?: string;
   draft_mode?: boolean;
-  /** 使用的bot模版 代替bot_id  draft_mode参数， coze home使用 preset_bot="coze_home"，prompt优化使用"coze_prompt"" */
+  /** 使用的bot模版 代替bot_id  draft_mode参数， newcoze home使用 preset_bot="newcoze_home"，prompt优化使用"newcoze_prompt"" */
   preset_bot?: string;
   scene?: Scene;
   biz_kind?: string;
@@ -4199,7 +4199,7 @@ export interface LaunchConfig {
   frontier_product_id?: string;
   frontier_domain?: string;
   message_service_id?: string;
-  /** event_frontier 是 Coze 页面通用的上下行消息通道配置.
+  /** event_frontier 是 Newcoze 页面通用的上下行消息通道配置.
 详见:  */
   event_frontier?: FrontierConfig;
   biz_config?: string;
@@ -5273,7 +5273,7 @@ export interface PublishWorkflowV2Response {
 }
 
 export interface QueryCardDetailData {
-  card_detail?: CozeCardInfo;
+  card_detail?: NewcozeCardInfo;
 }
 
 export interface QueryCardDetailRequest {
@@ -5301,7 +5301,7 @@ export interface QueryCardHistoryResponse {
 }
 
 export interface QueryCardListData {
-  card_list?: Array<CozeCardInfo>;
+  card_list?: Array<NewcozeCardInfo>;
   total?: Int64;
 }
 
@@ -5399,7 +5399,7 @@ export interface RegisterPluginMetaRequest {
   space_id: string;
   /** 公共参数列表 */
   common_params?: Partial<Record<ParameterLocation, Array<commonParamSchema>>>;
-  /** 默认0 默认原来表单创建方式，1 coze ide创建方式 */
+  /** 默认0 默认原来表单创建方式，1 newcoze ide创建方式 */
   creation_method?: CreationMethod;
   /** ide创建下的代码编程语言 */
   ide_code_runtime?: string;

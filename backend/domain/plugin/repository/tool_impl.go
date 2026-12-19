@@ -26,22 +26,22 @@ import (
 
 	"gorm.io/gorm"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/app/bot_common"
-	pluginCommon "github.com/coze-dev/coze-studio/backend/api/model/plugin_develop/common"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/plugin/consts"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/plugin/convert/api"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/plugin/model"
-	pluginConf "github.com/coze-dev/coze-studio/backend/domain/plugin/conf"
-	"github.com/coze-dev/coze-studio/backend/domain/plugin/dto"
-	"github.com/coze-dev/coze-studio/backend/domain/plugin/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/plugin/internal/dal"
-	"github.com/coze-dev/coze-studio/backend/domain/plugin/internal/dal/query"
-	"github.com/coze-dev/coze-studio/backend/infra/idgen"
-	"github.com/coze-dev/coze-studio/backend/pkg/errorx"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/slices"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
-	"github.com/coze-dev/coze-studio/backend/pkg/saasapi"
+	"github.com/newcoze/newcoze/backend/api/model/app/bot_common"
+	pluginCommon "github.com/newcoze/newcoze/backend/api/model/plugin_develop/common"
+	"github.com/newcoze/newcoze/backend/crossdomain/plugin/consts"
+	"github.com/newcoze/newcoze/backend/crossdomain/plugin/convert/api"
+	"github.com/newcoze/newcoze/backend/crossdomain/plugin/model"
+	pluginConf "github.com/newcoze/newcoze/backend/domain/plugin/conf"
+	"github.com/newcoze/newcoze/backend/domain/plugin/dto"
+	"github.com/newcoze/newcoze/backend/domain/plugin/entity"
+	"github.com/newcoze/newcoze/backend/domain/plugin/internal/dal"
+	"github.com/newcoze/newcoze/backend/domain/plugin/internal/dal/query"
+	"github.com/newcoze/newcoze/backend/infra/idgen"
+	"github.com/newcoze/newcoze/backend/pkg/errorx"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/pkg/lang/slices"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/pkg/saasapi"
 )
 
 type toolRepoImpl struct {
@@ -486,7 +486,7 @@ func (t *toolRepoImpl) BatchGetSaasPluginToolsInfo(ctx context.Context, pluginID
 		return make(map[int64][]*entity.ToolInfo), make(map[int64]*entity.PluginInfo), nil
 	}
 
-	client := saasapi.NewCozeAPIClient()
+	client := saasapi.NewNewcozeAPIClient()
 
 	var idStrings []string
 	for _, id := range pluginIDs {
@@ -500,13 +500,13 @@ func (t *toolRepoImpl) BatchGetSaasPluginToolsInfo(ctx context.Context, pluginID
 
 	resp, err := client.GetWithQuery(ctx, "/v1/plugins/mget", queryParams)
 	if err != nil {
-		return nil, nil, errorx.Wrapf(err, "failed to call coze.cn /v1/plugins/mget API")
+		return nil, nil, errorx.Wrapf(err, "failed to call newcoze.com /v1/plugins/mget API")
 	}
 
 	var apiResp dto.SaasPluginToolsListResponse
 
 	if err := json.Unmarshal(resp.Data, &apiResp); err != nil {
-		return nil, nil, errorx.Wrapf(err, "failed to parse coze.cn API response")
+		return nil, nil, errorx.Wrapf(err, "failed to parse newcoze.com API response")
 	}
 
 	result := make(map[int64][]*entity.ToolInfo)
@@ -519,7 +519,7 @@ func (t *toolRepoImpl) BatchGetSaasPluginToolsInfo(ctx context.Context, pluginID
 			return nil, nil, errorx.Wrapf(err, "failed to parse plugin ID %s", plugin.PluginID)
 		}
 
-		pluginInfo := convertCozePluginToEntity(&plugin)
+		pluginInfo := convertNewcozePluginToEntity(&plugin)
 		plugins[pluginID] = pluginInfo
 
 		toolInfos := make([]*entity.ToolInfo, 0, len(plugin.Tools))
@@ -558,22 +558,22 @@ func (t *toolRepoImpl) BatchGetSaasPluginToolsInfo(ctx context.Context, pluginID
 	return result, plugins, nil
 }
 
-func convertCozePluginToEntity(cozePlugin *dto.SaasPluginToolsList) *entity.PluginInfo {
+func convertNewcozePluginToEntity(newcozePlugin *dto.SaasPluginToolsList) *entity.PluginInfo {
 	var pluginID int64
-	if id, err := strconv.ParseInt(cozePlugin.PluginID, 10, 64); err == nil {
+	if id, err := strconv.ParseInt(newcozePlugin.PluginID, 10, 64); err == nil {
 		pluginID = id
 	}
 
 	manifest := &model.PluginManifest{
 		SchemaVersion:       "v1",
-		NameForModel:        cozePlugin.Name,
-		NameForHuman:        cozePlugin.Name,
-		DescriptionForModel: cozePlugin.Description,
-		DescriptionForHuman: cozePlugin.Description,
-		LogoURL:             cozePlugin.IconURL,
+		NameForModel:        newcozePlugin.Name,
+		NameForHuman:        newcozePlugin.Name,
+		DescriptionForModel: newcozePlugin.Description,
+		DescriptionForHuman: newcozePlugin.Description,
+		LogoURL:             newcozePlugin.IconURL,
 		Auth: &model.AuthV2{
 			Type: func() consts.AuthzType {
-				if !cozePlugin.IsCallAvailable {
+				if !newcozePlugin.IsCallAvailable {
 					return consts.AuthTypeOfSaasInstalled
 				}
 				return consts.AuthzTypeOfNone
@@ -590,10 +590,10 @@ func convertCozePluginToEntity(cozePlugin *dto.SaasPluginToolsList) *entity.Plug
 		SpaceID:     0,
 		DeveloperID: 0,
 		APPID:       nil,
-		IconURL:     &cozePlugin.IconURL,
-		ServerURL:   ptr.Of("https://api.coze.cn"),
-		CreatedAt:   cozePlugin.CreatedAt,
-		UpdatedAt:   cozePlugin.UpdatedAt,
+		IconURL:     &newcozePlugin.IconURL,
+		ServerURL:   ptr.Of("https://api.newcoze.com"),
+		CreatedAt:   newcozePlugin.CreatedAt,
+		UpdatedAt:   newcozePlugin.UpdatedAt,
 		Manifest:    manifest,
 		Source:      ptr.Of(bot_common.PluginFrom_FromSaas),
 	}

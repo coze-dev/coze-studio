@@ -28,18 +28,18 @@ import { Avatar, Typography } from '@coze-arch/coze-design';
 import {
   MdBoxLazy,
   type MdBoxLazyProps,
-} from '@coze-arch/bot-md-box-adapter/lazy';
+} from '@newcoze-arch/bot-md-box-adapter/lazy';
 import {
   Layout,
   type IMessage,
   type IEventCallbacks,
-} from '@coze-common/chat-uikit-shared';
+} from '@newcoze-common/chat-uikit-shared';
 
-import { CozeLink } from '../../md-box-slots/link';
+import { NewcozeLink } from '../../md-box-slots/link';
 import {
-  type CozeImageProps,
-  CozeImageWithPreview,
-} from '../../md-box-slots/coze-image';
+  type NewcozeImageProps,
+  NewcozeImageWithPreview,
+} from '../../md-box-slots/newcoze-image';
 import { SuggestionItem } from '../../contents/suggestion-content/components/suggestion-item';
 import { OnboardingContext } from '../../../context/onboarding';
 import { NO_MESSAGE_ID_MARK } from '../../../constants/grab';
@@ -192,9 +192,9 @@ export const OnBoarding = forwardRef<HTMLDivElement, OnBoardingProps>(
                   autoFixSyntax={{ autoFixEnding: false }}
                   slots={{
                     Image: enableAutoSizeImage
-                      ? CozeImageWithSizeProps
+                      ? NewcozeImageWithSizeProps
                       : undefined,
-                    Link: CozeLink,
+                    Link: NewcozeLink,
                   }}
                   {...mdBoxProps}
                 ></MdBoxLazy>
@@ -257,14 +257,14 @@ export const OnBoarding = forwardRef<HTMLDivElement, OnBoardingProps>(
   },
 );
 
-const CozeImageWithSizeProps: FC<CozeImageProps> = props => {
+const NewcozeImageWithSizeProps: FC<NewcozeImageProps> = props => {
   const { imageAutoSizeContainerWidth } = useContext(OnboardingContext);
   return (
-    <CozeImageWithPreview
+    <NewcozeImageWithPreview
       {...props}
       imageAutoSizeContainerWidth={imageAutoSizeContainerWidth}
     />
   );
 };
 
-CozeImageWithSizeProps.displayName = 'CozeImageWithSizeProps';
+NewcozeImageWithSizeProps.displayName = 'NewcozeImageWithSizeProps';

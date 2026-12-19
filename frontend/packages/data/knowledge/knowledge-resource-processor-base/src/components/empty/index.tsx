@@ -15,7 +15,7 @@
  */
 
 import classNames from 'classnames';
-import { UIButton } from '@coze-arch/bot-semi';
+import { UIButton } from '@newcoze-arch/bot-semi';
 
 import style from './index.module.less';
 

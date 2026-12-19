@@ -14,12 +14,12 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/no-deep-relative-import */
+/* eslint-disable @newcoze-arch/no-deep-relative-import */
 import { useEffect, useState, type FC } from 'react';
 
 import classNames from 'classnames';
-import type { ViewVariableType } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+import type { ViewVariableType } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozImport } from '@coze-arch/coze-design/icons';
 import { IconButton, Tooltip } from '@coze-arch/coze-design';
 import { useCurrentEntity } from '@flowgram-adapter/free-layout-editor';

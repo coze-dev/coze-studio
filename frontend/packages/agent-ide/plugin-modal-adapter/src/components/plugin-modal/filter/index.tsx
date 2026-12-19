@@ -16,11 +16,11 @@
 
 import { type FC } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
-import { UISelect, Select } from '@coze-arch/bot-semi';
-import { OrderBy } from '@coze-arch/bot-api/developer_api';
-import { PluginFilterType } from '@coze-agent-ide/plugin-shared';
-import { type From, type PluginQuery } from '@coze-agent-ide/plugin-shared';
+import { I18n } from '@newcoze-arch/i18n';
+import { UISelect, Select } from '@newcoze-arch/bot-semi';
+import { OrderBy } from '@newcoze-arch/bot-api/developer_api';
+import { PluginFilterType } from '@newcoze-agent-ide/plugin-shared';
+import { type From, type PluginQuery } from '@newcoze-agent-ide/plugin-shared';
 
 import s from './index.module.less';
 

@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type OnboardingInfo } from '@coze-arch/bot-api/playground_api';
-import { DebounceTime, type HostedObserverConfig } from '@coze-studio/autosave';
+import { type OnboardingInfo } from '@newcoze-arch/bot-api/playground_api';
+import { DebounceTime, type HostedObserverConfig } from '@newcoze/autosave';
 
 import type { ExtendOnboardingContent } from '@/types/skill';
 import { useBotSkillStore } from '@/store/bot-skill';

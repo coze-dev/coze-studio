@@ -16,8 +16,8 @@
 
 import { useContext, type ReactNode } from 'react';
 
-import { WorkflowMode } from '@coze-workflow/base/api';
-import { I18n } from '@coze-arch/i18n';
+import { WorkflowMode } from '@newcoze-workflow/base/api';
+import { I18n } from '@newcoze-arch/i18n';
 
 import WorkflowModalContext from '../workflow-modal-context';
 

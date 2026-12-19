@@ -18,9 +18,9 @@ import React, { type FC } from 'react';
 
 import { isInteger, isNumber, isUndefined } from 'lodash-es';
 import classNames from 'classnames';
-import { type SliderProps } from '@coze-arch/bot-semi/Slider';
-import { type CommonFieldProps } from '@coze-arch/bot-semi/Form';
-import { withField, InputNumber, Slider } from '@coze-arch/bot-semi';
+import { type SliderProps } from '@newcoze-arch/bot-semi/Slider';
+import { type CommonFieldProps } from '@newcoze-arch/bot-semi/Form';
+import { withField, InputNumber, Slider } from '@newcoze-arch/bot-semi';
 import { IconMinus, IconPlus } from '@douyinfe/semi-icons';
 
 import { RCSliderWrapper, type RCSliderProps } from '../rc-slider-wrapper';

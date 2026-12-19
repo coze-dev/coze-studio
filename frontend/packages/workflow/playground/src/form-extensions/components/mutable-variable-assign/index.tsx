@@ -18,12 +18,12 @@ import { type FC, useCallback, useEffect, useMemo } from 'react';
 
 import { useService } from '@flowgram-adapter/free-layout-editor';
 import { type WorkflowNodeEntity } from '@flowgram-adapter/free-layout-editor';
-import { WorkflowVariableService } from '@coze-workflow/variable';
+import { WorkflowVariableService } from '@newcoze-workflow/variable';
 import {
   ValueExpressionType,
   type RefExpression,
   type ValueExpression,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import { ValueExpressionInput } from '../../components/value-expression-input';
 

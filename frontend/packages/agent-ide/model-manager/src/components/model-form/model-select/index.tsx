@@ -17,9 +17,9 @@
 import React, { type CSSProperties } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
-import { type Model } from '@coze-arch/bot-api/developer_api';
-import { useBotDetailIsReadonly } from '@coze-studio/bot-detail-store';
-import { useBotEditor } from '@coze-agent-ide/bot-editor-context-store';
+import { type Model } from '@newcoze-arch/bot-api/developer_api';
+import { useBotDetailIsReadonly } from '@newcoze/bot-detail-store';
+import { useBotEditor } from '@newcoze-agent-ide/bot-editor-context-store';
 
 import { UIModelSelect } from './ui-model-select';
 

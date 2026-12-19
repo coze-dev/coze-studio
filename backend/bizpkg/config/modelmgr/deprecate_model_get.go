@@ -29,15 +29,15 @@ import (
 	"github.com/cloudwego/eino-ext/components/model/openai"
 	"gorm.io/gorm"
 
-	config "github.com/coze-dev/coze-studio/backend/api/model/admin/config"
-	"github.com/coze-dev/coze-studio/backend/api/model/app/developer_api"
-	"github.com/coze-dev/coze-studio/backend/infra/storage"
-	"github.com/coze-dev/coze-studio/backend/pkg/ctxcache"
-	"github.com/coze-dev/coze-studio/backend/pkg/envkey"
-	"github.com/coze-dev/coze-studio/backend/pkg/kvstore"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/conv"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
-	"github.com/coze-dev/coze-studio/backend/types/consts"
+	config "github.com/newcoze/newcoze/backend/api/model/admin/config"
+	"github.com/newcoze/newcoze/backend/api/model/app/developer_api"
+	"github.com/newcoze/newcoze/backend/infra/storage"
+	"github.com/newcoze/newcoze/backend/pkg/ctxcache"
+	"github.com/newcoze/newcoze/backend/pkg/envkey"
+	"github.com/newcoze/newcoze/backend/pkg/kvstore"
+	"github.com/newcoze/newcoze/backend/pkg/lang/conv"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/types/consts"
 
 	"google.golang.org/genai"
 	"gopkg.in/yaml.v3"
@@ -108,11 +108,11 @@ func initOldModelConf(ctx context.Context, oss storage.Storage, c *ModelConfig) 
 }
 
 func initModelByEnv() (*Model, error) {
-	if os.Getenv("MODEL_PROTOCOL_0") == "" || os.Getenv("MODEL_OPENCOZE_ID_0") == "" {
+	if os.Getenv("MODEL_PROTOCOL_0") == "" || os.Getenv("MODEL_NEWCOZE_ID_0") == "" {
 		return nil, nil
 	}
 	protocol := os.Getenv("MODEL_PROTOCOL_0")
-	openCozeID, err := envkey.GetI64("MODEL_OPENCOZE_ID_0")
+	newcozeID, err := envkey.GetI64("MODEL_NEWCOZE_ID_0")
 	if err != nil {
 		return nil, err
 	}
@@ -131,7 +131,7 @@ func initModelByEnv() (*Model, error) {
 
 	m := &Model{
 		Model: &config.Model{
-			ID:          openCozeID,
+			ID:          newcozeID,
 			DisplayInfo: modelMeta.DisplayInfo,
 			Provider:    provider,
 			Connection: &config.Connection{

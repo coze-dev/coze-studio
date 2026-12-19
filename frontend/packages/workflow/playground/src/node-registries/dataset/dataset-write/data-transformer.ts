@@ -16,7 +16,7 @@
 
 import { nanoid } from 'nanoid';
 import { set } from 'lodash-es';
-import { ViewVariableType } from '@coze-workflow/base';
+import { ViewVariableType } from '@newcoze-workflow/base';
 
 import type { DatasetNodeActualData, DatasetNodeFormData } from './type';
 

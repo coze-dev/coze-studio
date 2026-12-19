@@ -20,26 +20,26 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/base"
-	"github.com/coze-dev/coze-studio/backend/api/model/data/database/table"
-	"github.com/coze-dev/coze-studio/backend/api/model/data/knowledge"
-	document "github.com/coze-dev/coze-studio/backend/api/model/data/knowledge"
-	resCommon "github.com/coze-dev/coze-studio/backend/api/model/resource/common"
-	"github.com/coze-dev/coze-studio/backend/application/base/ctxutil"
-	"github.com/coze-dev/coze-studio/backend/application/search"
-	model "github.com/coze-dev/coze-studio/backend/crossdomain/database/model"
-	crossuser "github.com/coze-dev/coze-studio/backend/crossdomain/user"
-	"github.com/coze-dev/coze-studio/backend/domain/memory/database/entity"
-	databaseEntity "github.com/coze-dev/coze-studio/backend/domain/memory/database/entity"
-	database "github.com/coze-dev/coze-studio/backend/domain/memory/database/service"
-	searchEntity "github.com/coze-dev/coze-studio/backend/domain/search/entity"
-	"github.com/coze-dev/coze-studio/backend/pkg/errorx"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/conv"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/slices"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
-	"github.com/coze-dev/coze-studio/backend/types/consts"
-	"github.com/coze-dev/coze-studio/backend/types/errno"
+	"github.com/newcoze/newcoze/backend/api/model/base"
+	"github.com/newcoze/newcoze/backend/api/model/data/database/table"
+	"github.com/newcoze/newcoze/backend/api/model/data/knowledge"
+	document "github.com/newcoze/newcoze/backend/api/model/data/knowledge"
+	resCommon "github.com/newcoze/newcoze/backend/api/model/resource/common"
+	"github.com/newcoze/newcoze/backend/application/base/ctxutil"
+	"github.com/newcoze/newcoze/backend/application/search"
+	model "github.com/newcoze/newcoze/backend/crossdomain/database/model"
+	crossuser "github.com/newcoze/newcoze/backend/crossdomain/user"
+	"github.com/newcoze/newcoze/backend/domain/memory/database/entity"
+	databaseEntity "github.com/newcoze/newcoze/backend/domain/memory/database/entity"
+	database "github.com/newcoze/newcoze/backend/domain/memory/database/service"
+	searchEntity "github.com/newcoze/newcoze/backend/domain/search/entity"
+	"github.com/newcoze/newcoze/backend/pkg/errorx"
+	"github.com/newcoze/newcoze/backend/pkg/lang/conv"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/pkg/lang/slices"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/types/consts"
+	"github.com/newcoze/newcoze/backend/types/errno"
 )
 
 type DatabaseApplicationService struct {
@@ -539,8 +539,8 @@ func (d *DatabaseApplicationService) GetConnectorName(ctx context.Context, req *
 	return &table.GetSpaceConnectorListResponse{
 		ConnectorList: []*table.ConnectorInfo{
 			{
-				ConnectorID:   consts.CozeConnectorID,
-				ConnectorName: "Coze",
+				ConnectorID:   consts.NewcozeConnectorID,
+				ConnectorName: "Newcoze",
 			},
 			{
 				ConnectorID:   consts.WebSDKConnectorID,

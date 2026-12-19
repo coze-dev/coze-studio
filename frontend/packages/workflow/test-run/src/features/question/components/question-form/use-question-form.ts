@@ -17,7 +17,7 @@
 import { useLayoutEffect } from 'react';
 
 import { useMemoizedFn } from 'ahooks';
-import { type NodeEvent } from '@coze-arch/bot-api/workflow_api';
+import { type NodeEvent } from '@newcoze-arch/bot-api/workflow_api';
 
 import { type ReceivedMessage } from '../../types';
 import { useQuestionFormStore } from '../../hooks';

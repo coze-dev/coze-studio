@@ -18,8 +18,8 @@ import { type FC, useEffect } from 'react';
 
 import { type FeedbackStatus } from '@flowgram-adapter/free-layout-editor';
 import { useCurrentEntity } from '@flowgram-adapter/free-layout-editor';
-import { Previewer } from '@coze-workflow/code-editor-adapter';
-import { I18n } from '@coze-arch/i18n';
+import { Previewer } from '@newcoze-workflow/code-editor-adapter';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozExpand } from '@coze-arch/coze-design/icons';
 import { IconButton } from '@coze-arch/coze-design';
 

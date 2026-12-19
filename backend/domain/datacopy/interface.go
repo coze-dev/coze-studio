@@ -21,7 +21,7 @@ import (
 
 	"gorm.io/gorm"
 
-	"github.com/coze-dev/coze-studio/backend/domain/datacopy/entity"
+	"github.com/newcoze/newcoze/backend/domain/datacopy/entity"
 )
 
 type DataCopy interface {

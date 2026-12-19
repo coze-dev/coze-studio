@@ -33,8 +33,8 @@ import {
   ExpressionEditorModel,
   type ExpressionEditorTreeNode,
   Expression,
-} from '@coze-workflow/components';
-import { type InputValueVO, useNodeTestId } from '@coze-workflow/base';
+} from '@newcoze-workflow/components';
+import { type InputValueVO, useNodeTestId } from '@newcoze-workflow/base';
 
 import { useParseText, useVariableTree } from '../hooks';
 

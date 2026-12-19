@@ -1,10 +1,10 @@
-# @coze-arch/bot-studio-store
+# @newcoze-arch/bot-studio-store
 
 bot studio global store
 
 ## Overview
 
-This package is part of the Coze Studio monorepo and provides state management functionality. It includes store, sdk.
+This package is part of the Newcoze monorepo and provides state management functionality. It includes store, sdk.
 
 ## Getting Started
 
@@ -15,7 +15,7 @@ Add this package to your `package.json`:
 ```json
 {
   "dependencies": {
-    "@coze-arch/bot-studio-store": "workspace:*"
+    "@newcoze-arch/bot-studio-store": "workspace:*"
   }
 }
 ```
@@ -29,7 +29,7 @@ rush update
 ### Usage
 
 ```typescript
-import { /* exported functions/components */ } from '@coze-arch/bot-studio-store';
+import { /* exported functions/components */ } from '@newcoze-arch/bot-studio-store';
 
 // Example usage
 // TODO: Add specific usage examples
@@ -44,11 +44,11 @@ import { /* exported functions/components */ } from '@coze-arch/bot-studio-store
 
 ### Exports
 
-- `/** @deprecated 该使用方式已废弃，后续请使用@coze-arch/foundation-sdk导出的方法*/
+- `/** @deprecated 该使用方式已废弃，后续请使用@newcoze-arch/foundation-sdk导出的方法*/
   useSpaceStore,
-  /** @deprecated 该使用方式已废弃，后续请使用@coze-arch/foundation-sdk导出的方法*/
+  /** @deprecated 该使用方式已废弃，后续请使用@newcoze-arch/foundation-sdk导出的方法*/
   useSpace,
-  /** @deprecated 该使用方式已废弃，后续请使用@coze-arch/foundation-sdk导出的方法*/
+  /** @deprecated 该使用方式已废弃，后续请使用@newcoze-arch/foundation-sdk导出的方法*/
   useSpaceList,`
 - `useAuthStore`
 - `clearStorage`
@@ -68,7 +68,7 @@ This package is built with:
 
 ## Contributing
 
-This package is part of the Coze Studio monorepo. Please follow the monorepo contribution guidelines.
+This package is part of the Newcoze monorepo. Please follow the monorepo contribution guidelines.
 
 ## License
 

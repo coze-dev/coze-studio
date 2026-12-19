@@ -16,7 +16,7 @@
 
 import { type RefObject, useEffect, useRef, useState } from 'react';
 
-import { Toast } from '@coze-arch/bot-semi';
+import { Toast } from '@newcoze-arch/bot-semi';
 
 import { isHasFileByDrag } from './helper/is-has-file-by-drag';
 import { getFileListByDragOrPaste } from './helper/get-file-list-by-drag';
@@ -61,7 +61,7 @@ export interface UseDragAndPasteUploadParam {
   closeDelay: number | undefined;
 }
 
-// eslint-disable-next-line max-lines-per-function, @coze-arch/max-line-per-function -- drag callback
+// eslint-disable-next-line max-lines-per-function, @newcoze-arch/max-line-per-function -- drag callback
 export const useDragAndPasteUpload = ({
   onUpload,
   disableDrag,

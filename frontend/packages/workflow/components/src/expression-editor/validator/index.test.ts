@@ -36,7 +36,7 @@ enum ViewVariableType {
   ArrayObject,
 }
 
-vi.mock('@coze-arch/logger', () => ({
+vi.mock('@newcoze-arch/logger', () => ({
   logger: {
     createLoggerWith: vi.fn(),
   },
@@ -45,7 +45,7 @@ vi.mock('@coze-arch/logger', () => ({
   },
 }));
 
-vi.mock('@coze-workflow/base', () => {
+vi.mock('@newcoze-workflow/base', () => {
   enum VariableType {
     String = 1,
     Integer,

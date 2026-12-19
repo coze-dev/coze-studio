@@ -14,4 +14,4 @@
  * limitations under the License.
  */
 
-export { useWorkflowPublishEntry } from '@coze-workflow/resources-adapter';
+export { useWorkflowPublishEntry } from '@newcoze-workflow/resources-adapter';

@@ -21,7 +21,7 @@ import {
   createSplitLayout,
   SplitPanel,
   BoxPanel,
-} from '@coze-project-ide/client';
+} from '@newcoze-project-ide/client';
 
 export const customLayout = (
   shell: ApplicationShell,

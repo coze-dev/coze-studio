@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { isFile } from '@coze-common/chat-uikit';
-import { ContentType } from '@coze-common/chat-core';
+import { isFile } from '@newcoze-common/chat-uikit';
+import { ContentType } from '@newcoze-common/chat-core';
 
 import { FileStatus, type Message } from '../store/types';
 import { type MessagesStore } from '../store/messages';

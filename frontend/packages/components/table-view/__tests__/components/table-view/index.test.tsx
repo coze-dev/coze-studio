@@ -29,7 +29,7 @@ vi.mock('ahooks', () => ({
   }),
 }));
 
-vi.mock('@coze-arch/i18n', () => ({
+vi.mock('@newcoze-arch/i18n', () => ({
   I18n: {
     t: key => `translated_${key}`,
   },
@@ -39,7 +39,7 @@ vi.mock('@coze-arch/coze-design', () => ({
   useTheme: () => ({ theme: 'light' }),
 }));
 
-vi.mock('@coze-arch/bot-semi', () => ({
+vi.mock('@newcoze-arch/bot-semi', () => ({
   UITable: ({ tableProps }) => (
     <div data-testid="ui-table">
       <table>
@@ -82,7 +82,7 @@ vi.mock('@coze-arch/bot-semi', () => ({
   ),
 }));
 
-vi.mock('@coze-common/virtual-list', () => ({
+vi.mock('@newcoze-common/virtual-list', () => ({
   AutoSizer: ({ children }) => children({ width: 1000, height: 500 }),
 }));
 

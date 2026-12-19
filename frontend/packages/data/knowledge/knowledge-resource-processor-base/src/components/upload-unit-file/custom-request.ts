@@ -14,13 +14,13 @@
  * limitations under the License.
  */
 
-import { DataNamespace, dataReporter } from '@coze-data/reporter';
-import { UploadStatus } from '@coze-data/knowledge-resource-processor-core';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { type UploadProps } from '@coze-arch/bot-semi/Upload';
-import { CustomError } from '@coze-arch/bot-error';
-import { FileBizType } from '@coze-arch/bot-api/developer_api';
-import { DeveloperApi } from '@coze-arch/bot-api';
+import { DataNamespace, dataReporter } from '@newcoze-data/reporter';
+import { UploadStatus } from '@newcoze-data/knowledge-resource-processor-core';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { type UploadProps } from '@newcoze-arch/bot-semi/Upload';
+import { CustomError } from '@newcoze-arch/bot-error';
+import { FileBizType } from '@newcoze-arch/bot-api/developer_api';
+import { DeveloperApi } from '@newcoze-arch/bot-api';
 
 import { getBase64, getFileExtension } from '../../utils';
 

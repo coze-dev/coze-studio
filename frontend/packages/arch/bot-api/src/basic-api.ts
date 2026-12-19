@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import BasicApiService from '@coze-arch/idl/basic_api';
+import BasicApiService from '@newcoze-arch/idl/basic_api';
 
 import { axiosInstance, type BotAPIRequestConfig } from './axios';
 

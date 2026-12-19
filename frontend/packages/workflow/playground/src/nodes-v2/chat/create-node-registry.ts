@@ -16,12 +16,12 @@
 
 import { get, set } from 'lodash-es';
 import { type WorkflowNodeFormMeta } from '@flowgram-adapter/free-layout-editor';
-import { variableUtils } from '@coze-workflow/variable';
+import { variableUtils } from '@newcoze-workflow/variable';
 import {
   DEFAULT_NODE_META_PATH,
   DEFAULT_NODE_SIZE,
   type WorkflowNodeRegistry,
-} from '@coze-workflow/nodes';
+} from '@newcoze-workflow/nodes';
 import {
   StandardNodeType,
   ValueExpression,
@@ -30,7 +30,7 @@ import {
   type NodeMeta,
   type InputValueDTO,
   type RefExpressionContent,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 const NODE_WIDTH = DEFAULT_NODE_SIZE.width;
 const NODE_HEIGHT = 113;
 const INPUT_PATH = '/inputParameters';

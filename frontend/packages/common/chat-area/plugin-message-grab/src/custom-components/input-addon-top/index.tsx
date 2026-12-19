@@ -17,7 +17,7 @@
 import { useEffect, type FC } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
-import { PluginName, useWriteablePlugin } from '@coze-common/chat-area';
+import { PluginName, useWriteablePlugin } from '@newcoze-common/chat-area';
 import { IconCozCross, IconCozQuotation } from '@coze-arch/coze-design/icons';
 import { IconButton } from '@coze-arch/coze-design';
 

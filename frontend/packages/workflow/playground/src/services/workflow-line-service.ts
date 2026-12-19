@@ -29,8 +29,8 @@ import {
   type Disposable,
   DisposableCollection,
 } from '@flowgram-adapter/common';
-import { ValidationService } from '@coze-workflow/base/services';
-import type { StandardNodeType } from '@coze-workflow/base';
+import { ValidationService } from '@newcoze-workflow/base/services';
+import type { StandardNodeType } from '@newcoze-workflow/base';
 import { Toast } from '@coze-arch/coze-design';
 
 import { WorkflowGlobalStateEntity } from '../entities';

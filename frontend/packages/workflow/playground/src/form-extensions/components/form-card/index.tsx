@@ -27,8 +27,8 @@ import React, {
 
 import classNames from 'classnames';
 import { type WorkflowPortType } from '@flowgram-adapter/free-layout-editor';
-import { EmptyFunction } from '@coze-workflow/base/constants';
-import { useNodeTestId } from '@coze-workflow/base';
+import { EmptyFunction } from '@newcoze-workflow/base/constants';
+import { useNodeTestId } from '@newcoze-workflow/base';
 import {
   IconCozArrowDownFill,
   IconCozInfoCircle,

@@ -26,8 +26,8 @@ import {
 } from 'react';
 
 import classNames from 'classnames';
-import { useEventCallback } from '@coze-common/chat-hooks';
-import { PluginName, useWriteablePlugin } from '@coze-common/chat-area';
+import { useEventCallback } from '@newcoze-common/chat-hooks';
+import { PluginName, useWriteablePlugin } from '@newcoze-common/chat-area';
 
 import {
   EventNames,

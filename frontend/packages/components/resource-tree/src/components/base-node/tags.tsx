@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { I18n, type I18nKeysNoOptionsType } from '@coze-arch/i18n';
+import { I18n, type I18nKeysNoOptionsType } from '@newcoze-arch/i18n';
 import { IconCozInfinity } from '@coze-arch/coze-design/icons';
 import { Tag, Tooltip } from '@coze-arch/coze-design';
 

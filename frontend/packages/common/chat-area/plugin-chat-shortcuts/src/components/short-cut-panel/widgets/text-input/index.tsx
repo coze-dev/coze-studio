@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type RuleItem } from '@coze-arch/bot-semi/Form';
-import { Form } from '@coze-arch/bot-semi';
+import { type RuleItem } from '@newcoze-arch/bot-semi/Form';
+import { Form } from '@newcoze-arch/bot-semi';
 
 import { type DSLFormFieldCommonProps, type DSLComponent } from '../types';
 import { LabelWithDescription } from '../label-with-desc';

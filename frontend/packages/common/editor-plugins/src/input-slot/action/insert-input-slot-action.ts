@@ -15,7 +15,7 @@
  */
 
 import { type EditorAPI } from '@coze-editor/editor/preset-prompt';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { EditorSelection } from '@codemirror/state';
 
 import { TemplateParser } from '../../shared/utils/template-parser';

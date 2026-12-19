@@ -22,11 +22,11 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/coze-dev/coze-studio/backend/domain/plugin/dto"
-	domainDto "github.com/coze-dev/coze-studio/backend/domain/plugin/dto"
-	"github.com/coze-dev/coze-studio/backend/domain/plugin/repository"
+	"github.com/newcoze/newcoze/backend/domain/plugin/dto"
+	domainDto "github.com/newcoze/newcoze/backend/domain/plugin/dto"
+	"github.com/newcoze/newcoze/backend/domain/plugin/repository"
 
-	pluginCommon "github.com/coze-dev/coze-studio/backend/api/model/plugin_develop/common"
+	pluginCommon "github.com/newcoze/newcoze/backend/api/model/plugin_develop/common"
 )
 
 func TestSearchSaasPluginResponse_JSONUnmarshal(t *testing.T) {
@@ -57,7 +57,7 @@ func TestSearchSaasPluginResponse_JSONUnmarshal(t *testing.T) {
 						"listed_at": 1757337314,
 						"is_official": true,
 						"entity_type": "plugin",
-						"product_url": "https://www.coze.cn/store/plugin/7546432661141602358",
+						"product_url": "https://www.newcoze.com/store/plugin/7546432661141602358",
 						"entity_id": "7546499763995410451",
 						"entity_version": "0",
 						"name": "ppe_test_官方付费",
@@ -107,7 +107,7 @@ func TestSearchSaasPluginResponse_JSONUnmarshal(t *testing.T) {
 	assert.Equal(t, "7546432661141602358", metaInfo.ProductID)
 	assert.Equal(t, "7546499763995410451", metaInfo.EntityID)
 	assert.Equal(t, "ppe_test_官方付费", metaInfo.Name)
-	assert.Equal(t, "https://www.coze.cn/store/plugin/7546432661141602358", metaInfo.ProductURL)
+	assert.Equal(t, "https://www.newcoze.com/store/plugin/7546432661141602358", metaInfo.ProductURL)
 	assert.True(t, metaInfo.IsOfficial)
 
 	// Verify user_info field (should be string now)
@@ -143,7 +143,7 @@ func TestConvertSaasPluginItemToEntity_WithNewFields(t *testing.T) {
 				Name: "测试分类",
 			},
 			IconURL:    "https://example.com/icon.png",
-			ProductURL: "https://www.coze.cn/store/plugin/7546432661141602358", // New field (our fix)
+			ProductURL: "https://www.newcoze.com/store/plugin/7546432661141602358", // New field (our fix)
 			ListedAt:   1757337314,
 			PaidType:   "free",
 			IsOfficial: true,

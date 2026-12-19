@@ -26,13 +26,13 @@ import {
 import { nanoid } from 'nanoid';
 import classNames from 'classnames';
 import { useMutationObserver } from 'ahooks';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozPlus } from '@coze-arch/coze-design/icons';
 import { Button, Select } from '@coze-arch/coze-design';
 import {
   type OutputTypeInfo,
   OutputSubComponentType,
-} from '@coze-arch/bot-api/connector_api';
+} from '@newcoze-arch/bot-api/connector_api';
 
 import { getIsStructOutput } from '../validate/utils';
 import {

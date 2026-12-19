@@ -22,12 +22,12 @@ import React, {
   useState,
 } from 'react';
 
-import { type ExpressionEditorTreeNode } from '@coze-workflow/sdk';
-import { I18n } from '@coze-arch/i18n';
+import { type ExpressionEditorTreeNode } from '@newcoze-workflow/sdk';
+import { I18n } from '@newcoze-arch/i18n';
 import { type CommonFieldProps } from '@coze-arch/coze-design';
-import { withField, UIIconButton, useFormState } from '@coze-arch/bot-semi';
-import { IconCopyLink } from '@coze-arch/bot-icons';
-import { type shortcut_command } from '@coze-arch/bot-api/playground_api';
+import { withField, UIIconButton, useFormState } from '@newcoze-arch/bot-semi';
+import { IconCopyLink } from '@newcoze-arch/bot-icons';
+import { type shortcut_command } from '@newcoze-arch/bot-api/playground_api';
 
 import { queryTip } from '../components/tip';
 import FieldLabel from '../components/field-label';

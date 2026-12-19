@@ -99,7 +99,7 @@ export interface FooterConfig {
     }
   >;
 }
-export interface CozeChatConfig {
+export interface NewcozeChatConfig {
   type?: ChatType; // 默认是bot
   bot_id?: string;
   appInfo?: AppInfo;
@@ -185,7 +185,7 @@ export interface IframeParams {
   // 通信标识
   // iframe回传父页面 的事件前缀 => 用于父级页面的 多实例 区分 message 来源
   chatClientId: string;
-  chatConfig: CozeChatConfig;
+  chatConfig: NewcozeChatConfig;
   userInfo?: OpenUserInfo;
 }
 

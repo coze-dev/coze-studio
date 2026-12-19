@@ -23,15 +23,15 @@ import {
   afterEach,
   type Mock,
 } from 'vitest';
-import { createReportEvent } from '@coze-arch/report-events';
-import { type BotMonetizationConfigData } from '@coze-arch/idl/benefit';
-import { type GetDraftBotInfoAgwData } from '@coze-arch/bot-api/playground_api';
+import { createReportEvent } from '@newcoze-arch/report-events';
+import { type BotMonetizationConfigData } from '@newcoze-arch/idl/benefit';
+import { type GetDraftBotInfoAgwData } from '@newcoze-arch/bot-api/playground_api';
 
 import { getBotDataService } from '../../src/services/get-bot-data-service';
 import { initBotDetailStore } from '../../src/init/init-bot-detail-store';
 
 // Mock dependencies
-vi.mock('@coze-arch/report-events', () => ({
+vi.mock('@newcoze-arch/report-events', () => ({
   REPORT_EVENTS: {
     botDebugGetRecord: 'botDebugGetRecord',
     botGetDraftBotInfo: 'botGetDraftBotInfo',

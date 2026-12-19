@@ -24,15 +24,15 @@ import {
   type WorkflowModalProps,
   type WorkflowModalState,
   default as WorkflowModalBase,
-} from '@coze-workflow/components/workflow-modal';
-import { WorkflowMode } from '@coze-workflow/base/api';
-import { useBotPageStore } from '@coze-agent-ide/space-bot/store';
-import { I18n } from '@coze-arch/i18n';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
-import { type WorkFlowItemType } from '@coze-studio/bot-detail-store';
-import { usePageJumpResponse, PageType, SceneType } from '@coze-arch/bot-hooks';
-import { useNavigateWorkflowEditPage } from '@coze-agent-ide/navigate';
+} from '@newcoze-workflow/components/workflow-modal';
+import { WorkflowMode } from '@newcoze-workflow/base/api';
+import { useBotPageStore } from '@newcoze-agent-ide/space-bot/store';
+import { I18n } from '@newcoze-arch/i18n';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
+import { type WorkFlowItemType } from '@newcoze/bot-detail-store';
+import { usePageJumpResponse, PageType, SceneType } from '@newcoze-arch/bot-hooks';
+import { useNavigateWorkflowEditPage } from '@newcoze-agent-ide/navigate';
 import { Toast, Space, Typography, Button } from '@coze-arch/coze-design';
 const { Text } = Typography;
 
@@ -213,7 +213,7 @@ function safeParse<T>(jsonString: string): T | undefined {
   try {
     // Attempt to parse JSON strings
     return JSON.parse(jsonString);
-    // eslint-disable-next-line @coze-arch/use-error-in-catch
+    // eslint-disable-next-line @newcoze-arch/use-error-in-catch
   } catch (error) {
     // If there is an error during parsing, return null.
     return undefined;

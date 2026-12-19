@@ -15,7 +15,7 @@
  */
 
 import { type interfaces } from 'inversify';
-import { useIDEContainer } from '@coze-project-ide/client';
+import { useIDEContainer } from '@newcoze-project-ide/client';
 
 /**
  * Get the IOC module of the IDE

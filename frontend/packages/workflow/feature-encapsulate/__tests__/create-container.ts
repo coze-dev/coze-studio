@@ -42,10 +42,10 @@ import {
   type WorkflowDocument,
   WorkflowDocumentContainerModule,
 } from '@flowgram-adapter/free-layout-editor';
-import { createWorkflowVariablePlugins } from '@coze-workflow/variable';
-import { WorkflowNodesService } from '@coze-workflow/nodes';
-import { StandardNodeType } from '@coze-workflow/base/types';
-import { ValidationService } from '@coze-workflow/base/services';
+import { createWorkflowVariablePlugins } from '@newcoze-workflow/variable';
+import { WorkflowNodesService } from '@newcoze-workflow/nodes';
+import { StandardNodeType } from '@newcoze-workflow/base/types';
+import { ValidationService } from '@newcoze-workflow/base/services';
 
 import { WorkflowEncapsulateContainerModule } from '../src/workflow-encapsulate-container-module';
 import { EncapsulateValidatorsContainerModule } from '../src/validators';

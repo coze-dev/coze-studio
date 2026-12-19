@@ -18,19 +18,19 @@ import { type ReactCropperElement } from 'react-cropper';
 import React, { useState, type RefObject, type ReactNode } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
-import { useGenerateImageStore } from '@coze-studio/bot-detail-store';
-import { logger } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
+import { useGenerateImageStore } from '@newcoze/bot-detail-store';
+import { logger } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
 import 'cropperjs/dist/cropper.css';
-import { type FileItem, type UploadProps } from '@coze-arch/bot-semi/Upload';
-import { Toast, Upload } from '@coze-arch/bot-semi';
-import { type BackgroundImageInfo } from '@coze-arch/bot-api/developer_api';
+import { type FileItem, type UploadProps } from '@newcoze-arch/bot-semi/Upload';
+import { Toast, Upload } from '@newcoze-arch/bot-semi';
+import { type BackgroundImageInfo } from '@newcoze-arch/bot-api/developer_api';
 import {
   useDragImage,
   checkImageWidthAndHeight,
   UploadMode,
   MAX_IMG_SIZE,
-} from '@coze-agent-ide/chat-background-shared';
+} from '@newcoze-agent-ide/chat-background-shared';
 
 import { DragUploadContent } from './drag-upload-content';
 import CropperImg from './cropper';

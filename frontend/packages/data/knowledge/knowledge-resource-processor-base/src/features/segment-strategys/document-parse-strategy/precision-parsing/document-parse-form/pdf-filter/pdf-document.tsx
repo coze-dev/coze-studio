@@ -20,7 +20,7 @@ import { useEffect, useRef, useState } from 'react';
 import { produce } from 'immer';
 import Cropper from 'cropperjs';
 import classNames from 'classnames';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozArrowLeft,
   IconCozArrowRight,
@@ -72,7 +72,7 @@ const PDF_WIDTH = 484;
 
 const PDF_HEIGHT = 624;
 
-// eslint-disable-next-line @coze-arch/max-line-per-function
+// eslint-disable-next-line @newcoze-arch/max-line-per-function
 export const PDFDocument: React.FC<PDFDocumentProps> = ({
   uri,
   url,

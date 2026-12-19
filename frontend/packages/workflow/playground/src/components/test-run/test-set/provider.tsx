@@ -19,9 +19,9 @@ import {
   TestsetManageEventName,
   TestsetManageProvider,
   FormItemSchemaType,
-} from '@coze-devops/testset-manage';
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
-import { ComponentType } from '@coze-arch/bot-api/debugger_api';
+} from '@newcoze-devops/testset-manage';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
+import { ComponentType } from '@newcoze-arch/bot-api/debugger_api';
 
 import { JsonEditorSemi } from '../test-form-materials/json-editor';
 import { BotSelectTestset } from '../test-form-materials/bot-select';
@@ -56,9 +56,9 @@ export const Provider: React.FC<React.PropsWithChildren> = ({ children }) => {
       bizComponentSubject={{
         // Currently only the start node has Testset management
         componentID: getNode()?.id,
-        componentType: ComponentType.CozeStartNode,
+        componentType: ComponentType.NewcozeStartNode,
         parentComponentID: globalState.workflowId,
-        parentComponentType: ComponentType.CozeWorkflow,
+        parentComponentType: ComponentType.NewcozeWorkflow,
       }}
       editable={!globalState.config.preview}
       formRenders={{

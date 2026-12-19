@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 
@@ -22,28 +22,28 @@ import classNames from 'classnames';
 import {
   useDataNavigate,
   useKnowledgeParams,
-} from '@coze-data/knowledge-stores';
-import { type ContentProps } from '@coze-data/knowledge-resource-processor-core';
+} from '@newcoze-data/knowledge-stores';
+import { type ContentProps } from '@newcoze-data/knowledge-resource-processor-core';
 import {
   type TableDataItem,
   useTableSegmentModal,
   ModalActionType,
   transSliceContentOutput,
-} from '@coze-data/knowledge-modal-base';
-import { KnowledgeE2e } from '@coze-data/e2e';
+} from '@newcoze-data/knowledge-modal-base';
+import { KnowledgeE2e } from '@newcoze-data/e2e';
 import {
   TableView,
   type TableViewColumns,
   type TableViewRecord,
-} from '@coze-common/table-view';
-import { I18n } from '@coze-arch/i18n';
-import { Spin } from '@coze-arch/bot-semi';
-import { type DocTableColumn } from '@coze-arch/bot-api/memory';
-import { ColumnType } from '@coze-arch/bot-api/memory';
+} from '@newcoze-common/table-view';
+import { I18n } from '@newcoze-arch/i18n';
+import { Spin } from '@newcoze-arch/bot-semi';
+import { type DocTableColumn } from '@newcoze-arch/bot-api/memory';
+import { ColumnType } from '@newcoze-arch/bot-api/memory';
 import {
   DocumentSource,
   type DocumentInfo,
-} from '@coze-arch/bot-api/knowledge';
+} from '@newcoze-arch/bot-api/knowledge';
 import { IconCozPlus } from '@coze-arch/coze-design/icons';
 import { Button } from '@coze-arch/coze-design';
 

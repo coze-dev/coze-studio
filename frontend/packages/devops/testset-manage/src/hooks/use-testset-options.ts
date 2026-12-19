@@ -17,7 +17,7 @@
 import { useState } from 'react';
 
 import { useMemoizedFn } from 'ahooks';
-import { debuggerApi } from '@coze-arch/bot-api';
+import { debuggerApi } from '@newcoze-arch/bot-api';
 
 import { type TestsetData } from '../types';
 import { useTestsetManageStore } from './use-testset-manage-store';

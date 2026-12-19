@@ -14,13 +14,13 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 
 import { useMemo, type MutableRefObject } from 'react';
 
 import { useSize } from 'ahooks';
-import { I18n } from '@coze-arch/i18n';
-import { type ColumnProps } from '@coze-arch/bot-semi/Table';
+import { I18n } from '@newcoze-arch/i18n';
+import { type ColumnProps } from '@newcoze-arch/bot-semi/Table';
 import {
   Popconfirm,
   Radio,
@@ -32,22 +32,22 @@ import {
   Typography,
   UIButton,
   UIIconButton,
-} from '@coze-arch/bot-semi';
-import { type MockSet, TrafficScene } from '@coze-arch/bot-api/debugger_api';
+} from '@newcoze-arch/bot-semi';
+import { type MockSet, TrafficScene } from '@newcoze-arch/bot-api/debugger_api';
 import { IconAlertCircle } from '@douyinfe/semi-icons';
 import {
   builtinSuccessCallback,
   MockSetEditModal,
-} from '@coze-studio/mockset-edit-modal-adapter';
+} from '@newcoze/mockset-edit-modal-adapter';
 import {
   IconAdd,
   IconDeleteOutline,
   IconEdit,
   IconInfo,
-} from '@coze-arch/bot-icons';
-import { type MockSetSelectProps } from '@coze-agent-ide/plugin-shared';
-import { isRealData } from '@coze-agent-ide/bot-plugin-mock-set/util';
-import { useMockSetInSettingModalController } from '@coze-agent-ide/bot-plugin-mock-set/hook/use-mock-set-in-setting-modal';
+} from '@newcoze-arch/bot-icons';
+import { type MockSetSelectProps } from '@newcoze-agent-ide/plugin-shared';
+import { isRealData } from '@newcoze-agent-ide/bot-plugin-mock-set/util';
+import { useMockSetInSettingModalController } from '@newcoze-agent-ide/bot-plugin-mock-set/hook/use-mock-set-in-setting-modal';
 
 // @ts-expect-error -- linter-disable-autofix
 const FormTitle = titleInfo => (
@@ -292,7 +292,7 @@ const PartMockSet = ({
           }}
           initialInfo={initialInfo}
           needResetPopoverContainer={
-            bizCtx.trafficScene === TrafficScene.CozeWorkflowDebug
+            bizCtx.trafficScene === TrafficScene.NewcozeWorkflowDebug
           }
         />
       ) : null}

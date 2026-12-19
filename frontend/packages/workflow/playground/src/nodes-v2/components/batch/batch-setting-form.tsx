@@ -22,11 +22,11 @@ import {
   BATCH_SIZE_MIN,
   BATCH_CONCURRENT_SIZE_MIN,
   BATCH_CONCURRENT_SIZE_MAX,
-} from '@coze-workflow/nodes';
-import { I18n } from '@coze-arch/i18n';
-import { type FormState } from '@coze-arch/bot-semi/Form';
-import { Form as BotSemiForm, Typography } from '@coze-arch/bot-semi';
-import { InputSlider } from '@coze-agent-ide/space-bot/input-slider';
+} from '@newcoze-workflow/nodes';
+import { I18n } from '@newcoze-arch/i18n';
+import { type FormState } from '@newcoze-arch/bot-semi/Form';
+import { Form as BotSemiForm, Typography } from '@newcoze-arch/bot-semi';
+import { InputSlider } from '@newcoze-agent-ide/space-bot/input-slider';
 
 import { LabelWithTooltip } from '@/form-extensions/components/label-with-tooltip';
 

@@ -20,14 +20,14 @@ import { inject, injectable } from 'inversify';
 import {
   type ApiNodeDetailDTO,
   type ApiNodeIdentifier,
-} from '@coze-workflow/nodes';
-import { workflowApi, workflowQueryClient } from '@coze-workflow/base';
+} from '@newcoze-workflow/nodes';
+import { workflowApi, workflowQueryClient } from '@newcoze-workflow/base';
 import {
   PluginProductStatus,
   ProductUnlistType,
-} from '@coze-arch/idl/developer_api';
-import { I18n } from '@coze-arch/i18n';
-import { type PluginFrom } from '@coze-arch/bot-api/playground_api';
+} from '@newcoze-arch/idl/developer_api';
+import { I18n } from '@newcoze-arch/i18n';
+import { type PluginFrom } from '@newcoze-arch/bot-api/playground_api';
 
 import { WorkflowGlobalStateEntity } from '@/entities';
 

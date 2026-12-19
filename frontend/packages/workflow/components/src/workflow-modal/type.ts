@@ -18,10 +18,10 @@ import {
   type BindBizType,
   type WorkFlowListStatus,
   type WorkflowMode,
-} from '@coze-workflow/base/api';
-import { type SortType, type public_api } from '@coze-arch/idl/product_api';
-import { type PluginParameter } from '@coze-arch/idl/developer_api';
-import { type WorkflowDetailData } from '@coze-arch/bot-api/workflow_api';
+} from '@newcoze-workflow/base/api';
+import { type SortType, type public_api } from '@newcoze-arch/idl/product_api';
+import { type PluginParameter } from '@newcoze-arch/idl/developer_api';
+import { type WorkflowDetailData } from '@newcoze-arch/bot-api/workflow_api';
 
 import { type RuleItem } from '../workflow-edit';
 import { type WorkflowInfo, WorkflowModalFrom } from '../types';

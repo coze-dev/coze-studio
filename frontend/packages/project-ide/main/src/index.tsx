@@ -18,24 +18,24 @@ import 'reflect-metadata';
 import { useNavigate } from 'react-router-dom';
 import React, { useMemo, memo } from 'react';
 
-import { SecondarySidebar } from '@coze-project-ide/ui-adapter';
+import { SecondarySidebar } from '@newcoze-project-ide/ui-adapter';
 import {
   ProjectIDEClient,
   IDEGlobalProvider,
   type ProjectIDEWidget,
-} from '@coze-project-ide/framework';
+} from '@newcoze-project-ide/framework';
 import {
   WorkflowWidgetRegistry,
   ConversationRegistry,
-} from '@coze-project-ide/biz-workflow';
-import { PluginWidgetRegistry } from '@coze-project-ide/biz-plugin-registry-adapter';
+} from '@newcoze-project-ide/biz-workflow';
+import { PluginWidgetRegistry } from '@newcoze-project-ide/biz-plugin-registry-adapter';
 import {
   KnowledgeWidgetRegistry,
   VariablesWidgetRegistry,
   DatabaseWidgetRegistry,
-} from '@coze-project-ide/biz-data/registry';
-import { createResourceFolderPlugin } from '@coze-project-ide/biz-components';
-import { useProjectAuth, EProjectPermission } from '@coze-common/auth';
+} from '@newcoze-project-ide/biz-data/registry';
+import { createResourceFolderPlugin } from '@newcoze-project-ide/biz-components';
+import { useProjectAuth, EProjectPermission } from '@newcoze-common/auth';
 
 import { createAppPlugin } from './plugins';
 import IDELayout from './layout';

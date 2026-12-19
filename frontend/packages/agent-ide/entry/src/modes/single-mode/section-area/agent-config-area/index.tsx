@@ -16,14 +16,14 @@
 
 import { useShallow } from 'zustand/react/shallow';
 import classNames from 'classnames';
-import { SingleSheet } from '@coze-agent-ide/space-bot/component';
-import { usePageRuntimeStore } from '@coze-studio/bot-detail-store/page-runtime';
-import { I18n } from '@coze-arch/i18n';
-import { LayoutContext, PlacementEnum } from '@coze-arch/bot-hooks';
-import { PromptView } from '@coze-agent-ide/prompt-adapter';
-import { BotConfigArea } from '@coze-agent-ide/bot-config-area-adapter';
+import { SingleSheet } from '@newcoze-agent-ide/space-bot/component';
+import { usePageRuntimeStore } from '@newcoze/bot-detail-store/page-runtime';
+import { I18n } from '@newcoze-arch/i18n';
+import { LayoutContext, PlacementEnum } from '@newcoze-arch/bot-hooks';
+import { PromptView } from '@newcoze-agent-ide/prompt-adapter';
+import { BotConfigArea } from '@newcoze-agent-ide/bot-config-area-adapter';
 
-// eslint-disable-next-line @coze-arch/no-deep-relative-import
+// eslint-disable-next-line @newcoze-arch/no-deep-relative-import
 import s from '../../../../index.module.less';
 import { ToolArea, type ToolAreaProps } from './tool-area';
 

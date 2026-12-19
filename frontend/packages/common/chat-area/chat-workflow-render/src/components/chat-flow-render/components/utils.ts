@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type IMessage } from '@coze-common/chat-uikit-shared';
-import { safeJSONParse } from '@coze-common/chat-uikit';
+import { type IMessage } from '@newcoze-common/chat-uikit-shared';
+import { safeJSONParse } from '@newcoze-common/chat-uikit';
 
 import { type ChatflowNodeData } from './type';
 

@@ -28,9 +28,9 @@ import (
 
 	"github.com/volcengine/volc-sdk-golang/base"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/admin/config"
-	"github.com/coze-dev/coze-studio/backend/infra/document/rerank"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/api/model/admin/config"
+	"github.com/newcoze/newcoze/backend/infra/document/rerank"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
 )
 
 func NewReranker(cfg *config.VikingDBConfig) rerank.Reranker {

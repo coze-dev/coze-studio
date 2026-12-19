@@ -17,10 +17,10 @@
 // Template component for shortcut command replacement
 import { type FC, useMemo, useRef } from 'react';
 
-import { type ShortCutCommand } from '@coze-agent-ide/tool-config';
-import { useMessageWidth } from '@coze-common/chat-area';
-import { UIIconButton } from '@coze-arch/bot-semi';
-import { IconShortcutTemplateClose } from '@coze-arch/bot-icons';
+import { type ShortCutCommand } from '@newcoze-agent-ide/tool-config';
+import { useMessageWidth } from '@newcoze-common/chat-area';
+import { UIIconButton } from '@newcoze-arch/bot-semi';
+import { IconShortcutTemplateClose } from '@newcoze-arch/bot-icons';
 
 import { getDSLFromComponents } from '../utils/dsl-template';
 import { useGetUploadPluginInstance } from '../hooks/use-upload-plugin';

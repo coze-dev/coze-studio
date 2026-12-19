@@ -20,7 +20,7 @@ import {
   StandardNodeType,
   reporter,
   isUserInputStartParams,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 import {
   LoggerEvent,
   LoggerService,

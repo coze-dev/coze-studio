@@ -16,7 +16,7 @@
 
 package vo
 
-import "github.com/coze-dev/coze-studio/backend/api/model/app/bot_common"
+import "github.com/newcoze/newcoze/backend/api/model/app/bot_common"
 
 type PluginEntity struct {
 	PluginID      int64

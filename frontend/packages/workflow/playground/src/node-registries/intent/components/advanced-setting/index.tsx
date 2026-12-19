@@ -16,9 +16,9 @@
 
 import React from 'react';
 
-import { INTENT_NODE_MODE } from '@coze-workflow/nodes';
-import type { InputValueVO } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+import { INTENT_NODE_MODE } from '@newcoze-workflow/nodes';
+import type { InputValueVO } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 
 import {
   INTENT_MODE,

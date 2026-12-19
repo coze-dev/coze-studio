@@ -19,7 +19,7 @@ import { type ReactNode } from 'react';
 import type {
   ViewVariableTreeNode,
   ViewVariableType,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import { type EditorAPI } from './components/editor/preset';
 

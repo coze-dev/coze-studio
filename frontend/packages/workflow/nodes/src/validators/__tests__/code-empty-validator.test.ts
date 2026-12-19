@@ -15,12 +15,12 @@
  */
 
 import { describe, test, expect, vi } from 'vitest';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { codeEmptyValidator } from '../code-empty-validator';
 
 // Simulation I18n.t method
-vi.mock('@coze-arch/i18n', () => ({
+vi.mock('@newcoze-arch/i18n', () => ({
   I18n: { t: vi.fn(key => `translated_${key}`) },
 }));
 

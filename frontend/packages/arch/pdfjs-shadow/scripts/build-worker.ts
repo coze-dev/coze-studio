@@ -16,7 +16,7 @@
 
 import path from 'path';
 
-// eslint-disable-next-line @coze-arch/no-batch-import-or-export
+// eslint-disable-next-line @newcoze-arch/no-batch-import-or-export
 import * as esbuild from 'esbuild';
 
 import { OUTPUT_DIR } from './const';

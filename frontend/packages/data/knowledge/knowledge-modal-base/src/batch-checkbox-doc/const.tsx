@@ -23,7 +23,7 @@ import {
   IconCozPencilPaper,
   IconCozWechatFill,
 } from '@coze-arch/coze-design/icons';
-import { DocumentSource } from '@coze-arch/bot-api/knowledge';
+import { DocumentSource } from '@newcoze-arch/bot-api/knowledge';
 
 type TDocumentSource = {
   [key in DocumentSource]: JSX.Element | string;

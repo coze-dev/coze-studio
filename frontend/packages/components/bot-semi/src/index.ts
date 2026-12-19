@@ -103,5 +103,5 @@ export type { UISearchProps } from './components/ui-search';
 export { UIDivider } from './components/ui-divider';
 export { useGrab } from './hooks/use-grab';
 
-// eslint-disable-next-line @coze-arch/no-batch-import-or-export
+// eslint-disable-next-line @newcoze-arch/no-batch-import-or-export
 export * from './semi';

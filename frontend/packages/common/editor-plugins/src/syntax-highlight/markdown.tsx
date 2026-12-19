@@ -79,7 +79,7 @@ function Markdown() {
             fontWeight: 'bold',
           },
           '.markdown-mark': {
-            color: '#4E40E5',
+            color: '#234BF2',
           },
         }),
       ]),

@@ -20,7 +20,7 @@ import {
   CONTENT_ATTRIBUTE_NAME,
   MESSAGE_SOURCE_ATTRIBUTE_NAME,
   getAncestorAttributeNode,
-} from '@coze-common/text-grab';
+} from '@newcoze-common/text-grab';
 
 import { FILTER_MESSAGE_SOURCE } from '../constants/filter-message';
 

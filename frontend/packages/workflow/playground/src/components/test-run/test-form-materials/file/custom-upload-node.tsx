@@ -17,9 +17,9 @@
 import React from 'react';
 
 import classNames from 'classnames';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozUpload } from '@coze-arch/coze-design/icons';
-import { Button, Tooltip } from '@coze-arch/bot-semi';
+import { Button, Tooltip } from '@newcoze-arch/bot-semi';
 
 import { MAX_FILE_SIZE, MAX_IMAGE_SIZE } from '@/hooks/use-upload/constant';
 import { type FileItem } from '@/hooks/use-upload';
@@ -100,7 +100,7 @@ export default function CustomUploadNode({
             }}
             theme="light"
             style={{
-              borderColor: 'rgba(var(--coze-bg-1), var(--coze-bg-1-alpha))',
+              borderColor: 'rgba(var(--newcoze-bg-1), var(--newcoze-bg-1-alpha))',
             }}
             className={
               'text-[12px] pl-[3px] pr-[3px] !min-w-0 font-medium !coz-fg-primary bg-background-1'

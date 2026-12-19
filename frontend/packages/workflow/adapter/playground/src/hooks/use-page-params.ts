@@ -17,9 +17,9 @@
 import { useMemo } from 'react';
 
 import { useMount } from 'ahooks';
-import { type WorkflowPlaygroundProps } from '@coze-workflow/playground';
-import { OperateType } from '@coze-workflow/base/api';
-import { I18n } from '@coze-arch/i18n';
+import { type WorkflowPlaygroundProps } from '@newcoze-workflow/playground';
+import { OperateType } from '@newcoze-workflow/base/api';
+import { I18n } from '@newcoze-arch/i18n';
 import { Toast } from '@coze-arch/coze-design';
 
 /** Process details page parameters */

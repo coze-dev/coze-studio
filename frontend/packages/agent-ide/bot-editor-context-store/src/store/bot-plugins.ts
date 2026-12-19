@@ -16,8 +16,8 @@
 
 import { devtools, subscribeWithSelector } from 'zustand/middleware';
 import { create } from 'zustand';
-import { type PluginInfoForPlayground } from '@coze-arch/bot-api/plugin_develop';
-import { PluginDevelopApi } from '@coze-arch/bot-api';
+import { type PluginInfoForPlayground } from '@newcoze-arch/bot-api/plugin_develop';
+import { PluginDevelopApi } from '@newcoze-arch/bot-api';
 
 type PluginsIdMap = Record<string, PluginInfoForPlayground>;
 

@@ -1,5 +1,5 @@
 {
-  "name": "@coze-arch/bot-typings",
+  "name": "@newcoze-arch/bot-typings",
   "version": "0.0.1",
   "description": "bot typings that extract from bot/src/typings",
   "license": "Apache-2.0",
@@ -33,19 +33,19 @@
   },
   "dependencies": {},
   "devDependencies": {
-    "@coze-arch/bot-env": "workspace:*",
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
-    "@rspack/core": "0.6.0",
-    "@types/node": "^18",
-    "debug": "^4.3.4",
+    "@newcoze-arch/bot-env": "workspace:*",
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
+    "@rspack/core": "0.6.5",
+    "@types/node": "^18.19.130",
+    "debug": "^4.4.3",
     "i18next": ">= 19.0.0",
-    "react": "~18.2.0",
-    "react-dom": "~18.2.0",
+    "react": "~18.3.1",
+    "react-dom": "~18.3.1",
     "react-is": ">= 16.8.0",
     "styled-components": ">= 2",
-    "typescript": "~5.8.2",
-    "webpack": "~5.91.0"
+    "typescript": "~5.9.3",
+    "webpack": "~5.113.0"
   }
 }
 

@@ -14,13 +14,13 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
-import { Modal } from '@coze-arch/bot-semi';
+import { I18n } from '@newcoze-arch/i18n';
+import { Modal } from '@newcoze-arch/bot-semi';
 import {
   ModelFuncConfigStatus,
   ModelFuncConfigType,
-} from '@coze-arch/bot-api/developer_api';
-import { useBotEditor } from '@coze-agent-ide/bot-editor-context-store';
+} from '@newcoze-arch/bot-api/developer_api';
+import { useBotEditor } from '@newcoze-agent-ide/bot-editor-context-store';
 
 export const useDatasetAutoChangeConfirm = () => {
   const {

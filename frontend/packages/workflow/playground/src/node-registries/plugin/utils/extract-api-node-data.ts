@@ -15,7 +15,7 @@
  */
 
 import { pick } from 'lodash-es';
-import { type ApiNodeDetailDTO } from '@coze-workflow/nodes';
+import { type ApiNodeDetailDTO } from '@newcoze-workflow/nodes';
 
 export const extractApiNodeData = (
   apiDetailData: ApiNodeDetailDTO,

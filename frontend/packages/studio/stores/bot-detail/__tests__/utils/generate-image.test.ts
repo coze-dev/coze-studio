@@ -20,7 +20,7 @@ import {
   PicType,
   type GetPicTaskData,
   type PicTask,
-} from '@coze-arch/idl/playground_api';
+} from '@newcoze-arch/idl/playground_api';
 
 import getDotStatus from '../../src/utils/get-dot-status';
 import {

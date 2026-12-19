@@ -21,7 +21,7 @@ export {
   useSpace,
   /** @Deprecated This usage method is deprecated, please use the method exported by @code-arch/foundation-sdk in the future*/
   useSpaceList,
-} from '@coze-foundation/space-store';
+} from '@newcoze-foundation/space-store';
 
 export { useAuthStore } from './auth';
 

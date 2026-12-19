@@ -17,7 +17,7 @@
 import React from 'react';
 
 import { inject, injectable } from 'inversify';
-import { URI, OpenerService } from '@coze-project-ide/core';
+import { URI, OpenerService } from '@newcoze-project-ide/core';
 
 import { ReactWidget } from '../../react-widget';
 import { type ActivityBarItem } from '../../../types/view';

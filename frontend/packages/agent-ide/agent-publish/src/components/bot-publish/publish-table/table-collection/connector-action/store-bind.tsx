@@ -14,15 +14,15 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { useParams } from 'react-router-dom';
 import { useEffect, type SetStateAction, useState } from 'react';
 
 import { isEmpty, map } from 'lodash-es';
 import { useRequest } from 'ahooks';
-import { type PublisherBotInfo } from '@coze-agent-ide/space-bot';
-import { I18n } from '@coze-arch/i18n';
-import { type DynamicParams } from '@coze-arch/bot-typings/teamspace';
+import { type PublisherBotInfo } from '@newcoze-agent-ide/space-bot';
+import { I18n } from '@newcoze-arch/i18n';
+import { type DynamicParams } from '@newcoze-arch/bot-typings/teamspace';
 import {
   Select,
   Space,
@@ -30,11 +30,11 @@ import {
   Tooltip,
   Typography,
   UIIconButton,
-} from '@coze-arch/bot-semi';
-import { IconInfo } from '@coze-arch/bot-icons';
-import { ProductEntityType } from '@coze-arch/bot-api/product_api';
-import { type PublishConnectorInfo } from '@coze-arch/bot-api/developer_api';
-import { PlaygroundApi, ProductApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-semi';
+import { IconInfo } from '@newcoze-arch/bot-icons';
+import { ProductEntityType } from '@newcoze-arch/bot-api/product_api';
+import { type PublishConnectorInfo } from '@newcoze-arch/bot-api/developer_api';
+import { PlaygroundApi, ProductApi } from '@newcoze-arch/bot-api';
 
 import { usePublishTableContext } from '../../context';
 

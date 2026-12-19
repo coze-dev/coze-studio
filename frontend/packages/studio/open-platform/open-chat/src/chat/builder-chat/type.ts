@@ -16,8 +16,8 @@
 
 import type React from 'react';
 
-import { type ImageModel, type FileModel } from '@coze-common/chat-core';
-import { type ContentType } from '@coze-common/chat-area';
+import { type ImageModel, type FileModel } from '@newcoze-common/chat-core';
+import { type ContentType } from '@newcoze-common/chat-area';
 
 import { type OpenUserInfo } from '@/types/user';
 import { type DebugProps } from '@/types/props';

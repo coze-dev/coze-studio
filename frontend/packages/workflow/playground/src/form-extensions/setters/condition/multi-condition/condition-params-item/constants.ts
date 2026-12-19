@@ -15,8 +15,8 @@
  */
 
 import merge from 'lodash-es/merge';
-import { ConditionType } from '@coze-workflow/base/api';
-import { I18n } from '@coze-arch/i18n';
+import { ConditionType } from '@newcoze-workflow/base/api';
+import { I18n } from '@newcoze-arch/i18n';
 
 export const conditionRelationField = 'relation';
 export const referenceNameField = 'param';

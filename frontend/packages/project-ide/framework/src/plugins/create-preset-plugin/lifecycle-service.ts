@@ -24,7 +24,7 @@ import {
   type Event,
   EventService,
   MenuService,
-} from '@coze-project-ide/client';
+} from '@newcoze-project-ide/client';
 
 @injectable()
 export class LifecycleService implements Disposable {

@@ -1,4 +1,4 @@
-# @coze-project-ide/biz-components
+# @newcoze-project-ide/biz-components
 
 > Project template for react component with storybook.
 

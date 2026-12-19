@@ -24,7 +24,7 @@ import {
   ParameterLocation,
   ParameterType,
   DefaultParamSource,
-} from '@coze-arch/bot-api/plugin_develop';
+} from '@newcoze-arch/bot-api/plugin_develop';
 
 import { ARRAYTAG, ROWKEY, childrenRecordName } from './config';
 

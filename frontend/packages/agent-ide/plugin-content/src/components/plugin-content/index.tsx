@@ -17,26 +17,26 @@
 import { type ReactNode, type FC, useMemo } from 'react';
 
 import copy from 'copy-to-clipboard';
-import { ParametersPopover } from '@coze-studio/components/parameters-popover';
-import { type EnabledPluginApi } from '@coze-studio/bot-detail-store/skill-types';
-import { useBotSkillStore } from '@coze-studio/bot-detail-store/bot-skill';
+import { ParametersPopover } from '@newcoze/components/parameters-popover';
+import { type EnabledPluginApi } from '@newcoze/bot-detail-store/skill-types';
+import { useBotSkillStore } from '@newcoze/bot-detail-store/bot-skill';
 import {
   createReportEvent,
   REPORT_EVENTS as ReportEventNames,
-} from '@coze-arch/report-events';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-arch/report-events';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozTrashCan } from '@coze-arch/coze-design/icons';
 import { IconButton, Tag, Toast } from '@coze-arch/coze-design';
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
-import { CustomError } from '@coze-arch/bot-error';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
+import { CustomError } from '@newcoze-arch/bot-error';
 import {
   PluginStatus,
   PluginType,
   type PluginApi,
   type PluginInfoForPlayground,
-} from '@coze-arch/bot-api/plugin_develop';
-import { ComponentType, TrafficScene } from '@coze-arch/bot-api/debugger_api';
-import { PluginDevelopApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/plugin_develop';
+import { ComponentType, TrafficScene } from '@newcoze-arch/bot-api/debugger_api';
+import { PluginDevelopApi } from '@newcoze-arch/bot-api';
 import {
   ToolItem,
   ToolItemActionCopy,
@@ -44,9 +44,9 @@ import {
   ToolItemIconInfo,
   ToolItemList,
   useToolItemContext,
-} from '@coze-agent-ide/tool';
-import { getPluginApiKey, getApiUniqueId } from '@coze-agent-ide/plugin-shared';
-import { PluginSettingEnter } from '@coze-agent-ide/plugin-setting-adapter';
+} from '@newcoze-agent-ide/tool';
+import { getPluginApiKey, getApiUniqueId } from '@newcoze-agent-ide/plugin-shared';
+import { PluginSettingEnter } from '@newcoze-agent-ide/plugin-setting-adapter';
 
 export interface PluginContentProps {
   spaceID?: string;
@@ -265,14 +265,14 @@ const Actions: FC<ActionsProps> = ({
           {/* Action settings */}
           <PluginSettingEnter
             bindSubjectInfo={{
-              componentType: ComponentType.CozeTool,
+              componentType: ComponentType.NewcozeTool,
               componentID: plugin.api.api_id,
-              parentComponentType: ComponentType.CozePlugin,
+              parentComponentType: ComponentType.NewcozePlugin,
               parentComponentID: plugin.api.plugin_id, // pluginId
               detail: { name: plugin.api.name },
             }}
             bizCtx={{
-              trafficScene: TrafficScene.CozeSingleAgentDebug,
+              trafficScene: TrafficScene.NewcozeSingleAgentDebug,
               trafficCallerID: botId,
               bizSpaceID: spaceID,
             }}

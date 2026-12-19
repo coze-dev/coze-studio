@@ -18,13 +18,13 @@ import { useToggle } from 'ahooks';
 import {
   ReportMessageAction,
   type ReportMessageProps,
-} from '@coze-common/chat-core';
-import { getReportError } from '@coze-common/chat-area-utils';
+} from '@newcoze-common/chat-core';
+import { getReportError } from '@newcoze-common/chat-area-utils';
 import {
   isFallbackErrorMessage,
   useChatArea,
   useMessageBoxContext,
-} from '@coze-common/chat-area';
+} from '@newcoze-common/chat-area';
 
 import { ReportEventNames } from '../report-events';
 import { useReportMessageFeedbackFn } from '../context/report-message-feedback';

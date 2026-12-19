@@ -16,7 +16,7 @@
 
 import { useEffect } from 'react';
 
-import { useKnowledgeStore } from '@coze-data/knowledge-stores';
+import { useKnowledgeStore } from '@newcoze-data/knowledge-stores';
 
 import { useDocumentManagement } from './use-document-management';
 

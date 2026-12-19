@@ -18,7 +18,7 @@ import { type FC, type PropsWithChildren, type ReactNode } from 'react';
 
 import classNames from 'classnames';
 import { Tooltip } from '@coze-arch/coze-design';
-import { IconInfo } from '@coze-arch/bot-icons';
+import { IconInfo } from '@newcoze-arch/bot-icons';
 
 import s from './index.module.less';
 

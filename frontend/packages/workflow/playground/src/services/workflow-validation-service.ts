@@ -29,8 +29,8 @@ import {
   type WorkflowPortEntity,
   WorkflowNodeLinesData,
 } from '@flowgram-adapter/free-layout-editor';
-import { GlobalVariableService } from '@coze-workflow/variable';
-import { SETTING_ON_ERROR_PORT } from '@coze-workflow/nodes';
+import { GlobalVariableService } from '@newcoze-workflow/variable';
+import { SETTING_ON_ERROR_PORT } from '@newcoze-workflow/nodes';
 import {
   type ValidationService,
   type ValidationState,
@@ -38,15 +38,15 @@ import {
   type ValidateError,
   type ValidateResult,
   type WorkflowValidateErrorMap,
-} from '@coze-workflow/base/services';
-import { workflowApi, StandardNodeType } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/base/services';
+import { workflowApi, StandardNodeType } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   ValidateErrorType,
   type ValidateTreeRequest,
   type ValidateErrorData,
   type ValidateTreeInfo,
-} from '@coze-arch/bot-api/workflow_api';
+} from '@newcoze-arch/bot-api/workflow_api';
 
 import { WorkflowGlobalStateEntity } from '../entities';
 

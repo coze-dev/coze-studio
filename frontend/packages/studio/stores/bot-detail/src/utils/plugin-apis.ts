@@ -15,7 +15,7 @@
  */
 
 import { omit } from 'lodash-es';
-import type { PluginApi } from '@coze-arch/bot-api/playground_api';
+import type { PluginApi } from '@newcoze-arch/bot-api/playground_api';
 
 import { type EnabledPluginApi } from '../types/skill';
 

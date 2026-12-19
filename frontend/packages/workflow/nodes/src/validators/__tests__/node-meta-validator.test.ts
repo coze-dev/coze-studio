@@ -16,12 +16,12 @@
 
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { type FormItemMaterialContext } from '@flowgram-adapter/free-layout-editor';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { nodeMetaValidator } from '../node-meta-validator';
 
 // Simulation I18n.t method
-vi.mock('@coze-arch/i18n', () => ({
+vi.mock('@newcoze-arch/i18n', () => ({
   I18n: { t: vi.fn(key => `translated_${key}`) },
 }));
 

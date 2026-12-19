@@ -24,19 +24,19 @@ import {
   WorkFlowListStatus,
   WorkflowMode,
   workflowQueryClient,
-} from '@coze-workflow/base/api';
-import { isGeneralWorkflow } from '@coze-workflow/base';
-import { I18n, type I18nKeysNoOptionsType } from '@coze-arch/i18n';
+} from '@newcoze-workflow/base/api';
+import { isGeneralWorkflow } from '@newcoze-workflow/base';
+import { I18n, type I18nKeysNoOptionsType } from '@newcoze-arch/i18n';
 import {
   EVENT_NAMES,
   sendTeaEvent,
   FlowResourceFrom,
   FlowStoreType,
   FlowDuplicateType,
-} from '@coze-arch/bot-tea';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { CustomError } from '@coze-arch/bot-error';
-import { SpaceType } from '@coze-arch/bot-api/playground_api';
+} from '@newcoze-arch/bot-tea';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { CustomError } from '@newcoze-arch/bot-error';
+import { SpaceType } from '@newcoze-arch/bot-api/playground_api';
 
 import WorkflowModalContext, {
   type WorkflowModalContextValue,
@@ -61,7 +61,7 @@ import { ModalI18nKey, WORKFLOW_MODAL_I18N_KEY_MAP } from './use-i18n-text';
  * Return to the parts of the process pop-up window Components, content, sides, filter components, split components can be used for different layouts
  * This is for process selection
  */
-// eslint-disable-next-line @coze-arch/max-line-per-function
+// eslint-disable-next-line @newcoze-arch/max-line-per-function
 export const useWorkflowModalParts = (props: WorkFlowModalModeProps) => {
   const {
     flowMode = WorkflowMode.Workflow,

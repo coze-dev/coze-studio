@@ -18,12 +18,12 @@ import { useCallback } from 'react';
 
 import { type UploadFileApi } from '@/helper';
 
-import { useChatCozeSdk } from './context';
+import { useChatNewcozeSdk } from './context';
 export const useUploadFileApi = (): UploadFileApi => {
-  const { cozeApiSdk } = useChatCozeSdk();
+  const { newcozeApiSdk } = useChatNewcozeSdk();
   return useCallback(
     async ({ file }) => {
-      const result = await cozeApiSdk?.files.upload({
+      const result = await newcozeApiSdk?.files.upload({
         file,
       });
 
@@ -32,6 +32,6 @@ export const useUploadFileApi = (): UploadFileApi => {
         url: '',
       };
     },
-    [cozeApiSdk],
+    [newcozeApiSdk],
   );
 };

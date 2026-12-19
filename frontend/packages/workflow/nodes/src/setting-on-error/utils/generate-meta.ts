@@ -15,7 +15,7 @@
  */
 
 import { nanoid } from 'nanoid';
-import { ViewVariableType } from '@coze-workflow/base';
+import { ViewVariableType } from '@newcoze-workflow/base';
 
 import { ERROR_BODY_NAME, IS_SUCCESS_NAME } from '../constants';
 

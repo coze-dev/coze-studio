@@ -16,18 +16,18 @@
 
 /* eslint-disable max-lines-per-function */
 /* eslint-disable max-params */
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { useRef, useState } from 'react';
 
 import { Resizable } from 're-resizable';
 import qs from 'qs';
 import { useAsyncEffect } from 'ahooks';
 import { IllustrationNoResult } from '@douyinfe/semi-illustrations';
-import { type CSpan } from '@coze-devops/common-modules/query-trace';
-import { I18n } from '@coze-arch/i18n';
-import { Divider, Empty, Spin } from '@coze-arch/bot-semi';
-import { type SpanStatus, SpanType } from '@coze-arch/bot-api/ob_query_api';
-import { obQueryApi } from '@coze-arch/bot-api';
+import { type CSpan } from '@newcoze-devops/common-modules/query-trace';
+import { I18n } from '@newcoze-arch/i18n';
+import { Divider, Empty, Spin } from '@newcoze-arch/bot-semi';
+import { type SpanStatus, SpanType } from '@newcoze-arch/bot-api/ob_query_api';
+import { obQueryApi } from '@newcoze-arch/bot-api';
 
 import { PanelSummary } from '../summary';
 import { QueryFilter } from '../query-filter';

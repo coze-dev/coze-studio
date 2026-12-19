@@ -19,7 +19,7 @@ import { type FC, useState, useRef } from 'react';
 import { isEmpty, cloneDeep } from 'lodash-es';
 import { format } from 'date-fns';
 import classNames from 'classnames';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { type BaseDatePicker, DatePicker } from '@coze-arch/coze-design';
 
 import {

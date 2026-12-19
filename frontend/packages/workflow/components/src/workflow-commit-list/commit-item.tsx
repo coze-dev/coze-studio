@@ -14,14 +14,14 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { useMemo, type FC } from 'react';
 
 import semver from 'semver';
 import dayjs from 'dayjs';
 import classNames from 'classnames';
-import { type VersionMetaInfo, OperateType } from '@coze-workflow/base/api';
-import { I18n } from '@coze-arch/i18n';
+import { type VersionMetaInfo, OperateType } from '@newcoze-workflow/base/api';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozMore } from '@coze-arch/coze-design/icons';
 import {
   Avatar,

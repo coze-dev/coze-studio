@@ -16,11 +16,11 @@
 
 import { type FC } from 'react';
 
-import { type MessageMentionListFields } from '@coze-common/chat-core/src/message/types';
+import { type MessageMentionListFields } from '@newcoze-common/chat-core/src/message/types';
 import {
   type IBaseContentProps,
   type GetBotInfo,
-} from '@coze-common/chat-uikit-shared';
+} from '@newcoze-common/chat-uikit-shared';
 
 import { ThinkingPlaceholder } from '../../chat';
 import { isText } from '../../../utils/is-text';

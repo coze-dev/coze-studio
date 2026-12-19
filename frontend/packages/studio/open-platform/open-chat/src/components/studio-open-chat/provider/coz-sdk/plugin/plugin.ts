@@ -20,7 +20,7 @@ import {
   WriteableChatAreaPlugin,
   createWriteableLifeCycleServices,
   createCustomComponents,
-} from '@coze-common/chat-area';
+} from '@newcoze-common/chat-area';
 
 import { type PluginBizContext } from './types/biz-context';
 import { bizLifeCycleServiceGenerator } from './services/life-cycle';
@@ -39,7 +39,7 @@ export class BizPlugin extends WriteableChatAreaPlugin<PluginBizContext> {
    * 插件名称
    * 请点 PluginName 里面去定义
    */
-  public pluginName = PluginName.WebsdkChatCozeSdkPlugin;
+  public pluginName = PluginName.WebsdkChatNewcozeSdkPlugin;
 
   /**
    * 生命周期服务

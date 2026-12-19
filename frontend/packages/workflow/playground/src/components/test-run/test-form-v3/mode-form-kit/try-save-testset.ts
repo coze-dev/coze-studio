@@ -14,18 +14,18 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/no-empty-catch */
+/* eslint-disable @newcoze-arch/no-empty-catch */
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import dayjs from 'dayjs';
 import {
   type IFormSchema,
   TestFormFieldName,
-} from '@coze-workflow/test-run-next';
-import { FormItemSchemaType } from '@coze-workflow/test-run';
-import { ViewVariableType } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
-import { ComponentType } from '@coze-arch/bot-api/debugger_api';
-import { debuggerApi } from '@coze-arch/bot-api';
+} from '@newcoze-workflow/test-run-next';
+import { FormItemSchemaType } from '@newcoze-workflow/test-run';
+import { ViewVariableType } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
+import { ComponentType } from '@newcoze-arch/bot-api/debugger_api';
+import { debuggerApi } from '@newcoze-arch/bot-api';
 import { Toast } from '@coze-arch/coze-design';
 
 import { type WorkflowNodeEntity } from '@/test-run-kit';
@@ -119,14 +119,14 @@ export const trySaveTestset = async (options: TrySaveTestsetOptions) => {
   );
   const input = {
     component_id: node?.id,
-    component_type: ComponentType.CozeStartNode,
+    component_type: ComponentType.NewcozeStartNode,
     inputs: inputFields,
   };
   const inputs = [input];
   if (bot) {
     inputs.push({
-      component_id: `${ComponentType.CozeVariableBot}`,
-      component_type: ComponentType.CozeVariableBot,
+      component_id: `${ComponentType.NewcozeVariableBot}`,
+      component_type: ComponentType.NewcozeVariableBot,
       inputs: [
         {
           name: TESTSET_BOT_NAME,
@@ -143,9 +143,9 @@ export const trySaveTestset = async (options: TrySaveTestsetOptions) => {
       bizCtx,
       bizComponentSubject: {
         componentID: node?.id,
-        componentType: ComponentType.CozeStartNode,
+        componentType: ComponentType.NewcozeStartNode,
         parentComponentID: workflowId,
-        parentComponentType: ComponentType.CozeWorkflow,
+        parentComponentType: ComponentType.NewcozeWorkflow,
       },
     });
 
@@ -167,9 +167,9 @@ export const trySaveTestset = async (options: TrySaveTestsetOptions) => {
       bizCtx,
       bizComponentSubject: {
         componentID: node?.id,
-        componentType: ComponentType.CozeStartNode,
+        componentType: ComponentType.NewcozeStartNode,
         parentComponentID: workflowId,
-        parentComponentType: ComponentType.CozeWorkflow,
+        parentComponentType: ComponentType.NewcozeWorkflow,
       },
       caseBase: {
         name: caseName,

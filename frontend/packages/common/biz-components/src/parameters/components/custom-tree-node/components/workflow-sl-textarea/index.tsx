@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import React, {
   type ComponentProps,
   useRef,
@@ -26,9 +26,9 @@ import React, {
 
 import cs from 'classnames';
 import { useReactive } from 'ahooks';
-import { type TooltipProps } from '@coze-arch/bot-semi/Tooltip';
-import { type TextAreaProps } from '@coze-arch/bot-semi/Input';
-import { TextArea } from '@coze-arch/bot-semi';
+import { type TooltipProps } from '@newcoze-arch/bot-semi/Tooltip';
+import { type TextAreaProps } from '@newcoze-arch/bot-semi/Input';
+import { TextArea } from '@newcoze-arch/bot-semi';
 
 import AutoSizeTooltip from '../auto-size-tooltip';
 
@@ -80,7 +80,9 @@ export default function WorkflowSLTextArea(props: WorkflowSLTextAreaProps) {
     props?.handleFocus?.($state.value || '');
   };
 
-  const onBlur = (e: React.FocusEvent<HTMLTextAreaElement>) => {
+  const onBlur = (
+    e: React.FocusEvent<HTMLTextAreaElement> | React.MouseEvent<HTMLDivElement>,
+  ) => {
     $state.inputOnFocus = false;
     props?.handleBlur?.($state.value || '');
     props?.onBlur?.(e);

@@ -18,13 +18,13 @@ import { renderHook } from '@testing-library/react-hooks';
 
 import { useTransSchema } from '../src/hook/use-trans-schema';
 
-vi.mock('@coze-arch/logger', () => ({
+vi.mock('@newcoze-arch/logger', () => ({
   logger: {
     createLoggerWith: vi.fn(),
   },
 }));
 
-vi.mock('@coze-arch/bot-utils', () => ({
+vi.mock('@newcoze-arch/bot-utils', () => ({
   safeJSONParse: JSON.parse,
 }));
 

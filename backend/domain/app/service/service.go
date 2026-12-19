@@ -19,8 +19,8 @@ package service
 import (
 	"context"
 
-	connectorModel "github.com/coze-dev/coze-studio/backend/crossdomain/connector/model"
-	"github.com/coze-dev/coze-studio/backend/domain/app/entity"
+	connectorModel "github.com/newcoze/newcoze/backend/crossdomain/connector/model"
+	"github.com/newcoze/newcoze/backend/domain/app/entity"
 )
 
 type AppService interface {

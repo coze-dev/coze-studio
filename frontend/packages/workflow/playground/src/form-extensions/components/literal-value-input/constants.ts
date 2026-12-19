@@ -16,7 +16,7 @@
 
 import { memo } from 'react';
 
-import { ViewVariableType } from '@coze-workflow/base';
+import { ViewVariableType } from '@newcoze-workflow/base';
 
 import { type InputComponentRegistry } from './type';
 import { InputTime } from './input-time';

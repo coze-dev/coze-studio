@@ -15,11 +15,11 @@
  */
 
 import { type Mock } from 'vitest';
-import { DeveloperApi } from '@coze-arch/bot-api';
+import { DeveloperApi } from '@newcoze-arch/bot-api';
 
 import { getUploadToken } from '@/component/onboarding-message/onboarding-editor/method/get-upload-token';
 
-vi.mock('@coze-arch/bot-api', () => ({
+vi.mock('@newcoze-arch/bot-api', () => ({
   DeveloperApi: {
     GetUploadAuthToken: vi.fn(),
   },

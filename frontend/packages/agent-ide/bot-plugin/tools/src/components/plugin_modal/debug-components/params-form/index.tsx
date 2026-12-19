@@ -24,15 +24,15 @@ import React, {
 } from 'react';
 
 import { set as ObjectSet, get as ObjectGet, cloneDeep } from 'lodash-es';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Tag } from '@coze-arch/coze-design';
-import { UIButton, Table, Typography, UITag, Space } from '@coze-arch/bot-semi';
-import { IconAddChildOutlined } from '@coze-arch/bot-icons';
+import { UIButton, Table, Typography, UITag, Space } from '@newcoze-arch/bot-semi';
+import { IconAddChildOutlined } from '@newcoze-arch/bot-icons';
 import {
   type APIParameter,
   ParameterType,
   DebugExampleStatus,
-} from '@coze-arch/bot-api/plugin_develop';
+} from '@newcoze-arch/bot-api/plugin_develop';
 import { IconDeleteStroked } from '@douyinfe/semi-icons';
 
 import styles from '../index.module.less';
@@ -122,7 +122,7 @@ const getParamsTitle = (isShowExampleTag: boolean, disabled: boolean) =>
     )
   );
 
-// eslint-disable-next-line @coze-arch/max-line-per-function -- already dismantling
+// eslint-disable-next-line @newcoze-arch/max-line-per-function -- already dismantling
 const ParamsForm = (
   props: ParamsFormProps,
   ref: Ref<{ data: Array<APIParameter> } | null>,

@@ -74,8 +74,8 @@ export enum ColumnType {
 /** *****  bot_table start   ******* */
 export enum DatabaseType {
   All = -1,
-  /** Coze上创建的数据库 */
-  Coze = 0,
+  /** Newcoze上创建的数据库 */
+  Newcoze = 0,
   /** 火山引擎数据库 */
   Volcano = 1,
 }
@@ -381,7 +381,7 @@ export interface DatabaseInfo {
   extra_info?: Record<string, string>;
   /** 是否已经添加到bot中 */
   is_added_to_bot?: boolean;
-  /** 0=coze知识库 1=火山知识库 */
+  /** 0=newcoze知识库 1=火山知识库 */
   database_type?: DatabaseType;
   volcano_storage_config?: volcano_database.VolcanoStorageConfig;
 }
@@ -727,7 +727,7 @@ export interface ListDatabaseRequest {
   filter_criterion?: Criterion;
   /** 排序条件 */
   order_by_list?: Array<OrderBy>;
-  /** 数据库类型 0-coze 1-火山 */
+  /** 数据库类型 0-newcoze 1-火山 */
   database_type?: DatabaseType;
   Base?: base.Base;
 }

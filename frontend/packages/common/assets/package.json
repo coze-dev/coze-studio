@@ -1,5 +1,5 @@
 {
-  "name": "@coze-common/assets",
+  "name": "@newcoze-common/assets",
   "version": "0.0.1",
   "description": "通用全局样式 & 图片啥的",
   "license": "Apache-2.0",
@@ -11,13 +11,13 @@
   },
   "dependencies": {},
   "devDependencies": {
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/stylelint-config": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
-    "@types/react": "18.2.37",
-    "@types/react-dom": "18.2.15",
-    "react": "~18.2.0",
-    "react-dom": "~18.2.0"
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/stylelint-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
+    "@types/react": "18.3.33",
+    "@types/react-dom": "18.3.7",
+    "react": "~18.3.1",
+    "react-dom": "~18.3.1"
   }
 }
 

@@ -16,7 +16,7 @@
 
 import { ContainerModule } from 'inversify';
 import { bindContributions } from '@flowgram-adapter/free-layout-editor';
-import { WorkflowShortcutsContribution } from '@coze-workflow/render';
+import { WorkflowShortcutsContribution } from '@newcoze-workflow/render';
 
 import { EncapsulateShortcutsContribution } from './encapsulate-shortcuts-contribution';
 import { EncapsulateRenderService } from './encapsulate-render-service';

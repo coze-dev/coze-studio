@@ -40,18 +40,18 @@ func CreateECSInstance(zoneID, sgID, subnetID, ts string) (string, error) {
 		SubnetId:         volcengine.String(subnetID),
 	}
 	reqTags := &ecs.TagForRunInstancesInput{
-		Key:   volcengine.String("opencoze"),
+		Key:   volcengine.String("newcoze"),
 		Value: volcengine.String("1"),
 	}
 	reqVolumes := &ecs.VolumeForRunInstancesInput{
 		Size: volcengine.Int32(100),
 	}
 
-	name := "opencoze-ecs-" + ts
+	name := "newcoze-ecs-" + ts
 	runInstancesInput := &ecs.RunInstancesInput{
 		DryRun:             volcengine.Bool(false),
 		EipAddress:         reqEipAddress,
-		Hostname:           volcengine.String("opencoze-server"),
+		Hostname:           volcengine.String("newcoze-server"),
 		ImageId:            volcengine.String("image-yd6lmt386vgqef1r7xpu"),
 		InstanceChargeType: volcengine.String("PostPaid"),
 		InstanceName:       volcengine.String(name),

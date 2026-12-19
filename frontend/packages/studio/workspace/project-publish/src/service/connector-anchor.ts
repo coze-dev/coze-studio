@@ -16,7 +16,7 @@
 
 import { z } from 'zod';
 import { produce } from 'immer';
-import { typeSafeJSONParse } from '@coze-arch/bot-utils';
+import { typeSafeJSONParse } from '@newcoze-arch/bot-utils';
 
 const publishAnchorDataSchema = z.object({
   projectId: z.string(),

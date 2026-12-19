@@ -17,8 +17,8 @@
 import { type FC, type PropsWithChildren, Children, useEffect } from 'react';
 
 import classNames from 'classnames';
-import { AbilityScope } from '@coze-agent-ide/tool-config';
-import { useBotDetailIsReadonly } from '@coze-studio/bot-detail-store';
+import { AbilityScope } from '@newcoze-agent-ide/tool-config';
+import { useBotDetailIsReadonly } from '@newcoze/bot-detail-store';
 
 import { AgentSkillContentBlock } from '../agent-skill-content-block';
 import { AgentSkillContainer } from '../agent-skill-container';

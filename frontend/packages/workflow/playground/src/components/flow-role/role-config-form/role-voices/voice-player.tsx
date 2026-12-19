@@ -16,7 +16,7 @@
 
 import { IconCozPauseFill, IconCozVolume } from '@coze-arch/coze-design/icons';
 import { IconButton } from '@coze-arch/coze-design';
-import { useAudioPlayer } from '@coze-workflow/resources-adapter';
+import { useAudioPlayer } from '@newcoze-workflow/resources-adapter';
 
 interface VoicePlayerProps {
   preview?: string;

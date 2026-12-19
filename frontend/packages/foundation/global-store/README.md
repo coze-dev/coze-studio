@@ -1,4 +1,4 @@
-# @coze-foundation/global-store
+# @newcoze-foundation/global-store
 
 > global store for foundation
 

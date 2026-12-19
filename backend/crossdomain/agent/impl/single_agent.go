@@ -21,13 +21,13 @@ import (
 
 	"github.com/cloudwego/eino/schema"
 
-	crossagent "github.com/coze-dev/coze-studio/backend/crossdomain/agent"
-	model "github.com/coze-dev/coze-studio/backend/crossdomain/agent/model"
-	agentrun "github.com/coze-dev/coze-studio/backend/crossdomain/agentrun/model"
-	singleagent "github.com/coze-dev/coze-studio/backend/domain/agent/singleagent/service"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/conv"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/slices"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
+	crossagent "github.com/newcoze/newcoze/backend/crossdomain/agent"
+	model "github.com/newcoze/newcoze/backend/crossdomain/agent/model"
+	agentrun "github.com/newcoze/newcoze/backend/crossdomain/agentrun/model"
+	singleagent "github.com/newcoze/newcoze/backend/domain/agent/singleagent/service"
+	"github.com/newcoze/newcoze/backend/pkg/lang/conv"
+	"github.com/newcoze/newcoze/backend/pkg/lang/slices"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
 )
 
 var defaultSVC crossagent.SingleAgent

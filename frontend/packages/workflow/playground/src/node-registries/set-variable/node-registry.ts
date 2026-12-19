@@ -17,11 +17,11 @@
 import {
   DEFAULT_NODE_META_PATH,
   DEFAULT_OUTPUTS_PATH,
-} from '@coze-workflow/nodes';
+} from '@newcoze-workflow/nodes';
 import {
   StandardNodeType,
   type WorkflowNodeRegistry,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import { SET_VARIABLE_FORM_META } from './form-meta';
 import { INPUT_PATH } from './constants';

@@ -16,20 +16,20 @@
 
 import React, { type PropsWithChildren } from 'react';
 
-import { generateInputJsonSchema } from '@coze-workflow/variable';
+import { generateInputJsonSchema } from '@newcoze-workflow/variable';
 import {
   getInputType,
   getSortedInputParameters,
   type ApiNodeDetailDTO,
-} from '@coze-workflow/nodes';
+} from '@newcoze-workflow/nodes';
 import {
   useNodeTestId,
   type InputValueVO,
   type VariableMetaDTO,
   type DTODefine,
-} from '@coze-workflow/base';
-import { reporter } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/base';
+import { reporter } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { ValueExpressionInputField } from '@/node-registries/common/fields';
 import {

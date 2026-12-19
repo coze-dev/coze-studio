@@ -17,12 +17,12 @@
 import { useShallow } from 'zustand/react/shallow';
 import { describe, expect, it, vi } from 'vitest';
 import { render } from '@testing-library/react';
-import { useBotSkillStore } from '@coze-studio/bot-detail-store/bot-skill';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
+import { useBotSkillStore } from '@newcoze/bot-detail-store/bot-skill';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
 
 import { DatabaseDebug } from '../../src/components/database-debug';
 
-vi.mock('@coze-studio/bot-detail-store/bot-skill', () => ({
+vi.mock('@newcoze/bot-detail-store/bot-skill', () => ({
   useBotSkillStore: vi.fn(selector => {
     if (typeof selector === 'function') {
       return selector({
@@ -58,12 +58,12 @@ vi.mock('../../src/components/database-debug/multi-table', () => ({
   default: vi.fn(() => <div>MultiTable</div>),
 }));
 
-vi.mock('@coze-studio/bot-detail-store/bot-info', () => ({
+vi.mock('@newcoze/bot-detail-store/bot-info', () => ({
   useBotInfoStore: vi.fn(() => 'test-bot-id'),
 }));
 
 // Mock zustand stores
-vi.mock('@coze-studio/bot-detail-store/bot-skill', () => ({
+vi.mock('@newcoze/bot-detail-store/bot-skill', () => ({
   useBotSkillStore: vi.fn(selector => {
     if (typeof selector === 'function') {
       return selector({
@@ -95,7 +95,7 @@ vi.mock('@coze-studio/bot-detail-store/bot-skill', () => ({
   }),
 }));
 
-vi.mock('@coze-studio/bot-detail-store/bot-info', () => ({
+vi.mock('@newcoze/bot-detail-store/bot-info', () => ({
   useBotInfoStore: vi.fn(() => 'test-bot-id'),
 }));
 

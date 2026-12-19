@@ -22,7 +22,7 @@ import {
   useService,
 } from '@flowgram-adapter/free-layout-editor';
 import { type WorkflowNodeEntity } from '@flowgram-adapter/free-layout-editor';
-import { PlaygroundContext } from '@coze-workflow/nodes';
+import { PlaygroundContext } from '@newcoze-workflow/nodes';
 
 import { type ConditionBranchValue } from '../types';
 import {

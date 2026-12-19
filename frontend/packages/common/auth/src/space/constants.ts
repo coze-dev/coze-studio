@@ -55,4 +55,4 @@ export enum ESpacePermisson {
 /**
  * Spatial Role Enumeration
  */
-export { SpaceRoleType } from '@coze-arch/idl/developer_api';
+export { SpaceRoleType } from '@newcoze-arch/idl/developer_api';

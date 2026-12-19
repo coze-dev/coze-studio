@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type GetPluginInfoResponse } from '@coze-arch/bot-api/plugin_develop';
+import { type GetPluginInfoResponse } from '@newcoze-arch/bot-api/plugin_develop';
 
 export type PluginInfoProps = GetPluginInfoResponse & { plugin_id?: string };
 export interface ExtInfoText {

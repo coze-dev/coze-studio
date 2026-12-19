@@ -22,7 +22,7 @@ import {
   type CommandContribution,
   type CommandRegistry,
   type LifecycleContribution,
-} from '@coze-project-ide/core';
+} from '@newcoze-project-ide/core';
 
 @injectable()
 export class ClientDefaultContribution

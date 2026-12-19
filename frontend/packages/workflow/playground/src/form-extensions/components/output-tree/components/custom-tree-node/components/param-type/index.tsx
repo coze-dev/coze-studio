@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/no-deep-relative-import */
+/* eslint-disable @newcoze-arch/no-deep-relative-import */
 import React, { useState } from 'react';
 
 import classNames from 'classnames';
@@ -23,10 +23,10 @@ import {
   VARIABLE_TYPE_ALIAS_MAP,
   type ViewVariableType,
   useNodeTestId,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 import { IconCozArrowDown } from '@coze-arch/coze-design/icons';
 import { Tooltip } from '@coze-arch/coze-design';
-import { type SelectProps } from '@coze-arch/bot-semi/Select';
+import { type SelectProps } from '@newcoze-arch/bot-semi/Select';
 
 import { VariableTypeSelector } from '@/form-extensions/components/variable-type-selector';
 

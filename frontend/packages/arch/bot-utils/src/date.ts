@@ -18,7 +18,7 @@ import dayjsUTC from 'dayjs/plugin/utc';
 import dayjsTimezone from 'dayjs/plugin/timezone';
 import dayjsDuration from 'dayjs/plugin/duration';
 import dayjs, { type ManipulateType, type ConfigType, type Dayjs } from 'dayjs';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 
 dayjs.extend(dayjsUTC);
 dayjs.extend(dayjsTimezone);

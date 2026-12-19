@@ -10,10 +10,10 @@
   "include": ["./src/tsc-only.ts"],
   "references": [
     {
-      "path": "../eslint-config/tsconfig.build.json"
+      "path": "..\\eslint-config\\tsconfig.build.json"
     },
     {
-      "path": "../ts-config/tsconfig.build.json"
+      "path": "..\\ts-config\\tsconfig.build.json"
     }
   ]
 }

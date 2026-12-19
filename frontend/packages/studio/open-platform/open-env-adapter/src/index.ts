@@ -16,7 +16,7 @@
 
 export {
   iframeAppHost,
-  cozeOfficialHost,
+  newcozeOfficialHost,
   openApiCdnUrlByRegion,
   openApiHostByRegion,
   openApiHostByRegionWithToken,

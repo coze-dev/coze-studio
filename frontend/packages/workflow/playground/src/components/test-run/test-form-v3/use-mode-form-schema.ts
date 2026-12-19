@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/no-batch-import-or-export */
-/* eslint-disable @coze-arch/zustand/prefer-shallow */
+/* eslint-disable @newcoze-arch/no-batch-import-or-export */
+/* eslint-disable @newcoze-arch/zustand/prefer-shallow */
 import { type MutableRefObject, useEffect, useState } from 'react';
 
 import { cloneDeep } from 'lodash-es';
@@ -28,8 +28,8 @@ import {
 import {
   type IFormSchema,
   useTestRunFormStore,
-} from '@coze-workflow/test-run-next';
-import { useTestFormService } from '@coze-workflow/test-run';
+} from '@newcoze-workflow/test-run-next';
+import { useTestFormService } from '@newcoze-workflow/test-run';
 
 import {
   generateFormSchema,

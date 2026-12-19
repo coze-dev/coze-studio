@@ -20,14 +20,14 @@ import { useRequest } from 'ahooks';
 import {
   createReportEvent,
   REPORT_EVENTS as ReportEventNames,
-} from '@coze-arch/report-events';
-import { I18n } from '@coze-arch/i18n';
-import { type DynamicParams } from '@coze-arch/bot-typings/teamspace';
-import { Spin, useUIModal } from '@coze-arch/bot-semi';
-import { useFlags } from '@coze-arch/bot-flags';
-import { Branch } from '@coze-arch/bot-api/dp_manage_api';
-import { type PublishConnectorInfo } from '@coze-arch/bot-api/developer_api';
-import { dpManageApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/report-events';
+import { I18n } from '@newcoze-arch/i18n';
+import { type DynamicParams } from '@newcoze-arch/bot-typings/teamspace';
+import { Spin, useUIModal } from '@newcoze-arch/bot-semi';
+import { useFlags } from '@newcoze-arch/bot-flags';
+import { Branch } from '@newcoze-arch/bot-api/dp_manage_api';
+import { type PublishConnectorInfo } from '@newcoze-arch/bot-api/developer_api';
+import { dpManageApi } from '@newcoze-arch/bot-api';
 import { useParams } from 'react-router-dom';
 
 import styles from '../pages/publish/index.module.less';

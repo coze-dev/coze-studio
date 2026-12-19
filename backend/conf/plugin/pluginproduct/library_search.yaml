@@ -4,7 +4,7 @@ info:
   version: v1
 openapi: 3.0.1
 paths:
-  /document/coze:
+  /document/newcoze:
     get:
       operationId: document_search
       parameters:

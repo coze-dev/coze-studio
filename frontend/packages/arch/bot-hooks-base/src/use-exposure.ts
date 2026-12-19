@@ -19,7 +19,7 @@ import { useEffect, useRef } from 'react';
 import { type BasicTarget } from 'ahooks/lib/utils/domTarget';
 import { type Options } from 'ahooks/lib/useInViewport';
 import { useInViewport } from 'ahooks';
-import { type EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
+import { type EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
 
 export interface UseExposureParams {
   /** Exposure element */

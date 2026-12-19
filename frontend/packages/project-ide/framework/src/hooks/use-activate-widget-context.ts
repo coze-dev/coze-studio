@@ -17,7 +17,7 @@
 import {
   useCurrentWidgetFromArea,
   LayoutPanelType,
-} from '@coze-project-ide/client';
+} from '@newcoze-project-ide/client';
 
 import { type ProjectIDEWidget } from '@/widgets/project-ide-widget';
 import { type WidgetContext } from '@/context/widget-context';

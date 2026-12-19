@@ -15,7 +15,7 @@
  */
 
 import { injectable, inject } from 'inversify';
-import { Emitter, type URI, WidgetManager } from '@coze-project-ide/client';
+import { Emitter, type URI, WidgetManager } from '@newcoze-project-ide/client';
 
 export interface MessageEvent<T = any> {
   name: string;

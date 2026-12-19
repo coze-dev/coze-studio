@@ -18,11 +18,11 @@ import { type FC } from 'react';
 
 import classNames from 'classnames';
 import { Row, Col } from '@coze-arch/coze-design';
-import { Image } from '@coze-arch/bot-md-box-adapter/slots';
+import { Image } from '@newcoze-arch/bot-md-box-adapter/slots';
 import {
   type OnImageClickCallback,
   type OnImageRenderCallback,
-} from '@coze-arch/bot-md-box-adapter';
+} from '@newcoze-arch/bot-md-box-adapter';
 
 import './index.less';
 

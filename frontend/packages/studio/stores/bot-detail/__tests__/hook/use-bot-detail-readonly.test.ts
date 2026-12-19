@@ -15,7 +15,7 @@
  */
 
 import { renderHook } from '@testing-library/react';
-import { BotPageFromEnum } from '@coze-arch/bot-typings/common';
+import { BotPageFromEnum } from '@newcoze-arch/bot-typings/common';
 
 import { usePageRuntimeStore } from '../../src/store/page-runtime';
 import { useBotDetailStoreSet } from '../../src/store/index';

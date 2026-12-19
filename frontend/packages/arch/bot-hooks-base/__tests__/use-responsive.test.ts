@@ -16,12 +16,12 @@
 
 import { describe, it, expect, vi } from 'vitest';
 import { renderHook } from '@testing-library/react';
-import { ScreenRange, useMediaQuery } from '@coze-arch/responsive-kit';
+import { ScreenRange, useMediaQuery } from '@newcoze-arch/responsive-kit';
 
 import { useIsResponsiveByRouteConfig } from '../src/use-responsive';
 
 // Mock dependencies
-vi.mock('@coze-arch/responsive-kit', () => ({
+vi.mock('@newcoze-arch/responsive-kit', () => ({
   useMediaQuery: vi.fn(),
   ScreenRange: {
     LG: 'lg',

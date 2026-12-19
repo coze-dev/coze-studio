@@ -14,14 +14,14 @@
  * limitations under the License.
  */
 
-import { type UnitItem } from '@coze-data/knowledge-resource-processor-core';
-import { type DocumentTaskInfo } from '@coze-arch/bot-api/memory';
+import { type UnitItem } from '@newcoze-data/knowledge-resource-processor-core';
+import { type DocumentTaskInfo } from '@newcoze-arch/bot-api/memory';
 import {
   type ChunkStrategy,
   ChunkType,
   DocumentSource,
   FormatType,
-} from '@coze-arch/bot-api/knowledge';
+} from '@newcoze-arch/bot-api/knowledge';
 
 import {
   SegmentMode,

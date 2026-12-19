@@ -31,7 +31,7 @@ const mockStart = vi.fn();
 const mockStop = vi.fn();
 const mockClear = vi.fn();
 
-vi.mock('@coze-arch/web-context', () => ({
+vi.mock('@newcoze-arch/web-context', () => ({
   GlobalEventBus: class MockGlobalEventBus {
     static create() {
       return new MockGlobalEventBus();

@@ -1,5 +1,5 @@
 {
-  "name": "@coze-common/virtual-list",
+  "name": "@newcoze-common/virtual-list",
   "version": "1.0.0",
   "description": "Virtual list components for Bots",
   "license": "Apache-2.0",
@@ -12,16 +12,16 @@
     "test": "exit 0"
   },
   "dependencies": {
-    "react-virtualized-auto-sizer": "^1.0.7",
-    "react-window": "^1.8.10"
+    "react-virtualized-auto-sizer": "^1.0.26",
+    "react-window": "^1.8.11"
   },
   "devDependencies": {
-    "@coze-arch/eslint-config": "workspace:*",
-    "@coze-arch/ts-config": "workspace:*",
-    "@coze-arch/vitest-config": "workspace:*",
-    "@types/react-virtualized-auto-sizer": "^1.0.4",
+    "@newcoze-arch/eslint-config": "workspace:*",
+    "@newcoze-arch/ts-config": "workspace:*",
+    "@newcoze-arch/vitest-config": "workspace:*",
+    "@types/react-virtualized-auto-sizer": "^1.0.8",
     "@types/react-window": "^1.8.8",
-    "vitest": "~3.0.5"
+    "vitest": "~3.2.7"
   }
 }
 

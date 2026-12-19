@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { MockSetList } from '@coze-agent-ide/bot-plugin/page';
+import { MockSetList } from '@newcoze-agent-ide/bot-plugin/page';
 
 const Plugin = ({
   toolID: propsToolID,

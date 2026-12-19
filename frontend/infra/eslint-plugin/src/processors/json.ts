@@ -32,7 +32,7 @@ export const jsonParser = {
       // return total.concat(next);
 
       return total.concat(
-        next.filter(error => error.ruleId?.startsWith('@coze-arch/')),
+        next.filter(error => error.ruleId?.startsWith('@newcoze-arch/')),
       );
     }, []);
   },

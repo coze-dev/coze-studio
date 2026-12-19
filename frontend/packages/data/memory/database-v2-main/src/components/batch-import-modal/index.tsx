@@ -19,9 +19,9 @@ import { useState } from 'react';
 import {
   type UnitItem,
   UploadStatus,
-} from '@coze-data/knowledge-resource-processor-core';
-import { I18n } from '@coze-arch/i18n';
-import { type TableType, type TableSheet } from '@coze-arch/bot-api/memory';
+} from '@newcoze-data/knowledge-resource-processor-core';
+import { I18n } from '@newcoze-arch/i18n';
+import { type TableType, type TableSheet } from '@newcoze-arch/bot-api/memory';
 import { Button, Modal } from '@coze-arch/coze-design';
 
 import { type TableFieldData } from '../database-table-data/type';

@@ -29,7 +29,7 @@ export enum MessageType {
 
 export enum NoticeCarrierType {
   /** 历史存量任务 */
-  CozeHome = 1,
+  NewcozeHome = 1,
   /** 通知中心 */
   NoticeCenter = 2,
   /** 关注feed */
@@ -66,7 +66,7 @@ export enum NoticeType {
   All = 3,
 }
 
-export interface CozeMessage {
+export interface NewcozeMessage {
   /** 会话id */
   ConversationId: string;
   /** 消息类型 */

@@ -20,7 +20,7 @@ import {
   type VCSCanvasData,
   type OperationInfo,
   type WorkFlowStatus,
-} from '@coze-arch/bot-api/workflow_api';
+} from '@newcoze-arch/bot-api/workflow_api';
 
 export type WorkflowInfo = Omit<Workflow, 'status'> & {
   status?: WorkFlowDevStatus | WorkFlowStatus;

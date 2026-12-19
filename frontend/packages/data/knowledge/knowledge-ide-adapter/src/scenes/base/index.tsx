@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { useGetKnowledgeType } from '@coze-data/knowledge-ide-base/hooks/use-case';
-import { FormatType } from '@coze-arch/bot-api/knowledge';
+import { useGetKnowledgeType } from '@newcoze-data/knowledge-ide-base/hooks/use-case';
+import { FormatType } from '@newcoze-arch/bot-api/knowledge';
 
 import { type BaseKnowledgeIDEProps } from './types';
 import { BaseKnowledgeTextIDE } from './text-ide';

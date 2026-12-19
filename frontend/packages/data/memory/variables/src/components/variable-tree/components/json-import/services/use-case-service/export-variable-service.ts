@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type VariableChannel } from '@coze-arch/bot-api/memory';
+import { type VariableChannel } from '@newcoze-arch/bot-api/memory';
 
 import { type ViewVariableType } from '@/store/variable-groups/types';
 import { useVariableGroupsStore } from '@/store/variable-groups/store';

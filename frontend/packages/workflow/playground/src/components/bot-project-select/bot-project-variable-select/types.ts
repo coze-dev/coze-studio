@@ -16,7 +16,7 @@
 
 import { type CSSProperties, type ReactNode } from 'react';
 
-import { type IntelligenceType } from '@coze-arch/idl/intelligence_api';
+import { type IntelligenceType } from '@newcoze-arch/idl/intelligence_api';
 
 import { type VariableMetaWithNode } from '@/form-extensions/typings';
 import type {

@@ -17,7 +17,7 @@
 import { type FC } from 'react';
 
 import { get } from 'lodash-es';
-import { type StandardNodeType } from '@coze-workflow/base';
+import { type StandardNodeType } from '@newcoze-workflow/base';
 
 import { isPluginCategoryNodeTemplate } from '@/utils';
 import { type NodeCategory } from '@/typing';

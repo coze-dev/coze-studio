@@ -16,11 +16,11 @@
 
 import { devtools } from 'zustand/middleware';
 import { create } from 'zustand';
-import { type CSpan } from '@coze-devops/common-modules/query-trace';
+import { type CSpan } from '@newcoze-devops/common-modules/query-trace';
 import {
   type GetTracesMetaInfoData,
   type Span,
-} from '@coze-arch/bot-api/ob_query_api';
+} from '@newcoze-arch/bot-api/ob_query_api';
 
 import {
   type BasicInfo,

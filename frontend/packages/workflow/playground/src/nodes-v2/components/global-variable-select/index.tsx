@@ -29,14 +29,14 @@ import {
   WorkflowVariableService,
   useGlobalVariableServiceState,
   isGlobalVariableKey,
-} from '@coze-workflow/variable';
+} from '@newcoze-workflow/variable';
 import {
   type ViewVariableType,
   ValueExpressionType,
   VARIABLE_TYPE_ALIAS_MAP,
-} from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
-import { type Select as SemiSelect } from '@coze-arch/bot-semi';
+} from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
+import { type Select as SemiSelect } from '@newcoze-arch/bot-semi';
 import {
   IconCozCross,
   IconCozEmpty,
@@ -240,8 +240,8 @@ export const GlobalVariableSelect = (props: Props) => {
               style={{
                 fontSize: '14px',
                 color: selectedItem?.name
-                  ? 'rgba(var(--coze-fg-1),var(--coze-fg-1-alpha))'
-                  : 'rgba(var(--coze-yellow-5), 1)',
+                  ? 'rgba(var(--newcoze-fg-1),var(--newcoze-fg-1-alpha))'
+                  : 'rgba(var(--newcoze-yellow-5), 1)',
               }}
             >
               {getIconByType(selectedItem?.type)}
@@ -249,8 +249,8 @@ export const GlobalVariableSelect = (props: Props) => {
             <span
               style={{
                 color: selectedItem?.name
-                  ? 'rgba(var(--coze-fg-3),var(--coze-fg-3-alpha))'
-                  : 'rgba(var(--coze-yellow-5), 1)',
+                  ? 'rgba(var(--newcoze-fg-3),var(--newcoze-fg-3-alpha))'
+                  : 'rgba(var(--newcoze-yellow-5), 1)',
               }}
             >
               {selectedItem?.name || I18n.t('workflow_variable_undefined')}

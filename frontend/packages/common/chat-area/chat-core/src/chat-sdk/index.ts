@@ -15,7 +15,7 @@
  */
 
 /**
- * @module @coze-common/chat-core
+ * @module @newcoze-common/chat-core
  * Expose all external interfaces
  */
 import EventEmitter from 'eventemitter3';

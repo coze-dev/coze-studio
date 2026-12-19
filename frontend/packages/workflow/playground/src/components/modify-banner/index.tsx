@@ -16,7 +16,7 @@
 
 import { isEmpty } from 'lodash-es';
 import classNames from 'classnames';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozCross } from '@coze-arch/coze-design/icons';
 import { Banner } from '@coze-arch/coze-design';
 

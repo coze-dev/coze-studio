@@ -21,10 +21,10 @@ import CronGenerator from 'cron-string-generator';
 import {
   type ValueExpression,
   ValueExpressionType,
-} from '@coze-workflow/base/types';
-import { REPORT_EVENTS as ReportEventNames } from '@coze-arch/report-events';
-import { I18n } from '@coze-arch/i18n';
-import { CustomError } from '@coze-arch/bot-error';
+} from '@newcoze-workflow/base/types';
+import { REPORT_EVENTS as ReportEventNames } from '@newcoze-arch/report-events';
+import { I18n } from '@newcoze-arch/i18n';
+import { CustomError } from '@newcoze-arch/bot-error';
 import { Cascader, type CascaderData } from '@coze-arch/coze-design';
 
 const hoursSize = 24;

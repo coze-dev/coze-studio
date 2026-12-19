@@ -17,27 +17,27 @@
 /* eslint-disable complexity */
 /* eslint-disable max-lines */
 /* eslint-disable max-lines-per-function */
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { useNavigate, useSearchParams } from 'react-router-dom';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
 import { useRequest, useUpdateEffect } from 'ahooks';
-import { useGetToolColumnsAdapter } from '@coze-studio/plugin-tool-columns-adapter';
-import { InitialAction } from '@coze-studio/plugin-shared';
-import { BizPluginPublishPopover } from '@coze-studio/plugin-publish-ui-adapter';
-import { UIBreadcrumb } from '@coze-studio/components';
+import { useGetToolColumnsAdapter } from '@newcoze/plugin-tool-columns-adapter';
+import { InitialAction } from '@newcoze/plugin-shared';
+import { BizPluginPublishPopover } from '@newcoze/plugin-publish-ui-adapter';
+import { UIBreadcrumb } from '@newcoze/components';
 import {
   usePluginCallbacks,
   usePluginHistoryController,
   usePluginNavigate,
   usePluginStore,
   useUnmountUnlock,
-} from '@coze-studio/bot-plugin-store';
-import { useReportTti } from '@coze-arch/report-tti';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { useErrorHandler } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze/bot-plugin-store';
+import { useReportTti } from '@newcoze-arch/report-tti';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { useErrorHandler } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconButton,
   Button,
@@ -49,11 +49,11 @@ import {
   Banner,
   Popconfirm,
 } from '@coze-arch/coze-design';
-import { renderHtmlTitle } from '@coze-arch/bot-utils';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { UIEmpty } from '@coze-arch/bot-semi';
-import { IconCodeOutlined } from '@coze-arch/bot-icons';
-import { CustomError } from '@coze-arch/bot-error';
+import { renderHtmlTitle } from '@newcoze-arch/bot-utils';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { UIEmpty } from '@newcoze-arch/bot-semi';
+import { IconCodeOutlined } from '@newcoze-arch/bot-icons';
+import { CustomError } from '@newcoze-arch/bot-error';
 import {
   type PluginAPIInfo,
   type GetUpdatedAPIsResponse,
@@ -61,9 +61,9 @@ import {
   CreationMethod,
   PluginType,
   type GetPluginInfoResponse,
-} from '@coze-arch/bot-api/plugin_develop';
-import { PluginDevelopApi } from '@coze-arch/bot-api';
-import { useEditExample } from '@coze-agent-ide/bot-plugin-tools';
+} from '@newcoze-arch/bot-api/plugin_develop';
+import { PluginDevelopApi } from '@newcoze-arch/bot-api';
+import { useEditExample } from '@newcoze-agent-ide/bot-plugin-tools';
 
 import PluginHeader from '@/components/plugin-header';
 
@@ -78,7 +78,7 @@ import { CreateTool, useCreateTool } from './create-tool';
 import s from './index.module.less';
 
 const creationMethodText = {
-  [CreationMethod.COZE]: I18n.t('create_tool'),
+  [CreationMethod.NEWCOZE]: I18n.t('create_tool'),
   [CreationMethod.IDE]: I18n.t('plugin_creation_create_tool_in_ide'),
 };
 
@@ -135,7 +135,7 @@ const PluginDetailPage = ({
     })),
   );
   const isCloudIDEPlugin = pluginInfo?.creation_method === CreationMethod.IDE;
-  const isCozePlugin = pluginInfo?.creation_method === CreationMethod.COZE;
+  const isNewcozePlugin = pluginInfo?.creation_method === CreationMethod.NEWCOZE;
   const isInLibraryScope = typeof projectId === 'undefined';
   const pluginHistoryController = usePluginHistoryController();
 
@@ -413,7 +413,7 @@ const PluginDetailPage = ({
 
   const isRenderIDEPublishButton = isRenderPublishButton && isCloudIDEPlugin;
 
-  const isRenderCozePluginPublishButton = isRenderPublishButton && isCozePlugin;
+  const isRenderNewcozePluginPublishButton = isRenderPublishButton && isNewcozePlugin;
 
   return (
     <div className={s['tool-wrapper']}>
@@ -547,7 +547,7 @@ const PluginDetailPage = ({
                       </Button>
                     </Tooltip>
                   ) : null}
-                  {isRenderCozePluginPublishButton ? (
+                  {isRenderNewcozePluginPublishButton ? (
                     <Popconfirm
                       visible={showPublishCheckPop}
                       onCancel={() => setShowPublishCheckPop(false)}

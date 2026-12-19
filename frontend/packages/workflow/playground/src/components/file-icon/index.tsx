@@ -17,7 +17,7 @@
 import { type CSSProperties } from 'react';
 
 import { IconCozFileImage } from '@coze-arch/coze-design/illustrations';
-import { Spin, Image } from '@coze-arch/bot-semi';
+import { Spin, Image } from '@newcoze-arch/bot-semi';
 
 import {
   FileItemStatus,

@@ -17,4 +17,4 @@
 export {
   PluginSettingEnter,
   type IAgentSkillPluginSettingModalProps,
-} from '@coze-agent-ide/plugin-setting';
+} from '@newcoze-agent-ide/plugin-setting';

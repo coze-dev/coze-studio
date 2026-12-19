@@ -16,8 +16,8 @@
 
 import { useShallow } from 'zustand/react/shallow';
 import classNames from 'classnames';
-import { MessageBox as UIKitMessageBox } from '@coze-common/chat-uikit';
-import { type GetBotInfo } from '@coze-common/chat-uikit-shared';
+import { MessageBox as UIKitMessageBox } from '@newcoze-common/chat-uikit';
+import { type GetBotInfo } from '@newcoze-common/chat-uikit-shared';
 
 import { type ComponentTypesMap } from '../types';
 import {

@@ -15,7 +15,7 @@
  */
 
 /* eslint-disable @typescript-eslint/naming-convention */
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 /* eslint-disable max-lines-per-function */
 import {
   createParser,

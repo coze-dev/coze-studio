@@ -18,7 +18,7 @@ import { useDrag } from 'react-dnd';
 import React, { type PropsWithChildren } from 'react';
 
 import classNames from 'classnames';
-import { concatTestId, type StandardNodeType } from '@coze-workflow/base';
+import { concatTestId, type StandardNodeType } from '@newcoze-workflow/base';
 import { Tooltip, type TooltipProps } from '@coze-arch/coze-design';
 import { useEntity, useService } from '@flowgram-adapter/free-layout-editor';
 import { type WorkflowNodeJSON } from '@flowgram-adapter/free-layout-editor';

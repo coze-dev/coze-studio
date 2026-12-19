@@ -21,7 +21,7 @@ import {
   VariableTypeDTO,
   type VariableMetaDTO,
   AssistTypeDTO,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 // Type mapping to be converted
 const VariableType2JsonSchemaProps = {

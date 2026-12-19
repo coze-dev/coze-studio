@@ -99,7 +99,7 @@ export class CommentEditorModel {
   public get element(): HTMLDivElement | null {
     try {
       return ReactEditor.toDOMNode(this.editor, this.editor) as HTMLDivElement;
-      // eslint-disable-next-line @coze-arch/use-error-in-catch -- no need
+      // eslint-disable-next-line @newcoze-arch/use-error-in-catch -- no need
     } catch (error) {
       return null;
     }

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function -- ChatInput */
+/* eslint-disable @newcoze-arch/max-line-per-function -- ChatInput */
 import {
   forwardRef,
   type ForwardRefExoticComponent,
@@ -34,14 +34,14 @@ import {
   type SendFileMessagePayload,
   MAX_FILE_MBYTE,
   Layout,
-} from '@coze-common/chat-uikit-shared';
+} from '@newcoze-common/chat-uikit-shared';
 import {
   useUIKitCustomComponent,
   ChatInput as UIKitChatInput,
   type InputRefObject,
-} from '@coze-common/chat-uikit';
-import { safeAsyncThrow } from '@coze-common/chat-area-utils';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-common/chat-uikit';
+import { safeAsyncThrow } from '@newcoze-common/chat-area-utils';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { BatchUploadFileList } from '../batch-upload-file-list';
 import { getSendMultimodalMessageStrategy } from '../../utils/message';
@@ -371,7 +371,7 @@ export const ChatInput: <T extends OverrideProps>(
             sendButtonTooltipContent: I18n.t('mkpl_send_tooltips'),
             moreButtonTooltipContent: uploadButtonTooltipContent,
             clearContextButtonTooltipContent: clearContextTooltipContent,
-            clearHistoryButtonTooltipContent: I18n.t('coze_home_delete_btn'),
+            clearHistoryButtonTooltipContent: I18n.t('newcoze_home_delete_btn'),
             audioButtonTooltipContent: I18n.t(
               'chat_input_hover_tip_voice_input_button',
             ),

@@ -1,10 +1,10 @@
-# @coze-arch/bot-tea
+# @newcoze-arch/bot-tea
 
 bot tea wrapper
 
 ## Overview
 
-This package is part of the Coze Studio monorepo and provides architecture functionality. It includes store, plugin, logger.
+This package is part of the Newcoze monorepo and provides architecture functionality. It includes store, plugin, logger.
 
 ## Getting Started
 
@@ -15,7 +15,7 @@ Add this package to your `package.json`:
 ```json
 {
   "dependencies": {
-    "@coze-arch/bot-tea": "workspace:*"
+    "@newcoze-arch/bot-tea": "workspace:*"
   }
 }
 ```
@@ -29,7 +29,7 @@ rush update
 ### Usage
 
 ```typescript
-import { /* exported functions/components */ } from '@coze-arch/bot-tea';
+import { /* exported functions/components */ } from '@newcoze-arch/bot-tea';
 
 // Example usage
 // TODO: Add specific usage examples
@@ -68,7 +68,7 @@ import { /* exported functions/components */ } from '@coze-arch/bot-tea';
   ProductEventEntityType,
   ProductShowFrontParams,
   DocClickCommonParams,`
-- `const LANDING_PAGE_URL_KEY = 'coze_landing_page_url';`
+- `const LANDING_PAGE_URL_KEY = 'newcoze_landing_page_url';`
 
 
 For detailed API documentation, please refer to the TypeScript definitions.
@@ -84,7 +84,7 @@ This package is built with:
 
 ## Contributing
 
-This package is part of the Coze Studio monorepo. Please follow the monorepo contribution guidelines.
+This package is part of the Newcoze monorepo. Please follow the monorepo contribution guidelines.
 
 ## License
 

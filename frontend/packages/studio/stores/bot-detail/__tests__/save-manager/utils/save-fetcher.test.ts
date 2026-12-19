@@ -15,10 +15,10 @@
  */
 
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
-import { REPORT_EVENTS } from '@coze-arch/report-events';
-import { reporter } from '@coze-arch/logger';
-import { BotPageFromEnum } from '@coze-arch/bot-typings/common';
-import { PlaygroundApi } from '@coze-arch/bot-api';
+import { REPORT_EVENTS } from '@newcoze-arch/report-events';
+import { reporter } from '@newcoze-arch/logger';
+import { BotPageFromEnum } from '@newcoze-arch/bot-typings/common';
+import { PlaygroundApi } from '@newcoze-arch/bot-api';
 
 import { usePageRuntimeStore } from '../../../src/store/page-runtime';
 import { useCollaborationStore } from '../../../src/store/collaboration';
@@ -29,14 +29,14 @@ import {
 } from '../../../src/save-manager/utils/save-fetcher';
 
 // simulated dependency
-vi.mock('@coze-arch/logger', () => ({
+vi.mock('@newcoze-arch/logger', () => ({
   reporter: {
     successEvent: vi.fn(),
     errorEvent: vi.fn(),
   },
 }));
 
-vi.mock('@coze-arch/bot-api', () => ({
+vi.mock('@newcoze-arch/bot-api', () => ({
   PlaygroundApi: {
     UpdateDraftBotInfoAgw: vi.fn(),
   },

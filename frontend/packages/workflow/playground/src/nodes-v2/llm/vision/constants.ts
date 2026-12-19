@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type ValueExpression, ValueExpressionType } from '@coze-workflow/base';
+import { type ValueExpression, ValueExpressionType } from '@newcoze-workflow/base';
 
 export const DEFUALT_VISION_INPUT: ValueExpression = {
   type: ValueExpressionType.REF,

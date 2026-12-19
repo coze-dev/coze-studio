@@ -19,11 +19,11 @@ package convert
 import (
 	"time"
 
-	"github.com/coze-dev/coze-studio/backend/domain/knowledge/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/knowledge/internal/consts"
-	"github.com/coze-dev/coze-studio/backend/infra/document"
-	"github.com/coze-dev/coze-studio/backend/infra/document/parser"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/domain/knowledge/entity"
+	"github.com/newcoze/newcoze/backend/domain/knowledge/internal/consts"
+	"github.com/newcoze/newcoze/backend/infra/document"
+	"github.com/newcoze/newcoze/backend/infra/document/parser"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
 )
 
 func DocumentToParseConfig(doc *entity.Document) *parser.Config {
@@ -51,6 +51,18 @@ func ToParseConfig(fileExtension parser.FileExtension, ps *entity.ParsingStrateg
 	}
 
 	var c *parser.ChunkingStrategy
+	if cs == nil {
+		// Historical documents may have no chunking strategy persisted (NULL in parse_rule).
+		// Fall back to the default strategy so parsers never dereference a nil pointer.
+		cs = &entity.ChunkingStrategy{
+			ChunkType:       parser.ChunkTypeDefault,
+			ChunkSize:       consts.DefaultChunkSize,
+			Separator:       consts.DefaultSeparator,
+			Overlap:         consts.DefaultOverlap,
+			TrimSpace:       consts.DefaultTrimSpace,
+			TrimURLAndEmail: consts.DefaultTrimURLAndEmail,
+		}
+	}
 	if cs != nil {
 		c = &parser.ChunkingStrategy{
 			ChunkType:       cs.ChunkType,

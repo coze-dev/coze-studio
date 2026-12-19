@@ -16,7 +16,7 @@
 
 import { useState, type ComponentProps, type PropsWithChildren } from 'react';
 
-import { Form, Popover, UIButton, UIInput } from '@coze-arch/bot-semi';
+import { Form, Popover, UIButton, UIInput } from '@newcoze-arch/bot-semi';
 
 import styles from './index.module.less';
 

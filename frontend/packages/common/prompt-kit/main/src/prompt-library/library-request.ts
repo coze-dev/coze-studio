@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type ResourceAction, ResType } from '@coze-arch/idl/plugin_develop';
-import { PlaygroundApi, PluginDevelopApi } from '@coze-arch/bot-api';
+import { type ResourceAction, ResType } from '@newcoze-arch/idl/plugin_develop';
+import { PlaygroundApi, PluginDevelopApi } from '@newcoze-arch/bot-api';
 export interface LibraryInfo {
   id: string;
   name: string;

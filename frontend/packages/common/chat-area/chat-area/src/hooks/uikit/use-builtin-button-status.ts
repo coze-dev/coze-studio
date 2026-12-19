@@ -15,7 +15,7 @@
  */
 
 import { useShallow } from 'zustand/react/shallow';
-import { type UiKitChatInputButtonStatus } from '@coze-common/chat-uikit-shared';
+import { type UiKitChatInputButtonStatus } from '@newcoze-common/chat-uikit-shared';
 
 import { useMessagesOverview } from '../public/use-messages-overview';
 import { useCouldSendNewMessage } from '../messages/use-stop-responding';

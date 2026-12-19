@@ -17,9 +17,9 @@
 import { Children, useMemo, type FC, type PropsWithChildren } from 'react';
 
 import classNames from 'classnames';
-import { AbilityScope } from '@coze-agent-ide/tool-config';
+import { AbilityScope } from '@newcoze-agent-ide/tool-config';
 import { Spin } from '@coze-arch/coze-design';
-import { PlacementEnum, useLayoutContext } from '@coze-arch/bot-hooks';
+import { PlacementEnum, useLayoutContext } from '@newcoze-arch/bot-hooks';
 
 import { ToolContainer } from '../tool-container';
 import { useSubscribeToolStore } from '../../hooks/public/store/use-tool-store';

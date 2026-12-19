@@ -27,7 +27,7 @@ import {
 import { nanoid } from 'nanoid';
 import { cloneDeep, omit } from 'lodash-es';
 import { useRequest } from 'ahooks';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozCross, IconCozLongArrowUp } from '@coze-arch/coze-design/icons';
 import {
   Button,
@@ -37,16 +37,16 @@ import {
   Tag,
   Toast,
 } from '@coze-arch/coze-design';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { type PublishConnectorInfo } from '@coze-arch/bot-api/developer_api';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { type PublishConnectorInfo } from '@newcoze-arch/bot-api/developer_api';
 import {
   type FeishuBaseConfig,
   type InputComponent,
   type InputConfig,
   type OutputSubComponent,
   type OutputSubComponentItem,
-} from '@coze-arch/bot-api/connector_api';
-import { connectorApi, DeveloperApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/connector_api';
+import { connectorApi, DeveloperApi } from '@newcoze-arch/bot-api';
 
 import { OUTPUT_TYPE_TEXT } from '../validate/utils';
 import { useSubscribeAndUpdateConfig } from '../validate/field-interaction';

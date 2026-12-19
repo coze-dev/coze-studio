@@ -14,14 +14,14 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
-import { Image } from '@coze-arch/bot-semi';
-import { Collapsible } from '@coze-studio/components/collapsible-icon-button';
-import { ModelOptionThumb } from '@coze-agent-ide/model-manager/model-select-v2';
+import { I18n } from '@newcoze-arch/i18n';
+import { Image } from '@newcoze-arch/bot-semi';
+import { Collapsible } from '@newcoze/components/collapsible-icon-button';
+import { ModelOptionThumb } from '@newcoze-agent-ide/model-manager/model-select-v2';
 import {
   SingleAgentModelView as SingleAgentModelViewBase,
   type SingleAgentModelViewProps,
-} from '@coze-agent-ide/bot-config-area';
+} from '@newcoze-agent-ide/bot-config-area';
 import { IconCozArrowDown } from '@coze-arch/coze-design/icons';
 import { Button, Tag } from '@coze-arch/coze-design';
 

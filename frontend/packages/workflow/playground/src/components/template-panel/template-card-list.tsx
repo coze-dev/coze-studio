@@ -17,11 +17,11 @@
 import React, { useState, type ForwardedRef } from 'react';
 
 import classNames from 'classnames';
-import { type Workflow } from '@coze-arch/idl/workflow_api';
+import { type Workflow } from '@newcoze-arch/idl/workflow_api';
 import {
   InteractiveType,
   getPreferInteractiveType,
-} from '@coze-common/mouse-pad-selector';
+} from '@newcoze-common/mouse-pad-selector';
 
 import { useTemplateService } from '@/hooks/use-template-service';
 

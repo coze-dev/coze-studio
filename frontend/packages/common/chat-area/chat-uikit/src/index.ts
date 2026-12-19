@@ -34,16 +34,16 @@ export {
   getWriteLocalStoreValue,
 } from './utils/local-cache';
 
-import { ContentType } from '@coze-common/chat-core/message/types';
+import { ContentType } from '@newcoze-common/chat-core/message/types';
 
 export { ContentType };
 
 export { SUCCESS_FILE_ICON_MAP } from './components/contents/file-content/components/FileCard/constants';
 export {
-  CozeImage,
-  CozeImageWithPreview,
-  CozeImageProps,
-} from './components/md-box-slots/coze-image';
+  NewcozeImage,
+  NewcozeImageWithPreview,
+  NewcozeImageProps,
+} from './components/md-box-slots/newcoze-image';
 export { useUIKitCustomComponent } from './context/custom-components';
 
 export { MESSAGE_TYPE_VALID_IN_TEXT_LIST } from './constants/content-box';
@@ -55,9 +55,9 @@ export {
 
 export { MODE_CONFIG } from './components/chat/with-rule-img-background/const';
 
-export { CozeLink } from './components/md-box-slots/link';
+export { NewcozeLink } from './components/md-box-slots/link';
 
-export { LazyCozeMdBox } from './components/common/coze-md-box/lazy';
+export { LazyNewcozeMdBox } from './components/common/newcoze-md-box/lazy';
 export { type MessageBoxProps } from './components/common/message-box/type';
 
 export { NO_MESSAGE_ID_MARK } from './constants/grab';

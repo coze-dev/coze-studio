@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/no-batch-import-or-export */
+/* eslint-disable @newcoze-arch/no-batch-import-or-export */
 import { type MutableRefObject } from 'react';
 
 import { cloneDeep } from 'lodash-es';
@@ -22,8 +22,8 @@ import { useMemoizedFn } from 'ahooks';
 import {
   type IFormSchema,
   useTestRunFormStore,
-} from '@coze-workflow/test-run-next';
-import { useTestFormService } from '@coze-workflow/test-run';
+} from '@newcoze-workflow/test-run-next';
+import { useTestFormService } from '@newcoze-workflow/test-run';
 
 import { type TestRunFormModel } from './test-run-form-model';
 import * as ModeFormKit from './mode-form-kit';

@@ -16,7 +16,7 @@
 
 import copy from 'copy-to-clipboard';
 import { type EditorAPI } from '@coze-editor/editor/preset-prompt';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Button, Toast } from '@coze-arch/coze-design';
 
 export const CopyPrompt = (props: {

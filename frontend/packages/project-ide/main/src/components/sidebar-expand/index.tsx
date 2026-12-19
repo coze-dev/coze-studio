@@ -28,8 +28,8 @@ import {
   useCurrentWidget,
   useProjectIDEServices,
   useSplitScreenArea,
-} from '@coze-project-ide/framework';
-import { usePrimarySidebarStore } from '@coze-project-ide/biz-components';
+} from '@newcoze-project-ide/framework';
+import { usePrimarySidebarStore } from '@newcoze-project-ide/biz-components';
 import { IconCozSideExpand } from '@coze-arch/coze-design/icons';
 import { IconButton, Popover } from '@coze-arch/coze-design';
 

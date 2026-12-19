@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type MixInitResponse } from '@coze-common/chat-area';
+import { type MixInitResponse } from '@newcoze-common/chat-area';
 
 import { type EInputMode } from '@/types/props';
 
@@ -107,7 +107,7 @@ export type InitData = Pick<
   };
 };
 
-export interface CozeApiFullFilledRes {
+export interface NewcozeApiFullFilledRes {
   status: string;
   reason: {
     code: number;

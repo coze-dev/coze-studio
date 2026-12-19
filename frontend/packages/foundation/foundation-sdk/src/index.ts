@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type useCurrentTheme as useCurrentThemeOfSDK } from '@coze-arch/foundation-sdk';
+import { type useCurrentTheme as useCurrentThemeOfSDK } from '@newcoze-arch/foundation-sdk';
 import { useTheme } from '@coze-arch/coze-design';
 
 export const useCurrentTheme: typeof useCurrentThemeOfSDK = () =>
@@ -38,6 +38,6 @@ export {
   getLoginStatus,
 } from './user';
 
-export { BackButton, SideSheetMenu } from '@coze-foundation/layout';
+export { BackButton, SideSheetMenu } from '@newcoze-foundation/layout';
 
 export { useSpace } from './space';

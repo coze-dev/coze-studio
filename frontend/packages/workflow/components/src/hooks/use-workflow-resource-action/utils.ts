@@ -18,8 +18,8 @@ import {
   ProductDraftStatus,
   SchemaType,
   type FrontWorkflowInfo,
-} from '@coze-workflow/base';
-import { type ResourceInfo } from '@coze-arch/bot-api/plugin_develop';
+} from '@newcoze-workflow/base';
+import { type ResourceInfo } from '@newcoze-arch/bot-api/plugin_develop';
 
 import { type WorkflowResourceBizExtend } from './type';
 

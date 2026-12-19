@@ -15,7 +15,7 @@
  */
 
 import { type Validate } from '@flowgram-adapter/free-layout-editor';
-import { inputTreeValidator } from '@coze-workflow/nodes';
+import { inputTreeValidator } from '@newcoze-workflow/nodes';
 
 /**
  * tree input validator

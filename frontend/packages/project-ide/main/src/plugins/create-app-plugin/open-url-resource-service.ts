@@ -31,7 +31,7 @@ import {
   DisposableCollection,
   ApplicationShell,
   type ReactWidget,
-} from '@coze-project-ide/framework';
+} from '@newcoze-project-ide/framework';
 
 @injectable()
 export class OpenURIResourceService {

@@ -18,13 +18,13 @@ import React, { type FC } from 'react';
 
 import { isEqual } from 'lodash-es';
 import classNames from 'classnames';
-import { MessageBox as UIKitMessageBox } from '@coze-common/chat-uikit';
-import { ContentType } from '@coze-common/chat-core';
-import { I18n } from '@coze-arch/i18n';
+import { MessageBox as UIKitMessageBox } from '@newcoze-common/chat-uikit';
+import { ContentType } from '@newcoze-common/chat-core';
+import { I18n } from '@newcoze-arch/i18n';
 import { Tooltip } from '@coze-arch/coze-design';
-import { IconAlertStroked } from '@coze-arch/bot-icons';
+import { IconAlertStroked } from '@newcoze-arch/bot-icons';
 import { IconSpin } from '@douyinfe/semi-icons';
-import { Layout } from '@coze-common/chat-uikit-shared';
+import { Layout } from '@newcoze-common/chat-uikit-shared';
 
 import { type ComponentTypesMap } from '../types';
 import { getMessageUniqueKey } from '../../utils/message';

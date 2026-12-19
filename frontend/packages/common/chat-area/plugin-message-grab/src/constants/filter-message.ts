@@ -14,6 +14,6 @@
  * limitations under the License.
  */
 
-import { messageSource } from '@coze-common/chat-area';
+import { messageSource } from '@newcoze-common/chat-area';
 
 export const FILTER_MESSAGE_SOURCE: number[] = [messageSource.Notice];

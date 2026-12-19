@@ -35,10 +35,10 @@ import {
   ValueExpressionType,
   ViewVariableType,
   useNodeTestId,
-} from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 import { Toast, Tree } from '@coze-arch/coze-design';
-import { type TreeNodeData, type TreeProps } from '@coze-arch/bot-semi/Tree';
+import { type TreeNodeData, type TreeProps } from '@newcoze-arch/bot-semi/Tree';
 
 import { FormCard } from '../form-card';
 import { AddItemButton } from '../add-item-button';

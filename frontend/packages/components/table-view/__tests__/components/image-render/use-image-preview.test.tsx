@@ -113,19 +113,19 @@ vi.mock('@coze-arch/coze-design/icons', () => ({
   },
 }));
 
-vi.mock('@coze-arch/bot-icons', () => ({
+vi.mock('@newcoze-arch/bot-icons', () => ({
   IconImageFailOutlined: function IconImageFailOutlined() {
     return <div data-testid="image-fail-icon" />;
   },
 }));
 
-vi.mock('@coze-arch/i18n', () => ({
+vi.mock('@newcoze-arch/i18n', () => ({
   I18n: {
     t: (key: string) => `translated_${key}`,
   },
 }));
 
-vi.mock('@coze-arch/bot-api', () => ({
+vi.mock('@newcoze-arch/bot-api', () => ({
   DeveloperApi: {
     UploadFile: vi.fn().mockResolvedValue({
       data: {
@@ -136,8 +136,8 @@ vi.mock('@coze-arch/bot-api', () => ({
   },
 }));
 
-vi.mock('@coze-data/utils', () => ({
-  useDataModalWithCoze: function useDataModalWithCoze({
+vi.mock('@newcoze-data/utils', () => ({
+  useDataModalWithNewcoze: function useDataModalWithNewcoze({
     width,
     title,
     onOk,
@@ -168,7 +168,7 @@ vi.mock('../../../src/components/renders/image-render/utils', () => ({
 }));
 
 // Simulate CustomError
-vi.mock('@coze-arch/bot-error', () => ({
+vi.mock('@newcoze-arch/bot-error', () => ({
   CustomError: class CustomError extends Error {
     constructor(event: string, message: string) {
       super(message);

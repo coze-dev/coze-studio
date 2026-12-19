@@ -15,13 +15,13 @@
  */
 
 import { vi, describe, it, expect, beforeAll, beforeEach } from 'vitest';
-import { Toast } from '@coze-arch/bot-semi';
-import { axiosInstance, isApiError, ApiError } from '@coze-arch/bot-http';
+import { Toast } from '@newcoze-arch/bot-semi';
+import { axiosInstance, isApiError, ApiError } from '@newcoze-arch/bot-http';
 
 // Import axios configuration to trigger Toast configuration
 import '../src/axios';
 
-vi.mock('@coze-arch/bot-semi', () => ({
+vi.mock('@newcoze-arch/bot-semi', () => ({
   Toast: {
     config: vi.fn(),
     error: vi.fn(),
@@ -29,7 +29,7 @@ vi.mock('@coze-arch/bot-semi', () => ({
 }));
 
 // emulating the isApiError function
-vi.mock('@coze-arch/bot-http', () => {
+vi.mock('@newcoze-arch/bot-http', () => {
   // Save the original axiosInstant.interceptors.response.use method
   const originalUse = vi.fn();
 

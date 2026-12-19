@@ -18,8 +18,8 @@ import { useState, useRef } from 'react';
 
 import axios, { type Canceler } from 'axios';
 import { useQuery } from '@tanstack/react-query';
-import { workflowApi } from '@coze-workflow/base/api';
-import { useUpdateEffect } from '@coze-arch/hooks';
+import { workflowApi } from '@newcoze-workflow/base/api';
+import { useUpdateEffect } from '@newcoze-arch/hooks';
 
 import { useMergeConfirm } from '../workflow-header/hooks';
 import { useGlobalState } from '../../hooks';

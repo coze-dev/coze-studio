@@ -29,7 +29,7 @@ import {
 import {
   DEFAULT_BATCH_CONCURRENT_SIZE,
   DEFAULT_BATCH_SIZE,
-} from '@coze-workflow/nodes';
+} from '@newcoze-workflow/nodes';
 import {
   type BatchVOInputList,
   concatTestId,
@@ -37,10 +37,10 @@ import {
   type ValueExpression,
   ValueExpressionType,
   ViewVariableType,
-} from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
-import { Popover } from '@coze-arch/bot-semi';
-import { IconSetting } from '@coze-arch/bot-icons';
+} from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
+import { Popover } from '@newcoze-arch/bot-semi';
+import { IconSetting } from '@newcoze-arch/bot-icons';
 import { IconCozMinus, IconCozPlus } from '@coze-arch/coze-design/icons';
 import { IconButton } from '@coze-arch/coze-design';
 

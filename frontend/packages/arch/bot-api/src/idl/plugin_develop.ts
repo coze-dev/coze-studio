@@ -14,5 +14,5 @@
  * limitations under the License.
  */
 
-export * from '@coze-arch/idl/plugin_develop';
-export { default as default } from '@coze-arch/idl/plugin_develop';
+export * from '@newcoze-arch/idl/plugin_develop';
+export { default as default } from '@newcoze-arch/idl/plugin_develop';

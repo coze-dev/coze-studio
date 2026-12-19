@@ -15,7 +15,7 @@
  */
 
 import { inject, injectable } from 'inversify';
-import { type URI } from '@coze-project-ide/core';
+import { type URI } from '@newcoze-project-ide/core';
 
 import { WidgetManager } from '../widget-manager';
 import { type ReactWidget } from '../widget/react-widget';

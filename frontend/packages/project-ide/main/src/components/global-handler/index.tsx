@@ -16,7 +16,7 @@
 
 import { useState, useEffect } from 'react';
 
-import { type WsMessageProps } from '@coze-project-ide/framework/src/types';
+import { type WsMessageProps } from '@newcoze-project-ide/framework/src/types';
 import {
   useIDEService,
   ErrorService,
@@ -26,17 +26,17 @@ import {
   useWsListener,
   useGetUIWidgetFromId,
   getURIPathByPathname,
-} from '@coze-project-ide/framework';
+} from '@newcoze-project-ide/framework';
 import {
   BizResourceTypeEnum,
   ProjectResourceGroupType,
   usePrimarySidebarStore,
-} from '@coze-project-ide/biz-components';
+} from '@newcoze-project-ide/biz-components';
 import {
   MessageBizType,
   MessageOperateType,
-} from '@coze-arch/idl/workflow_api';
-import { useFlags } from '@coze-arch/bot-flags';
+} from '@newcoze-arch/idl/workflow_api';
+import { useFlags } from '@newcoze-arch/bot-flags';
 
 import { type LayoutRestoreService } from '../../plugins/create-app-plugin/layout-restore-service';
 

@@ -16,8 +16,8 @@
 
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { renderHook } from '@testing-library/react-hooks';
-import { SpaceType } from '@coze-arch/idl/developer_api';
-import { useSpace } from '@coze-arch/foundation-sdk';
+import { SpaceType } from '@newcoze-arch/idl/developer_api';
+import { useSpace } from '@newcoze-arch/foundation-sdk';
 
 import { useSpaceRole } from '../../src/space/use-space-role';
 import { SpaceRoleType } from '../../src/space/constants';
@@ -30,7 +30,7 @@ import {
 import { calcPermission } from '../../src/project/calc-permission';
 
 // simulated dependency
-vi.mock('@coze-arch/foundation-sdk', () => ({
+vi.mock('@newcoze-arch/foundation-sdk', () => ({
   useSpace: vi.fn(),
 }));
 

@@ -22,15 +22,15 @@ import {
   type SetterExtension,
 } from '@flowgram-adapter/free-layout-editor';
 import { useService } from '@flowgram-adapter/free-layout-editor';
-import { WorkflowBatchService } from '@coze-workflow/variable';
-import { sortErrorBody } from '@coze-workflow/nodes';
-import { HistoryService } from '@coze-workflow/history';
+import { WorkflowBatchService } from '@newcoze-workflow/variable';
+import { sortErrorBody } from '@newcoze-workflow/nodes';
+import { HistoryService } from '@newcoze-workflow/history';
 import {
   BatchMode,
   type ResponseFormat,
   type ViewVariableTreeNode,
-} from '@coze-workflow/base';
-import { useNodeTestId } from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
+import { useNodeTestId } from '@newcoze-workflow/base';
 
 import { withValidation } from '../../components/validation';
 import { OutputTree, type OutputTreeProps } from '../../components/output-tree';

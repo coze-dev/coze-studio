@@ -22,9 +22,9 @@ import {
   WorkflowVariableService,
   type ValueExpression,
   ValueExpressionType,
-} from '@coze-workflow/variable';
-import { nodeUtils } from '@coze-workflow/nodes';
-import { type InputValueVO } from '@coze-workflow/base';
+} from '@newcoze-workflow/variable';
+import { nodeUtils } from '@newcoze-workflow/nodes';
+import { type InputValueVO } from '@newcoze-workflow/base';
 
 import { useCodeSetterContext } from '../context';
 

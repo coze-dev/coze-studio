@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type DatabaseConditionLeft } from '@coze-workflow/base';
+import { type DatabaseConditionLeft } from '@newcoze-workflow/base';
 
 import { ConditionTag } from '../../components/condition';
 

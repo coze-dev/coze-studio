@@ -14,4 +14,4 @@
  * limitations under the License.
  */
 
-export { type Creator } from '@coze-arch/bot-api/plugin_develop';
+export { type Creator } from '@newcoze-arch/bot-api/plugin_develop';

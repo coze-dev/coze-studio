@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/no-batch-import-or-export -- all internally named exports */
+/* eslint-disable @newcoze-arch/no-batch-import-or-export -- all internally named exports */
 export * from './auth';
 export * from './user';
 export * from './tool';

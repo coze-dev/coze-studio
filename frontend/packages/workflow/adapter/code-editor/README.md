@@ -1,4 +1,4 @@
-# @coze-workflow/code-editor-adapter
+# @newcoze-workflow/code-editor-adapter
 
 > Project template for react component with storybook.
 

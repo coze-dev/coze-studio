@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { ValueExpressionType } from '@coze-workflow/base';
+import { ValueExpressionType } from '@newcoze-workflow/base';
 import {
   type WorkflowDocument,
   type WorkflowNodeEntity,

@@ -18,13 +18,13 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 
 import cls from 'classnames';
 import { type SchemaObject } from 'ajv';
-import { I18n } from '@coze-arch/i18n';
-import { UIButton, withField } from '@coze-arch/bot-semi';
+import { I18n } from '@newcoze-arch/i18n';
+import { UIButton, withField } from '@newcoze-arch/bot-semi';
 import {
   type editor as monacoEditorNameSpace,
   type OnMount,
-} from '@coze-arch/bot-monaco-editor/types';
-import { Editor as MonacoEditor } from '@coze-arch/bot-monaco-editor';
+} from '@newcoze-arch/bot-monaco-editor/types';
+import { Editor as MonacoEditor } from '@newcoze-arch/bot-monaco-editor';
 import { IconCozBroom, IconCozRefresh } from '@coze-arch/coze-design/icons';
 import { Tooltip } from '@coze-arch/coze-design';
 
@@ -146,7 +146,7 @@ export const JsonEditorAdapter: React.FC<JsonEditorProps> = ({
     try {
       const rs = JSON.parse(value);
       return typeof rs === 'object';
-      // eslint-disable-next-line @coze-arch/use-error-in-catch
+      // eslint-disable-next-line @newcoze-arch/use-error-in-catch
     } catch (error) {
       return false;
     }

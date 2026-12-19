@@ -17,7 +17,7 @@
 import { useCallback, useEffect, useRef } from 'react';
 
 import { useMemoizedFn } from 'ahooks';
-import { URI, useIDEService } from '@coze-project-ide/client';
+import { URI, useIDEService } from '@newcoze-project-ide/client';
 
 import { getURLByURI } from '../utils';
 import { MessageEventService, type MessageEvent } from '../services';

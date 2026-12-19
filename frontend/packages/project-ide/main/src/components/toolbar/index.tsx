@@ -16,7 +16,7 @@
 
 import React from 'react';
 
-import { type ProjectIDEWidget } from '@coze-project-ide/framework';
+import { type ProjectIDEWidget } from '@newcoze-project-ide/framework';
 
 import { ReloadButton } from './reload-button';
 import { FullScreenButton } from './full-screen-button';

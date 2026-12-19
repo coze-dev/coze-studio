@@ -16,11 +16,11 @@
 
 import { type FC, useRef, useState } from 'react';
 
-import { type ShortCutCommand } from '@coze-agent-ide/tool-config';
-import { Deferred } from '@coze-common/chat-area-utils';
-import { I18n } from '@coze-arch/i18n';
+import { type ShortCutCommand } from '@newcoze-agent-ide/tool-config';
+import { Deferred } from '@newcoze-common/chat-area-utils';
+import { I18n } from '@newcoze-arch/i18n';
 import { Button } from '@coze-arch/coze-design';
-import { UIModal } from '@coze-arch/bot-semi';
+import { UIModal } from '@newcoze-arch/bot-semi';
 
 export interface HasUnusedComponentsConfirmModalProps {
   onConfirm?: () => void;

@@ -150,7 +150,7 @@ export const LoadMoreList = <TData extends object>(
       ))}
       {loadingMore || loading ? (
         <div className="flex justify-center items-center">
-          <IconSpin style={{ color: '#4D53E8' }} spin />
+          <IconSpin style={{ color: '#2B5CFF' }} spin />
         </div>
       ) : null}
     </div>

@@ -99,7 +99,7 @@ export default class TradeOperationService<T> {
   /**
    * POST /api/marketplace/trade/create_charge_order
    *
-   * 发起充值单（coze token、message credit）
+   * 发起充值单（newcoze token、message credit）
    */
   CreateChargeOrder(
     req?: order.CreateChargeOrderRequest,
@@ -420,7 +420,7 @@ export default class TradeOperationService<T> {
   /**
    * POST /api/marketplace/trade/create_charge_order_v2
    *
-   * 发起充值单（coze token、message credit）规范化前台接口入参
+   * 发起充值单（newcoze token、message credit）规范化前台接口入参
    */
   PublicCreateChargeOrder(
     req?: order.PublicCreateChargeOrderRequest,
@@ -461,8 +461,8 @@ export default class TradeOperationService<T> {
       start_timestamp: _req['start_timestamp'],
       end_timestamp: _req['end_timestamp'],
       change_types: _req['change_types'],
-      coze_account_id: _req['coze_account_id'],
-      coze_account_type: _req['coze_account_type'],
+      newcoze_account_id: _req['newcoze_account_id'],
+      newcoze_account_type: _req['newcoze_account_type'],
       page_size: _req['page_size'],
       page_token: _req['page_token'],
       enterpirse_id: _req['enterpirse_id'],
@@ -485,8 +485,8 @@ export default class TradeOperationService<T> {
     const method = 'GET';
     const params = {
       scene: _req['scene'],
-      coze_account_id: _req['coze_account_id'],
-      coze_account_type: _req['coze_account_type'],
+      newcoze_account_id: _req['newcoze_account_id'],
+      newcoze_account_type: _req['newcoze_account_type'],
     };
     return this.request({ url, method, params }, options);
   }
@@ -669,8 +669,8 @@ export default class TradeOperationService<T> {
     const method = 'GET';
     const params = {
       benefit_types: _req['benefit_types'],
-      coze_account_id: _req['coze_account_id'],
-      coze_account_type: _req['coze_account_type'],
+      newcoze_account_id: _req['newcoze_account_id'],
+      newcoze_account_type: _req['newcoze_account_type'],
       with_resource_package: _req['with_resource_package'],
     };
     return this.request({ url, method, params }, options);
@@ -691,8 +691,8 @@ export default class TradeOperationService<T> {
     );
     const method = 'GET';
     const params = {
-      coze_account_id: _req['coze_account_id'],
-      coze_account_type: _req['coze_account_type'],
+      newcoze_account_id: _req['newcoze_account_id'],
+      newcoze_account_type: _req['newcoze_account_type'],
     };
     return this.request({ url, method, params }, options);
   }
@@ -847,8 +847,8 @@ export default class TradeOperationService<T> {
     const data = { counter: _req['counter'] };
     const params = {
       benefit_type: _req['benefit_type'],
-      coze_account_id: _req['coze_account_id'],
-      coze_account_type: _req['coze_account_type'],
+      newcoze_account_id: _req['newcoze_account_id'],
+      newcoze_account_type: _req['newcoze_account_type'],
       enterprise_id: _req['enterprise_id'],
     };
     return this.request({ url, method, data, params }, options);

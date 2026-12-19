@@ -16,9 +16,9 @@
 
 import { useContext } from 'react';
 
-import { SortType } from '@coze-arch/idl/product_api';
-import { I18n } from '@coze-arch/i18n';
-import { UISelect } from '@coze-arch/bot-semi';
+import { SortType } from '@newcoze-arch/idl/product_api';
+import { I18n } from '@newcoze-arch/i18n';
+import { UISelect } from '@newcoze-arch/bot-semi';
 
 import WorkflowModalContext, {
   type WorkflowModalContextValue,

@@ -16,8 +16,8 @@
 
 import { useRef } from 'react';
 
-import { type FormApi } from '@coze-arch/bot-semi/Form';
-import { Form } from '@coze-arch/bot-semi';
+import { type FormApi } from '@newcoze-arch/bot-semi/Form';
+import { Form } from '@newcoze-arch/bot-semi';
 
 import { type DSLComponent, type TValue } from '../types';
 import { findInputElementsWithDefault } from '../../../../utils/dsl-template';

@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { WorkflowNodeRefVariablesData } from '@coze-workflow/variable';
-import { type IFormSchema } from '@coze-workflow/test-run-next';
+import { WorkflowNodeRefVariablesData } from '@newcoze-workflow/variable';
+import { type IFormSchema } from '@newcoze-workflow/test-run-next';
 
 import type { WorkflowNodeEntity } from '../types';
 import { generateEnvToRelatedContextProperties } from './generate-env-to-related-context-properties';

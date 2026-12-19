@@ -14,15 +14,15 @@
  * limitations under the License.
  */
 
-import { logger, reporter, getSlardarInstance } from '@coze-arch/logger';
+import { logger, reporter, getSlardarInstance } from '@newcoze-arch/logger';
 
 enum CustomPerfMarkNames {
   RouteChange = 'route_change',
 }
 
 export enum PerfMetricNames {
-  TTI = 'coze_custom_tti',
-  TTI_HOT = 'coze_custom_tti_hot',
+  TTI = 'newcoze_custom_tti',
+  TTI_HOT = 'newcoze_custom_tti_hot',
 }
 
 const fcpEntryName = 'first-contentful-paint';
@@ -119,7 +119,7 @@ const executeSendTti = (value: number, extra?: Record<string, string>) => {
   });
 
   logger.info({
-    message: 'coze_custom_tti',
+    message: 'newcoze_custom_tti',
     meta: { value, extra },
   });
 };
@@ -136,7 +136,7 @@ const executeSendTtiHot = (value: number, extra?: Record<string, string>) => {
   });
 
   logger.info({
-    message: 'coze_custom_tti_hot',
+    message: 'newcoze_custom_tti_hot',
     meta: { value, extra },
   });
 };

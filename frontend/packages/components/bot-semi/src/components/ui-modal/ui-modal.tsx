@@ -60,6 +60,7 @@ export class UIModal extends Modal {
         maskClosable={false}
         centered={centered}
         cancelButtonProps={{
+          'aria-label': 'cancel',
           style: {
             minWidth: '96px',
             ...cancelButtonProps?.style,
@@ -67,6 +68,7 @@ export class UIModal extends Modal {
           ...cancelButtonProps,
         }}
         okButtonProps={{
+          'aria-label': 'confirm',
           style: {
             minWidth: '96px',
             ...okButtonProps?.style,

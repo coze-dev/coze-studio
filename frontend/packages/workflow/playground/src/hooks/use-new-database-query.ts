@@ -15,8 +15,8 @@
  */
 
 import { useShallow } from 'zustand/react/shallow';
-import { type WorkflowDatabase, ViewVariableType } from '@coze-workflow/base';
-import { FieldItemType, type DatabaseInfo } from '@coze-arch/bot-api/memory';
+import { type WorkflowDatabase, ViewVariableType } from '@newcoze-workflow/base';
+import { FieldItemType, type DatabaseInfo } from '@newcoze-arch/bot-api/memory';
 
 import { useDatabaseServiceStore } from './use-database-node-service';
 

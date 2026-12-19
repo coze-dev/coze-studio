@@ -15,9 +15,9 @@
  */
 
 import { useShallow } from 'zustand/react/shallow';
-import { TOOL_KEY_TO_API_STATUS_KEY_MAP } from '@coze-agent-ide/tool-config';
-import { usePageRuntimeStore } from '@coze-studio/bot-detail-store/page-runtime';
-import { TabStatus } from '@coze-arch/bot-api/developer_api';
+import { TOOL_KEY_TO_API_STATUS_KEY_MAP } from '@newcoze-agent-ide/tool-config';
+import { usePageRuntimeStore } from '@newcoze/bot-detail-store/page-runtime';
+import { TabStatus } from '@newcoze-arch/bot-api/developer_api';
 
 import { useRegisteredToolKeyConfigList } from '../../builtin/use-register-tool-key';
 import { usePreference } from '../../../context/preference-context';

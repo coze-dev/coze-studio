@@ -24,9 +24,9 @@ import {
   MessageBizType,
   MessageOperateType,
   StandardNodeType,
-} from '@coze-workflow/base';
-import type { WsMessageProps } from '@coze-project-ide/framework/src/types';
-import { getFlags } from '@coze-arch/bot-flags';
+} from '@newcoze-workflow/base';
+import type { WsMessageProps } from '@newcoze-project-ide/framework/src/types';
+import { getFlags } from '@newcoze-arch/bot-flags';
 
 import {
   WorkflowGlobalStateEntity,

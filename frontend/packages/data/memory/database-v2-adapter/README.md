@@ -1,4 +1,4 @@
-# @coze-data/database-v2-adapter
+# @newcoze-data/database-v2-adapter
 
 > Project template for react component with storybook.
 

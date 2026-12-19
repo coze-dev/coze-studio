@@ -21,15 +21,15 @@ import { useMemo, useRef, useState, type FC } from 'react';
 
 import classNames from 'classnames';
 import { useMount } from 'ahooks';
-import { CommonE2e } from '@coze-data/e2e';
-import { I18n } from '@coze-arch/i18n';
+import { CommonE2e } from '@newcoze-data/e2e';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozEdit } from '@coze-arch/coze-design/icons';
-import { type FileItem, type UploadProps } from '@coze-arch/bot-semi/Upload';
-import { type CommonFieldProps } from '@coze-arch/bot-semi/Form';
-import { UIButton, Toast, withField, Image, Upload } from '@coze-arch/bot-semi';
-import { IconAvatarEditMask } from '@coze-arch/bot-icons';
-import { type FileBizType, IconType } from '@coze-arch/bot-api/developer_api';
-import { DeveloperApi } from '@coze-arch/bot-api';
+import { type FileItem, type UploadProps } from '@newcoze-arch/bot-semi/Upload';
+import { type CommonFieldProps } from '@newcoze-arch/bot-semi/Form';
+import { UIButton, Toast, withField, Image, Upload } from '@newcoze-arch/bot-semi';
+import { IconAvatarEditMask } from '@newcoze-arch/bot-icons';
+import { type FileBizType, IconType } from '@newcoze-arch/bot-api/developer_api';
+import { DeveloperApi } from '@newcoze-arch/bot-api';
 
 import customUploadRequest from './utils/custom-upload-request';
 
@@ -96,7 +96,7 @@ interface PackageUploadProps {
   testId?: string;
 }
 
-// eslint-disable-next-line @coze-arch/max-line-per-function
+// eslint-disable-next-line @newcoze-arch/max-line-per-function
 const _PictureUpload = (props: PackageUploadProps) => {
   //   business
   const {

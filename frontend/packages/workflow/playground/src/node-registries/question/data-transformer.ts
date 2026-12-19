@@ -15,8 +15,8 @@
  */
 
 import { get } from 'lodash-es';
-import { variableUtils } from '@coze-workflow/variable';
-import { getDefaultLLMParams, formatModelData } from '@coze-workflow/nodes';
+import { variableUtils } from '@newcoze-workflow/variable';
+import { getDefaultLLMParams, formatModelData } from '@newcoze-workflow/nodes';
 
 import { OptionType } from '@/constants/question-settings';
 

@@ -23,7 +23,7 @@ import (
 	"database/sql/driver"
 	"fmt"
 	"github.com/apache/thrift/lib/go/thrift"
-	"github.com/coze-dev/coze-studio/backend/api/model/base"
+	"github.com/newcoze/newcoze/backend/api/model/base"
 )
 
 type DatasetScopeType int64
@@ -120,7 +120,7 @@ type CreateDatasetRequest struct {
 	// Knowledge Base Avatar URI
 	IconURI    string     `thrift:"icon_uri,4" form:"icon_uri" json:"icon_uri" query:"icon_uri"`
 	FormatType FormatType `thrift:"format_type,5" form:"format_type" json:"format_type" query:"format_type"`
-	// Open to third-party business identity, coze pass 0 or no pass
+	// Open to third-party business identity, newcoze pass 0 or no pass
 	BizID int64 `thrift:"biz_id,6" form:"biz_id" json:"biz_id,string" query:"biz_id"`
 	// Project ID
 	ProjectID int64      `thrift:"project_id,7" form:"project_id" json:"project_id,string" query:"project_id"`

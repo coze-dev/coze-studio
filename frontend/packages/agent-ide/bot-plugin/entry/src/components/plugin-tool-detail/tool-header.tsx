@@ -16,16 +16,16 @@
 
 import { useMemo, type FC } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
-import { useFlags } from '@coze-arch/bot-flags';
+import { I18n } from '@newcoze-arch/i18n';
+import { useFlags } from '@newcoze-arch/bot-flags';
 import {
   type GetPluginInfoResponse,
   type GetUpdatedAPIsResponse,
   type PluginAPIInfo,
   PluginType,
-} from '@coze-arch/bot-api/plugin_develop';
+} from '@newcoze-arch/bot-api/plugin_develop';
 import { IconChevronLeft } from '@douyinfe/semi-icons';
-import { usePluginNavigate } from '@coze-studio/bot-plugin-store';
+import { usePluginNavigate } from '@newcoze/bot-plugin-store';
 import { Button, IconButton, Tooltip } from '@coze-arch/coze-design';
 
 import { OauthButtonAction } from '@/components/oauth-action';

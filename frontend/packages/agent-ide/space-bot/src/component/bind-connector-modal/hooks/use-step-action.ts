@@ -17,15 +17,15 @@
 import { useState } from 'react';
 
 import { useRequest } from 'ahooks';
-import { type DynamicParams } from '@coze-arch/bot-typings/teamspace';
+import { type DynamicParams } from '@newcoze-arch/bot-typings/teamspace';
 import {
   type SchemaAreaPage,
   SchemaAreaPageApi,
   type GetBindConnectorConfigResponse,
   type SaveBindConnectorConfigResponse,
   type BindConnectorResponse,
-} from '@coze-arch/bot-api/developer_api';
-import { DeveloperApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/developer_api';
+import { DeveloperApi } from '@newcoze-arch/bot-api';
 import { useParams } from 'react-router-dom';
 
 export type ActionResponse =

@@ -15,7 +15,7 @@
  */
 
 import { useCurrentEntity } from '@flowgram-adapter/free-layout-editor';
-import { type InputValueVO, type OutputValueVO } from '@coze-workflow/base';
+import { type InputValueVO, type OutputValueVO } from '@newcoze-workflow/base';
 import { ConfigProvider } from '@coze-arch/coze-design';
 
 import { useReadonly } from '@/nodes-v2/hooks/use-readonly';

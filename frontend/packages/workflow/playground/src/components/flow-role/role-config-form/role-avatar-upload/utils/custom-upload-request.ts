@@ -14,15 +14,15 @@
  * limitations under the License.
  */
 
-import { REPORT_EVENTS as ReportEventNames } from '@coze-arch/report-events';
-import { I18n } from '@coze-arch/i18n';
-import { type customRequestArgs } from '@coze-arch/bot-semi/Upload';
-import { CustomError } from '@coze-arch/bot-error';
+import { REPORT_EVENTS as ReportEventNames } from '@newcoze-arch/report-events';
+import { I18n } from '@newcoze-arch/i18n';
+import { type customRequestArgs } from '@newcoze-arch/bot-semi/Upload';
+import { CustomError } from '@newcoze-arch/bot-error';
 import {
   type UploadFileData,
   type FileBizType,
-} from '@coze-arch/bot-api/developer_api';
-import { DeveloperApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/developer_api';
+import { DeveloperApi } from '@newcoze-arch/bot-api';
 
 import getBase64 from './get-base64';
 

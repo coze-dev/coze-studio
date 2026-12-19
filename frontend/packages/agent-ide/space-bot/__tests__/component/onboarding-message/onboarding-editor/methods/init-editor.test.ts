@@ -14,15 +14,15 @@
  * limitations under the License.
  */
 
-import { md2html } from '@coze-common/md-editor-adapter';
-import { type Editor } from '@coze-common/md-editor-adapter';
+import { md2html } from '@newcoze-common/md-editor-adapter';
+import { type Editor } from '@newcoze-common/md-editor-adapter';
 
 import {
   initEditorByPrologue,
   type InitEditorByPrologueProps,
 } from '@/component/onboarding-message/onboarding-editor/method/init-editor';
 
-vi.mock('@coze-common/md-editor-adapter', () => ({
+vi.mock('@newcoze-common/md-editor-adapter', () => ({
   md2html: vi.fn(),
 }));
 

@@ -14,17 +14,17 @@
  * limitations under the License.
  */
 
-import { ContentBoxType } from '@coze-common/chat-uikit-shared';
+import { ContentBoxType } from '@newcoze-common/chat-uikit-shared';
 import {
   ContentBox,
   type EnhancedContentConfig,
   ContentType,
-} from '@coze-common/chat-uikit';
+} from '@newcoze-common/chat-uikit';
 import {
   PluginScopeContextProvider,
   usePluginCustomComponents,
   type ComponentTypesMap,
-} from '@coze-common/chat-area';
+} from '@newcoze-common/chat-area';
 
 import { WorkflowRenderEntry } from './components';
 

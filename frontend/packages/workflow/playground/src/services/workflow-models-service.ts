@@ -16,9 +16,9 @@
 
 import { injectable, inject } from 'inversify';
 import { WorkflowDocument } from '@flowgram-adapter/free-layout-editor';
-import { getLLMModels } from '@coze-workflow/nodes';
-import { PUBLIC_SPACE_ID } from '@coze-workflow/base';
-import { type Model } from '@coze-arch/bot-api/developer_api';
+import { getLLMModels } from '@newcoze-workflow/nodes';
+import { PUBLIC_SPACE_ID } from '@newcoze-workflow/base';
+import { type Model } from '@newcoze-arch/bot-api/developer_api';
 
 import { WorkflowGlobalStateEntity } from '@/entities';
 @injectable()

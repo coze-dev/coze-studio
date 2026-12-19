@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { variableUtils } from '@coze-workflow/variable';
+import { variableUtils } from '@newcoze-workflow/variable';
 
 import { type FormData, type NodeDataDTO } from './types';
 

@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
-import { type Conversation as CozeConversation } from '@coze/api';
+import { I18n } from '@newcoze-arch/i18n';
+import { type Conversation as NewcozeConversation } from '@coze/api';
 
 declare module '@coze/api' {
   interface Conversation {
@@ -39,7 +39,7 @@ export const conversationSortMap = new Map([
   [ConversationSort.Others, I18n.t('web_sdk_past', {}, '过往')],
 ]);
 
-export interface SortedConversationItem extends CozeConversation {
+export interface SortedConversationItem extends NewcozeConversation {
   sort: ConversationSort;
   name?: string;
 }

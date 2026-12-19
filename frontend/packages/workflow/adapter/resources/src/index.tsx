@@ -18,7 +18,7 @@ export { useAudioPlayer } from './audio';
 
 export { useSelectVoiceModal } from './voice';
 
-export { CollaboratorsBtn, getIsCozePro, useCozeProRightsStore } from './auth';
+export { CollaboratorsBtn, getIsNewcozePro, useNewcozeProRightsStore } from './auth';
 
 export { DouyinKnowledgeListModal } from './knowledge';
 

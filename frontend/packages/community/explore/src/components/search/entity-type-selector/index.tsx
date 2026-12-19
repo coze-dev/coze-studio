@@ -18,10 +18,10 @@ import { useNavigate } from 'react-router-dom';
 import React, { useEffect } from 'react';
 
 import cls from 'classnames';
-import { I18n } from '@coze-arch/i18n';
-import { formatNumber } from '@coze-arch/bot-utils';
-import { Space, Typography } from '@coze-arch/bot-semi';
-import { useLoggedIn } from '@coze-arch/bot-hooks';
+import { I18n } from '@newcoze-arch/i18n';
+import { formatNumber } from '@newcoze-arch/bot-utils';
+import { Space, Typography } from '@newcoze-arch/bot-semi';
+import { useLoggedIn } from '@newcoze-arch/bot-hooks';
 
 import { type ValidEntityType } from '../../../pages/search/type';
 import { useSearchStore } from '../../../pages/search/search-store';

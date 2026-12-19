@@ -17,7 +17,7 @@
 import { useEffect, useRef, useState } from 'react';
 
 import { useInViewport } from 'ahooks';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozEmpty } from '@coze-arch/coze-design/icons';
 import {
   CozAvatar,
@@ -27,8 +27,8 @@ import {
   Typography,
   type SelectProps,
 } from '@coze-arch/coze-design';
-import { type VoiceConfig } from '@coze-arch/bot-api/workflow_api';
-import { VoiceScene } from '@coze-arch/bot-api/playground_api';
+import { type VoiceConfig } from '@newcoze-arch/bot-api/workflow_api';
+import { VoiceScene } from '@newcoze-arch/bot-api/playground_api';
 
 import { VoicePlayer } from '../voice-player';
 import { useVoiceOptions } from './use-voice-options';

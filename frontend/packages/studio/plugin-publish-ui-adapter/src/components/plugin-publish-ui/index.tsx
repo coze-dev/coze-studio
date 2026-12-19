@@ -17,11 +17,11 @@
 import { type PropsWithChildren } from 'react';
 
 import { useRequest } from 'ahooks';
-import { logger } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
-import { PluginDevelopApi } from '@coze-arch/bot-api';
-import { type PluginInfoProps } from '@coze-studio/plugin-shared';
-import { usePluginNavigate } from '@coze-studio/bot-plugin-store';
+import { logger } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
+import { PluginDevelopApi } from '@newcoze-arch/bot-api';
+import { type PluginInfoProps } from '@newcoze/plugin-shared';
+import { usePluginNavigate } from '@newcoze/bot-plugin-store';
 import { Popover, Toast } from '@coze-arch/coze-design';
 
 import { PluginPublishUI, type PublishCallbackParams } from './base';

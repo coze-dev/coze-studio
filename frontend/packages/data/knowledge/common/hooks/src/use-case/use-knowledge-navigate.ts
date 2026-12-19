@@ -21,7 +21,7 @@ import {
   type NavigateOptions,
 } from 'react-router-dom';
 
-import { getKnowledgeIDEQuery } from '@coze-data/knowledge-common-services/use-case';
+import { getKnowledgeIDEQuery } from '@newcoze-data/knowledge-common-services/use-case';
 
 /** useNavigate dedicated to the knowledge module for persisting common query parameters */
 export const useKnowledgeNavigate: typeof useNavigate = () => {

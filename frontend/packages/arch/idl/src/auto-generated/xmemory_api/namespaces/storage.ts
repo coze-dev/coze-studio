@@ -64,7 +64,7 @@ export interface Item {
   bot_id: string;
   /** the type of the item, use item_type to avoid type-key word */
   item_type: string;
-  /** id of user, connectorUID in Coze's Context */
+  /** id of user, connectorUID in Newcoze's Context */
   user_id: string;
   /** time-stamp of the meomory-item, first occurance, in ms, UnixMilli */
   event_ms?: Int64;
@@ -96,7 +96,7 @@ export interface ItemIndex {
   bot_id: string;
   /** the type of the item, use item_type to avoid type-key word */
   item_type: string;
-  /** id of user, connectorUID in Coze's Context */
+  /** id of user, connectorUID in Newcoze's Context */
   user_id: string;
 }
 
@@ -112,7 +112,7 @@ export interface ItemMeta {
   bot_id: string;
   /** the type of the item, use item_type to avoid type-key word */
   item_type: string;
-  /** id of user, connectorUID in Coze's Context */
+  /** id of user, connectorUID in Newcoze's Context */
   user_id: string;
 }
 

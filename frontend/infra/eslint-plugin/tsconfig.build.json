@@ -1,5 +1,5 @@
 {
-  "extends": "@coze-arch/ts-config/tsconfig.node.json",
+  "extends": "@newcoze-arch/ts-config/tsconfig.node.json",
   "compilerOptions": {
     "noImplicitAny": false,
     "sourceMap": false,
@@ -14,7 +14,7 @@
   "$schema": "https://json.schemastore.org/tsconfig",
   "references": [
     {
-      "path": "../../config/ts-config/tsconfig.build.json"
+      "path": "..\\..\\config\\ts-config\\tsconfig.build.json"
     }
   ]
 }

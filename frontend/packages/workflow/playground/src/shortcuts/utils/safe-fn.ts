@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { reporter, logger } from '@coze-arch/logger';
+import { reporter, logger } from '@newcoze-arch/logger';
 import { Toast } from '@coze-arch/coze-design';
 
 export const safeFn =
@@ -25,7 +25,7 @@ export const safeFn =
       return fn(...args);
     } catch (e) {
       Toast.error({
-        content: `[Coze Workflow] Failed to run function: ${
+        content: `[Newcoze Workflow] Failed to run function: ${
           fn.name || '() => any'
         }`,
       });

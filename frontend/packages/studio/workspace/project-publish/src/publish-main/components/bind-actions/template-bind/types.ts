@@ -14,10 +14,10 @@
  * limitations under the License.
  */
 
-import { ProductStatus, type EntityInfoData } from '@coze-arch/idl/product_api';
-import { type UIOption } from '@coze-arch/idl/intelligence_api';
-import { I18n } from '@coze-arch/i18n';
-import { type FileItem } from '@coze-arch/bot-semi/Upload';
+import { ProductStatus, type EntityInfoData } from '@newcoze-arch/idl/product_api';
+import { type UIOption } from '@newcoze-arch/idl/intelligence_api';
+import { I18n } from '@newcoze-arch/i18n';
+import { type FileItem } from '@newcoze-arch/bot-semi/Upload';
 
 import {
   type DisplayScreen,

@@ -21,14 +21,14 @@ import md5 from 'md5';
 import { isObject } from 'lodash-es';
 import Ajv from 'ajv';
 import { type WorkflowNodeEntity } from '@flowgram-adapter/free-layout-editor';
-import { isGlobalVariableKey, variableUtils } from '@coze-workflow/variable';
+import { isGlobalVariableKey, variableUtils } from '@newcoze-workflow/variable';
 import {
   ViewVariableType,
   getSortedInputParameters,
-} from '@coze-workflow/nodes';
-import { type WorkflowNodesService } from '@coze-workflow/nodes';
-import { ValueExpressionType, type VariableMetaDTO } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-workflow/nodes';
+import { type WorkflowNodesService } from '@newcoze-workflow/nodes';
+import { ValueExpressionType, type VariableMetaDTO } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { getVariableInfoFromExpression } from '@/node-registries/http/components/variable-support/utils';
 
@@ -119,7 +119,7 @@ export const generateField = (
         const validate = ajv.compile(jsonSchema);
         const valid = validate(JSON.parse(v));
         return valid;
-        // eslint-disable-next-line @coze-arch/use-error-in-catch
+        // eslint-disable-next-line @newcoze-arch/use-error-in-catch
       } catch (error) {
         // Parse failure indicates that it is not a legal value
         return false;

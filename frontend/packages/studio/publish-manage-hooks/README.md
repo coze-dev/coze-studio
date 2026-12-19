@@ -1,4 +1,4 @@
-# @coze-studio/publish-manage-hooks
+# @newcoze/publish-manage-hooks
 
 > Project template for react component with storybook.
 

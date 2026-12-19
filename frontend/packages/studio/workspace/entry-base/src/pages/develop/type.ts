@@ -17,7 +17,7 @@
 import {
   type IntelligenceData,
   type SearchScope,
-} from '@coze-arch/idl/intelligence_api';
+} from '@newcoze-arch/idl/intelligence_api';
 
 export enum DevelopCustomPublishStatus {
   All = 0,

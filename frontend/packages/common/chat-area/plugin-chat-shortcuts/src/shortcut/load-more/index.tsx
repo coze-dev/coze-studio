@@ -17,9 +17,9 @@
 import { type FC } from 'react';
 
 import cls from 'classnames';
-import { type ShortCutCommand } from '@coze-agent-ide/tool-config';
-import { I18n } from '@coze-arch/i18n';
-import { UIButton } from '@coze-arch/bot-semi';
+import { type ShortCutCommand } from '@newcoze-agent-ide/tool-config';
+import { I18n } from '@newcoze-arch/i18n';
+import { UIButton } from '@newcoze-arch/bot-semi';
 
 import style from '../index.module.less';
 import { type UIMode } from '../../shortcut-bar/types';

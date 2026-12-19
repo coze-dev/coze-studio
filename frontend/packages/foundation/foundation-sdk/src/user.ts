@@ -28,7 +28,7 @@ import {
   type useUserAuthInfo as useUserAuthInfoOfSdk,
   type useUserLabel as useUserLabelOfSdk,
   type subscribeUserAuthInfos as subscribeUserAuthInfosOfSdk,
-} from '@coze-arch/foundation-sdk';
+} from '@newcoze-arch/foundation-sdk';
 import {
   refreshUserInfo as refreshUserInfoImpl,
   getLoginStatus as getLoginStatusImpl,
@@ -39,7 +39,7 @@ import {
   useUserAuthInfo as useUserAuthInfoImpl,
   useUserLabel as useUserLabelImpl,
   subscribeUserAuthInfos as subscribeUserAuthInfosImpl,
-} from '@coze-foundation/account-adapter';
+} from '@newcoze-foundation/account-adapter';
 
 /** @deprecated using getLoginStatus */
 export const getIsSettled = (() =>

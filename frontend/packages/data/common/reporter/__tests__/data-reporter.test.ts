@@ -32,7 +32,7 @@ vi.mock('../src/reporter/utils.ts', () => ({
   reporterFun: global.reportFn,
 }));
 
-vi.mock('@coze-arch/logger', () => ({}));
+vi.mock('@newcoze-arch/logger', () => ({}));
 
 describe('test report func', () => {
   test('errorEvent', () => {

@@ -17,7 +17,7 @@
 import { useEffect, useState } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
-import { ImagePreview as ImagePreviewSemi } from '@coze-arch/bot-semi';
+import { ImagePreview as ImagePreviewSemi } from '@newcoze-arch/bot-semi';
 
 import { useGlobalStore } from '@/store';
 

@@ -26,8 +26,8 @@ import {
 } from 'react';
 
 import classNames from 'classnames';
-import { Tooltip, Collapsible } from '@coze-arch/bot-semi';
-import { IconInfo, IconArrowRight } from '@coze-arch/bot-icons';
+import { Tooltip, Collapsible } from '@newcoze-arch/bot-semi';
+import { IconInfo, IconArrowRight } from '@newcoze-arch/bot-icons';
 
 import s from './index.module.less';
 

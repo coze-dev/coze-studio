@@ -21,15 +21,15 @@ import {
   WorkflowModalFrom,
   type WorkFlowModalModeProps,
   WorkflowCategory,
-} from '@coze-workflow/components';
+} from '@newcoze-workflow/components';
 import {
   BizResourceTypeEnum,
   useOpenResource,
   usePrimarySidebarStore,
   useResourceCopyDispatch,
-} from '@coze-project-ide/biz-components';
-import { WorkflowMode } from '@coze-arch/bot-api/workflow_api';
-import { resource_resource_common } from '@coze-arch/bot-api/plugin_develop';
+} from '@newcoze-project-ide/biz-components';
+import { WorkflowMode } from '@newcoze-arch/bot-api/workflow_api';
+import { resource_resource_common } from '@newcoze-arch/bot-api/plugin_develop';
 
 import { useNameValidators } from './use-name-validators';
 

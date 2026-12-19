@@ -16,8 +16,8 @@
 
 import { isEmpty, isNil } from 'lodash-es';
 import type { NodeContext } from '@flowgram-adapter/free-layout-editor';
-import { nodeUtils } from '@coze-workflow/nodes';
-import { type NodeDataDTO, type ValueExpression } from '@coze-workflow/base';
+import { nodeUtils } from '@newcoze-workflow/nodes';
+import { type NodeDataDTO, type ValueExpression } from '@newcoze-workflow/base';
 
 import { type FormData } from './types';
 

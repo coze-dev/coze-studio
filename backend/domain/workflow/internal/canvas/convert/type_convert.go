@@ -24,11 +24,11 @@ import (
 
 	einoCompose "github.com/cloudwego/eino/compose"
 
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/entity/vo"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow/internal/schema"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
-	"github.com/coze-dev/coze-studio/backend/pkg/sonic"
-	"github.com/coze-dev/coze-studio/backend/types/errno"
+	"github.com/newcoze/newcoze/backend/domain/workflow/entity/vo"
+	"github.com/newcoze/newcoze/backend/domain/workflow/internal/schema"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/pkg/sonic"
+	"github.com/newcoze/newcoze/backend/types/errno"
 )
 
 func CanvasVariableToTypeInfo(v *vo.Variable) (*vo.TypeInfo, error) {
@@ -337,6 +337,14 @@ func CanvasBlockInputToFieldInfo(b *vo.BlockInput, path einoCompose.FieldPath, p
 		ref, err := parseBlockInputRef(content)
 		if err != nil {
 			return nil, err
+		}
+
+		// The default canvas schema initializes the end node's output parameter with an
+		// unbound block-output reference (blockID == ""). It is a placeholder that the user
+		// is expected to bind later, so it contributes no input source instead of failing
+		// schema conversion (which would break node-property queries on fresh workflows).
+		if ref.Source == vo.RefSourceTypeBlockOutput && len(ref.BlockID) == 0 {
+			return nil, nil
 		}
 
 		fieldSource, err := CanvasBlockInputRefToFieldSource(ref)

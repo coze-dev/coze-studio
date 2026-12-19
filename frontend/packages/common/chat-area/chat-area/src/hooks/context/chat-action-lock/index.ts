@@ -15,7 +15,7 @@
  */
 
 import { useCreation } from 'ahooks';
-import { type Reporter } from '@coze-arch/logger';
+import { type Reporter } from '@newcoze-arch/logger';
 
 import { ChatActionLockService } from '../../../service/chat-action-lock';
 import { type StoreSet } from '../../../context/chat-area-context/type';

@@ -14,14 +14,14 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { useRef, useState } from 'react';
 
 import { useRequest } from 'ahooks';
-import { type PublishConnectorInfo } from '@coze-arch/idl/intelligence_api';
-import { I18n } from '@coze-arch/i18n';
-import { UIButton, useUIModal, UIToast, Spin } from '@coze-arch/bot-semi';
-import { isApiError, type ApiError } from '@coze-arch/bot-http';
+import { type PublishConnectorInfo } from '@newcoze-arch/idl/intelligence_api';
+import { I18n } from '@newcoze-arch/i18n';
+import { UIButton, useUIModal, UIToast, Spin } from '@newcoze-arch/bot-semi';
+import { isApiError, type ApiError } from '@newcoze-arch/bot-http';
 import {
   type PublishConnectorInfo as BotPublishConnectorInfo,
   type QuerySchemaConfig,
@@ -30,9 +30,9 @@ import {
   type BindConnectorResponse,
   type SchemaAreaInfo,
   type CopyLinkAreaInfo,
-} from '@coze-arch/bot-api/developer_api';
-import { DeveloperApi } from '@coze-arch/bot-api';
-import { connector2Redirect } from '@coze-foundation/account-adapter';
+} from '@newcoze-arch/bot-api/developer_api';
+import { DeveloperApi } from '@newcoze-arch/bot-api';
+import { connector2Redirect } from '@newcoze-foundation/account-adapter';
 
 import styles from '../../pages/publish/index.module.less';
 import { useUnbindPlatformModal } from '../../hook/use-unbind-platform';

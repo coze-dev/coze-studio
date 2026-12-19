@@ -20,8 +20,8 @@ import {
   useCurrentEntity,
   useRefresh,
 } from '@flowgram-adapter/free-layout-editor';
-import { WorkflowNodeOutputVariablesData } from '@coze-workflow/variable';
-import { type OutputValueVO } from '@coze-workflow/base/types';
+import { WorkflowNodeOutputVariablesData } from '@newcoze-workflow/variable';
+import { type OutputValueVO } from '@newcoze-workflow/base/types';
 
 import { type VariableTagProps } from './variable-tag-list';
 export function useOutputsVariableTags(

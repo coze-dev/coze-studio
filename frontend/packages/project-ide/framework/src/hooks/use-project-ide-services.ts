@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { useIDEService } from '@coze-project-ide/client';
+import { useIDEService } from '@newcoze-project-ide/client';
 
 import { ProjectIDEServices } from '../plugins/create-preset-plugin/project-ide-services';
 

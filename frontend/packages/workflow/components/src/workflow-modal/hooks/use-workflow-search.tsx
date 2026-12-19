@@ -17,9 +17,9 @@
 import React, { useContext } from 'react';
 
 import { useDebounceFn } from 'ahooks';
-import { UISearch } from '@coze-studio/components';
-import { SortType } from '@coze-arch/idl/product_api';
-import { I18n } from '@coze-arch/i18n';
+import { UISearch } from '@newcoze/components';
+import { SortType } from '@newcoze-arch/idl/product_api';
+import { I18n } from '@newcoze-arch/i18n';
 
 import WorkflowModalContext from '../workflow-modal-context';
 import { DataSourceType, type WorkflowModalState } from '../type';

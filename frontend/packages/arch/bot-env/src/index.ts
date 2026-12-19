@@ -14,4 +14,4 @@
  * limitations under the License.
  */
 
-export { GLOBAL_ENVS } from '@coze-studio/bot-env-adapter';
+export { GLOBAL_ENVS } from '@newcoze/bot-env-adapter';

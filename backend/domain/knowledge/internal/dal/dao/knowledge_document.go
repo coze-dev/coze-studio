@@ -24,10 +24,10 @@ import (
 
 	"gorm.io/gorm"
 
-	"github.com/coze-dev/coze-studio/backend/domain/knowledge/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/knowledge/internal/dal/model"
-	"github.com/coze-dev/coze-studio/backend/domain/knowledge/internal/dal/query"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/domain/knowledge/entity"
+	"github.com/newcoze/newcoze/backend/domain/knowledge/internal/dal/model"
+	"github.com/newcoze/newcoze/backend/domain/knowledge/internal/dal/query"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
 )
 
 type KnowledgeDocumentDAO struct {
@@ -150,8 +150,14 @@ func (dao *KnowledgeDocumentDAO) DeleteDocuments(ctx context.Context, ids []int6
 
 func (dao *KnowledgeDocumentDAO) SetStatus(ctx context.Context, documentID int64, status int32, reason string) error {
 	k := dao.Query.KnowledgeDocument
-	d := &model.KnowledgeDocument{Status: status, FailReason: reason, UpdatedAt: time.Now().UnixMilli()}
-	_, err := k.WithContext(ctx).Debug().Where(k.ID.Eq(documentID)).Updates(d)
+	// Use a map so that an empty reason is explicitly written and clears a
+	// stale fail_reason after a document is successfully re-indexed.
+	updates := map[string]any{
+		k.Status.ColumnName().String():     status,
+		k.FailReason.ColumnName().String(): reason,
+		k.UpdatedAt.ColumnName().String():  time.Now().UnixMilli(),
+	}
+	_, err := k.WithContext(ctx).Debug().Where(k.ID.Eq(documentID)).Updates(updates)
 	return err
 }
 
@@ -184,7 +190,7 @@ func (dao *KnowledgeDocumentDAO) UpdateDocumentSliceInfo(ctx context.Context, do
 	if err != nil {
 		return err
 	}
-	err = dao.DB.Raw("SELECT SUM(CHAR_LENGTH(content)) FROM knowledge_document_slice WHERE document_id = ? AND deleted_at IS NULL", documentID).Scan(&totalSize).Error
+	err = dao.DB.Raw("SELECT COALESCE(SUM(CHAR_LENGTH(content)), 0) FROM knowledge_document_slice WHERE document_id = ? AND deleted_at IS NULL", documentID).Scan(&totalSize).Error
 	if err != nil {
 		return err
 	}

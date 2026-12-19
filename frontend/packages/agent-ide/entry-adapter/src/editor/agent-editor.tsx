@@ -17,33 +17,33 @@
 import { useEffect } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
-import { usePageRuntimeStore } from '@coze-studio/bot-detail-store/page-runtime';
-import { useBotInfoStore } from '@coze-studio/bot-detail-store/bot-info';
-import { PromptEditorProvider } from '@coze-common/prompt-kit-base/editor';
-import { useInitStatus } from '@coze-common/chat-area';
-import { useReportTti } from '@coze-arch/report-tti';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
+import { usePageRuntimeStore } from '@newcoze/bot-detail-store/page-runtime';
+import { useBotInfoStore } from '@newcoze/bot-detail-store/bot-info';
+import { PromptEditorProvider } from '@newcoze-common/prompt-kit-base/editor';
+import { useInitStatus } from '@newcoze-common/chat-area';
+import { useReportTti } from '@newcoze-arch/report-tti';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
 import {
   BehaviorType,
   SpaceResourceType,
-} from '@coze-arch/bot-api/playground_api';
-import { BotMode } from '@coze-arch/bot-api/developer_api';
-import { PlaygroundApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/playground_api';
+import { BotMode } from '@newcoze-arch/bot-api/developer_api';
+import { PlaygroundApi } from '@newcoze-arch/bot-api';
 import {
   useEditConfirm,
   useSubscribeOnboardingAndUpdateChatArea,
-} from '@coze-agent-ide/space-bot/hook';
-import { BotEditorServiceProvider } from '@coze-agent-ide/space-bot';
+} from '@newcoze-agent-ide/space-bot/hook';
+import { BotEditorServiceProvider } from '@newcoze-agent-ide/space-bot';
 import {
   FormilyProvider,
   useGetModelList,
-} from '@coze-agent-ide/model-manager';
-import { BotEditorContextProvider } from '@coze-agent-ide/bot-editor-context-store';
+} from '@newcoze-agent-ide/model-manager';
+import { BotEditorContextProvider } from '@newcoze-agent-ide/bot-editor-context-store';
 import {
   useInitToast,
   SingleMode,
   WorkflowMode,
-} from '@coze-agent-ide/bot-creator';
+} from '@newcoze-agent-ide/bot-creator';
 
 import { WorkflowModeToolPaneList } from '../components/workflow-mode-tool-pane-list';
 import { TableMemory } from '../components/table-memory-tool';

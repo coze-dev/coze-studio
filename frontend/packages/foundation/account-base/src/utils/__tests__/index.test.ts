@@ -15,7 +15,7 @@
  */
 
 import { describe, it, expect, vi, beforeEach, type Mock } from 'vitest';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 
 import {
   getUserInfo,
@@ -39,7 +39,7 @@ vi.mock('../../store/user', () => ({
 }));
 
 // Mock I18n
-vi.mock('@coze-arch/i18n', () => ({
+vi.mock('@newcoze-arch/i18n', () => ({
   I18n: {
     t: vi.fn(key => key), // Simple mock that returns the key
   },

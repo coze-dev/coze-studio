@@ -18,7 +18,7 @@ import {
   type SetterComponentProps,
   type ValidatorProps,
 } from '@flowgram-adapter/free-layout-editor';
-import { useNodeTestId, type RefExpression } from '@coze-workflow/base';
+import { useNodeTestId, type RefExpression } from '@newcoze-workflow/base';
 
 import { LoopOutputSelect as LoopOutputSelectComponent } from '@/form-extensions/components/loop-output-select';
 

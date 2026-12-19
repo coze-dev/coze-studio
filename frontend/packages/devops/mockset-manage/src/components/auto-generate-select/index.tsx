@@ -16,9 +16,9 @@
 
 import { useEffect, useState } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
-import { PluginMockDataGenerateMode } from '@coze-arch/bot-tea';
-import { RadioGroup, Radio, InputNumber } from '@coze-arch/bot-semi';
+import { I18n } from '@newcoze-arch/i18n';
+import { PluginMockDataGenerateMode } from '@newcoze-arch/bot-tea';
+import { RadioGroup, Radio, InputNumber } from '@newcoze-arch/bot-semi';
 // eslint-disable-next-line no-restricted-imports
 import { type RadioChangeEvent } from '@douyinfe/semi-ui/lib/es/radio';
 

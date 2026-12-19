@@ -18,13 +18,13 @@ import { renderHook } from '@testing-library/react-hooks';
 
 import { useCustomPlatformSettingModalController } from '@/hook/publish-platform-setting/use-custom-platform-setting-modal-controller';
 
-vi.mock('@coze-foundation/enterprise-store-adapter', () => ({
+vi.mock('@newcoze-foundation/enterprise-store-adapter', () => ({
   useIsCurrentPersonalEnterprise: () => true,
   useCurrentEnterpriseRoles: () => [],
   useCurrentEnterpriseInfo: () => ({ enterprise_id: 'personal' }),
 }));
 
-vi.mock('@coze-arch/bot-api', () => ({
+vi.mock('@newcoze-arch/bot-api', () => ({
   PlaygroundApi: {
     GetSpaceListV2: vi.fn().mockResolvedValue({
       data: {

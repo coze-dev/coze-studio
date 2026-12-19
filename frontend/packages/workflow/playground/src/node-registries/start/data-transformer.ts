@@ -18,14 +18,14 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import { omit, isUndefined } from 'lodash-es';
 import { type NodeFormContext } from '@flowgram-adapter/free-layout-editor';
-import { variableUtils } from '@coze-workflow/variable';
+import { variableUtils } from '@newcoze-workflow/variable';
 import {
   isPresetStartParams,
   type OutputValueVO,
   type LiteralExpression,
   type VariableMetaDTO,
-} from '@coze-workflow/base';
-import { getFlags } from '@coze-arch/bot-flags';
+} from '@newcoze-workflow/base';
+import { getFlags } from '@newcoze-arch/bot-flags';
 
 import { TriggerService } from '@/services';
 

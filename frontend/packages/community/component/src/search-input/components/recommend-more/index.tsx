@@ -17,10 +17,10 @@
 import { useNavigate } from 'react-router-dom';
 
 import cls from 'classnames';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozArrowRight } from '@coze-arch/coze-design/icons';
-import { EVENT_NAMES, sendTeaEvent } from '@coze-arch/bot-tea';
-import { Typography } from '@coze-arch/bot-semi';
+import { EVENT_NAMES, sendTeaEvent } from '@newcoze-arch/bot-tea';
+import { Typography } from '@newcoze-arch/bot-semi';
 
 import { useSearchInputStore } from '../../search-input-store';
 

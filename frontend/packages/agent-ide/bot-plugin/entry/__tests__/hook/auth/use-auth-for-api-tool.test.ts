@@ -16,18 +16,18 @@
 
 import { describe, expect, it, vi } from 'vitest';
 import { renderHook, act } from '@testing-library/react-hooks';
-import { OAuthStatus } from '@coze-arch/bot-api/plugin_develop';
+import { OAuthStatus } from '@newcoze-arch/bot-api/plugin_develop';
 
 import { useAuthForApiTool } from '@/hooks/auth/use-auth-for-api-tool';
 
-vi.mock('@coze-arch/logger', () => ({
+vi.mock('@newcoze-arch/logger', () => ({
   logger: {
     error: vi.fn(),
   },
   createLoggerWith: vi.fn(),
 }));
 
-vi.mock('@coze-studio/bot-plugin-store', () => ({
+vi.mock('@newcoze/bot-plugin-store', () => ({
   usePluginStore: vi.fn().mockReturnValue({
     pluginInfo: {
       plugin_id: 'plugin_id',
@@ -36,7 +36,7 @@ vi.mock('@coze-studio/bot-plugin-store', () => ({
   }),
 }));
 
-vi.mock('@coze-arch/bot-api', () => ({
+vi.mock('@newcoze-arch/bot-api', () => ({
   PluginDevelopApi: {
     RevokeAuthToken: vi
       .fn()

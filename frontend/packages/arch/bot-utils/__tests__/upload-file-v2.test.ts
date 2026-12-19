@@ -15,14 +15,14 @@
  */
 
 import { uploadFileV2 } from '../src/upload-file-v2';
-vi.mock('@coze-arch/bot-api', () => ({
+vi.mock('@newcoze-arch/bot-api', () => ({
   DeveloperApi: {
     GetUploadAuthToken: vi.fn(() =>
       Promise.resolve({ data: { service_id: '', upload_host: '' } }),
     ),
   },
 }));
-vi.mock('@coze-studio/uploader-adapter', () => {
+vi.mock('@newcoze/uploader-adapter', () => {
   class MockUploader {
     start = () => 0;
     addFile = () => '12312341';

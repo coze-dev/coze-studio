@@ -21,7 +21,7 @@ import { type SelectProps } from '@coze-arch/coze-design';
 import { SinglelineSelect } from '../src/components/singleline-select';
 
 const handleChangeMock = vi.fn();
-vi.mock('@coze-arch/i18n', () => ({
+vi.mock('@newcoze-arch/i18n', () => ({
   I18n: {
     t: (key: string) => key,
   },

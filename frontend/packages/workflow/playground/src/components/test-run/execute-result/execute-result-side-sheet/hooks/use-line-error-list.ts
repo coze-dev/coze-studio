@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/no-deep-relative-import */
+/* eslint-disable @newcoze-arch/no-deep-relative-import */
 import { useExecStateEntity } from '../../../../../hooks';
 import { type NodeError } from '../../../../../entities/workflow-exec-state-entity';
 

@@ -1,10 +1,10 @@
-# @coze-arch/ts-config
+# @newcoze-arch/ts-config
 
-> Shared TypeScript configuration presets for the Coze Bot Studio platform
+> Shared TypeScript configuration presets for the Newcoze Bot Studio platform
 
 ## Project Overview
 
-This package provides standardized TypeScript configuration presets for all projects within the Coze Bot Studio monorepo. It offers multiple configuration options optimized for different project types (web applications, Node.js services, and base configurations) while ensuring consistency across the entire platform. The configurations include strict type checking, modern JavaScript features, and appropriate compiler options for optimal development experience and build performance.
+This package provides standardized TypeScript configuration presets for all projects within the Newcoze Bot Studio monorepo. It offers multiple configuration options optimized for different project types (web applications, Node.js services, and base configurations) while ensuring consistency across the entire platform. The configurations include strict type checking, modern JavaScript features, and appropriate compiler options for optimal development experience and build performance.
 
 ## Features
 
@@ -25,7 +25,7 @@ Add this package to your `package.json` dependencies and set it to `workspace:*`
 ```json
 {
   "devDependencies": {
-    "@coze-arch/ts-config": "workspace:*"
+    "@newcoze-arch/ts-config": "workspace:*"
   }
 }
 ```
@@ -43,7 +43,7 @@ Create a `tsconfig.json` file in your project root:
 
 ```json
 {
-  "extends": "@coze-arch/ts-config/tsconfig.web.json",
+  "extends": "@newcoze-arch/ts-config/tsconfig.web.json",
   "compilerOptions": {
     "outDir": "./dist",
     "rootDir": "./src"
@@ -62,7 +62,7 @@ Create a `tsconfig.json` file in your project root:
 
 ```json
 {
-  "extends": "@coze-arch/ts-config/tsconfig.node.json",
+  "extends": "@newcoze-arch/ts-config/tsconfig.node.json",
   "compilerOptions": {
     "outDir": "./dist",
     "rootDir": "./src"
@@ -77,7 +77,7 @@ Create a `tsconfig.json` file in your project root:
 
 ```json
 {
-  "extends": "@coze-arch/ts-config/tsconfig.base.json",
+  "extends": "@newcoze-arch/ts-config/tsconfig.base.json",
   "compilerOptions": {
     "declaration": true,
     "declarationMap": true,
@@ -120,7 +120,7 @@ Optimized for web applications with React support.
 
 ```json
 {
-  "extends": "@coze-arch/ts-config/tsconfig.web.json",
+  "extends": "@newcoze-arch/ts-config/tsconfig.web.json",
   "compilerOptions": {
     "baseUrl": "./src",
     "paths": {
@@ -142,7 +142,7 @@ Configured for Node.js applications and services.
 
 ```json
 {
-  "extends": "@coze-arch/ts-config/tsconfig.node.json",
+  "extends": "@newcoze-arch/ts-config/tsconfig.node.json",
   "compilerOptions": {
     "types": ["node", "jest"]
   }
@@ -182,7 +182,7 @@ For monorepo projects with dependencies:
 
 ```json
 {
-  "extends": "@coze-arch/ts-config/tsconfig.web.json",
+  "extends": "@newcoze-arch/ts-config/tsconfig.web.json",
   "references": [
     { "path": "../shared-utils" },
     { "path": "../ui-components" }
@@ -197,7 +197,7 @@ For monorepo projects with dependencies:
 
 ```json
 {
-  "extends": "@coze-arch/ts-config/tsconfig.web.json",
+  "extends": "@newcoze-arch/ts-config/tsconfig.web.json",
   "compilerOptions": {
     "baseUrl": ".",
     "paths": {
@@ -215,7 +215,7 @@ For monorepo projects with dependencies:
 **Development:**
 ```json
 {
-  "extends": "@coze-arch/ts-config/tsconfig.web.json",
+  "extends": "@newcoze-arch/ts-config/tsconfig.web.json",
   "compilerOptions": {
     "sourceMap": true,
     "incremental": true,
@@ -281,7 +281,7 @@ This package is maintained to be compatible with:
 This package has minimal dependencies:
 
 ### Development Dependencies
-- `@coze-arch/eslint-config` - ESLint configuration for linting this package
+- `@newcoze-arch/eslint-config` - ESLint configuration for linting this package
 - `typescript` - TypeScript compiler for validation
 
 ### Peer Dependencies

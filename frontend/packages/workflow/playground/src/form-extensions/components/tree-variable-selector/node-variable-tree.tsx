@@ -23,9 +23,9 @@ import React, {
 } from 'react';
 
 import classNames from 'classnames';
-import { useNodeTestId } from '@coze-workflow/base';
+import { useNodeTestId } from '@newcoze-workflow/base';
 import { Tree } from '@coze-arch/coze-design';
-import { type TreeNodeData, type TreeProps } from '@coze-arch/bot-semi/Tree';
+import { type TreeNodeData, type TreeProps } from '@newcoze-arch/bot-semi/Tree';
 
 import { renderLabelWithItem } from './utils';
 import { ExpandIcon } from './expand-icon';

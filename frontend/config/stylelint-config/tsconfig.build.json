@@ -1,6 +1,6 @@
 {
   "$schema": "https://json.schemastore.org/tsconfig",
-  "extends": "@coze-arch/ts-config/tsconfig.node.json",
+  "extends": "@newcoze-arch/ts-config/tsconfig.node.json",
   "include": ["src"],
   "compilerOptions": {
     "sourceMap": false,
@@ -13,10 +13,10 @@
   },
   "references": [
     {
-      "path": "../eslint-config/tsconfig.build.json"
+      "path": "..\\eslint-config\\tsconfig.build.json"
     },
     {
-      "path": "../ts-config/tsconfig.build.json"
+      "path": "..\\ts-config\\tsconfig.build.json"
     }
   ]
 }

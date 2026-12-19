@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { AddButton as BaseAddButton } from '@coze-agent-ide/tool';
-import { I18n } from '@coze-arch/i18n';
+import { AddButton as BaseAddButton } from '@newcoze-agent-ide/tool';
+import { I18n } from '@newcoze-arch/i18n';
 
 interface AddButtonProps {
   /** Click to create a workflow */

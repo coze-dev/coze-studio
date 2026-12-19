@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { reporter } from '@coze-arch/logger';
-import { CustomError } from '@coze-arch/bot-error';
+import { reporter } from '@newcoze-arch/logger';
+import { CustomError } from '@newcoze-arch/bot-error';
 
 import { ReportEventNames } from './const';
 

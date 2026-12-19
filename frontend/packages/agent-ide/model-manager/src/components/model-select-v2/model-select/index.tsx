@@ -19,17 +19,17 @@ import { useState } from 'react';
 import { useShallow } from 'zustand/react/shallow';
 import { isBoolean } from 'lodash-es';
 import { useMount } from 'ahooks';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { Modal } from '@coze-arch/coze-design';
 import {
   usePremiumStore,
   usePremiumType,
-} from '@coze-studio/premium-store-adapter';
+} from '@newcoze/premium-store-adapter';
 import {
   useBenefitAvailable,
   usePremiumManageModal,
   PremiumPaywallScene,
-} from '@coze-studio/premium-components-adapter';
+} from '@newcoze/premium-components-adapter';
 
 import { ModelSelectUI, type ModelSelectUIProps } from '../model-select-ui';
 

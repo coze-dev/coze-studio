@@ -17,12 +17,12 @@
 import { useState, type FC } from 'react';
 
 import { useDebounceFn } from 'ahooks';
-import { UISearch } from '@coze-studio/components';
-import { I18n } from '@coze-arch/i18n';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
-import { UIButton, UICompositionModalSider } from '@coze-arch/bot-semi';
-import { From, type PluginQuery } from '@coze-agent-ide/plugin-shared';
-import { PluginFilter } from '@coze-agent-ide/plugin-modal-adapter';
+import { UISearch } from '@newcoze/components';
+import { I18n } from '@newcoze-arch/i18n';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
+import { UIButton, UICompositionModalSider } from '@newcoze-arch/bot-semi';
+import { From, type PluginQuery } from '@newcoze-agent-ide/plugin-shared';
+import { PluginFilter } from '@newcoze-agent-ide/plugin-modal-adapter';
 
 import { CreateFormPluginModal } from '../../bot_edit';
 

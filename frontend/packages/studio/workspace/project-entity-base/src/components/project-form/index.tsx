@@ -19,13 +19,13 @@ import { type PropsWithChildren } from 'react';
 import {
   PictureUpload,
   type RenderAutoGenerateParams,
-} from '@coze-common/biz-components/picture-upload';
+} from '@newcoze-common/biz-components/picture-upload';
 import {
   type DraftProjectCopyRequest,
   type DraftProjectUpdateRequest,
   type DraftProjectCreateRequest,
-} from '@coze-arch/idl/intelligence_api';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-arch/idl/intelligence_api';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozUpload } from '@coze-arch/coze-design/icons';
 import {
   type BaseFormProps,
@@ -35,8 +35,8 @@ import {
   useFormApi,
   withField,
 } from '@coze-arch/coze-design';
-import { FileBizType, IconType } from '@coze-arch/bot-api/developer_api';
-import { botInputLengthService } from '@coze-agent-ide/bot-input-length-limit';
+import { FileBizType, IconType } from '@newcoze-arch/bot-api/developer_api';
+import { botInputLengthService } from '@newcoze-agent-ide/bot-input-length-limit';
 
 import { SwitchWithDesc } from '../switch-with-desc';
 import { type ModifyUploadValueType } from '../../type';

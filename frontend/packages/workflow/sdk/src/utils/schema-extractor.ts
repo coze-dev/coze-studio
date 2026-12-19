@@ -19,7 +19,7 @@ import {
   type SchemaExtractorConfig,
   type SchemaExtracted,
   SchemaExtractor,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 export const schemaExtractor = (params: {
   schema: WorkflowJSON;

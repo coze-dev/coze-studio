@@ -23,29 +23,27 @@ import (
 
 	"gorm.io/gorm"
 
-	"github.com/coze-dev/coze-studio/backend/application/singleagent"
-	app "github.com/coze-dev/coze-studio/backend/domain/app/service"
-	connector "github.com/coze-dev/coze-studio/backend/domain/connector/service"
-	knowledge "github.com/coze-dev/coze-studio/backend/domain/knowledge/service"
-	database "github.com/coze-dev/coze-studio/backend/domain/memory/database/service"
-	"github.com/coze-dev/coze-studio/backend/domain/plugin/service"
-	prompt "github.com/coze-dev/coze-studio/backend/domain/prompt/service"
-	search "github.com/coze-dev/coze-studio/backend/domain/search/service"
-	user "github.com/coze-dev/coze-studio/backend/domain/user/service"
-	"github.com/coze-dev/coze-studio/backend/domain/workflow"
-	"github.com/coze-dev/coze-studio/backend/infra/cache"
-	"github.com/coze-dev/coze-studio/backend/infra/es"
-	"github.com/coze-dev/coze-studio/backend/infra/eventbus"
-	"github.com/coze-dev/coze-studio/backend/infra/storage"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
-	"github.com/coze-dev/coze-studio/backend/types/consts"
+	"github.com/newcoze/newcoze/backend/application/singleagent"
+	app "github.com/newcoze/newcoze/backend/domain/app/service"
+	connector "github.com/newcoze/newcoze/backend/domain/connector/service"
+	knowledge "github.com/newcoze/newcoze/backend/domain/knowledge/service"
+	database "github.com/newcoze/newcoze/backend/domain/memory/database/service"
+	"github.com/newcoze/newcoze/backend/domain/plugin/service"
+	prompt "github.com/newcoze/newcoze/backend/domain/prompt/service"
+	search "github.com/newcoze/newcoze/backend/domain/search/service"
+	user "github.com/newcoze/newcoze/backend/domain/user/service"
+	"github.com/newcoze/newcoze/backend/domain/workflow"
+	"github.com/newcoze/newcoze/backend/infra/cache"
+	"github.com/newcoze/newcoze/backend/infra/eventbus"
+	"github.com/newcoze/newcoze/backend/infra/storage"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/types/consts"
 )
 
 type ServiceComponents struct {
 	DB                   *gorm.DB
 	Cache                cache.Cmdable
 	TOS                  storage.Storage
-	ESClient             es.Client
 	ProjectEventBus      ProjectEventBus
 	ResourceEventBus     ResourceEventBus
 	SingleAgentDomainSVC singleagent.SingleAgent
@@ -60,13 +58,13 @@ type ServiceComponents struct {
 }
 
 func InitService(ctx context.Context, s *ServiceComponents) (*SearchApplicationService, error) {
-	searchDomainSVC := search.NewDomainService(ctx, s.ESClient)
+	searchDomainSVC := search.NewDomainService(ctx)
 
 	SearchSVC.DomainSVC = searchDomainSVC
 	SearchSVC.ServiceComponents = s
 
 	// setup consumer
-	searchConsumer := search.NewProjectHandler(ctx, s.ESClient)
+	searchConsumer := search.NewProjectHandler(ctx)
 
 	logs.Infof("start search domain consumer...")
 	nameServer := os.Getenv(consts.MQServer)
@@ -76,12 +74,14 @@ func InitService(ctx context.Context, s *ServiceComponents) (*SearchApplicationS
 		return nil, fmt.Errorf("register search consumer failed, err=%w", err)
 	}
 
-	searchResourceConsumer := search.NewResourceHandler(ctx, s.ESClient)
+	searchResourceConsumer := search.NewResourceHandler(ctx)
 
 	err = eventbus.GetDefaultSVC().RegisterConsumer(nameServer, consts.RMQTopicResource, consts.RMQConsumeGroupResource, searchResourceConsumer)
 	if err != nil {
 		return nil, fmt.Errorf("register search consumer failed, err=%w", err)
 	}
+
+	search.StartReconcile(ctx)
 
 	return SearchSVC, nil
 }

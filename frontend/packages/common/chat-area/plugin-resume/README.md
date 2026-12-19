@@ -1,4 +1,4 @@
-# @coze-common/chat-area-plugin-resume
+# @newcoze-common/chat-area-plugin-resume
 
 chat area中断续聊插件
 

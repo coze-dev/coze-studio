@@ -21,9 +21,9 @@ import {
   ProductListSource,
   SortType,
   type ProductInfo,
-} from '@coze-arch/idl/product_api';
-import { I18n } from '@coze-arch/i18n';
-import { ProductApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/idl/product_api';
+import { I18n } from '@newcoze-arch/i18n';
+import { ProductApi } from '@newcoze-arch/bot-api';
 import {
   IllustrationFailure,
   IllustrationFailureDark,

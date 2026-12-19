@@ -16,7 +16,7 @@
 
 import { type MutableRefObject } from 'react';
 
-import { type DraftBot } from '@coze-arch/bot-api/developer_api';
+import { type DraftBot } from '@newcoze-arch/bot-api/developer_api';
 
 import { useCreateOrUpdateAgent } from './use-create-or-update-agent';
 

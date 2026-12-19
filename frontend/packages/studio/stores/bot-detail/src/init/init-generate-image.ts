@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-import { logger } from '@coze-arch/logger';
-import { getFlags } from '@coze-arch/bot-flags';
-import { PlaygroundApi } from '@coze-arch/bot-api';
+import { logger } from '@newcoze-arch/logger';
+import { getFlags } from '@newcoze-arch/bot-flags';
+import { PlaygroundApi } from '@newcoze-arch/bot-api';
 
 import { getBotDetailIsReadonly } from '../utils/get-read-only';
 import {

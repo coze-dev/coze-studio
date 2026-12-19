@@ -16,18 +16,18 @@
 
 import { type FlowNodeEntity } from '@flowgram-adapter/free-layout-editor';
 import { type NodeFormContext } from '@flowgram-adapter/free-layout-editor';
-import { variableUtils } from '@coze-workflow/variable';
+import { variableUtils } from '@newcoze-workflow/variable';
 import {
   nodeUtils,
   getSortedInputParameters,
   type ApiNodeDetailDTO,
   WorkflowNodeData,
-} from '@coze-workflow/nodes';
+} from '@newcoze-workflow/nodes';
 import {
   ValueExpressionType,
   StandardNodeType,
   type ValueExpression,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import { type WorkflowPlaygroundContext } from '@/workflow-playground-context';
 import { type NodeMeta } from '@/typing';

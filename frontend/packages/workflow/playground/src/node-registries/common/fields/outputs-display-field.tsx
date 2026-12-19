@@ -17,7 +17,7 @@
 import {
   VARIABLE_TYPE_ALIAS_MAP,
   type ViewVariableType,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 import { OutputsParamDisplay } from '@/form-extensions/components/output-param-display';
 import { withField, useField } from '@/form';

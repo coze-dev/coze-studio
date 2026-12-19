@@ -17,7 +17,7 @@
 import React, { useRef } from 'react';
 
 import { useScroll, useInViewport, useMount } from 'ahooks';
-import { NodeExeStatus } from '@coze-arch/idl/workflow_api';
+import { NodeExeStatus } from '@newcoze-arch/idl/workflow_api';
 
 interface Props {
   onMount?: (rect?: DOMRect) => void;

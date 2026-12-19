@@ -17,11 +17,11 @@
 import { useSearchParams } from 'react-router-dom';
 import React from 'react';
 
-import { type ApiNodeIdentifier } from '@coze-workflow/nodes';
-import { I18n } from '@coze-arch/i18n';
+import { type ApiNodeIdentifier } from '@newcoze-workflow/nodes';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozLoading, IconCozExit } from '@coze-arch/coze-design/icons';
-import { PluginFrom } from '@coze-arch/bot-api/playground_api';
-import { PluginProductStatus } from '@coze-arch/bot-api/developer_api';
+import { PluginFrom } from '@newcoze-arch/bot-api/playground_api';
+import { PluginProductStatus } from '@newcoze-arch/bot-api/developer_api';
 
 import { useGlobalState } from '@/hooks';
 

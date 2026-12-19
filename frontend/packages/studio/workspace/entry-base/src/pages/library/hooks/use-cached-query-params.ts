@@ -18,9 +18,9 @@ import { useEffect, useState } from 'react';
 
 import { parse } from 'qs';
 import { useUpdateEffect } from 'ahooks';
-import { localStorageService } from '@coze-foundation/local-storage';
-import { ResType } from '@coze-arch/idl/plugin_develop';
-import { safeJSONParse } from '@coze-agent-ide/space-bot/util';
+import { localStorageService } from '@newcoze-foundation/local-storage';
+import { ResType } from '@newcoze-arch/idl/plugin_develop';
+import { safeJSONParse } from '@newcoze-agent-ide/space-bot/util';
 
 import { compareObjects } from '@/utils';
 

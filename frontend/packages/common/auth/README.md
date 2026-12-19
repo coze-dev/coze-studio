@@ -1,10 +1,10 @@
-# @coze-common/auth
+# @newcoze-common/auth
 
 统一的权限控制逻辑
 
 ## Overview
 
-This package is part of the Coze Studio monorepo and provides utilities functionality. It includes store.
+This package is part of the Newcoze monorepo and provides utilities functionality. It includes store.
 
 ## Getting Started
 
@@ -15,7 +15,7 @@ Add this package to your `package.json`:
 ```json
 {
   "dependencies": {
-    "@coze-common/auth": "workspace:*"
+    "@newcoze-common/auth": "workspace:*"
   }
 }
 ```
@@ -29,7 +29,7 @@ rush update
 ### Usage
 
 ```typescript
-import { /* exported functions/components */ } from '@coze-common/auth';
+import { /* exported functions/components */ } from '@newcoze-common/auth';
 
 // Example usage
 // TODO: Add specific usage examples
@@ -68,7 +68,7 @@ This package is built with:
 
 ## Contributing
 
-This package is part of the Coze Studio monorepo. Please follow the monorepo contribution guidelines.
+This package is part of the Newcoze monorepo. Please follow the monorepo contribution guidelines.
 
 ## License
 

@@ -26,7 +26,7 @@ import {
   IDERenderer,
   type IDEProviderProps,
   type IDEProviderRef,
-} from '@coze-project-ide/core';
+} from '@newcoze-project-ide/core';
 
 import { type IDEClientOptions, IDEClientContext } from '../types';
 import { createDefaultPreset } from '../create-default-preset';

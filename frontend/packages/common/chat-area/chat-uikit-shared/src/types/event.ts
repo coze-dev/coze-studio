@@ -16,7 +16,7 @@
 
 import { type MouseEvent } from 'react';
 
-import { type SendMessageOptions } from '@coze-common/chat-core';
+import { type SendMessageOptions } from '@newcoze-common/chat-core';
 
 import { type IMessage } from './common';
 

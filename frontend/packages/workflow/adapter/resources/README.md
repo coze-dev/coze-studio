@@ -1,4 +1,4 @@
-# @coze-workflow/resources-adapter
+# @newcoze-workflow/resources-adapter
 
 > Project template for react component with storybook.
 

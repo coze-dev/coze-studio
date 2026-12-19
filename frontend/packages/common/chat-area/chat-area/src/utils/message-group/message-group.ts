@@ -15,8 +15,8 @@
  */
 
 import { isEqual } from 'lodash-es';
-import { safeAsyncThrow } from '@coze-common/chat-area-utils';
-import { type Reporter } from '@coze-arch/logger';
+import { safeAsyncThrow } from '@newcoze-common/chat-area-utils';
+import { type Reporter } from '@newcoze-arch/logger';
 
 import { isJumpToVerbose } from '../verbose';
 import { stopResponding } from '../stop-responding';

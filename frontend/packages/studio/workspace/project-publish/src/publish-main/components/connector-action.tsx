@@ -23,9 +23,9 @@ import {
   type PublishConnectorInfo,
   ConnectorConfigStatus,
   ConnectorStatus,
-} from '@coze-arch/idl/intelligence_api';
-import { KvBindButton } from '@coze-agent-ide/space-bot/component/connector-action';
-import { AuthorizeButton } from '@coze-agent-ide/space-bot/component/authorize-button';
+} from '@newcoze-arch/idl/intelligence_api';
+import { KvBindButton } from '@newcoze-agent-ide/space-bot/component/connector-action';
+import { AuthorizeButton } from '@newcoze-agent-ide/space-bot/component/authorize-button';
 
 import { TEMPLATE_CONNECTOR_ID } from '@/utils/constants';
 

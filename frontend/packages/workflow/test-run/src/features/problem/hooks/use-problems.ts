@@ -21,7 +21,7 @@ import {
   useValidationServiceStore,
   type ValidateError,
   type ValidationState,
-} from '@coze-workflow/base/services';
+} from '@newcoze-workflow/base/services';
 
 import { type WorkflowProblem } from '../types';
 

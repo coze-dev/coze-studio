@@ -16,8 +16,8 @@
 
 import React from 'react';
 
-import { INTENT_NODE_MODE } from '@coze-workflow/nodes';
-import { I18n } from '@coze-arch/i18n';
+import { INTENT_NODE_MODE } from '@newcoze-workflow/nodes';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { INTENT_MODE, MODEL } from '@/node-registries/intent/constants';
 import { ModelSelectField } from '@/node-registries/common/fields';

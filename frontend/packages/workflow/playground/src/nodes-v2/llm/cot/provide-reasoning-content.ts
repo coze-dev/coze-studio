@@ -20,7 +20,7 @@ import {
   FlowNodeFormData,
   type FormModelV2,
 } from '@flowgram-adapter/free-layout-editor';
-import { type ViewVariableTreeNode } from '@coze-workflow/base';
+import { type ViewVariableTreeNode } from '@newcoze-workflow/base';
 
 import { WorkflowModelsService } from '@/services';
 

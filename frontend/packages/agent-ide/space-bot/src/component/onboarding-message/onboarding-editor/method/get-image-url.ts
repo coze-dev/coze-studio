@@ -14,13 +14,13 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
-import { Toast } from '@coze-arch/bot-semi';
+import { I18n } from '@newcoze-arch/i18n';
+import { Toast } from '@newcoze-arch/bot-semi';
 import {
   type GetImgURLRequest,
   type GetImgURLResponse,
-} from '@coze-arch/bot-api/market_interaction_api';
-import { PlaygroundApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/market_interaction_api';
+import { PlaygroundApi } from '@newcoze-arch/bot-api';
 
 export const getImageUrl: (
   req?: GetImgURLRequest,

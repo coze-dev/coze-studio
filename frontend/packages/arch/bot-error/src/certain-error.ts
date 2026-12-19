@@ -15,8 +15,8 @@
  */
 
 import { isAxiosError } from 'axios';
-import { logger, reporter } from '@coze-arch/logger';
-import { isApiError } from '@coze-arch/bot-http';
+import { logger, reporter } from '@newcoze-arch/logger';
+import { isApiError } from '@newcoze-arch/bot-http';
 
 import { isChunkError } from './source-error';
 import { isCustomError, type CustomError } from './custom-error';

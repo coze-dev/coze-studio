@@ -16,8 +16,8 @@
 
 import { useEffect } from 'react';
 
-import { TraceDetailPanel as TraceDetailPanelNext } from '@coze-workflow/test-run-next';
-import { type TraceFrontendSpan } from '@coze-workflow/base';
+import { TraceDetailPanel as TraceDetailPanelNext } from '@newcoze-workflow/test-run-next';
+import { type TraceFrontendSpan } from '@newcoze-workflow/base';
 
 import { useFloatLayoutService, useTestRunReporterService } from '@/hooks';
 

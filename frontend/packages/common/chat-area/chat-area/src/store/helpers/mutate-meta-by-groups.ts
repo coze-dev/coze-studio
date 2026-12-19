@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { safeAsyncThrow } from '@coze-common/chat-area-utils';
+import { safeAsyncThrow } from '@newcoze-common/chat-area-utils';
 
 import type { MessageGroup, MessageGroupMember, MessageMeta } from '../types';
 import { flatMessageGroupIdList } from '../../utils/message-group/flat-message-group-list';

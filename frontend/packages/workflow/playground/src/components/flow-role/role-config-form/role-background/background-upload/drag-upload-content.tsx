@@ -17,7 +17,7 @@
 import { useState } from 'react';
 
 import cls from 'classnames';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozUpload, IconCozInfoCircle } from '@coze-arch/coze-design/icons';
 import { Typography, Tooltip, Button } from '@coze-arch/coze-design';
 

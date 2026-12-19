@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-/// <reference types='@coze-arch/bot-typings' />
+/// <reference types='@newcoze-arch/bot-typings' />
 
 declare const IS_OVERSEA: boolean;
 declare const IS_CN_REGION: boolean;

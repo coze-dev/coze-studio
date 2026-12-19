@@ -16,8 +16,8 @@
 
 import type { RefObject } from 'react';
 
-import { ZoneDelta } from '@coze-common/md-editor-adapter';
-import { type Editor } from '@coze-common/md-editor-adapter';
+import { ZoneDelta } from '@newcoze-common/md-editor-adapter';
+import { type Editor } from '@newcoze-common/md-editor-adapter';
 
 export const sliceEditor = (editorRef: RefObject<Editor>, maxCount: number) => {
   if (!editorRef.current) {

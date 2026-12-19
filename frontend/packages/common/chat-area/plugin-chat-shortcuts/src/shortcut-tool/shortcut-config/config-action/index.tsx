@@ -16,8 +16,8 @@
 
 import React from 'react';
 
-import { I18n } from '@coze-arch/i18n';
-import { Image } from '@coze-arch/bot-semi';
+import { I18n } from '@newcoze-arch/i18n';
+import { Image } from '@newcoze-arch/bot-semi';
 
 import style from '../index.module.less';
 import shortcutTipEn from '../../../assets/shortcut-tip_en.png';

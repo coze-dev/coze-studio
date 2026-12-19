@@ -17,14 +17,14 @@
 import React, { useMemo } from 'react';
 
 import classNames from 'classnames';
-import { useNodeTestId } from '@coze-workflow/base';
+import { useNodeTestId } from '@newcoze-workflow/base';
 import { Tooltip, RadioGroup, Radio as RadioUI } from '@coze-arch/coze-design';
 import type {
   OptionItem,
   RadioChangeEvent,
   RadioType,
-} from '@coze-arch/bot-semi/Radio';
-import { IconInfo } from '@coze-arch/bot-icons';
+} from '@newcoze-arch/bot-semi/Radio';
+import { IconInfo } from '@newcoze-arch/bot-icons';
 import type {
   SetterComponentProps,
   SetterOrDecoratorContext,

@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type TableMemoryItem } from '@coze-studio/bot-detail-store';
-import { type FieldItemType } from '@coze-arch/bot-api/memory';
+import { type TableMemoryItem } from '@newcoze/bot-detail-store';
+import { type FieldItemType } from '@newcoze-arch/bot-api/memory';
 
 // What is the expected data structure?
 export interface TableRowCommonData {

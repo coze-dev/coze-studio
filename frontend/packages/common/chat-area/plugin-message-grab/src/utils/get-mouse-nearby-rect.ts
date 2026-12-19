@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type GrabPosition } from '@coze-common/text-grab';
+import { type GrabPosition } from '@newcoze-common/text-grab';
 
 const BUFFER_SIZE = 5;
 

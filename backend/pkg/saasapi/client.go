@@ -27,28 +27,28 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/coze-dev/coze-studio/backend/bizpkg/config"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
+	"github.com/newcoze/newcoze/backend/bizpkg/config"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
 )
 
-// CozeAPIClient represents a client for coze.cn OpenAPI
-type CozeAPIClient struct {
+// NewcozeAPIClient represents a client for newcoze.com OpenAPI
+type NewcozeAPIClient struct {
 	BaseURL    string
 	APIKey     string
 	HTTPClient *http.Client
 	MaxRetries int
 }
 
-// CozeAPIResponse represents the standard response format from coze.cn API
-type CozeAPIResponse struct {
+// NewcozeAPIResponse represents the standard response format from newcoze.com API
+type NewcozeAPIResponse struct {
 	Code int             `json:"code"`
 	Msg  string          `json:"msg"`
 	Data json.RawMessage `json:"data"`
 }
 
-// NewCozeAPIClient creates a new coze.cn API client
-func NewCozeAPIClient() *CozeAPIClient {
-	return &CozeAPIClient{
+// NewNewcozeAPIClient creates a new newcoze.com API client
+func NewNewcozeAPIClient() *NewcozeAPIClient {
+	return &NewcozeAPIClient{
 		BaseURL: getSaasOpenAPIUrl(),
 		APIKey:  getSaasOpenAPIKey(),
 		HTTPClient: &http.Client{
@@ -58,18 +58,18 @@ func NewCozeAPIClient() *CozeAPIClient {
 	}
 }
 
-// Get performs a GET request to the coze.cn API
-func (c *CozeAPIClient) Get(ctx context.Context, path string) (*CozeAPIResponse, error) {
+// Get performs a GET request to the newcoze.com API
+func (c *NewcozeAPIClient) Get(ctx context.Context, path string) (*NewcozeAPIResponse, error) {
 	return c.request(ctx, "GET", path, nil)
 }
 
-// GetWithQuery performs a GET request to the coze.cn API with query parameters
-func (c *CozeAPIClient) GetWithQuery(ctx context.Context, path string, queryParams map[string]interface{}) (*CozeAPIResponse, error) {
+// GetWithQuery performs a GET request to the newcoze.com API with query parameters
+func (c *NewcozeAPIClient) GetWithQuery(ctx context.Context, path string, queryParams map[string]interface{}) (*NewcozeAPIResponse, error) {
 	return c.requestWithQuery(ctx, "GET", path, nil, queryParams)
 }
 
-// Post performs a POST request to the coze.cn API
-func (c *CozeAPIClient) Post(ctx context.Context, path string, body interface{}) (*CozeAPIResponse, error) {
+// Post performs a POST request to the newcoze.com API
+func (c *NewcozeAPIClient) Post(ctx context.Context, path string, body interface{}) (*NewcozeAPIResponse, error) {
 	var bodyBytes []byte
 	var err error
 
@@ -83,8 +83,8 @@ func (c *CozeAPIClient) Post(ctx context.Context, path string, body interface{})
 	return c.request(ctx, "POST", path, bodyBytes)
 }
 
-// request is the core method for making HTTP requests to coze.cn API
-func (c *CozeAPIClient) request(ctx context.Context, method, path string, body []byte) (*CozeAPIResponse, error) {
+// request is the core method for making HTTP requests to newcoze.com API
+func (c *NewcozeAPIClient) request(ctx context.Context, method, path string, body []byte) (*NewcozeAPIResponse, error) {
 	url := fmt.Sprintf("%s%s", c.BaseURL, path)
 
 	var req *http.Request
@@ -118,7 +118,7 @@ func (c *CozeAPIClient) request(ctx context.Context, method, path string, body [
 		}
 
 		if i < c.MaxRetries {
-			logs.CtxWarnf(ctx, "coze API request failed, retrying (%d/%d): %v", i+1, c.MaxRetries, err)
+			logs.CtxWarnf(ctx, "newcoze API request failed, retrying (%d/%d): %v", i+1, c.MaxRetries, err)
 			time.Sleep(time.Duration(i+1) * time.Second)
 		}
 	}
@@ -140,7 +140,7 @@ func (c *CozeAPIClient) request(ctx context.Context, method, path string, body [
 	}
 
 	// Parse response
-	var apiResp CozeAPIResponse
+	var apiResp NewcozeAPIResponse
 	if err := json.Unmarshal(respBody, &apiResp); err != nil {
 		return nil, fmt.Errorf("failed to parse API response: %w", err)
 	}
@@ -153,8 +153,8 @@ func (c *CozeAPIClient) request(ctx context.Context, method, path string, body [
 	return &apiResp, nil
 }
 
-// requestWithQuery is the core method for making HTTP requests to coze.cn API with query parameters
-func (c *CozeAPIClient) requestWithQuery(ctx context.Context, method, path string, body []byte, queryParams map[string]interface{}) (*CozeAPIResponse, error) {
+// requestWithQuery is the core method for making HTTP requests to newcoze.com API with query parameters
+func (c *NewcozeAPIClient) requestWithQuery(ctx context.Context, method, path string, body []byte, queryParams map[string]interface{}) (*NewcozeAPIResponse, error) {
 	baseURL := fmt.Sprintf("%s%s", c.BaseURL, path)
 
 	// Build query parameters
@@ -226,7 +226,7 @@ func (c *CozeAPIClient) requestWithQuery(ctx context.Context, method, path strin
 		}
 
 		if i < c.MaxRetries {
-			logs.CtxWarnf(ctx, "coze API request failed, retrying (%d/%d): %v", i+1, c.MaxRetries, err)
+			logs.CtxWarnf(ctx, "newcoze API request failed, retrying (%d/%d): %v", i+1, c.MaxRetries, err)
 			time.Sleep(time.Duration(i+1) * time.Second)
 		}
 	}
@@ -248,7 +248,7 @@ func (c *CozeAPIClient) requestWithQuery(ctx context.Context, method, path strin
 	}
 
 	// Parse response
-	var apiResp CozeAPIResponse
+	var apiResp NewcozeAPIResponse
 	if err := json.Unmarshal(respBody, &apiResp); err != nil {
 		return nil, fmt.Errorf("failed to parse API response: %w", err)
 	}
@@ -266,10 +266,10 @@ func getSaasOpenAPIUrl() string {
 	baseConfig, err := config.Base().GetBaseConfig(context.Background())
 	if err != nil {
 		logs.CtxErrorf(context.Background(), "GetBaseConfig failed: %v", err)
-		return "https://api.coze.cn"
+		return "https://api.newcoze.com"
 	}
 
-	return baseConfig.PluginConfiguration.CozeSaasAPIBaseURL
+	return baseConfig.PluginConfiguration.NewcozeSaasAPIBaseURL
 }
 
 func getSaasOpenAPIKey() string {
@@ -279,5 +279,5 @@ func getSaasOpenAPIKey() string {
 		return ""
 	}
 
-	return baseConfig.PluginConfiguration.CozeAPIToken
+	return baseConfig.PluginConfiguration.NewcozeAPIToken
 }

@@ -18,8 +18,8 @@ import {
   type StandardNodeType,
   type BasicStandardNodeTypes,
   type DTODefine,
-} from '@coze-workflow/base/types';
-import { type ReleasedWorkflow } from '@coze-arch/bot-api/workflow_api';
+} from '@newcoze-workflow/base/types';
+import { type ReleasedWorkflow } from '@newcoze-arch/bot-api/workflow_api';
 
 import { type ApiNodeDetailDTO } from '../../typings';
 

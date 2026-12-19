@@ -16,13 +16,13 @@
 
 import { useRef } from 'react';
 
-import { I18n } from '@coze-arch/i18n';
-import { type CheckboxProps } from '@coze-arch/bot-semi/Checkbox';
-import { Checkbox } from '@coze-arch/bot-semi';
-import { SuggestReplyMode } from '@coze-arch/bot-api/developer_api';
-import { type BotSuggestionConfig } from '@coze-studio/bot-detail-store/src/types/skill';
-import { DEFAULT_SUGGESTION_PROMPT } from '@coze-studio/bot-detail-store/bot-skill';
-import { botInputLengthService } from '@coze-agent-ide/bot-input-length-limit';
+import { I18n } from '@newcoze-arch/i18n';
+import { type CheckboxProps } from '@newcoze-arch/bot-semi/Checkbox';
+import { Checkbox } from '@newcoze-arch/bot-semi';
+import { SuggestReplyMode } from '@newcoze-arch/bot-api/developer_api';
+import { type BotSuggestionConfig } from '@newcoze/bot-detail-store/src/types/skill';
+import { DEFAULT_SUGGESTION_PROMPT } from '@newcoze/bot-detail-store/bot-skill';
+import { botInputLengthService } from '@newcoze-agent-ide/bot-input-length-limit';
 
 import { CollapsibleTextarea } from '../../collapsible-textarea';
 

@@ -22,8 +22,8 @@ import {
 } from 'react';
 
 import cls from 'classnames';
-import { ResponsiveList } from '@coze-arch/responsive-kit';
-import { List } from '@coze-arch/bot-semi';
+import { ResponsiveList } from '@newcoze-arch/responsive-kit';
+import { List } from '@newcoze-arch/bot-semi';
 
 import { type InfiniteListProps, type InfiniteListRef } from './type';
 import useScroll from './hooks/use-scroll';

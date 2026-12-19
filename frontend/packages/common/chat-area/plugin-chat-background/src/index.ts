@@ -15,7 +15,7 @@
  */
 
 import mitt from 'mitt';
-import { type PluginRegistryEntry } from '@coze-common/chat-area';
+import { type PluginRegistryEntry } from '@newcoze-common/chat-area';
 
 import {
   type BackgroundPluginBizContext,

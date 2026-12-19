@@ -16,9 +16,9 @@
 
 import { useContext } from 'react';
 
-import { workflowApi } from '@coze-workflow/base';
-import { reporter } from '@coze-arch/logger';
-import { sendTeaEvent, EVENT_NAMES } from '@coze-arch/bot-tea';
+import { workflowApi } from '@newcoze-workflow/base';
+import { reporter } from '@newcoze-arch/logger';
+import { sendTeaEvent, EVENT_NAMES } from '@newcoze-arch/bot-tea';
 
 import { DiffItems, MERGE_KEY_MAP } from '../../constants';
 import { MergeContext } from './merge-context';

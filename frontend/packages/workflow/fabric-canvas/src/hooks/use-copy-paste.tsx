@@ -16,13 +16,13 @@
 
 /* eslint-disable complexity */
 /* eslint-disable max-lines-per-function */
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { useCallback, useEffect, useRef, useState } from 'react';
 
 import { nanoid } from 'nanoid';
 import { ActiveSelection, type Canvas, type FabricObject } from 'fabric';
 import { useLatest } from 'ahooks';
-import { type InputVariable } from '@coze-workflow/base/types';
+import { type InputVariable } from '@newcoze-workflow/base/types';
 import { Toast } from '@coze-arch/coze-design';
 
 import { snap } from '../utils/snap/snap';

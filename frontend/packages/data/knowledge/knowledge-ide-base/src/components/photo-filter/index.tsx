@@ -16,9 +16,9 @@
 
 import { type FC } from 'react';
 
-import { useKnowledgeStore } from '@coze-data/knowledge-stores';
-import { KnowledgeE2e } from '@coze-data/e2e';
-import { I18n } from '@coze-arch/i18n';
+import { useKnowledgeStore } from '@newcoze-data/knowledge-stores';
+import { KnowledgeE2e } from '@newcoze-data/e2e';
+import { I18n } from '@newcoze-arch/i18n';
 import { Divider } from '@coze-arch/coze-design';
 
 import { FilterPhotoType } from '@/types';

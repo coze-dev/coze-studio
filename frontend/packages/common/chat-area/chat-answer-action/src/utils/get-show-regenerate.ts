@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type Message, type MessageMeta } from '@coze-common/chat-area';
+import { type Message, type MessageMeta } from '@newcoze-common/chat-area';
 
 import { getIsPushedMessage } from './get-is-pushed-message';
 import { getIsLastGroup } from './get-is-last-group';

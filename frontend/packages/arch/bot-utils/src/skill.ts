@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { type SkillKeyEnum } from '@coze-agent-ide/tool-config';
+import { type SkillKeyEnum } from '@newcoze-agent-ide/tool-config';
 
 /**
  * 'Capability module primary key 'to'interface-defined attribute name' function

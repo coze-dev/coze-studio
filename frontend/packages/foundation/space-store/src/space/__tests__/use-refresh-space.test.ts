@@ -16,17 +16,17 @@
 
 import { type Mock } from 'vitest';
 import { renderHook } from '@testing-library/react-hooks';
-import { useSpaceStore } from '@coze-foundation/space-store-adapter';
+import { useSpaceStore } from '@newcoze-foundation/space-store-adapter';
 
 import { useRefreshSpaces } from '../hooks';
 
-vi.mock('@coze-foundation/space-store-adapter', () => ({
+vi.mock('@newcoze-foundation/space-store-adapter', () => ({
   useSpaceStore: {
     getState: vi.fn(),
   },
 }));
 
-vi.mock('@coze-foundation/enterprise-store-adapter', () => ({
+vi.mock('@newcoze-foundation/enterprise-store-adapter', () => ({
   useCurrentEnterpriseInfo: () => null,
 }));
 

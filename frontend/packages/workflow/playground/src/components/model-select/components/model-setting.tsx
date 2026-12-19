@@ -17,15 +17,15 @@
 // TODO first encapsulates a business component for joint debugging, and then abstracts it into a general request select.
 import React, { type FC, useEffect, useMemo, useState } from 'react';
 
-import { GenerationDiversity, RESPONSE_FORMAT_NAME } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
-import { type OptionProps } from '@coze-arch/bot-semi/Select';
-import { Radio, RadioGroup, Select } from '@coze-arch/bot-semi';
-import { IconDownArrow } from '@coze-arch/bot-icons';
+import { GenerationDiversity, RESPONSE_FORMAT_NAME } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
+import { type OptionProps } from '@newcoze-arch/bot-semi/Select';
+import { Radio, RadioGroup, Select } from '@newcoze-arch/bot-semi';
+import { IconDownArrow } from '@newcoze-arch/bot-icons';
 import {
   type Model,
   type ModelParamClass,
-} from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-api/developer_api';
 
 import { cacheData, getCamelNameName, getValueByType } from '../utils';
 import styles from '../index.module.less';

@@ -19,8 +19,8 @@ import { type ReactNode, useRef, useState } from 'react';
 import { isBoolean } from 'lodash-es';
 import cls from 'classnames';
 import { Popover, type PopoverProps } from '@coze-arch/coze-design';
-import { IconCozArrowDown } from '@coze-arch/bot-icons';
-import { type Model } from '@coze-arch/bot-api/developer_api';
+import { IconCozArrowDown } from '@newcoze-arch/bot-icons';
+import { type Model } from '@newcoze-arch/bot-api/developer_api';
 
 import { PopoverModelListView } from '../popover-model-list-view';
 import {

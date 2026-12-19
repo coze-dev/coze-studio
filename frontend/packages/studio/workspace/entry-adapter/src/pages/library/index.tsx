@@ -23,7 +23,7 @@ import {
   useWorkflowConfig,
   usePromptConfig,
   useKnowledgeConfig,
-} from '@coze-studio/workspace-base/library';
+} from '@newcoze/workspace-base/library';
 
 export const LibraryPage: FC<{ spaceId: string }> = ({ spaceId }) => {
   const basePageRef = useRef<{ reloadList: () => void }>(null);

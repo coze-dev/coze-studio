@@ -23,7 +23,7 @@ import React, {
 
 import { Editable, Slate } from 'slate-react';
 import type { Descendant } from 'slate';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { usePlayground } from '@flowgram-adapter/free-layout-editor';
 
 import type { CommentEditorModel } from '../../model';

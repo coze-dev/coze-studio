@@ -64,4 +64,4 @@ export const InputWithCount: React.FC<InputWithCountProps> = props => {
 };
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
-export const CozeInputWithCountField: any = withField(InputWithCount);
+export const NewcozeInputWithCountField: any = withField(InputWithCount);

@@ -18,10 +18,10 @@ import { useEffect, useRef, useState } from 'react';
 
 import classNames from 'classnames';
 import { useDebounce } from 'ahooks';
-import { I18n } from '@coze-arch/i18n';
-import { Tag, Tooltip, UIModal, type UIModalProps } from '@coze-arch/bot-semi';
-import { IconInfo } from '@coze-arch/bot-icons';
-import { type BotEditorOnboardingSuggestion } from '@coze-agent-ide/bot-editor-context-store';
+import { I18n } from '@newcoze-arch/i18n';
+import { Tag, Tooltip, UIModal, type UIModalProps } from '@newcoze-arch/bot-semi';
+import { IconInfo } from '@newcoze-arch/bot-icons';
+import { type BotEditorOnboardingSuggestion } from '@newcoze-agent-ide/bot-editor-context-store';
 
 import {
   OnboardingPreview,

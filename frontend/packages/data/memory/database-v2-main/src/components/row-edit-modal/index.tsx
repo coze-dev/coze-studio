@@ -18,13 +18,13 @@ import { useEffect, useRef, useState } from 'react';
 
 import dayjs from 'dayjs';
 import classNames from 'classnames';
-import { type TableMemoryItem } from '@coze-studio/bot-detail-store';
+import { type TableMemoryItem } from '@newcoze/bot-detail-store';
 import {
   PLATFORM_FIELD,
   SYSTEM_FIELD_ROW_INDEX,
-} from '@coze-data/database-v2-base/constants';
-import { DatabaseFieldTitle } from '@coze-data/database-v2-base/components/database-field-title';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-data/database-v2-base/constants';
+import { DatabaseFieldTitle } from '@newcoze-data/database-v2-base/components/database-field-title';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   CozInputNumber,
   type DatePickerProps,
@@ -36,7 +36,7 @@ import {
   withField,
   type CommonFieldProps,
 } from '@coze-arch/coze-design';
-import { FieldItemType, TableType } from '@coze-arch/bot-api/memory';
+import { FieldItemType, TableType } from '@newcoze-arch/bot-api/memory';
 
 import {
   type TableRow,

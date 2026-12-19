@@ -17,10 +17,10 @@
 import ReactMarkdown from 'react-markdown';
 
 import copy from 'copy-to-clipboard';
-import { I18n } from '@coze-arch/i18n';
-import { Tooltip, UIButton, UITag, UIToast, Space } from '@coze-arch/bot-semi';
-import { CustomError } from '@coze-arch/bot-error';
-import { BindType } from '@coze-arch/bot-api/developer_api';
+import { I18n } from '@newcoze-arch/i18n';
+import { Tooltip, UIButton, UITag, UIToast, Space } from '@newcoze-arch/bot-semi';
+import { CustomError } from '@newcoze-arch/bot-error';
+import { BindType } from '@newcoze-arch/bot-api/developer_api';
 import { IconInfoCircle } from '@douyinfe/semi-icons';
 
 import { type ConnectResultInfo } from '../../typings';
@@ -97,7 +97,7 @@ export const PublishResultArea = (props: PublishStatusProp) => {
             theme="borderless"
             onClick={() => window.open('/docs/developer_guides')}
           >
-            {I18n.t('coze_api_instru')}
+            {I18n.t('newcoze_api_instru')}
           </UIButton>
         ) : null}
       </Space>

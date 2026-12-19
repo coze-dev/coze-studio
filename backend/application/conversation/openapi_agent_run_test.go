@@ -26,26 +26,26 @@ import (
 	"github.com/stretchr/testify/assert"
 	"go.uber.org/mock/gomock"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/conversation/common"
-	"github.com/coze-dev/coze-studio/backend/api/model/conversation/run"
-	singleagent "github.com/coze-dev/coze-studio/backend/crossdomain/agent/model"
-	agentrun "github.com/coze-dev/coze-studio/backend/crossdomain/agentrun/model"
-	saEntity "github.com/coze-dev/coze-studio/backend/domain/agent/singleagent/entity"
-	"github.com/coze-dev/coze-studio/backend/domain/conversation/agentrun/entity"
-	convEntity "github.com/coze-dev/coze-studio/backend/domain/conversation/conversation/entity"
-	openapiEntity "github.com/coze-dev/coze-studio/backend/domain/openauth/openapiauth/entity"
-	cmdEntity "github.com/coze-dev/coze-studio/backend/domain/shortcutcmd/entity"
-	uploadEntity "github.com/coze-dev/coze-studio/backend/domain/upload/entity"
-	uploadService "github.com/coze-dev/coze-studio/backend/domain/upload/service"
-	sseImpl "github.com/coze-dev/coze-studio/backend/infra/sse/impl/sse"
-	mockSingleAgent "github.com/coze-dev/coze-studio/backend/internal/mock/domain/agent/singleagent"
-	mockAgentRun "github.com/coze-dev/coze-studio/backend/internal/mock/domain/conversation/agentrun"
-	mockConversation "github.com/coze-dev/coze-studio/backend/internal/mock/domain/conversation/conversation"
-	mockShortcut "github.com/coze-dev/coze-studio/backend/internal/mock/domain/shortcutcmd"
-	mockUpload "github.com/coze-dev/coze-studio/backend/internal/mock/domain/upload"
-	"github.com/coze-dev/coze-studio/backend/pkg/ctxcache"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
-	"github.com/coze-dev/coze-studio/backend/types/consts"
+	"github.com/newcoze/newcoze/backend/api/model/conversation/common"
+	"github.com/newcoze/newcoze/backend/api/model/conversation/run"
+	singleagent "github.com/newcoze/newcoze/backend/crossdomain/agent/model"
+	agentrun "github.com/newcoze/newcoze/backend/crossdomain/agentrun/model"
+	saEntity "github.com/newcoze/newcoze/backend/domain/agent/singleagent/entity"
+	"github.com/newcoze/newcoze/backend/domain/conversation/agentrun/entity"
+	convEntity "github.com/newcoze/newcoze/backend/domain/conversation/conversation/entity"
+	openapiEntity "github.com/newcoze/newcoze/backend/domain/openauth/openapiauth/entity"
+	cmdEntity "github.com/newcoze/newcoze/backend/domain/shortcutcmd/entity"
+	uploadEntity "github.com/newcoze/newcoze/backend/domain/upload/entity"
+	uploadService "github.com/newcoze/newcoze/backend/domain/upload/service"
+	sseImpl "github.com/newcoze/newcoze/backend/infra/sse/impl/sse"
+	mockSingleAgent "github.com/newcoze/newcoze/backend/internal/mock/domain/agent/singleagent"
+	mockAgentRun "github.com/newcoze/newcoze/backend/internal/mock/domain/conversation/agentrun"
+	mockConversation "github.com/newcoze/newcoze/backend/internal/mock/domain/conversation/conversation"
+	mockShortcut "github.com/newcoze/newcoze/backend/internal/mock/domain/shortcutcmd"
+	mockUpload "github.com/newcoze/newcoze/backend/internal/mock/domain/upload"
+	"github.com/newcoze/newcoze/backend/pkg/ctxcache"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/types/consts"
 )
 
 func setupMocks(t *testing.T) (*OpenapiAgentRunApplication, *mockShortcut.MockShortcutCmd, *mockUpload.MockUploadService, *mockAgentRun.MockRun, *mockConversation.MockConversation, *mockSingleAgent.MockSingleAgent, *gomock.Controller) {
@@ -85,7 +85,7 @@ func createTestContext() context.Context {
 	ctx = ctxcache.Init(ctx)
 	apiKey := &openapiEntity.ApiKey{
 		UserID:      12345,
-		ConnectorID: consts.CozeConnectorID,
+		ConnectorID: consts.NewcozeConnectorID,
 	}
 	ctxcache.Store(ctx, consts.OpenapiAuthKeyInCtx, apiKey)
 	return ctx

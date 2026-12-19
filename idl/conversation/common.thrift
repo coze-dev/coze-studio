@@ -5,7 +5,7 @@ enum Scene{
     Default  = 0,
     Explore  = 1,
     BotStore = 2,
-    CozeHome = 3,
+    NewcozeHome = 3,
     Playground = 4, //debugging
     Evaluation = 5, // evaluation platform
     AgentAPP = 6,

@@ -18,9 +18,9 @@ import { useQuery } from '@tanstack/react-query';
 import {
   type GetDraftBotInfoAgwData,
   type ModelInfo,
-} from '@coze-arch/bot-api/playground_api';
-import { type BotTable } from '@coze-arch/bot-api/memory';
-import { PlaygroundApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/playground_api';
+import { type BotTable } from '@newcoze-arch/bot-api/memory';
+import { PlaygroundApi } from '@newcoze-arch/bot-api';
 
 import { type IBotSelectOption } from './types';
 

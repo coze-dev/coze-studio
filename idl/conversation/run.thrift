@@ -95,7 +95,7 @@ struct AgentRunRequest  {
     12: optional string             content_type               , // Files files pictures images etc
     13: optional i64             regen_message_id   (api.js_conv='true')          , // Retry message id
     14: optional string             local_message_id           , // The local message_id on the front end is passed back in the extra_info
-    15: optional string             preset_bot                 , // The bot template used, instead of bot_id bot_version draft_mode parameters, coze home uses preset_bot = "coze_home"
+    15: optional string             preset_bot                 , // The bot template used, instead of bot_id bot_version draft_mode parameters, newcoze home uses preset_bot = "newcoze_home"
     16: optional list<string>       insert_history_message_list,
     17: optional string             device_id,
     18: optional i64             space_id (api.js_conv='true'),

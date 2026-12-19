@@ -16,15 +16,15 @@
 
 import { useState, useEffect, useRef } from 'react';
 
-import { logger } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
+import { logger } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   UIButton,
   UIModal,
   RadioGroup,
   Radio,
   Typography,
-} from '@coze-arch/bot-semi';
+} from '@newcoze-arch/bot-semi';
 
 import { isValidURL, customService } from './utils';
 import { FileUpload, RawText } from './import-content';

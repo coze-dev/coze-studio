@@ -19,7 +19,7 @@ import {
   createMinimalBrowserClient,
   jsErrorPlugin,
   customPlugin,
-} from '@coze-studio/slardar-adapter';
+} from '@newcoze/slardar-adapter';
 
 import { CHAT_CORE_VERSION } from '../../shared/const';
 interface SlardarConfig {

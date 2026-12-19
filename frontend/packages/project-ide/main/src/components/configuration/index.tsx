@@ -26,8 +26,8 @@ import {
   SIDEBAR_CONFIG_URI,
   useActivateWidgetContext,
   URI,
-} from '@coze-project-ide/framework';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-project-ide/framework';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozArrowDown,
   IconCozArrowUp,

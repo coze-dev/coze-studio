@@ -17,10 +17,10 @@
 import { ErrorBoundary } from 'react-error-boundary';
 import React, { useCallback } from 'react';
 
-import { LinkNode } from '@coze-project-ide/biz-workflow';
-import { ResourceTree, isDepEmpty } from '@coze-common/resource-tree';
-import { I18n } from '@coze-arch/i18n';
-import { type DependencyTree } from '@coze-arch/bot-api/workflow_api';
+import { LinkNode } from '@newcoze-project-ide/biz-workflow';
+import { ResourceTree, isDepEmpty } from '@newcoze-common/resource-tree';
+import { I18n } from '@newcoze-arch/i18n';
+import { type DependencyTree } from '@newcoze-arch/bot-api/workflow_api';
 import {
   IconCozIllusNone,
   IconCozIllusError,

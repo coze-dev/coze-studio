@@ -14,15 +14,15 @@
  * limitations under the License.
  */
 
-import { type Reporter } from '@coze-arch/logger';
-import { type GetConversationParticipantsReadIndexResponse } from '@coze-arch/bot-api/developer_api';
-import { type ScrollViewController } from '@coze-common/scroll-view';
+import { type Reporter } from '@newcoze-arch/logger';
+import { type GetConversationParticipantsReadIndexResponse } from '@newcoze-arch/bot-api/developer_api';
+import { type ScrollViewController } from '@newcoze-common/scroll-view';
 import {
   type GetHistoryMessageResponse,
   type LoadDirection,
-} from '@coze-common/chat-core';
-import type ChatCore from '@coze-common/chat-core';
-import { Deferred } from '@coze-common/chat-area-utils';
+} from '@newcoze-common/chat-core';
+import type ChatCore from '@newcoze-common/chat-core';
+import { Deferred } from '@newcoze-common/chat-area-utils';
 
 import { getFakeChatCore, getIsFakeChatCore } from '../../utils/fake-chat-core';
 import {

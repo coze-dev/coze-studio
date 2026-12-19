@@ -14,13 +14,13 @@
  * limitations under the License.
  */
 
-import { explore } from '@coze-studio/api-schema';
+import { explore } from '@newcoze/api-schema';
 import {
   TemplateCard,
   type TemplateCardProps,
   TemplateCardSkeleton,
-} from '@coze-community/components';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-community/components';
+import { I18n } from '@newcoze-arch/i18n';
 
 import { PageList } from '../../components/page-list';
 

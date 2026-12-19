@@ -28,13 +28,13 @@ import (
 	"golang.org/x/mod/semver"
 	"gopkg.in/yaml.v3"
 
-	common "github.com/coze-dev/coze-studio/backend/api/model/plugin_develop/common"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/plugin/consts"
-	"github.com/coze-dev/coze-studio/backend/crossdomain/plugin/model"
-	"github.com/coze-dev/coze-studio/backend/domain/plugin/dto"
-	"github.com/coze-dev/coze-studio/backend/domain/plugin/entity"
-	"github.com/coze-dev/coze-studio/backend/pkg/lang/ptr"
-	"github.com/coze-dev/coze-studio/backend/pkg/logs"
+	common "github.com/newcoze/newcoze/backend/api/model/plugin_develop/common"
+	"github.com/newcoze/newcoze/backend/crossdomain/plugin/consts"
+	"github.com/newcoze/newcoze/backend/crossdomain/plugin/model"
+	"github.com/newcoze/newcoze/backend/domain/plugin/dto"
+	"github.com/newcoze/newcoze/backend/domain/plugin/entity"
+	"github.com/newcoze/newcoze/backend/pkg/lang/ptr"
+	"github.com/newcoze/newcoze/backend/pkg/logs"
 )
 
 type pluginProductMeta struct {
@@ -195,8 +195,8 @@ func loadPluginProductMeta(ctx context.Context, basePath string) (err error) {
 
 		pluginProducts[m.PluginID] = pi
 
-		apis := make(map[dto.UniqueToolAPI]*model.Openapi3Operation, len(doc.Paths))
-		for subURL, pathItem := range doc.Paths {
+		apis := make(map[dto.UniqueToolAPI]*model.Openapi3Operation, doc.Paths.Len())
+		for subURL, pathItem := range doc.Paths.Map() {
 			for method, op := range pathItem.Operations() {
 				api := dto.UniqueToolAPI{
 					SubURL: subURL,

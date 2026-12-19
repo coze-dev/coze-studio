@@ -17,7 +17,7 @@
 import { useState, type PropsWithChildren } from 'react';
 
 import classNames from 'classnames';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozCross } from '@coze-arch/coze-design/icons';
 import {
   type BannerProps,
@@ -28,10 +28,10 @@ import {
 export type BannerType = NonNullable<BannerProps['type']>;
 
 const BannerClassNames: Record<BannerType, string> = {
-  info: 'bg-[rgba(var(--coze-brand-1),var(--coze-brand-1-alpha))]',
-  warning: 'bg-[rgba(var(--coze-yellow-1),var(--coze-yellow-1-alpha))]',
-  danger: 'bg-[rgba(var(--coze-red-1),var(--coze-red-1-alpha))]',
-  success: 'bg-[rgba(var(--coze-green-1),var(--coze-green-1-alpha))]',
+  info: 'bg-[rgba(var(--newcoze-brand-1),var(--newcoze-brand-1-alpha))]',
+  warning: 'bg-[rgba(var(--newcoze-yellow-1),var(--newcoze-yellow-1-alpha))]',
+  danger: 'bg-[rgba(var(--newcoze-red-1),var(--newcoze-red-1-alpha))]',
+  success: 'bg-[rgba(var(--newcoze-green-1),var(--newcoze-green-1-alpha))]',
 };
 
 export interface DismissibleBannerProps extends PropsWithChildren {

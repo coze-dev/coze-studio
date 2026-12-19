@@ -17,7 +17,7 @@
 import { type FC } from 'react';
 
 import cls from 'classnames';
-import { type FileInfo } from '@coze-arch/bot-api/playground_api';
+import { type FileInfo } from '@newcoze-arch/bot-api/playground_api';
 
 import DefaultIcon from '../../../../assets/shortcut-icon-default.svg';
 

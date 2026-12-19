@@ -21,7 +21,7 @@ import { fireEvent, render, screen } from '@testing-library/react';
 
 import { DatabaseModal } from '../src/components/database-modal';
 
-vi.mock('@coze-arch/i18n', () => ({
+vi.mock('@newcoze-arch/i18n', () => ({
   I18n: {
     t: (key: string) => key,
   },
@@ -60,8 +60,8 @@ const global = vi.hoisted(() => ({
   },
 }));
 
-vi.mock('@coze-arch/bot-semi', async () => {
-  const actual: object = await vi.importActual('@coze-arch/bot-semi');
+vi.mock('@newcoze-arch/bot-semi', async () => {
+  const actual: object = await vi.importActual('@newcoze-arch/bot-semi');
   const { MockPopover } = (await vi.importActual(
     './mock-components/mock-popover.tsx',
   )) as any;
@@ -83,7 +83,7 @@ vi.mock('@coze-arch/bot-semi', async () => {
   };
 });
 
-vi.mock('@coze-arch/report-events', () => ({
+vi.mock('@newcoze-arch/report-events', () => ({
   REPORT_EVENTS: {
     DatabaseNL2DB: 'DatabaseNL2DB',
     DatabaseAddTable: 'DatabaseAddTable',
@@ -91,7 +91,7 @@ vi.mock('@coze-arch/report-events', () => ({
   },
 }));
 
-vi.mock('@coze-arch/bot-tea', () => ({
+vi.mock('@newcoze-arch/bot-tea', () => ({
   sendTeaEvent: vi.fn(),
   EVENT_NAMES: {
     generate_with_ai_click: 'generate_with_ai_click',
@@ -99,7 +99,7 @@ vi.mock('@coze-arch/bot-tea', () => ({
   },
 }));
 
-vi.mock('@coze-arch/bot-api', () => ({
+vi.mock('@newcoze-arch/bot-api', () => ({
   MemoryApi: {
     RecommendDataModel: () =>
       Promise.resolve({
@@ -130,7 +130,7 @@ vi.mock('@coze-arch/bot-api', () => ({
   },
 }));
 
-vi.mock('@coze-data/reporter', () => ({
+vi.mock('@newcoze-data/reporter', () => ({
   DataNamespace: {
     DATABASE: 'database',
   },
@@ -139,11 +139,11 @@ vi.mock('@coze-data/reporter', () => ({
   },
 }));
 
-vi.mock('@coze-arch/bot-http', () => ({
+vi.mock('@newcoze-arch/bot-http', () => ({
   isApiError: global.isApiError,
 }));
 
-vi.mock('@coze-studio/components', () => ({
+vi.mock('@newcoze/components', () => ({
   PopoverContent: (props: { children: React.ReactElement }) => props.children,
 }));
 
@@ -157,14 +157,14 @@ vi.mock('@douyinfe/semi-icons', async () => {
   };
 });
 
-vi.mock('@coze-arch/bot-icons', () => ({
+vi.mock('@newcoze-arch/bot-icons', () => ({
   IconAdd: () => <>IconAdd</>,
   IconWaringRed: () => <>IconAdd</>,
   IconDeleteOutline: () => <>IconDeleteOutline</>,
   IconWarningSize24: () => <>IconWarningSize24</>,
 }));
 
-vi.mock('@coze-arch/bot-flags', () => ({
+vi.mock('@newcoze-arch/bot-flags', () => ({
   useFlags: global.useFlags,
 }));
 

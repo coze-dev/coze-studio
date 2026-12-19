@@ -18,8 +18,8 @@ import Ajv from 'ajv';
 import {
   variableUtils,
   generateInputJsonSchema,
-} from '@coze-workflow/variable';
-import { type ViewVariableMeta } from '@coze-workflow/base';
+} from '@newcoze-workflow/variable';
+import { type ViewVariableMeta } from '@newcoze-workflow/base';
 let ajv;
 export const jsonSchemaValidator = (
   v: string,
@@ -41,7 +41,7 @@ export const jsonSchemaValidator = (
     const validate = ajv.compile(jsonSchema);
     const valid = validate(JSON.parse(v));
     return valid;
-    // eslint-disable-next-line @coze-arch/use-error-in-catch
+    // eslint-disable-next-line @newcoze-arch/use-error-in-catch
   } catch (error) {
     // Parse failure indicates that it is not a legal value
     return false;

@@ -18,8 +18,8 @@ import {
   useField,
   observer,
   type ObjectField,
-} from '@coze-workflow/test-run/formily';
-import { SuggestReplyInfoMode } from '@coze-arch/bot-api/workflow_api';
+} from '@newcoze-workflow/test-run/formily';
+import { SuggestReplyInfoMode } from '@newcoze-arch/bot-api/workflow_api';
 import { Switch } from '@coze-arch/coze-design';
 
 export const RoleSuggestionSwitch: React.FC = observer(() => {

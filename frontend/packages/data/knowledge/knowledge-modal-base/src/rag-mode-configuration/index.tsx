@@ -19,16 +19,16 @@ import React, { useRef } from 'react';
 import { debounce, isEmpty } from 'lodash-es';
 import { produce } from 'immer';
 import classNames from 'classnames';
-import { BotE2e } from '@coze-data/e2e';
-import { RerankTips, RewriteTips } from '@coze-common/biz-tooltip-ui';
-import { I18n, getUnReactiveLanguage } from '@coze-arch/i18n';
-import { Banner, Form, Switch } from '@coze-arch/bot-semi';
-import { IconWarningInfo } from '@coze-arch/bot-icons';
-import { getFlags } from '@coze-arch/bot-flags';
+import { BotE2e } from '@newcoze-data/e2e';
+import { RerankTips, RewriteTips } from '@newcoze-common/biz-tooltip-ui';
+import { I18n, getUnReactiveLanguage } from '@newcoze-arch/i18n';
+import { Banner, Form, Switch } from '@newcoze-arch/bot-semi';
+import { IconWarningInfo } from '@newcoze-arch/bot-icons';
+import { getFlags } from '@newcoze-arch/bot-flags';
 import {
   KnowledgeShowSourceMode,
   KnowledgeNoRecallReplyMode,
-} from '@coze-arch/bot-api/playground_api';
+} from '@newcoze-arch/bot-api/playground_api';
 
 import { recallStrategyUpdater } from './utils';
 import { type RagModeConfigurationProps } from './type';
@@ -48,7 +48,7 @@ import styles from './index.module.less';
 
 const DATASET_INFO_MIN_SCORE = 0.01;
 
-/* eslint-disable @coze-arch/max-line-per-function*/
+/* eslint-disable @newcoze-arch/max-line-per-function*/
 
 // eslint-disable-next-line complexity, max-lines-per-function
 export function RagModeConfiguration({

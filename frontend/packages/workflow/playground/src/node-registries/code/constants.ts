@@ -15,7 +15,7 @@
  */
 
 import { nanoid } from 'nanoid';
-import { ViewVariableType } from '@coze-workflow/variable';
+import { ViewVariableType } from '@newcoze-workflow/variable';
 
 // path
 export const INPUT_PATH = 'inputParameters';

@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { IconButton, useFormState } from '@coze-arch/bot-semi';
-import { IconSend } from '@coze-arch/bot-icons';
+import { IconButton, useFormState } from '@newcoze-arch/bot-semi';
+import { IconSend } from '@newcoze-arch/bot-icons';
 
 import {
   type DSLContext,

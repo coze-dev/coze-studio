@@ -24,7 +24,7 @@ import {
 } from '@flowgram-adapter/free-layout-editor';
 import { DisposableCollection } from '@flowgram-adapter/common';
 import { type Operation, OperationService } from '@flowgram-adapter/common';
-import { reporter } from '@coze-workflow/base';
+import { reporter } from '@newcoze-workflow/base';
 
 @injectable()
 export class WorkflowOperationReportService {

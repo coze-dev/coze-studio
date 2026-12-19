@@ -14,19 +14,19 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/max-line-per-function */
+/* eslint-disable @newcoze-arch/max-line-per-function */
 import { useState, type FC, useRef, useEffect, useCallback } from 'react';
 
-import { CozeFormTextArea, CozeInputWithCountField } from '@coze-data/utils';
+import { NewcozeFormTextArea, NewcozeInputWithCountField } from '@newcoze-data/utils';
 import {
   PictureUpload,
   type RenderAutoGenerateParams,
-} from '@coze-common/biz-components/picture-upload';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-common/biz-components/picture-upload';
+import { I18n } from '@newcoze-arch/i18n';
 import { Form, type FormApi, Modal } from '@coze-arch/coze-design';
-import { FormatType } from '@coze-arch/bot-api/memory';
-import { FileBizType, IconType } from '@coze-arch/bot-api/developer_api';
-import { KnowledgeApi } from '@coze-arch/bot-api';
+import { FormatType } from '@newcoze-arch/bot-api/memory';
+import { FileBizType, IconType } from '@newcoze-arch/bot-api/developer_api';
+import { KnowledgeApi } from '@newcoze-arch/bot-api';
 
 import styles from './index.module.less';
 
@@ -226,7 +226,7 @@ export const DatabaseBaseInfoModal: FC<DatabaseBaseInfoModalProps> = ({
       >
         {({ formState }) => (
           <>
-            <CozeInputWithCountField
+            <NewcozeInputWithCountField
               data-testid="database.info_modal.input.name"
               field="name"
               label={I18n.t('db_add_table_name')}
@@ -251,7 +251,7 @@ export const DatabaseBaseInfoModal: FC<DatabaseBaseInfoModalProps> = ({
                 },
               ]}
             />
-            <CozeFormTextArea
+            <NewcozeFormTextArea
               data-testid="database.info_modal.input.description"
               field="description"
               label={I18n.t('db_add_table_desc')}

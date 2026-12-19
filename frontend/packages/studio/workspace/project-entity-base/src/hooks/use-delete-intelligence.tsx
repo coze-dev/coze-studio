@@ -18,7 +18,7 @@ import { useRef, useState } from 'react';
 
 import { isObject } from 'lodash-es';
 import { useRequest } from 'ahooks';
-import { DeveloperApi, intelligenceApi } from '@coze-arch/bot-api';
+import { DeveloperApi, intelligenceApi } from '@newcoze-arch/bot-api';
 
 import { DeleteProjectModal } from '../components/delete-project-modal';
 

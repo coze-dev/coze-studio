@@ -25,20 +25,20 @@ import (
 	"runtime"
 	"strings"
 
-	"gorm.io/driver/mysql"
+	"gorm.io/driver/postgres"
 	"gorm.io/gen"
 	"gorm.io/gorm"
 	"gorm.io/gorm/schema"
 
-	"github.com/coze-dev/coze-studio/backend/api/model/admin/config"
-	"github.com/coze-dev/coze-studio/backend/api/model/app/bot_common"
-	"github.com/coze-dev/coze-studio/backend/api/model/app/developer_api"
-	"github.com/coze-dev/coze-studio/backend/api/model/playground"
-	agentrun "github.com/coze-dev/coze-studio/backend/crossdomain/agentrun/model"
-	database "github.com/coze-dev/coze-studio/backend/crossdomain/database/model"
-	plugin "github.com/coze-dev/coze-studio/backend/crossdomain/plugin/model"
-	appEntity "github.com/coze-dev/coze-studio/backend/domain/app/entity"
-	variableEntity "github.com/coze-dev/coze-studio/backend/domain/memory/variables/entity"
+	"github.com/newcoze/newcoze/backend/api/model/admin/config"
+	"github.com/newcoze/newcoze/backend/api/model/app/bot_common"
+	"github.com/newcoze/newcoze/backend/api/model/app/developer_api"
+	"github.com/newcoze/newcoze/backend/api/model/playground"
+	agentrun "github.com/newcoze/newcoze/backend/crossdomain/agentrun/model"
+	database "github.com/newcoze/newcoze/backend/crossdomain/database/model"
+	plugin "github.com/newcoze/newcoze/backend/crossdomain/plugin/model"
+	appEntity "github.com/newcoze/newcoze/backend/domain/app/entity"
+	variableEntity "github.com/newcoze/newcoze/backend/domain/memory/variables/entity"
 )
 
 var path2Table2Columns2Model = map[string]map[string]map[string]any{
@@ -229,12 +229,12 @@ var fieldNullablePath = map[string]bool{
 }
 
 func main() {
-	dsn := os.Getenv("MYSQL_DSN")
+	dsn := os.Getenv("POSTGRES_DSN")
 	os.Setenv("LANG", "en_US.UTF-8")
 	if dsn == "" {
-		dsn = "root:root@tcp(localhost:3306)/opencoze?charset=utf8mb4&parseTime=True"
+		dsn = "host=localhost user=postgres password=postgres dbname=newcoze port=5432 sslmode=disable TimeZone=UTC"
 	}
-	gormDB, err := gorm.Open(mysql.Open(dsn), &gorm.Config{
+	gormDB, err := gorm.Open(postgres.Open(dsn), &gorm.Config{
 		NamingStrategy: schema.NamingStrategy{
 			SingularTable: true,
 		},

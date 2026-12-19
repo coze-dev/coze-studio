@@ -14,10 +14,10 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/use-error-in-catch */
+/* eslint-disable @newcoze-arch/use-error-in-catch */
 import { get } from 'lodash-es';
 import { inject, injectable } from 'inversify';
-import { OperateType, workflowApi } from '@coze-workflow/base/api';
+import { OperateType, workflowApi } from '@newcoze-workflow/base/api';
 
 import { EncapsulateContext } from '../encapsulate-context';
 import {

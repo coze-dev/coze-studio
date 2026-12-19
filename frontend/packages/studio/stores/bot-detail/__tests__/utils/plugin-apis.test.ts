@@ -15,7 +15,7 @@
  */
 
 import { describe, it, expect } from 'vitest';
-import type { PluginApi } from '@coze-arch/bot-api/playground_api';
+import type { PluginApi } from '@newcoze-arch/bot-api/playground_api';
 
 import {
   getPluginApisFilterExample,

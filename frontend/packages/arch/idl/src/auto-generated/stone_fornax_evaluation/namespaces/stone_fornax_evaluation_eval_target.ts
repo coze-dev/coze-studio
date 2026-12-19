@@ -64,7 +64,7 @@ export interface CreateEvalTargetParam {
   source_target_id?: string;
   source_target_version?: string;
   eval_target_type?: eval_target.EvalTargetType;
-  bot_info_type?: eval_target.CozeBotInfoType;
+  bot_info_type?: eval_target.NewcozeBotInfoType;
   /** 如果是发布版本则需要填充这个字段 */
   bot_publish_version?: string;
 }

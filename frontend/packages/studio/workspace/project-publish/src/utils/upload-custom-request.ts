@@ -16,8 +16,8 @@
 
 import { AxiosError } from 'axios';
 import { type UploadProps } from '@coze-arch/coze-design';
-import { upLoadFile } from '@coze-arch/bot-utils';
-import { ProductApi } from '@coze-arch/bot-api';
+import { upLoadFile } from '@newcoze-arch/bot-utils';
+import { ProductApi } from '@newcoze-arch/bot-api';
 
 function fileToBase64(file: File): Promise<string> {
   return new Promise((resolve, reject) => {

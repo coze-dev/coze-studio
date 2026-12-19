@@ -14,15 +14,15 @@
  * limitations under the License.
  */
 
-import { reporter } from '@coze-arch/logger';
-import { I18n } from '@coze-arch/i18n';
-import { type TagColor } from '@coze-arch/bot-semi';
+import { reporter } from '@newcoze-arch/logger';
+import { I18n } from '@newcoze-arch/i18n';
+import { type TagColor } from '@newcoze-arch/bot-semi';
 import {
   BindType,
   ConfigStatus,
   UserAuthStatus,
   type PublishConnectorInfo,
-} from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-api/developer_api';
 
 interface ConfigStatusUI {
   text: string;

@@ -17,7 +17,7 @@
 import { devtools } from 'zustand/middleware';
 import { create } from 'zustand';
 import { produce } from 'immer';
-import { type ToolKey, type ToolGroupKey } from '@coze-agent-ide/tool-config';
+import { type ToolKey, type ToolGroupKey } from '@newcoze-agent-ide/tool-config';
 
 export interface IRegisteredToolKeyConfig {
   toolGroupKey: ToolGroupKey;

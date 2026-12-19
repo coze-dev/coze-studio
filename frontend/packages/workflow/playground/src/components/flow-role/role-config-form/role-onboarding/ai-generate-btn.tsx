@@ -16,9 +16,9 @@
 
 import { useState } from 'react';
 
-import { useForm, observer } from '@coze-workflow/test-run/formily';
-import { workflowApi } from '@coze-workflow/base';
-import { CopilotType } from '@coze-arch/bot-api/workflow_api';
+import { useForm, observer } from '@newcoze-workflow/test-run/formily';
+import { workflowApi } from '@newcoze-workflow/base';
+import { CopilotType } from '@newcoze-arch/bot-api/workflow_api';
 import { AIButton } from '@coze-arch/coze-design';
 
 import { useGlobalState } from '@/hooks';

@@ -21,17 +21,17 @@ import {
   ConnectorPublishStatus,
   PublishRecordStatus,
   type PublishRecordDetail,
-} from '@coze-arch/idl/intelligence_api';
-import { I18n, type I18nKeysNoOptionsType } from '@coze-arch/i18n';
+} from '@newcoze-arch/idl/intelligence_api';
+import { I18n, type I18nKeysNoOptionsType } from '@newcoze-arch/i18n';
 import {
   IconCozCheckMarkCircle,
   IconCozClock,
   IconCozCrossCircle,
 } from '@coze-arch/coze-design/icons';
 import { Modal, Select, Tag, type TagProps } from '@coze-arch/coze-design';
-import { type OptionProps } from '@coze-arch/bot-semi/Select';
-import { intelligenceApi } from '@coze-arch/bot-api';
-import { EProjectPermission, useProjectAuth } from '@coze-common/auth';
+import { type OptionProps } from '@newcoze-arch/bot-semi/Select';
+import { intelligenceApi } from '@newcoze-arch/bot-api';
+import { EProjectPermission, useProjectAuth } from '@newcoze-common/auth';
 
 import { isPublishFinish } from '../utils/is-publish-finish';
 import { ProjectPublishProgress } from '../publish-progress';
@@ -98,7 +98,7 @@ export interface ProjectPublishStatusProps {
   defaultRecordID?: string;
 }
 
-/* eslint @coze-arch/max-line-per-function: ["error", {"max": 300}] */
+/* eslint @newcoze-arch/max-line-per-function: ["error", {"max": 300}] */
 export function usePublishStatus({
   spaceId,
   projectId,

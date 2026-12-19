@@ -15,7 +15,7 @@
  */
 
 import { describe, expect, it } from 'vitest';
-import { LoadDirection } from '@coze-common/chat-core';
+import { LoadDirection } from '@newcoze-common/chat-core';
 
 import {
   type LoadMoreEnvConstructParams,
@@ -34,7 +34,7 @@ vi.mock(
     parseMarkdown: vi.fn(),
   }),
 );
-vi.mock('@coze-common/chat-core', () => ({
+vi.mock('@newcoze-common/chat-core', () => ({
   LoadDirection: {
     Unknown: 0,
     Prev: 1,

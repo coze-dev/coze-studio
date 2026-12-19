@@ -17,8 +17,8 @@
 import React, { useMemo } from 'react';
 
 import cls from 'classnames';
-import { type NodeResult } from '@coze-workflow/base/api';
-import { I18n } from '@coze-arch/i18n';
+import { type NodeResult } from '@newcoze-workflow/base/api';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconAlertCircle } from '@douyinfe/semi-icons';
 
 import { NavigateItemDisabled, DisabledType } from './navigate-item-disabled';

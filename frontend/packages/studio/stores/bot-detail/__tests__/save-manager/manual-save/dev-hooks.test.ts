@@ -15,8 +15,8 @@
  */
 
 import { describe, it, expect, vi, beforeEach } from 'vitest';
-import { type HookInfo } from '@coze-arch/idl/playground_api';
-import { ItemType } from '@coze-arch/bot-api/developer_api';
+import { type HookInfo } from '@newcoze-arch/idl/playground_api';
+import { ItemType } from '@newcoze-arch/bot-api/developer_api';
 
 import { useBotSkillStore } from '../../../src/store/bot-skill';
 import {

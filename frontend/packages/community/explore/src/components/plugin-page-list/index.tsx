@@ -1,4 +1,4 @@
-/* eslint-disable @coze-arch/tsx-no-leaked-render */
+/* eslint-disable @newcoze-arch/tsx-no-leaked-render */
 /*
  * Copyright 2025 coze-dev Authors
  *
@@ -18,9 +18,9 @@
 import { type FC, useState, useRef, useEffect } from 'react';
 
 import { useInfiniteScroll, useInViewport } from 'ahooks';
-import { type ProductInfo } from '@coze-studio/api-schema/marketplace';
-import { type explore } from '@coze-studio/api-schema';
-import { I18n } from '@coze-arch/i18n';
+import { type ProductInfo } from '@newcoze/api-schema/marketplace';
+import { type explore } from '@newcoze/api-schema';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozIllusError } from '@coze-arch/coze-design/illustrations';
 import { EmptyState } from '@coze-arch/coze-design';
 
@@ -28,7 +28,7 @@ import styles from './index.module.less';
 
 export enum PluginCateTab {
   Local = 'local',
-  Coze = 'coze',
+  Newcoze = 'newcoze',
 }
 export interface TaskListServiceRes {
   list: explore.ProductInfo[];

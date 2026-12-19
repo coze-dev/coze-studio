@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-import { I18n } from '@coze-arch/i18n';
-import { Toast } from '@coze-arch/bot-semi';
-import { MAX_FILE_MBYTE } from '@coze-common/chat-uikit-shared';
+import { I18n } from '@newcoze-arch/i18n';
+import { Toast } from '@newcoze-arch/bot-semi';
+import { MAX_FILE_MBYTE } from '@newcoze-common/chat-uikit-shared';
 
 import { useChatAreaStoreSet } from '../context/use-chat-area-context';
 import { isNotEmptyFile, isFileSizeNotExceed } from '../../utils/upload';

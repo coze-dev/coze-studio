@@ -18,7 +18,7 @@ import {
   type WorkflowNodeJSON,
   type WorkflowJSON,
 } from '@flowgram-adapter/free-layout-editor';
-import { WorkflowMode } from '@coze-workflow/base';
+import { WorkflowMode } from '@newcoze-workflow/base';
 
 function getIsInitStartOuputs(
   initStartNode: WorkflowNodeJSON,

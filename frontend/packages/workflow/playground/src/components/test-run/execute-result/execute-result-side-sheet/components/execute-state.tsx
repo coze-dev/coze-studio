@@ -14,13 +14,13 @@
  * limitations under the License.
  */
 
-/* eslint-disable @coze-arch/no-deep-relative-import */
+/* eslint-disable @newcoze-arch/no-deep-relative-import */
 import React from 'react';
 
 import classNames from 'classnames';
-import { WorkflowExeStatus } from '@coze-workflow/base/api';
-import { WorkflowExecStatus } from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
+import { WorkflowExeStatus } from '@newcoze-workflow/base/api';
+import { WorkflowExecStatus } from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozLoading,
   IconCozWarningCircleFill,
@@ -29,7 +29,7 @@ import { Divider } from '@coze-arch/coze-design';
 import {
   IconWorkflowRunSuccess,
   IconWorkflowRunFail,
-} from '@coze-arch/bot-icons';
+} from '@newcoze-arch/bot-icons';
 
 import { useHasError } from '../hooks/use-has-error';
 import { TestRunCostPopover } from '../../test-run-cost-popover';

@@ -15,11 +15,11 @@
  */
 
 import { useShallow } from 'zustand/react/shallow';
-import { useModelStore as useBotDetailModelStore } from '@coze-studio/bot-detail-store/model';
+import { useModelStore as useBotDetailModelStore } from '@newcoze/bot-detail-store/model';
 import {
   getModelById,
   useBotEditor,
-} from '@coze-agent-ide/bot-editor-context-store';
+} from '@newcoze-agent-ide/bot-editor-context-store';
 
 export const useGetSingleAgentCurrentModel = () => {
   const {

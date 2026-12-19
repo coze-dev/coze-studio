@@ -15,8 +15,8 @@
  */
 
 import { cloneDeep } from 'lodash-es';
-import { type ContentType, type MessageContent } from '@coze-common/chat-core';
-import { type Reporter } from '@coze-arch/logger';
+import { type ContentType, type MessageContent } from '@newcoze-common/chat-core';
+import { type Reporter } from '@newcoze-arch/logger';
 
 import { getIsImageMessage } from '../../utils/message';
 import { type Message } from '../../store/types';

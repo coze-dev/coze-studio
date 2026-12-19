@@ -19,19 +19,19 @@ import type {
   VariableMetaDTO,
   ApiDetailData,
   BlockInput,
-} from '@coze-workflow/base';
-import { type PluginFrom } from '@coze-arch/bot-api/playground_api';
+} from '@newcoze-workflow/base';
+import { type PluginFrom } from '@newcoze-arch/bot-api/playground_api';
 import type {
   PluginProductStatus,
   ProductUnlistType,
   DebugExample as OriginDebugExample,
-} from '@coze-arch/bot-api/developer_api';
+} from '@newcoze-arch/bot-api/developer_api';
 
 export {
   WorkflowNodeVariablesMeta,
   type NodeMeta,
   type WorkflowNodeRegistry,
-} from '@coze-workflow/base';
+} from '@newcoze-workflow/base';
 
 export interface FormNodeMeta {
   title: string;

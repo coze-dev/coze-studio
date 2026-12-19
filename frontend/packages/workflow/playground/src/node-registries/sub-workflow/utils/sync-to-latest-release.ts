@@ -16,7 +16,7 @@
 
 import { nanoid } from 'nanoid';
 import { get } from 'lodash-es';
-import { ViewVariableType, variableUtils } from '@coze-workflow/variable';
+import { ViewVariableType, variableUtils } from '@newcoze-workflow/variable';
 
 function syncNodeMeta(value, workflow) {
   const { desc } = workflow;

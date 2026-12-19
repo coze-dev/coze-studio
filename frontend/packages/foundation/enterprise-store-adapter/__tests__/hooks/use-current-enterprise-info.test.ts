@@ -16,7 +16,7 @@
 
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { renderHook } from '@testing-library/react-hooks';
-import { Level } from '@coze-arch/bot-api/pat_permission_api';
+import { Level } from '@newcoze-arch/bot-api/pat_permission_api';
 
 import { useEnterpriseStore } from '../../src/stores/enterprise';
 import {

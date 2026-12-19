@@ -20,8 +20,8 @@ import {
   useBuiltinButtonStatus,
   useChatAreaController,
   useClearContext,
-} from '@coze-common/chat-area';
-import { I18n } from '@coze-arch/i18n';
+} from '@newcoze-common/chat-area';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozBroom, IconCozChatPlus } from '@coze-arch/coze-design/icons';
 
 import { IconAddNewConversation } from '@/components/icon/add-new-conversation';
@@ -103,7 +103,7 @@ export const useChatChatButtonInfo = (opList: ChatOp[]) => {
         } else {
           return {
             icon: <IconCozBroom width="18px" height="18px" />,
-            text: I18n.t('coze_home_delete_btn'),
+            text: I18n.t('newcoze_home_delete_btn'),
             disabled: isClearHistoryButtonDisabled || readonly,
             onClick: () => {
               clearHistory?.();

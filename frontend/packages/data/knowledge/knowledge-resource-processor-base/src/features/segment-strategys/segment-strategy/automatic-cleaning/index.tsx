@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { KnowledgeE2e } from '@coze-data/e2e';
-import { I18n } from '@coze-arch/i18n';
+import { KnowledgeE2e } from '@newcoze-data/e2e';
+import { I18n } from '@newcoze-arch/i18n';
 import { Radio } from '@coze-arch/coze-design';
 
 import { SegmentMode } from '@/types';

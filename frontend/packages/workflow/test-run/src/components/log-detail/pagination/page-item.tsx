@@ -18,8 +18,8 @@ import { useCallback, useMemo } from 'react';
 
 import { isNumber } from 'lodash-es';
 import cls from 'classnames';
-import { type NodeResult } from '@coze-workflow/base/api';
-import { I18n } from '@coze-arch/i18n';
+import { type NodeResult } from '@newcoze-workflow/base/api';
+import { I18n } from '@newcoze-arch/i18n';
 import { IconCozWarningCircleFill } from '@coze-arch/coze-design/icons';
 import { Tooltip } from '@coze-arch/coze-design';
 

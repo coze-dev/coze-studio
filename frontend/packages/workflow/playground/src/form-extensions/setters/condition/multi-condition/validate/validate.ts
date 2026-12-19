@@ -24,8 +24,8 @@
 import { isNil, isEmpty } from 'lodash-es';
 import { type ValidatorProps } from '@flowgram-adapter/free-layout-editor';
 import { type FlowNodeEntity } from '@flowgram-adapter/free-layout-editor';
-import { type PlaygroundContext } from '@coze-workflow/nodes';
-import { I18n } from '@coze-arch/i18n';
+import { type PlaygroundContext } from '@newcoze-workflow/nodes';
+import { I18n } from '@newcoze-arch/i18n';
 
 import {
   type ConditionBranchValue,
@@ -33,7 +33,7 @@ import {
   type ElementOfRecord,
 } from '../types';
 import { calcComparisonDisabled } from '../condition-params-item/utils';
-// eslint-disable-next-line @coze-arch/no-deep-relative-import
+// eslint-disable-next-line @newcoze-arch/no-deep-relative-import
 import { valueExpressionValidator } from '../../../../validators';
 
 enum ValidateStatus {

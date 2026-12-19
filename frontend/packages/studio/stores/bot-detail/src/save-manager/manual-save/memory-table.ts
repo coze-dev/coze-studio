@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-import { ItemType } from '@coze-arch/bot-api/developer_api';
+import { ItemType } from '@newcoze-arch/bot-api/developer_api';
 
 import { useBotSkillStore } from '@/store/bot-skill';
 

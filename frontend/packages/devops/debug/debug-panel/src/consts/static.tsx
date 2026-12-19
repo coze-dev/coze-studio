@@ -16,8 +16,8 @@
 
 import { type ReactJsonViewProps } from 'react-json-view';
 
-import { TopoType } from '@coze-arch/bot-api/dp_manage_api';
-import { SpanStatus } from '@coze-arch/bot-api/debugger_api';
+import { TopoType } from '@newcoze-arch/bot-api/dp_manage_api';
+import { SpanStatus } from '@newcoze-arch/bot-api/debugger_api';
 
 import {
   DebugPanelLayout,

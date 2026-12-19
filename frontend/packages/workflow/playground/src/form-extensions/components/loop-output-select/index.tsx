@@ -24,7 +24,7 @@ import {
   WorkflowVariableService,
   useVariableTypeChange,
   variableUtils,
-} from '@coze-workflow/variable';
+} from '@newcoze-workflow/variable';
 import {
   VARIABLE_TYPE_ALIAS_MAP,
   ValueExpressionType,
@@ -32,9 +32,9 @@ import {
   useNodeTestId,
   type RefExpression,
   type ValueExpression,
-} from '@coze-workflow/base';
-import { I18n } from '@coze-arch/i18n';
-import { type CascaderProps } from '@coze-arch/bot-semi/Cascader';
+} from '@newcoze-workflow/base';
+import { I18n } from '@newcoze-arch/i18n';
+import { type CascaderProps } from '@newcoze-arch/bot-semi/Cascader';
 
 import { ValueExpressionInput } from '../../components/value-expression-input';
 

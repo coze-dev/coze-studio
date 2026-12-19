@@ -15,7 +15,7 @@
  */
 
 import { IllustrationNoResult } from '@douyinfe/semi-illustrations';
-import { UIEmpty } from '@coze-arch/bot-semi';
+import { UIEmpty } from '@newcoze-arch/bot-semi';
 
 import styles from './index.module.less';
 

@@ -17,9 +17,9 @@
 import { useState, useEffect } from 'react';
 
 import { Tag } from '@coze-arch/coze-design';
-import { type VoiceConfig } from '@coze-arch/bot-api/workflow_api';
-import { type VoiceDetail } from '@coze-arch/bot-api/multimedia_api';
-import { MultimediaApi } from '@coze-arch/bot-api';
+import { type VoiceConfig } from '@newcoze-arch/bot-api/workflow_api';
+import { type VoiceDetail } from '@newcoze-arch/bot-api/multimedia_api';
+import { MultimediaApi } from '@newcoze-arch/bot-api';
 
 import { formatVoicesObj2Arr } from './utils';
 

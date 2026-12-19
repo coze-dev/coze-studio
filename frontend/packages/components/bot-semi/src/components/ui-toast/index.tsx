@@ -23,7 +23,7 @@ import {
   IconToastInfo,
   IconToastSuccess,
   IconToastWarning,
-} from '@coze-arch/bot-icons';
+} from '@newcoze-arch/bot-icons';
 import { ToastReactProps } from '@douyinfe/semi-ui/lib/es/toast';
 import { ToastFactory, Toast } from '@douyinfe/semi-ui';
 

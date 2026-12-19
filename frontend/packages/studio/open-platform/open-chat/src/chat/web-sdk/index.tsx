@@ -17,7 +17,7 @@
 import { type FC } from 'react';
 
 import cs from 'classnames';
-import { useInitStatus } from '@coze-common/chat-area';
+import { useInitStatus } from '@newcoze-common/chat-area';
 
 import { webSdkDefaultConnectorId } from '@/util';
 import {
@@ -51,10 +51,10 @@ export const WebSdkChat: FC<WebSdkChatProps> = ({
     chatConfig.auth.connectorId =
       chatConfig.auth.connectorId || webSdkDefaultConnectorId;
   }
-  return <CozeChat {...props} useInIframe={useInIframe} />;
+  return <NewcozeChat {...props} useInIframe={useInIframe} />;
 };
 
-const CozeChat: FC<WebSdkChatProps> = props => {
+const NewcozeChat: FC<WebSdkChatProps> = props => {
   const {
     layout,
     className,
@@ -100,7 +100,7 @@ const CozeChat: FC<WebSdkChatProps> = props => {
     <ErrorBoundary>
       <div
         className={cs(
-          styles.cozeChatApp,
+          styles.newcozeChatApp,
           !useInIframe && styles.bordered,
           className,
         )}

@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import type { ParsingStrategy } from '@coze-arch/idl/knowledge';
-import { I18n } from '@coze-arch/i18n';
+import type { ParsingStrategy } from '@newcoze-arch/idl/knowledge';
+import { I18n } from '@newcoze-arch/i18n';
 import type { FormApi } from '@coze-arch/coze-design';
 
 import { type SegmentMode, type CustomSegmentRule } from '@/types';

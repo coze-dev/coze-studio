@@ -21,16 +21,16 @@ import {
   type IframeParams,
   IframeMessageEvent,
   WebSdkError,
-} from '@coze-studio/open-chat/types';
-import { PostMessageChannel } from '@coze-arch/bot-utils/post-message-channel';
+} from '@newcoze/open-chat/types';
+import { PostMessageChannel } from '@newcoze-arch/bot-utils/post-message-channel';
 
 import { getChatConfig } from '@/util/get-chat-config';
-import { type CozeChatOptions } from '@/types/client';
+import { type NewcozeChatOptions } from '@/types/client';
 import { useGlobalStore } from '@/store/context';
 
 export const useMessageInteract = (
   chatClientId: string,
-  cozeChatOption: CozeChatOptions,
+  newcozeChatOption: NewcozeChatOptions,
 ) => {
   const refPostChannel = useRef<PostMessageChannel>();
   //const [themeType, setThemeType] = useState<'bg-theme' | 'light'>('light');
@@ -47,14 +47,14 @@ export const useMessageInteract = (
   );
   const refProps = useRef<{
     chatClientId: string;
-    cozeChatOption: CozeChatOptions;
+    newcozeChatOption: NewcozeChatOptions;
   }>({
     chatClientId,
-    cozeChatOption,
+    newcozeChatOption,
   });
   refProps.current = {
     chatClientId,
-    cozeChatOption,
+    newcozeChatOption,
   };
 
   useEffect(() => {
@@ -68,7 +68,7 @@ export const useMessageInteract = (
         () => {
           const iframeParams = getChatConfig(
             refProps.current.chatClientId,
-            refProps.current.cozeChatOption,
+            refProps.current.newcozeChatOption,
           );
           return {
             code: 0,
@@ -82,7 +82,7 @@ export const useMessageInteract = (
           let tokenNew;
           try {
             tokenNew =
-              await refProps.current.cozeChatOption.auth?.onRefreshToken?.(
+              await refProps.current.newcozeChatOption.auth?.onRefreshToken?.(
                 token || '',
               );
           } catch (e) {

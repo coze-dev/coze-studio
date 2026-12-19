@@ -19,8 +19,8 @@ import {
   InputType,
   SendType,
   type ToolParams,
-} from '@coze-arch/bot-api/playground_api';
-import { type ShortCutCommand } from '@coze-agent-ide/tool-config';
+} from '@newcoze-arch/bot-api/playground_api';
+import { type ShortCutCommand } from '@newcoze-agent-ide/tool-config';
 
 import type { ShortcutEditFormValues } from '../types';
 import { initToolEnabledByToolTYpe } from '../../utils/tool-params';

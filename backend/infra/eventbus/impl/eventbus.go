@@ -20,13 +20,9 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/coze-dev/coze-studio/backend/infra/eventbus"
-	"github.com/coze-dev/coze-studio/backend/infra/eventbus/impl/kafka"
-	"github.com/coze-dev/coze-studio/backend/infra/eventbus/impl/nats"
-	"github.com/coze-dev/coze-studio/backend/infra/eventbus/impl/nsq"
-	"github.com/coze-dev/coze-studio/backend/infra/eventbus/impl/pulsar"
-	"github.com/coze-dev/coze-studio/backend/infra/eventbus/impl/rmq"
-	"github.com/coze-dev/coze-studio/backend/types/consts"
+	"github.com/newcoze/newcoze/backend/infra/eventbus"
+	eventbuspostgres "github.com/newcoze/newcoze/backend/infra/eventbus/impl/postgres"
+	"github.com/newcoze/newcoze/backend/types/consts"
 )
 
 type (
@@ -47,40 +43,28 @@ func DefaultSVC() ConsumerService {
 	return eventbus.GetDefaultSVC()
 }
 
-func (consumerServiceImpl) RegisterConsumer(nameServer, topic, group string, consumerHandler eventbus.ConsumerHandler, opts ...eventbus.ConsumerOpt) error {
+// eventBusBackend validates NEWCOZE_MQ_TYPE. PostgreSQL is the only supported
+// event bus backend; an empty value defaults to postgres.
+func eventBusBackend() error {
 	tp := os.Getenv(consts.MQTypeKey)
-	switch tp {
-	case "nsq":
-		return nsq.RegisterConsumer(nameServer, topic, group, consumerHandler, opts...)
-	case "kafka":
-		return kafka.RegisterConsumer(nameServer, topic, group, consumerHandler, opts...)
-	case "rmq":
-		return rmq.RegisterConsumer(nameServer, topic, group, consumerHandler, opts...)
-	case "pulsar":
-		return pulsar.RegisterConsumer(nameServer, topic, group, consumerHandler, opts...)
-	case "nats":
-		return nats.RegisterConsumer(nameServer, topic, group, consumerHandler, opts...)
+	if tp == "" || tp == "postgres" {
+		return nil
 	}
+	return fmt.Errorf("invalid mq type: %s , only postgres is supported", tp)
+}
 
-	return fmt.Errorf("invalid mq type: %s , only support nsq, kafka, rmq, pulsar, nats", tp)
+func (consumerServiceImpl) RegisterConsumer(nameServer, topic, group string, consumerHandler eventbus.ConsumerHandler, opts ...eventbus.ConsumerOpt) error {
+	if err := eventBusBackend(); err != nil {
+		return err
+	}
+	return eventbuspostgres.RegisterConsumer(nil, nameServer, topic, group, consumerHandler, opts...)
 }
 
 func NewProducer(nameServer, topic, group string, retries int) (eventbus.Producer, error) {
-	tp := os.Getenv(consts.MQTypeKey)
-	switch tp {
-	case "nsq":
-		return nsq.NewProducer(nameServer, topic, group)
-	case "kafka":
-		return kafka.NewProducer(nameServer, topic)
-	case "rmq":
-		return rmq.NewProducer(nameServer, topic, group, retries)
-	case "pulsar":
-		return pulsar.NewProducer(nameServer, topic, group)
-	case "nats":
-		return nats.NewProducer(nameServer, topic, group)
+	if err := eventBusBackend(); err != nil {
+		return nil, err
 	}
-
-	return nil, fmt.Errorf("invalid mq type: %s , only support nsq, kafka, rmq, pulsar, nats", tp)
+	return eventbuspostgres.NewProducerWithRetries(nil, topic, group, retries)
 }
 
 func InitResourceEventBusProducer() (eventbus.Producer, error) {
@@ -98,7 +82,7 @@ func InitAppEventProducer() (eventbus.Producer, error) {
 	nameServer := os.Getenv(consts.MQServer)
 	appEventProducer, err := NewProducer(nameServer, consts.RMQTopicApp, consts.RMQConsumeGroupApp, 1)
 	if err != nil {
-		return nil, fmt.Errorf("init app producer failed, err=%w", err)
+		return nil, fmt.Errorf("init app event producer failed, err=%w", err)
 	}
 
 	return appEventProducer, nil

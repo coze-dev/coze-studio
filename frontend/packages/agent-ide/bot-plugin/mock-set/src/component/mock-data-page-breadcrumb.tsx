@@ -16,16 +16,16 @@
 
 import { useEffect, useState } from 'react';
 
-import { UIBreadcrumb } from '@coze-studio/components';
-import { logger } from '@coze-arch/logger';
-import { UILayout } from '@coze-arch/bot-semi';
-import { usePageJumpResponse, PageType } from '@coze-arch/bot-hooks';
+import { UIBreadcrumb } from '@newcoze/components';
+import { logger } from '@newcoze-arch/logger';
+import { UILayout } from '@newcoze-arch/bot-semi';
+import { usePageJumpResponse, PageType } from '@newcoze-arch/bot-hooks';
 import {
   type PluginMetaInfo,
   type PluginAPIInfo,
-} from '@coze-arch/bot-api/developer_api';
-import { type MockSet } from '@coze-arch/bot-api/debugger_api';
-import { DeveloperApi } from '@coze-arch/bot-api';
+} from '@newcoze-arch/bot-api/developer_api';
+import { type MockSet } from '@newcoze-arch/bot-api/debugger_api';
+import { DeveloperApi } from '@newcoze-arch/bot-api';
 
 import s from './index.module.less';
 

@@ -15,8 +15,8 @@
  */
 
 import { useRequest } from 'ahooks';
-import { TriggerEnabled } from '@coze-arch/bot-api/developer_api';
-import { DeveloperApi } from '@coze-arch/bot-api';
+import { TriggerEnabled } from '@newcoze-arch/bot-api/developer_api';
+import { DeveloperApi } from '@newcoze-arch/bot-api';
 
 export const useUpdateHomeTriggerConfig = ({
   botId,

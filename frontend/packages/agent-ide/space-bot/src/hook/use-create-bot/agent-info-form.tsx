@@ -17,15 +17,15 @@
 import React, { type ComponentProps, Suspense, forwardRef, lazy } from 'react';
 
 import classNames from 'classnames';
-import { I18n } from '@coze-arch/i18n';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   type BotSpace,
   SpaceType,
   type DraftBot,
-} from '@coze-arch/bot-api/developer_api';
-import { type UploadValue } from '@coze-common/biz-components/picture-upload';
-import { IconTeamDefault } from '@coze-arch/bot-icons';
-import { botInputLengthService } from '@coze-agent-ide/bot-input-length-limit';
+} from '@newcoze-arch/bot-api/developer_api';
+import { type UploadValue } from '@newcoze-common/biz-components/picture-upload';
+import { IconTeamDefault } from '@newcoze-arch/bot-icons';
+import { botInputLengthService } from '@newcoze-agent-ide/bot-input-length-limit';
 import {
   FormTextArea,
   FormInput,

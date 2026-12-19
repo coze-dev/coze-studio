@@ -22,14 +22,14 @@ import { forwardRef, useEffect, type PropsWithChildren } from 'react';
 
 import { useShallow } from 'zustand/react/shallow';
 import { QueryClientProvider } from '@tanstack/react-query';
-import { GlobalError } from '@coze-foundation/layout';
-import { WorkflowRenderProvider } from '@coze-workflow/render';
-import { WorkflowNodesContainerModule } from '@coze-workflow/nodes';
-import { WorkflowHistoryContainerModule } from '@coze-workflow/history';
-import { PUBLIC_SPACE_ID } from '@coze-workflow/base/constants';
-import { workflowQueryClient } from '@coze-workflow/base/api';
-import { ErrorBoundary, logger } from '@coze-arch/logger';
-import { useSpaceStore } from '@coze-arch/bot-studio-store';
+import { GlobalError } from '@newcoze-foundation/layout';
+import { WorkflowRenderProvider } from '@newcoze-workflow/render';
+import { WorkflowNodesContainerModule } from '@newcoze-workflow/nodes';
+import { WorkflowHistoryContainerModule } from '@newcoze-workflow/history';
+import { PUBLIC_SPACE_ID } from '@newcoze-workflow/base/constants';
+import { workflowQueryClient } from '@newcoze-workflow/base/api';
+import { ErrorBoundary, logger } from '@newcoze-arch/logger';
+import { useSpaceStore } from '@newcoze-arch/bot-studio-store';
 
 import {
   type WorkflowPlaygroundProps,

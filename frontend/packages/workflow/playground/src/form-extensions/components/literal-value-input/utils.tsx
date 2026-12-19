@@ -17,7 +17,7 @@
 import { type FC } from 'react';
 
 import { customAlphabet } from 'nanoid';
-import { VARIABLE_TYPE_ALIAS_MAP, ViewVariableType } from '@coze-workflow/base';
+import { VARIABLE_TYPE_ALIAS_MAP, ViewVariableType } from '@newcoze-workflow/base';
 import { json } from '@coze-editor/editor/language-json';
 
 import {

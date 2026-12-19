@@ -14,12 +14,12 @@
  * limitations under the License.
  */
 
-import { type AssistParameterType } from '@coze-arch/bot-api/plugin_develop';
+import { type AssistParameterType } from '@newcoze-arch/bot-api/plugin_develop';
 import {
   FILE_TYPE_CONFIG,
   type FileTypeEnum,
-} from '@coze-studio/file-kit/logic';
-import { ACCEPT_UPLOAD_TYPES } from '@coze-studio/file-kit/config';
+} from '@newcoze/file-kit/logic';
+import { ACCEPT_UPLOAD_TYPES } from '@newcoze/file-kit/config';
 
 import { assistToExtend, parameterTypeExtendMap } from './config';
 

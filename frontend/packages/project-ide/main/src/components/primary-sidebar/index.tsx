@@ -17,16 +17,16 @@
 import React, { useState, lazy, Suspense } from 'react';
 
 import classnames from 'classnames';
-import { withQueryClient } from '@coze-workflow/base';
-import { useProjectIDEServices } from '@coze-project-ide/framework';
-import { useResourceList } from '@coze-project-ide/biz-components';
-import { I18n } from '@coze-arch/i18n';
+import { withQueryClient } from '@newcoze-workflow/base';
+import { useProjectIDEServices } from '@newcoze-project-ide/framework';
+import { useResourceList } from '@newcoze-project-ide/biz-components';
+import { I18n } from '@newcoze-arch/i18n';
 import {
   IconCozSideExpand,
   IconCozBinding,
 } from '@coze-arch/coze-design/icons';
 import { IconButton, Button } from '@coze-arch/coze-design';
-import { useFlags } from '@coze-arch/bot-flags';
+import { useFlags } from '@newcoze-arch/bot-flags';
 
 import { ResourceList } from '../resource-list';
 import { HEADER_HEIGHT } from '../../constants/styles';

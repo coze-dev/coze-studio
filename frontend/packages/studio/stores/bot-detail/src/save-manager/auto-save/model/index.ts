@@ -14,8 +14,8 @@
  * limitations under the License.
  */
 
-import { type ModelInfo } from '@coze-arch/bot-api/developer_api';
-import { AutosaveManager } from '@coze-studio/autosave';
+import { type ModelInfo } from '@newcoze-arch/bot-api/developer_api';
+import { AutosaveManager } from '@newcoze/autosave';
 
 import { useModelStore, type ModelStore } from '@/store/model';
 import { type BizKey } from '@/save-manager/types';

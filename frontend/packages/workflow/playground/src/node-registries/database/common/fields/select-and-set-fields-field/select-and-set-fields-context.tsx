@@ -16,7 +16,7 @@
 
 import { createContext, useContext } from 'react';
 
-import { type DatabaseField } from '@coze-workflow/base';
+import { type DatabaseField } from '@newcoze-workflow/base';
 interface SelectAndSetFieldsFieldContextProps {
   shouldDisableRemove?: (field?: DatabaseField) => boolean;
 }

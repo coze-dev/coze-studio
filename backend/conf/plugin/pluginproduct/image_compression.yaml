@@ -55,4 +55,4 @@ paths:
           description: ""
       summary: 压缩图片后返回base64
 servers:
-  - url: https://7458701539994107904.cozefn.cn
+  - url: https://7458701539994107904.newcoze.com
