@@ -120,4 +120,13 @@ describe('Number', () => {
     expect(formatTime(12330)).equal('12.3s');
     expect(formatTime(1000.12332)).equal('1000ms');
   });
+
+  it('formatTime promotes values that round up to a unit boundary', () => {
+    expect(formatTime(9999.6)).equal('10s');
+    expect(formatTime(59999)).equal('1min');
+    expect(formatTime(3599999)).equal('1h');
+    expect(formatTime(59000)).equal('59s');
+    expect(formatTime(3540000)).equal('59min');
+    expect(formatTime(-59999)).equal('-1min');
+  });
 });
