@@ -76,24 +76,28 @@ export const formatPercent = (num?: number): string => {
 
 // Format time, milliseconds, one decimal place reserved
 // For example, 6.7s, 3.2min, 100ms, 1.3h
+// The unit is chosen from the rounded value so that values just below a
+// boundary are promoted (59999ms -> 1min, 3599999ms -> 1h, 9999.6ms -> 10s).
+const formatTimeUnit = (value: number, unit: string) => {
+  const fixed = value.toFixed(1);
+  return fixed.endsWith('.0')
+    ? `${fixed.slice(0, -2)}${unit}`
+    : `${fixed}${unit}`;
+};
+
 export const formatTime = (ms: number) => {
   const absMs = Math.abs(ms);
 
-  if (absMs >= 3600000) {
-    const hours = (ms / 3600000).toFixed(1);
-    return hours.endsWith('.0') ? `${hours.slice(0, -2)}h` : `${hours}h`;
+  if (Math.abs(Number((ms / 60000).toFixed(1))) >= 60) {
+    return formatTimeUnit(ms / 3600000, 'h');
   }
 
-  if (absMs >= 60000) {
-    const minutes = (ms / 60000).toFixed(1);
-    return minutes.endsWith('.0')
-      ? `${minutes.slice(0, -2)}min`
-      : `${minutes}min`;
+  if (Math.abs(Number((ms / 1000).toFixed(1))) >= 60) {
+    return formatTimeUnit(ms / 60000, 'min');
   }
 
-  if (absMs >= 10000) {
-    const seconds = (ms / 1000).toFixed(1);
-    return seconds.endsWith('.0') ? `${seconds.slice(0, -2)}s` : `${seconds}s`;
+  if (absMs >= 10000 || Math.abs(Number(ms.toFixed(0))) >= 10000) {
+    return formatTimeUnit(ms / 1000, 's');
   }
 
   return `${ms.toFixed(0)}ms`;
