@@ -307,6 +307,48 @@ describe('updateNodeById', () => {
     updateNodeById({ data, targetKey, field, value });
     expect(data[0].sub_parameters[1].name).toEqual(value);
   });
+
+  it('should propagate inherit through nested levels', () => {
+    const nestedData = [
+      {
+        id: '1',
+        is_visible: true,
+        sub_parameters: [
+          {
+            id: '2',
+            is_visible: true,
+            sub_parameters: [
+              {
+                id: '3',
+                is_visible: true,
+                sub_parameters: [
+                  { id: '4', is_visible: true, sub_parameters: [] },
+                ],
+              },
+            ],
+          },
+        ],
+      },
+    ];
+
+    updateNodeById({
+      data: nestedData,
+      targetKey: '3',
+      field: 'is_visible',
+      value: false,
+      inherit: true,
+    });
+
+    expect(nestedData[0].is_visible).toBe(true);
+    expect(nestedData[0].sub_parameters[0].is_visible).toBe(true);
+    expect(nestedData[0].sub_parameters[0].sub_parameters[0].is_visible).toBe(
+      false,
+    );
+    expect(
+      nestedData[0].sub_parameters[0].sub_parameters[0].sub_parameters[0]
+        .is_visible,
+    ).toBe(false);
+  });
 });
 
 describe('findTemplateNodeByPath', () => {

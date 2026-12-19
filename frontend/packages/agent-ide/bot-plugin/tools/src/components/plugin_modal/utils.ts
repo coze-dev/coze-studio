@@ -211,6 +211,7 @@ export const updateNodeById = ({
         targetKey,
         field,
         value,
+        inherit,
       });
     }
   }
