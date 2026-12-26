@@ -24,7 +24,6 @@ import (
 	"errors"
 	"fmt"
 	"math/rand"
-	"regexp"
 	"runtime/debug"
 	"strconv"
 	"strings"
@@ -1083,7 +1082,7 @@ func (d databaseService) executeCustomSQL(ctx context.Context, req *ExecuteSQLRe
 		return nil, fmt.Errorf("parse sql failed: %v", err)
 	}
 
-	if err := validateParsedSQL(parsedSQL); err != nil {
+	if err := validateParsedSQL(parsedSQL, physicalTableName); err != nil {
 		return nil, fmt.Errorf("SQL validation failed: %v", err)
 	}
 	// add rw mode
@@ -2200,9 +2199,6 @@ func generateComplexCond(ctx context.Context, req *ExecuteSQLRequest, mode table
 
 }
 
-var allowedTableNamePattern = regexp.MustCompile(`^table_\d+$`)
-
-
 func validateCustomSQL(sql string) error {
 	upperSQL := strings.ToUpper(sql)
 
@@ -2235,20 +2231,26 @@ func validateCustomSQL(sql string) error {
 	return nil
 }
 
-func validateParsedSQL(parsedSQL string) error {
-	tableNamePattern := regexp.MustCompile(`(?i)\b(FROM|JOIN|INTO|UPDATE)\s+` + "`?" + `(\w+)` + "`?")
-	matches := tableNamePattern.FindAllStringSubmatch(parsedSQL, -1)
+// validateParsedSQL verifies that the parsed SQL only references the physical
+// table bound to the caller's database. ParseAndModifySQL rewrites references to
+// the logical table name into the physical table name, but leaves literal table
+// names untouched, so every table reference must be checked against the bound
+// table to prevent access to another database's physical table.
+func validateParsedSQL(parsedSQL, expectedTableName string) error {
+	if expectedTableName == "" {
+		return fmt.Errorf("expected table name is empty")
+	}
 
-	for _, match := range matches {
-		if len(match) >= 3 {
-			tableName := match[2]
-			if tableName == "dual" || tableName == "DUAL" {
-				continue
-			}
-			if !allowedTableNamePattern.MatchString(tableName) {
-				return fmt.Errorf("invalid table name: %s, only table_<id> format is allowed", tableName)
-			}
+	tableNames, err := sqlparser.New().GetTableNames(parsedSQL)
+	if err != nil {
+		return fmt.Errorf("failed to get table names: %v", err)
+	}
+
+	for _, tableName := range tableNames {
+		if tableName == expectedTableName || strings.EqualFold(tableName, "dual") {
+			continue
 		}
+		return fmt.Errorf("invalid table name: %s, only the table bound to this database is allowed", tableName)
 	}
 
 	return nil

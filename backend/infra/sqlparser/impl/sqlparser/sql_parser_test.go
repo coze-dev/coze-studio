@@ -500,6 +500,89 @@ func TestImpl_GetTableName(t *testing.T) {
 	}
 }
 
+func TestImpl_GetTableNames(t *testing.T) {
+	parser := NewSQLParser()
+	tests := []struct {
+		name    string
+		sql     string
+		want    []string
+		wantErr bool
+	}{
+		{
+			name: "select single table",
+			sql:  "SELECT * FROM users WHERE id = 1",
+			want: []string{"users"},
+		},
+		{
+			name: "select comma join",
+			sql:  "SELECT * FROM users, orders WHERE users.id = orders.user_id",
+			want: []string{"users", "orders"},
+		},
+		{
+			name: "select subquery",
+			sql:  "SELECT * FROM users WHERE id IN (SELECT user_id FROM orders)",
+			want: []string{"users", "orders"},
+		},
+		{
+			name: "schema qualified table",
+			sql:  "SELECT * FROM mysql.user",
+			want: []string{"mysql.user"},
+		},
+		{
+			name: "insert",
+			sql:  "INSERT INTO users (id) VALUES (1)",
+			want: []string{"users"},
+		},
+		{
+			name: "update",
+			sql:  "UPDATE users SET name = 'a' WHERE id = 1",
+			want: []string{"users"},
+		},
+		{
+			name: "delete",
+			sql:  "DELETE FROM users WHERE id = 1",
+			want: []string{"users"},
+		},
+		{
+			name: "multi table delete",
+			sql:  "DELETE a FROM users a, orders b WHERE a.id = b.user_id",
+			want: []string{"users", "orders"},
+		},
+		{
+			name: "drop table",
+			sql:  "DROP TABLE users",
+			want: []string{"users"},
+		},
+		{
+			name: "select without table",
+			sql:  "SELECT 1",
+			want: nil,
+		},
+		{
+			name:    "empty sql",
+			sql:     "",
+			wantErr: true,
+		},
+		{
+			name:    "invalid sql",
+			sql:     "SELECTS * FROM users",
+			wantErr: true,
+		},
+	}
+
+	for _, tt := range tests {
+		t.Run(tt.name, func(t *testing.T) {
+			tables, err := parser.GetTableNames(tt.sql)
+			if tt.wantErr {
+				assert.Error(t, err)
+				return
+			}
+			assert.NoError(t, err)
+			assert.Equal(t, tt.want, tables)
+		})
+	}
+}
+
 func TestGetInsertDataNums(t *testing.T) {
 	parser := NewSQLParser().(*Impl)
 

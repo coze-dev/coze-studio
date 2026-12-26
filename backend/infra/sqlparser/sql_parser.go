@@ -69,6 +69,10 @@ type SQLParser interface {
 	// GetTableName extracts the table name from a SQL statement. Only supports single-table select/insert/update/delete. If it has multiple tables, return first table name.
 	GetTableName(sql string) (string, error)
 
+	// GetTableNames extracts all table names referenced in a SQL statement.
+	// Schema-qualified names are returned as "schema.table".
+	GetTableNames(sql string) ([]string, error)
+
 	// GetInsertDataNums extracts the number of rows to be inserted from a SQL statement. Only supports single-table insert.
 	GetInsertDataNums(sql string) (int, error)
 
