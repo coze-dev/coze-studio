@@ -46,3 +46,55 @@ func Test_jsonParseRelaxed(t *testing.T) {
 	assert.NoError(t, err)
 	assert.Equal(t, map[string]any{"str_key": "val"}, result)
 }
+
+func TestParseFormResumeData(t *testing.T) {
+	tests := []struct {
+		name       string
+		resumeData string
+		expected   string
+	}{
+		{
+			name:       "key value lines",
+			resumeData: "name:alice\nage:18",
+			expected:   `{"name":"alice","age":"18"}`,
+		},
+		{
+			name:       "value containing colon",
+			resumeData: "url:https://example.com/path",
+			expected:   `{"url":"https://example.com/path"}`,
+		},
+		{
+			name:       "empty value",
+			resumeData: "name:",
+			expected:   `{"name":""}`,
+		},
+		{
+			name:       "free-form text without colon",
+			resumeData: "hello world",
+			expected:   `{}`,
+		},
+		{
+			name:       "empty input",
+			resumeData: "",
+			expected:   `{}`,
+		},
+		{
+			name:       "trailing newline and blank lines are skipped",
+			resumeData: "name:alice\n\n",
+			expected:   `{"name":"alice"}`,
+		},
+		{
+			name:       "lines without colon are skipped",
+			resumeData: "name:alice\nnot a form line\nage:18",
+			expected:   `{"name":"alice","age":"18"}`,
+		},
+	}
+
+	for _, tt := range tests {
+		t.Run(tt.name, func(t *testing.T) {
+			got, err := parseFormResumeData(tt.resumeData)
+			assert.NoError(t, err)
+			assert.JSONEq(t, tt.expected, got)
+		})
+	}
+}

@@ -146,17 +146,10 @@ func (i *InputReceiver) Invoke(ctx context.Context, _ map[string]any) (map[strin
 		})
 	}
 
-	exeCfg := execute.GetExeCtx(ctx).ExeCfg
-	if exeCfg.BizType == workflowModel.BizTypeAgent || exeCfg.WorkflowMode == workflow0.WorkflowMode_ChatFlow {
-		m := make(map[string]any)
-		sList := strings.Split(resumeData, "\n")
-		for _, s := range sList {
-			firstColon := strings.Index(s, ":")
-			k := s[:firstColon]
-			v := s[firstColon+1:]
-			m[k] = v
-		}
-		resumeData, err = sonic.MarshalString(m)
+	if exeCtx := execute.GetExeCtx(ctx); exeCtx != nil &&
+		(exeCtx.ExeCfg.BizType == workflowModel.BizTypeAgent ||
+			exeCtx.ExeCfg.WorkflowMode == workflow0.WorkflowMode_ChatFlow) {
+		resumeData, err = parseFormResumeData(resumeData)
 		if err != nil {
 			return nil, err
 		}
@@ -168,6 +161,20 @@ func (i *InputReceiver) Invoke(ctx context.Context, _ map[string]any) (map[strin
 	}
 
 	return out, nil
+}
+
+// parseFormResumeData converts newline-separated "key:value" form input into a JSON object.
+// Lines without a colon (for example free-form chat messages or blank lines) are ignored.
+func parseFormResumeData(resumeData string) (string, error) {
+	m := make(map[string]any)
+	for _, s := range strings.Split(resumeData, "\n") {
+		key, value, ok := strings.Cut(s, ":")
+		if !ok {
+			continue
+		}
+		m[key] = value
+	}
+	return sonic.MarshalString(m)
 }
 
 func jsonParseRelaxed(ctx context.Context, data string, schema_ map[string]*vo.TypeInfo) (map[string]any, error) {
