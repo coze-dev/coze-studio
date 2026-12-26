@@ -20,6 +20,7 @@ import (
 	"bytes"
 	"context"
 	"encoding/json"
+	"fmt"
 	"io"
 	"net/http"
 
@@ -135,7 +136,8 @@ func (o *ppocrImpl) makeRequest(reqBody map[string]interface{}) ([]string, error
 	defer resp.Body.Close()
 
 	if resp.StatusCode != http.StatusOK {
-		return nil, errorx.WrapByCode(err, errno.ErrKnowledgeNonRetryableCode)
+		return nil, errorx.WrapByCode(fmt.Errorf("[ppocr] request failed, status code=%d", resp.StatusCode),
+			errno.ErrKnowledgeNonRetryableCode)
 	}
 
 	respBody, err := io.ReadAll(resp.Body)
@@ -154,7 +156,8 @@ func (o *ppocrImpl) makeRequest(reqBody map[string]interface{}) ([]string, error
 		res.Result.OCRResults[0] == nil ||
 		res.Result.OCRResults[0].PrunedResult == nil ||
 		res.Result.OCRResults[0].PrunedResult.RecTexts == nil {
-		return nil, errorx.WrapByCode(err, errno.ErrKnowledgeNonRetryableCode)
+		return nil, errorx.WrapByCode(fmt.Errorf("[ppocr] response is missing ocr results"),
+			errno.ErrKnowledgeNonRetryableCode)
 	}
 
 	return res.Result.OCRResults[0].PrunedResult.RecTexts, nil
