@@ -418,7 +418,23 @@ func (hg *HTTPRequester) Invoke(ctx context.Context, input map[string]any) (outp
 		return nil, err
 	}
 	if body != nil {
-		httpRequest.Body = body
+		if retryTimes > 0 {
+			// A request body can only be consumed once. Buffer it and expose a
+			// GetBody factory so each retry attempt sends the same payload
+			// instead of an already-drained reader.
+			bodyBytes, readErr := io.ReadAll(body)
+			_ = body.Close()
+			if readErr != nil {
+				return nil, readErr
+			}
+			httpRequest.ContentLength = int64(len(bodyBytes))
+			httpRequest.Body = io.NopCloser(bytes.NewReader(bodyBytes))
+			httpRequest.GetBody = func() (io.ReadCloser, error) {
+				return io.NopCloser(bytes.NewReader(bodyBytes)), nil
+			}
+		} else {
+			httpRequest.Body = body
+		}
 	}
 
 	if contentType != "" {
@@ -426,6 +442,13 @@ func (hg *HTTPRequester) Invoke(ctx context.Context, input map[string]any) (outp
 	}
 
 	for i := uint64(0); i <= retryTimes; i++ {
+		if i > 0 && httpRequest.GetBody != nil {
+			httpRequest.Body, err = httpRequest.GetBody()
+			if err != nil {
+				return nil, err
+			}
+		}
+
 		response, err = hg.client.Do(httpRequest)
 		if err == nil {
 			break
