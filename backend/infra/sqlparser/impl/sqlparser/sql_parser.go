@@ -399,6 +399,56 @@ func (p *Impl) GetTableName(sql string) (string, error) {
 	}
 }
 
+// GetTableNames extracts all table names referenced in a SQL statement.
+// Schema-qualified names are returned as "schema.table".
+func (p *Impl) GetTableNames(sql string) ([]string, error) {
+	if sql == "" {
+		return nil, fmt.Errorf("empty SQL statement")
+	}
+	stmt, err := p.parser.ParseOneStmt(sql, mysql.UTF8MB4Charset, mysql.UTF8MB4GeneralCICollation)
+	if err != nil {
+		return nil, fmt.Errorf("failed to parse SQL: %v", err)
+	}
+
+	skipTableNames := make(map[*ast.TableName]struct{})
+	if deleteStmt, ok := stmt.(*ast.DeleteStmt); ok && deleteStmt.Tables != nil {
+		// For multi-table DELETE, DeleteStmt.Tables holds target aliases or
+		// names rather than table sources; the actual tables are in TableRefs.
+		for _, tableName := range deleteStmt.Tables.Tables {
+			if tableName != nil {
+				skipTableNames[tableName] = struct{}{}
+			}
+		}
+	}
+
+	collector := &tableNameCollector{skipTableNames: skipTableNames}
+	stmt.Accept(collector)
+	return collector.tableNames, nil
+}
+
+type tableNameCollector struct {
+	tableNames     []string
+	skipTableNames map[*ast.TableName]struct{}
+}
+
+func (c *tableNameCollector) Enter(n ast.Node) (ast.Node, bool) {
+	if tableName, ok := n.(*ast.TableName); ok {
+		if _, skip := c.skipTableNames[tableName]; skip {
+			return n, false
+		}
+		name := tableName.Name.O
+		if tableName.Schema.O != "" {
+			name = tableName.Schema.O + "." + name
+		}
+		c.tableNames = append(c.tableNames, name)
+	}
+	return n, false
+}
+
+func (c *tableNameCollector) Leave(n ast.Node) (ast.Node, bool) {
+	return n, true
+}
+
 func (p *Impl) GetInsertDataNums(sql string) (int, error) {
 	stmt, err := p.parser.ParseOneStmt(sql, mysql.UTF8MB4Charset, mysql.UTF8MB4GeneralCICollation)
 	if err != nil {
