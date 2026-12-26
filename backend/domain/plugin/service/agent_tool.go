@@ -71,7 +71,7 @@ func (p *pluginServiceImpl) GetDraftAgentToolByName(ctx context.Context, agentID
 		}
 
 	} else {
-		_, exist, err := p.pluginRepo.GetOnlinePlugin(ctx, pluginID, repository.WithPluginID())
+		_, exist, err = p.pluginRepo.GetOnlinePlugin(ctx, pluginID, repository.WithPluginID())
 		if err != nil {
 			return nil, errorx.Wrapf(err, "GetOnlinePlugin failed, pluginID=%d", pluginID)
 		}
@@ -210,7 +210,7 @@ func (p *pluginServiceImpl) UpdateBotDefaultParams(ctx context.Context, req *dto
 			}
 		}
 	} else {
-		_, exist, err := p.pluginRepo.GetOnlinePlugin(ctx, req.PluginID, repository.WithPluginID())
+		_, exist, err = p.pluginRepo.GetOnlinePlugin(ctx, req.PluginID, repository.WithPluginID())
 		if err != nil {
 			return errorx.Wrapf(err, "GetOnlinePlugin failed, pluginID=%d", req.PluginID)
 		}
