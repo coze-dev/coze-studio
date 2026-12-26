@@ -126,7 +126,7 @@ func (t *TosTableParser) getLocalSheetMeta(ctx context.Context, maxLine int64) (
 		}
 
 		if int64(len(records)) > maxLine {
-			return nil, err
+			return nil, errorx.New(errno.ErrMemoryDatabaseSheetRowCountExceed, errorx.KVf("msg", "row count exceed limit when database importing csv, limit: %v", maxLine))
 		}
 
 		return &entity.LocalTableMeta{
@@ -144,7 +144,7 @@ func (t *TosTableParser) getLocalSheetMeta(ctx context.Context, maxLine int64) (
 
 		localTableMeta, ok := result.(*entity.LocalTableMeta)
 		if !ok {
-			return nil, err
+			return nil, fmt.Errorf("unexpected xls local table meta type: %T", result)
 		}
 
 		return localTableMeta, nil
