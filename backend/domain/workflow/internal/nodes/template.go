@@ -99,16 +99,18 @@ loop:
 			for strings.HasPrefix(rest, "[") {
 				closeBracket := strings.Index(rest, "]")
 				if closeBracket == -1 {
-					// Malformed, treat as literal
-					parts = append(parts, TemplatePart{IsVariable: false, Value: val})
+					// Malformed, keep the whole placeholder as literal
+					parts = append(parts, TemplatePart{IsVariable: false, Value: template[start:end]})
+					lastEnd = end
 					continue loop
 				}
 
 				idxStr := rest[1:closeBracket]
 				idx, err := strconv.Atoi(idxStr)
 				if err != nil {
-					// Malformed, treat as literal
-					parts = append(parts, TemplatePart{IsVariable: false, Value: val})
+					// Malformed, keep the whole placeholder as literal
+					parts = append(parts, TemplatePart{IsVariable: false, Value: template[start:end]})
+					lastEnd = end
 					continue loop
 				}
 
@@ -117,8 +119,9 @@ loop:
 			}
 
 			if rest != "" {
-				// Malformed, treat as literal
-				parts = append(parts, TemplatePart{IsVariable: false, Value: val})
+				// Malformed, keep the whole placeholder as literal
+				parts = append(parts, TemplatePart{IsVariable: false, Value: template[start:end]})
+				lastEnd = end
 				continue loop
 			}
 		}
