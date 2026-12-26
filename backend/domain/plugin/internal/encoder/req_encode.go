@@ -342,14 +342,20 @@ func tryCorrectString(value any) (string, error) {
 func tryCorrectInt64(value any) (int64, error) {
 	switch val := value.(type) {
 	case string:
-		vi64, _ := strconv.ParseInt(val, 10, 64)
+		vi64, err := strconv.ParseInt(val, 10, 64)
+		if err != nil {
+			return 0, fmt.Errorf("tryCorrectInt64 failed, err=%w", err)
+		}
 		return vi64, nil
 	case int64:
 		return val, nil
 	case float64:
 		return int64(val), nil
 	case json.Number:
-		vi64, _ := strconv.ParseInt(val.String(), 10, 64)
+		vi64, err := strconv.ParseInt(val.String(), 10, 64)
+		if err != nil {
+			return 0, fmt.Errorf("tryCorrectInt64 failed, err=%w", err)
+		}
 		return vi64, nil
 	default:
 		return 0, fmt.Errorf("cannot convert type from '%T' to int64", val)
