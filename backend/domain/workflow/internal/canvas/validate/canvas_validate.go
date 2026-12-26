@@ -295,6 +295,9 @@ func (cv *CanvasValidator) CheckGlobalVariables(ctx context.Context) (issues []*
 	} else {
 		varsMeta, err = cv.cfg.VariablesMetaGetter.GetAgentVariablesMeta(ctx, *cv.cfg.AgentID, "")
 	}
+	if err != nil {
+		return nil, err
+	}
 
 	for _, nodeVar := range nVars {
 		nodeName := nodeVar.node.Data.Meta.Title
