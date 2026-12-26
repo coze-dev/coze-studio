@@ -114,6 +114,7 @@ func (c *Config) Build(_ context.Context, ns *schema2.NodeSchema, _ ...schema2.B
 
 	return &VariableAggregator{
 		groupLen:    c.GroupLen,
+		groupOrder:  c.GroupOrder,
 		fullSources: ns.FullSources,
 		nodeKey:     ns.Key,
 	}, nil
