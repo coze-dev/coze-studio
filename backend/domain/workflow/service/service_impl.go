@@ -1868,10 +1868,15 @@ func (i *impl) MGet(ctx context.Context, policy *vo.MGetPolicy) ([]*entity.Workf
 			return nil, total, err
 		}
 
-		result := make([]*entity.Workflow, len(metas))
-		index := 0
+		result := make([]*entity.Workflow, 0, len(metas))
 
 		for id, version := range policy.Versions {
+			meta, ok := metas[id]
+			if !ok {
+				// the workflow meta did not pass the query filters (for example, it
+				// belongs to another space), so do not load or return its version.
+				continue
+			}
 			v, existed, err := i.repo.GetVersion(ctx, id, version)
 			if err != nil {
 				return nil, total, err
@@ -1886,7 +1891,7 @@ func (i *impl) MGet(ctx context.Context, policy *vo.MGetPolicy) ([]*entity.Workf
 
 			wf := &entity.Workflow{
 				ID:       id,
-				Meta:     metas[id],
+				Meta:     meta,
 				CommitID: v.CommitID,
 				CanvasInfo: &vo.CanvasInfo{
 					Canvas:          v.Canvas,
@@ -1897,8 +1902,7 @@ func (i *impl) MGet(ctx context.Context, policy *vo.MGetPolicy) ([]*entity.Workf
 				},
 				VersionMeta: v.VersionMeta,
 			}
-			result[index] = wf
-			index++
+			result = append(result, wf)
 		}
 
 		return result, total, nil

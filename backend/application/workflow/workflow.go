@@ -2384,7 +2384,8 @@ func (w *ApplicationService) GetWorkflowDetail(ctx context.Context, req *workflo
 		}
 	}()
 
-	if err := checkUserSpace(ctx, ctxutil.MustGetUIDFromCtx(ctx), mustParseInt64(req.GetSpaceID())); err != nil {
+	spaceID := mustParseInt64(req.GetSpaceID())
+	if err := checkUserSpace(ctx, ctxutil.MustGetUIDFromCtx(ctx), spaceID); err != nil {
 		return nil, err
 	}
 
@@ -2405,7 +2406,8 @@ func (w *ApplicationService) GetWorkflowDetail(ctx context.Context, req *workflo
 
 	wfs, _, err := GetWorkflowDomainSVC().MGet(ctx, &vo.MGetPolicy{
 		MetaQuery: vo.MetaQuery{
-			IDs: ids,
+			IDs:     ids,
+			SpaceID: ptr.Of(spaceID),
 		},
 		QType:    workflowModel.FromDraft,
 		MetaOnly: false,
@@ -2480,7 +2482,8 @@ func (w *ApplicationService) GetWorkflowDetailInfo(ctx context.Context, req *wor
 		}
 	}()
 
-	if err := checkUserSpace(ctx, ctxutil.MustGetUIDFromCtx(ctx), mustParseInt64(req.GetSpaceID())); err != nil {
+	spaceID := mustParseInt64(req.GetSpaceID())
+	if err := checkUserSpace(ctx, ctxutil.MustGetUIDFromCtx(ctx), spaceID); err != nil {
 		return nil, err
 	}
 
@@ -2511,7 +2514,8 @@ func (w *ApplicationService) GetWorkflowDetailInfo(ctx context.Context, req *wor
 	if len(draftIDs) > 0 {
 		wfs, _, err = GetWorkflowDomainSVC().MGet(ctx, &vo.MGetPolicy{
 			MetaQuery: vo.MetaQuery{
-				IDs: draftIDs,
+				IDs:     draftIDs,
+				SpaceID: ptr.Of(spaceID),
 			},
 			QType:    workflowModel.FromDraft,
 			MetaOnly: false,
@@ -2524,7 +2528,8 @@ func (w *ApplicationService) GetWorkflowDetailInfo(ctx context.Context, req *wor
 	if len(versionIDs) > 0 {
 		versionWfs, _, err := GetWorkflowDomainSVC().MGet(ctx, &vo.MGetPolicy{
 			MetaQuery: vo.MetaQuery{
-				IDs: versionIDs,
+				IDs:     versionIDs,
+				SpaceID: ptr.Of(spaceID),
 			},
 			QType:    workflowModel.FromSpecificVersion,
 			MetaOnly: false,
@@ -2791,7 +2796,8 @@ func (w *ApplicationService) GetLLMNodeFCSettingDetail(ctx context.Context, req 
 		}
 	}()
 
-	if err := checkUserSpace(ctx, ctxutil.MustGetUIDFromCtx(ctx), mustParseInt64(req.GetSpaceID())); err != nil {
+	spaceID := mustParseInt64(req.GetSpaceID())
+	if err := checkUserSpace(ctx, ctxutil.MustGetUIDFromCtx(ctx), spaceID); err != nil {
 		return nil, err
 	}
 
@@ -2899,7 +2905,8 @@ func (w *ApplicationService) GetLLMNodeFCSettingDetail(ctx context.Context, req 
 		if len(draftIDs) > 0 {
 			wfs, _, err = GetWorkflowDomainSVC().MGet(ctx, &vo.MGetPolicy{
 				MetaQuery: vo.MetaQuery{
-					IDs: draftIDs,
+					IDs:     draftIDs,
+					SpaceID: ptr.Of(spaceID),
 				},
 				QType:    workflowModel.FromDraft,
 				MetaOnly: false,
@@ -2912,7 +2919,8 @@ func (w *ApplicationService) GetLLMNodeFCSettingDetail(ctx context.Context, req 
 		if len(id2Version) > 0 {
 			wfs2, _, err := GetWorkflowDomainSVC().MGet(ctx, &vo.MGetPolicy{
 				MetaQuery: vo.MetaQuery{
-					IDs: versionIDs,
+					IDs:     versionIDs,
+					SpaceID: ptr.Of(spaceID),
 				},
 				QType:    workflowModel.FromSpecificVersion,
 				MetaOnly: false,
