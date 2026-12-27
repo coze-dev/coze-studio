@@ -110,7 +110,7 @@ func DecryptByAES(data, secret string) ([]byte, error) {
 	}
 
 	en := &AESEncryption{}
-	err = json.Unmarshal(enBytes, &en)
+	err = json.Unmarshal(enBytes, en)
 	if err != nil { // fallback to unsafeEncryptByAES
 		logger.Warnf("failed to unmarshal encrypted data, fallback to unsafeEncryptByAES: %v", err)
 		return UnsafeDecryptByAES(data, secret)
@@ -121,6 +121,10 @@ func DecryptByAES(data, secret string) ([]byte, error) {
 	block, err := aes.NewCipher(sb)
 	if err != nil {
 		return nil, err
+	}
+
+	if len(en.IV) != block.BlockSize() {
+		return nil, fmt.Errorf("invalid iv length: got %d, want %d", len(en.IV), block.BlockSize())
 	}
 
 	blockMode := cipher.NewCBCDecrypter(block, en.IV)
@@ -203,8 +207,13 @@ func pkcs7UnPadding(decrypted []byte) ([]byte, error) {
 	}
 
 	unPadding := int(decrypted[length-1])
-	if unPadding > length {
+	if unPadding == 0 || unPadding > aes.BlockSize || unPadding > length {
 		return nil, fmt.Errorf("invalid padding")
+	}
+	for i := length - unPadding; i < length; i++ {
+		if int(decrypted[i]) != unPadding {
+			return nil, fmt.Errorf("invalid padding")
+		}
 	}
 
 	return decrypted[:(length - unPadding)], nil

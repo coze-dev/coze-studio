@@ -17,6 +17,9 @@
 package encrypt
 
 import (
+	"bytes"
+	"crypto/aes"
+	"encoding/base64"
 	"testing"
 
 	"github.com/bytedance/mockey"
@@ -47,4 +50,83 @@ func TestDecryptByAES(t *testing.T) {
 		assert.NoError(t, err)
 		assert.Equal(t, plaintext, decrypted)
 	})
+}
+
+func TestDecryptByAESRejectsInvalidPayload(t *testing.T) {
+	secret := "test_secret_1234"
+
+	testCases := []struct {
+		name string
+		raw  string
+	}{
+		{
+			name: "null payload",
+			raw:  "null",
+		},
+		{
+			name: "missing iv",
+			raw:  `{"version":"aes-cbc-v1","iv":null,"encrypted_data":"MDEyMzQ1Njc4OWFiY2RlZg=="}`,
+		},
+		{
+			name: "short iv",
+			raw:  `{"version":"aes-cbc-v1","iv":"AQID","encrypted_data":"MDEyMzQ1Njc4OWFiY2RlZg=="}`,
+		},
+	}
+
+	for _, tc := range testCases {
+		t.Run(tc.name, func(t *testing.T) {
+			data := base64.RawURLEncoding.EncodeToString([]byte(tc.raw))
+			assert.NotPanics(t, func() {
+				_, err := DecryptByAES(data, secret)
+				assert.Error(t, err)
+			})
+		})
+	}
+}
+
+func TestPKCS7UnPadding(t *testing.T) {
+	testCases := []struct {
+		name    string
+		input   []byte
+		want    []byte
+		wantErr bool
+	}{
+		{
+			name:    "empty input",
+			input:   nil,
+			wantErr: true,
+		},
+		{
+			name:    "zero padding",
+			input:   []byte{0},
+			wantErr: true,
+		},
+		{
+			name:    "padding larger than block size",
+			input:   bytes.Repeat([]byte{17}, 2*aes.BlockSize),
+			wantErr: true,
+		},
+		{
+			name:    "inconsistent padding bytes",
+			input:   []byte{1, 1, 2},
+			wantErr: true,
+		},
+		{
+			name:  "valid padding",
+			input: append([]byte("hello"), bytes.Repeat([]byte{11}, 11)...),
+			want:  []byte("hello"),
+		},
+	}
+
+	for _, tc := range testCases {
+		t.Run(tc.name, func(t *testing.T) {
+			got, err := pkcs7UnPadding(tc.input)
+			if tc.wantErr {
+				assert.Error(t, err)
+				return
+			}
+			assert.NoError(t, err)
+			assert.Equal(t, tc.want, got)
+		})
+	}
 }
