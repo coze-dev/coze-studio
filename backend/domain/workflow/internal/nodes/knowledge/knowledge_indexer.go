@@ -20,6 +20,7 @@ import (
 	"context"
 	"errors"
 	"fmt"
+	"math"
 	"path/filepath"
 
 	"net/url"
@@ -82,11 +83,17 @@ func (i *IndexerConfig) Adapt(_ context.Context, n *vo.Node, _ ...nodes.AdaptOpt
 	if err != nil {
 		return nil, err
 	}
+	// The chunking strategy expects a percentage, while the canvas stores a ratio (e.g. 0.1 for 10%).
+	// A percentage of 100 or more would make the overlap loop in ChunkCustom unable to make progress.
+	overlapPercent := int64(math.Round(cs.Overlap * 100))
+	if cs.Overlap < 0 || overlapPercent >= 100 {
+		return nil, fmt.Errorf("invalid chunk overlap ratio: %v", cs.Overlap)
+	}
 	chunkingStrategy := &knowledge.ChunkingStrategy{
 		ChunkType: chunkType,
 		Separator: cs.Separator,
 		ChunkSize: cs.MaxToken,
-		Overlap:   int64(cs.Overlap * float64(cs.MaxToken)),
+		Overlap:   overlapPercent,
 	}
 	i.ChunkingStrategy = chunkingStrategy
 
