@@ -113,8 +113,7 @@ func ParseAnyData(col *entity.TableColumn, data any) (*document.ColumnData, erro
 				resp.ValBoolean = ptr.Of(false)
 			}
 		case uint, uint8, uint16, uint32, uint64, uintptr:
-			resp.ValInteger = ptr.Of(int64(reflect.ValueOf(data).Uint()))
-			if reflect.ValueOf(data).Int() >= 1 {
+			if reflect.ValueOf(data).Uint() >= 1 {
 				resp.ValBoolean = ptr.Of(true)
 			} else {
 				resp.ValBoolean = ptr.Of(false)
