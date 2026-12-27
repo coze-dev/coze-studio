@@ -333,19 +333,11 @@ type es7BulkIndexer struct {
 }
 
 func (b *es7BulkIndexer) Add(ctx context.Context, item BulkIndexerItem) error {
-	var buf bytes.Buffer
-	if item.Body != nil {
-		data, err := json.Marshal(item.Body)
-		if err != nil {
-			return err
-		}
-		buf.Write(data)
-	}
-
 	return b.bi.Add(ctx, esutil.BulkIndexerItem{
+		Index:           item.Index,
 		Action:          item.Action,
 		DocumentID:      item.DocumentID,
-		Body:            &buf,
+		Body:            item.Body,
 		Routing:         item.Routing,
 		Version:         item.Version,
 		VersionType:     item.VersionType,
