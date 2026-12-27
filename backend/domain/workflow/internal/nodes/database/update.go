@@ -160,15 +160,15 @@ func (u *Update) toDatabaseUpdateCallbackInput(inventory *updateInventory) (
 		return nil, err
 	}
 	type FieldInfo struct {
-		fieldID    string
-		fieldValue any
+		FieldID    string `json:"fieldId"`
+		FieldValue any    `json:"fieldValue"`
 	}
 
-	fieldInfo := make([]FieldInfo, 0)
+	fieldInfo := make([]*FieldInfo, 0)
 	for k, v := range inventory.Fields {
-		fieldInfo = append(fieldInfo, FieldInfo{
-			fieldID:    k,
-			fieldValue: v,
+		fieldInfo = append(fieldInfo, &FieldInfo{
+			FieldID:    k,
+			FieldValue: v,
 		})
 	}
 
