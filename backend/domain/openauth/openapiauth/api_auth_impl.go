@@ -106,6 +106,24 @@ func (a *apiAuthImpl) List(ctx context.Context, req *entity.ListApiKey) (*entity
 
 	return resp, nil
 }
+
+const (
+	apiKeyStatusNormal   int32 = 0
+	apiKeyExpiredAtNever int64 = -1
+)
+
+// isAPIKeyActive reports whether an API key can be used at the given time.
+// ExpiredAt is stored as a unix timestamp in seconds; -1 means the key never expires.
+func isAPIKeyActive(apiKey *model.APIKey, now int64) bool {
+	if apiKey == nil || apiKey.Status != apiKeyStatusNormal {
+		return false
+	}
+	if apiKey.ExpiredAt == apiKeyExpiredAtNever {
+		return true
+	}
+	return apiKey.ExpiredAt >= now
+}
+
 func (a *apiAuthImpl) CheckPermission(ctx context.Context, req *entity.CheckPermission) (*entity.ApiKey, error) {
 
 	apiKey, err := a.dao.FindByKey(ctx, req.ApiKey)
@@ -113,6 +131,9 @@ func (a *apiAuthImpl) CheckPermission(ctx context.Context, req *entity.CheckPerm
 		return nil, err
 	}
 	if apiKey.APIKey != req.ApiKey {
+		return nil, nil
+	}
+	if !isAPIKeyActive(apiKey, time.Now().Unix()) {
 		return nil, nil
 	}
 	apiKeyDo := &entity.ApiKey{
