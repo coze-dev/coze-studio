@@ -165,8 +165,6 @@ func (o *OlineImpl) UpdateWithTX(ctx context.Context, tx *query.QueryTx, databas
 		return nil, fmt.Errorf("update online database failed: %v", err)
 	}
 
-	_, err = res.WithContext(ctx).Where(res.ID.In(database.ID)).Updates(updates)
-
 	database.UpdatedAtMs = now
 	return database, nil
 }
