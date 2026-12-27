@@ -859,7 +859,7 @@ func getConvertFunc(ctx context.Context, rawInput string) (convertFunc, common.P
 }
 
 func validateConvertResult(ctx context.Context, req *dto.ConvertToOpenapi3DocRequest, doc *model.Openapi3T, mf *model.PluginManifest) error {
-	if req.PluginServerURL != nil {
+	if req.PluginServerURL != nil && len(doc.Servers) == 1 && doc.Servers[0] != nil {
 		if doc.Servers[0].URL != *req.PluginServerURL {
 			return errorx.New(errno.ErrPluginConvertProtocolFailed, errorx.KV(errno.PluginMsgKey, "inconsistent API URL prefix"))
 		}

@@ -37,6 +37,15 @@ import (
 type Openapi3T openapi3.T
 
 func (ot Openapi3T) Validate(ctx context.Context) (err error) {
+	for _, server := range ot.Servers {
+		// kin-openapi dereferences each server entry during validation, so a
+		// null entry (e.g. "servers": [null]) must be rejected up front.
+		if server == nil {
+			return errorx.New(errno.ErrPluginInvalidOpenapi3Doc, errorx.KV(errno.PluginMsgKey,
+				"server must not be null"))
+		}
+	}
+
 	err = ptr.Of(openapi3.T(ot)).Validate(ctx)
 	if err != nil {
 		return errorx.New(errno.ErrPluginInvalidOpenapi3Doc, errorx.KV(errno.PluginMsgKey, err.Error()))
