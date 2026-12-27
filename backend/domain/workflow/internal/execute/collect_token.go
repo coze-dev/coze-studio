@@ -58,9 +58,13 @@ func (t *TokenCollector) addTokenUsage(usage *model.TokenUsage) {
 }
 
 func (t *TokenCollector) wait() *model.TokenUsage {
+	// Wait for in-flight callbacks before locking: streaming callbacks call
+	// addTokenUsage (which takes t.mu) before signalling completion, so holding
+	// t.mu across wg.Wait would deadlock with them.
+	t.wg.Wait()
+
 	t.mu.Lock()
 	defer t.mu.Unlock()
-	t.wg.Wait()
 	usage := &model.TokenUsage{
 		PromptTokens:     t.Usage.PromptTokens,
 		CompletionTokens: t.Usage.CompletionTokens,
