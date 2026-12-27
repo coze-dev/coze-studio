@@ -191,6 +191,11 @@ func handlerUsage(meta *schema.ResponseMeta) *msgEntity.UsageExt {
 
 func preCreateAnswer(ctx context.Context, rtDependence *AgentRuntime) (*msgEntity.Message, error) {
 	arm := rtDependence.RunMeta
+	ext := make(map[string]string, len(arm.Ext)+1)
+	for k, v := range arm.Ext {
+		ext[k] = v
+	}
+
 	msgMeta := &msgEntity.Message{
 		ConversationID: arm.ConversationID,
 		RunID:          rtDependence.RunRecord.ID,
@@ -200,11 +205,7 @@ func preCreateAnswer(ctx context.Context, rtDependence *AgentRuntime) (*msgEntit
 		Role:           schema.Assistant,
 		MessageType:    message.MessageTypeAnswer,
 		ContentType:    message.ContentTypeText,
-		Ext:            arm.Ext,
-	}
-
-	if arm.Ext == nil {
-		msgMeta.Ext = map[string]string{}
+		Ext:            ext,
 	}
 
 	botStateExt := buildBotStateExt(arm)
@@ -217,7 +218,6 @@ func preCreateAnswer(ctx context.Context, rtDependence *AgentRuntime) (*msgEntit
 		msgMeta.Ext[string(msgEntity.MessageExtKeyBotState)] = string(bseString)
 	}
 
-	msgMeta.Ext = arm.Ext
 	return crossmessage.DefaultSVC().PreCreate(ctx, msgMeta)
 }
 
