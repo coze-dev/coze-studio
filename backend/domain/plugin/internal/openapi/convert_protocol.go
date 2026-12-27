@@ -168,6 +168,7 @@ func parseCURL(_ context.Context, rawCURL string) (req *curlRequest, err error) 
 				return nil, fmt.Errorf("cookie not found")
 			}
 			req.Header.Add("Cookie", strings.TrimLeft(lines[i], " "))
+			i++
 
 		case "-e", "--referer":
 			i++
@@ -175,6 +176,7 @@ func parseCURL(_ context.Context, rawCURL string) (req *curlRequest, err error) 
 				return nil, fmt.Errorf("referer not found")
 			}
 			req.Header.Add("Referer", strings.TrimLeft(lines[i], " "))
+			i++
 
 		case "-A", "--user-agent":
 			i++
@@ -182,6 +184,7 @@ func parseCURL(_ context.Context, rawCURL string) (req *curlRequest, err error) 
 				return nil, fmt.Errorf("user-agent not found")
 			}
 			req.Header.Add("User-Agent", strings.TrimLeft(lines[i], " "))
+			i++
 
 		default:
 			i++
