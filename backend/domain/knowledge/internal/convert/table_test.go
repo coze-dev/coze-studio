@@ -18,6 +18,7 @@ package convert
 
 import (
 	"fmt"
+	"reflect"
 	"testing"
 	"time"
 
@@ -214,6 +215,34 @@ func TestParseAnyData(t *testing.T) {
 					ValBoolean: ptr.Of(true),
 				})
 
+			})
+
+			PatchConvey("test int", func() {
+				allData := []any{int(1), int8(1), int16(1), int32(1), int64(1), int(0), int64(-1)}
+				for _, data := range allData {
+					resp, err := ParseAnyData(col, data)
+					convey.So(err, convey.ShouldBeNil)
+					convey.So(resp, convey.ShouldEqual, &document.ColumnData{
+						ColumnID:   col.ID,
+						ColumnName: col.Name,
+						Type:       col.Type,
+						ValBoolean: ptr.Of(reflect.ValueOf(data).Int() >= 1),
+					})
+				}
+			})
+
+			PatchConvey("test uint", func() {
+				allData := []any{uint(1), uint8(1), uint16(1), uint32(1), uint64(1), uintptr(1), uint(0), uint64(0)}
+				for _, data := range allData {
+					resp, err := ParseAnyData(col, data)
+					convey.So(err, convey.ShouldBeNil)
+					convey.So(resp, convey.ShouldEqual, &document.ColumnData{
+						ColumnID:   col.ID,
+						ColumnName: col.Name,
+						Type:       col.Type,
+						ValBoolean: ptr.Of(reflect.ValueOf(data).Uint() >= 1),
+					})
+				}
 			})
 
 			PatchConvey("test failed", func() {
