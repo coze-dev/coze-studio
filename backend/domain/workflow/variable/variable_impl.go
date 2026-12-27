@@ -177,7 +177,7 @@ func (v *varStore) Get(ctx context.Context, path compose.FieldPath, opts ...Opti
 		if value == "" {
 			return 0, nil
 		}
-		result, err := strconv.ParseInt(value, 64, 10)
+		result, err := strconv.ParseInt(value, 10, 64)
 		if err != nil {
 			return nil, err
 		}
