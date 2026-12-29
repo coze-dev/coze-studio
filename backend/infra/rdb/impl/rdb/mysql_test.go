@@ -428,6 +428,37 @@ func TestSelectData(t *testing.T) {
 		"Alice Brown", 35, "active", nil, 92.55554444).Error
 	assert.NoError(t, err, "Failed to insert test data")
 
+	t.Run("unfiltered pagination", func(t *testing.T) {
+		for _, tc := range []struct {
+			name   string
+			offset int
+			ages   []int64
+		}{
+			{name: "first page", offset: 0, ages: []int64{25, 30}},
+			{name: "second page", offset: 2, ages: []int64{35, 40}},
+			{name: "past the last page", offset: 4},
+		} {
+			t.Run(tc.name, func(t *testing.T) {
+				resp, err := svc.SelectData(context.Background(), &rdb.SelectDataRequest{
+					TableName: "test_select_table",
+					Fields:    []string{"age"},
+					OrderBy:   []*rdb.OrderBy{{Field: "age", Direction: entity2.SortDirectionAsc}},
+					Limit:     ptr.Of(2),
+					Offset:    ptr.Of(tc.offset),
+				})
+				if !assert.NoError(t, err) {
+					return
+				}
+				assert.Equal(t, int64(4), resp.Total)
+				if assert.Len(t, resp.ResultSet.Rows, len(tc.ages)) {
+					for i, age := range tc.ages {
+						assert.Equal(t, age, resp.ResultSet.Rows[i]["age"])
+					}
+				}
+			})
+		}
+	})
+
 	t.Run("success", func(t *testing.T) {
 		req := &rdb.SelectDataRequest{
 			TableName: "test_select_table",

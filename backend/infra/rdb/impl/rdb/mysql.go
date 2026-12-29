@@ -506,9 +506,9 @@ func (m *mysqlService) SelectData(ctx context.Context, req *rdb.SelectDataReques
 		resultSet.Rows = append(resultSet.Rows, rowData)
 	}
 
-	// get total count
+	// Count matching rows before pagination.
 	var total int64
-	if whereClause != "" {
+	if whereClause != "" || req.Limit != nil {
 		countSQL := fmt.Sprintf("SELECT COUNT(*) FROM `%s`%s", req.TableName, whereClause)
 		err = m.db.WithContext(ctx).Raw(countSQL, whereValues...).Scan(&total).Error
 		if err != nil {
