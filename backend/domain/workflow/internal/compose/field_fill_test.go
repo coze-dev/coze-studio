@@ -21,10 +21,52 @@ import (
 	"testing"
 
 	"github.com/stretchr/testify/assert"
+	"github.com/stretchr/testify/require"
 
 	"github.com/coze-dev/coze-studio/backend/domain/workflow/entity/vo"
 	"github.com/coze-dev/coze-studio/backend/domain/workflow/internal/schema"
+	"github.com/coze-dev/coze-studio/backend/pkg/sonic"
 )
+
+func TestNodeSchema_NullObjectArrayElements(t *testing.T) {
+	item := &vo.TypeInfo{
+		Type: vo.DataTypeObject,
+		Properties: map[string]*vo.TypeInfo{
+			"code": {Type: vo.DataTypeInteger},
+			"msg":  {Type: vo.DataTypeString},
+		},
+	}
+	fields := map[string]*vo.TypeInfo{
+		"results": {Type: vo.DataTypeArray, ElemTypeInfo: item},
+	}
+	s := &schema.NodeSchema{InputTypes: fields, OutputTypes: fields}
+	ctx := context.Background()
+
+	t.Run("skipped batch items keep their position", func(t *testing.T) {
+		input := map[string]any{"results": []any{nil, map[string]any{"code": int64(200)}, nil, item.Zero()}}
+		got, err := outputValueFiller(s)(ctx, input)
+		require.NoError(t, err)
+		assert.Equal(t, map[string]any{
+			"results": []any{nil, map[string]any{"code": int64(200), "msg": nil}, nil, item.Zero()},
+		}, got)
+	})
+
+	t.Run("a null object stays distinct from an empty object at the exit node", func(t *testing.T) {
+		input := map[string]any{"results": []any{item.Zero(), map[string]any{}}}
+		converted, err := preTypeConverter(fields)(ctx, input)
+		require.NoError(t, err)
+		got, err := inputValueFiller(s)(ctx, converted)
+		require.NoError(t, err)
+		result, err := sonic.MarshalString(got)
+		require.NoError(t, err)
+		assert.JSONEq(t, `{"results":[null,{"code":null,"msg":null}]}`, result)
+	})
+
+	t.Run("invalid object still fails", func(t *testing.T) {
+		_, err := outputValueFiller(s)(ctx, map[string]any{"results": []any{"invalid"}})
+		assert.ErrorContains(t, err, "map item under array results is not map[string]any")
+	})
+}
 
 func TestNodeSchema_OutputValueFiller(t *testing.T) {
 	type fields struct {
