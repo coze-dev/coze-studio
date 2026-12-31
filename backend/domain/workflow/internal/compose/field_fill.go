@@ -144,8 +144,8 @@ func FillIfNotRequired(tInfo *vo.TypeInfo, container map[string]any, k string, s
 					if copiedVal[i] == nil {
 						if strategy == FillZero {
 							copiedVal[i] = elemTInfo.Zero()
-							continue
 						}
+						continue
 					}
 
 					if len(elemTInfo.Properties) > 0 {
@@ -154,11 +154,12 @@ func FillIfNotRequired(tInfo *vo.TypeInfo, container map[string]any, k string, s
 							return fmt.Errorf("map item under array %s is not map[string]any", k)
 						}
 
-						newSubContainer := maps.Clone(subContainer)
-						if newSubContainer == nil {
-							newSubContainer = make(map[string]any)
+						// An object's zero value is a typed nil map. Keep it distinct from an empty object.
+						if subContainer == nil {
+							continue
 						}
 
+						newSubContainer := maps.Clone(subContainer)
 						for subK, subL := range elemTInfo.Properties {
 							if err := FillIfNotRequired(subL, newSubContainer, subK, strategy, true); err != nil {
 								return err
